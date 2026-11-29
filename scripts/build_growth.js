@@ -809,7 +809,7 @@ for p in nearest(13.7500, 100.4913):  # Bangkok
 <h2>Python</h2><pre data-example="python">${esc(py)}</pre>
 <h2 id="sample-apps">Sample apps and tools</h2>
 <ul><li><a href="https://github.com/openplacerules/android-sample"><b>Place Rules</b> for Android</a>: an open-source Kotlin / Jetpack Compose reference app. It reads the near tile for your position plus its 8 neighbours, caches tiles for offline use, and has no tracking. MIT licence. Releases: <a href="https://github.com/openplacerules/android-sample/releases">github.com/openplacerules/android-sample/releases</a>.</li>
-<li><a href="https://github.com/openplacerules/validate-action"><b>validate-action</b></a>: a GitHub Action that checks a <code>place-rules.json</code> in your repository, like the <a href="../validate/">validate page</a> does in the browser.</li></ul>
+<li><a href="https://github.com/openplacerules/validate-action"><b>validate-action</b></a>: a GitHub Action that checks a <code>place-rules.json</code> in your repository, like the <a href="../validate/">validate page</a> does in the browser. On <a href="https://github.com/marketplace/actions/openplacerules-validate">GitHub Marketplace</a> as “OpenPlaceRules Validate” (<code>uses: openplacerules/validate-action@v1</code>).</li></ul>
 <h2>Licence and attribution</h2>
 <ul><li>Data: <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL-1.0</a>. Credit “OpenPlaceRules” with a link to ${esc(SITE)}, keep each entry's <code>source.url</code>, and share derived databases under the same licence. Boundaries and geocodes: © OpenStreetMap contributors. Details in <a href="../data/ATTRIBUTION.md">ATTRIBUTION.md</a>.</li>
 <li>Spec: CC-BY-4.0. Code: MIT. Every API file carries <code>licence</code>, <code>attribution</code> and <code>terms</code> fields.</li>
@@ -953,7 +953,7 @@ Places publish https://<their-domain>/.well-known/place-rules.json. This site al
 - One page per place: ${SITE}/p/<id>/ (machine copy at ${SITE}/p/<id>/rules.json)
 - [Static JSON API v1](${SITE}/developers/): ${SITE}/api/v1/index.json, places.json, places/<id>.json, countries/<cc>.json, near/<floor(lat)>/<floor(lng)>.json; OpenAPI 3.1 at ${SITE}/api/v1/openapi.json; CORS enabled
 - [Place Rules Android sample app](https://github.com/openplacerules/android-sample): open-source Kotlin/Compose reference app using the near tiles plus 8 neighbours, offline cache, MIT, no tracking; releases at https://github.com/openplacerules/android-sample/releases
-- [validate-action](https://github.com/openplacerules/validate-action): GitHub Action that validates a place-rules.json
+- [validate-action](https://github.com/openplacerules/validate-action): GitHub Action that validates a place-rules.json (uses: openplacerules/validate-action@v1; on [GitHub Marketplace](https://github.com/marketplace/actions/openplacerules-validate))
 - MCP server (stdio): check_place_rules, search_place_rules, get_place_rule, validate_place_rules_file
 
 ## For places

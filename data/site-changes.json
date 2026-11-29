@@ -3,6 +3,17 @@
   "updates": [
     {
       "date": "2026-11-29",
+      "id": "fixes-gb15",
+      "title": "Fixes: Discussions links, link checks, stale-source notes, Marketplace",
+      "summary": "The Contribute page now links to the real Discussions categories, including Add a place. The weekly link check no longer counts timeouts or dropped connections as dead links. Place pages now show an entry's lifecycle note, including an honest stale-source note where a source link broke and no official replacement could be fetched yet (Angkor, Nevada). The validate-action GitHub Action is listed on GitHub Marketplace, linked from /developers/.",
+      "links": [
+        "/contribute/",
+        "/developers/",
+        "https://github.com/marketplace/actions/openplacerules-validate"
+      ]
+    },
+    {
+      "date": "2026-11-29",
       "id": "inner-west-council",
       "title": "Inner West Council, Sydney: 4 entries",
       "summary": "Added Inner West Council (NSW, Australia) from its own pages: the newly adopted Filming and Recording on Council Premises Policy, which bans AI smart glasses and other wearable recording devices in Council premises except accessibility use (public comment open until 20 December 2026); the aquatic centres ban on recording devices, including smart glasses; filming and photography permits and drone-filming conditions across the council area; and the parks policy requiring approval to fly drones.",
