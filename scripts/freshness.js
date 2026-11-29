@@ -3,6 +3,7 @@
 //  1. Check every source URL: HEAD, then GET when HEAD is not ok. Each check retries,
 //     runs at most CONCURRENCY at once, and makes one request at a time per host.
 //  2. Re-check failures after a pause. A link is dead only after two consecutive failures.
+//     Timeouts and connection resets count as blocked (runner-side), never dead.
 //  3. Flag entries past their expires date or due for review (lib/freshness.js).
 //  4. Sync GitHub issues (label "freshness", one per entry, stable title): create up to
 //     MAX_NEW, refresh the ones already open, and close the ones whose entries are fixed.
@@ -114,7 +115,7 @@ async function main() {
   }
   const ids = new Set(entries.map((e) => e.id));
   const deadShare = urls.length ? tally.dead / urls.length : 0;
-  const lines = [`## Freshness check`, '', `- Source URLs checked: ${urls.length} (ok ${tally.ok}, blocked by bot protection ${tally.blocked}, dead after two checks ${tally.dead})`, `- Entries with problems: ${problems.size}`, `- Time: ${Math.round((Date.now() - t0) / 1000)}s`];
+  const lines = [`## Freshness check`, '', `- Source URLs checked: ${urls.length} (ok ${tally.ok}, blocked or timed out (bot walls, runner IP blocks) ${tally.blocked}, dead after two checks ${tally.dead})`, `- Entries with problems: ${problems.size}`, `- Time: ${Math.round((Date.now() - t0) / 1000)}s`];
   for (const [id, p] of problems) lines.push(`  - \`${id}\`: ${p.problems.map((x) => x.kind).join(', ')}`);
 
   if (deadShare > 0.3) {

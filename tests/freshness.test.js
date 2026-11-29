@@ -11,6 +11,9 @@ test('classify: ok, dead and bot-blocked answers', () => {
   assert.strictEqual(F.classify({ status: 410 }), 'dead');
   assert.strictEqual(F.classify({ status: 503 }), 'dead');
   assert.strictEqual(F.classify({ error: 'ENOTFOUND' }), 'dead');
+  assert.strictEqual(F.classify({ error: 'ECONNREFUSED' }), 'dead');
+  assert.strictEqual(F.classify({ error: 'ERR_TLS_CERT_ALTNAME_INVALID' }), 'dead');
+  for (const err of ['TimeoutError', 'UND_ERR_CONNECT_TIMEOUT', 'ETIMEDOUT', 'ECONNRESET', 'UND_ERR_SOCKET', 'other side closed']) assert.strictEqual(F.classify({ error: err }), 'blocked', err);
   for (const s of [401, 403, 405, 429]) assert.strictEqual(F.classify({ status: s }), 'blocked');
   assert.ok(F.needsGetFallback({ status: 405 }) && F.needsGetFallback({ status: 404 }) && !F.needsGetFallback({ status: 200 }));
 });
@@ -64,4 +67,13 @@ test('workflow: weekly + manual, GITHUB_TOKEN with issues:write only', () => {
   assert.match(y, /permissions:\s*\n\s*contents: read\s*\n\s*issues: write\s*\n/);
   assert.match(y, /secrets\.GITHUB_TOKEN/);
   assert.doesNotMatch(y, /secrets\.(?!GITHUB_TOKEN)/);
+});
+
+test('runner-side timeouts never raise an issue, so closed #14/#15-style issues are not reopened', () => {
+  const u = 'https://slow.example/x';
+  const t = new Map([[u, { error: 'TimeoutError' }]]);
+  assert.strictEqual(F.linkProblem(u, t, t), null);
+  // the planner only looks at open issues: a closed issue for an entry with no problem is left alone
+  const pl = F.plan(new Map(), [], new Set(['casa']));
+  assert.deepStrictEqual([pl.create.length, pl.update.length, pl.close.length], [0, 0, 0]);
 });
