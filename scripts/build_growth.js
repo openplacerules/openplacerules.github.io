@@ -521,16 +521,17 @@ write('contribute/index.html', page({ rel: 'contribute/index.html', depth: 1,
 <li><b>Most-wanted places</b> — places people asked for that still need a source: <a href="../wanted/">see the list</a>.</li>
 <li><b>Good first issues</b> — planned, self-contained tasks: <a href="${issuesFirst}">open good first issues</a>.</li>
 <li><b>Correct an entry</b> — each place page has “Report a correction”, which opens a <a href="${REPO}/issues/new?template=correction.md">Report a wrong rule</a> issue.</li>
-<li><b>Build an integration</b> (MCP, app or glasses SDK) and share it in Discussions, under Show and tell.</li>
+<li><b>Build an integration</b> (MCP, app or glasses SDK) and share it in <a href="${discussions}/categories/integrations">Discussions → Integrations</a>.</li>
 <li><b>Run a venue?</b> <a href="../claim.html">Claim your listing</a>: publish <code>/.well-known/place-rules.json</code> and prove you control the domain. The claim page walks through the accepted methods and opens the verification issue for you. More detail is in <a href="${REPO}/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>.</li>
 </ul>
 <h2>Discussions</h2>
 <ul>
 <li><a href="${discussions}/categories/announcements">Announcements</a> — updates from maintainers</li>
-<li><a href="${discussions}/categories/q-a">Q&amp;A</a> — add a place, or ask about an existing entry</li>
-<li><a href="${discussions}/categories/ideas">Ideas</a> — spec and schema</li>
-<li><a href="${discussions}/categories/show-and-tell">Show and tell</a> — integrations and things you have built (MCP, apps, glasses SDKs)</li>
-<li><a href="${discussions}/categories/general">General</a> — venues and owners, including help with a claim</li>
+<li><a href="${discussions}/categories/add-a-place">Add a place</a> — suggest a place, or ask about an existing entry</li>
+<li><a href="${discussions}/categories/spec-ideas">Spec ideas</a> — spec and schema</li>
+<li><a href="${discussions}/categories/integrations">Integrations</a> — things you have built (MCP, apps, glasses SDKs)</li>
+<li><a href="${discussions}/categories/venues-owners">Venues &amp; owners</a> — for venues and owners, including help with a claim</li>
+<li><a href="${discussions}/categories/polls">Polls</a> — quick community votes</li>
 </ul>
 <p>Please use the category that fits. Do not post the same text in more than one place.</p>
 <h2>Credits</h2>
