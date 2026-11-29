@@ -6,6 +6,9 @@
       "id": "static-api-v1-and-validator",
       "title": "Static JSON API v1 and a file validator",
       "summary": "New read-only API at /api/v1/, rebuilt with the site: every place, one place, one jurisdiction, and 1° near tiles for nearby lookups, described by an OpenAPI 3.1 file and served with CORS open to any site. A developer guide has curl, JavaScript and Python examples. A new /validate/ page checks a place-rules.json against the JSON Schema in your browser, uploads nothing, and explains how to publish and verify the file. Older endpoints such as /api/stats.json and /data/ keep working.",
+      "commits": [
+        "ed3cbef"
+      ],
       "links": [
         "/developers/",
         "/validate/",
