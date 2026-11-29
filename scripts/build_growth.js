@@ -152,7 +152,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#111111">
 <style>${CSS}</style></head><body>
 <header><a class="brand" href="${up}"><img src="${up}favicon.svg" width="28" height="28" alt="">OpenPlaceRules</a><span style="opacity:.75;font-size:13px">robots.txt for the physical world</span>
-<nav style="margin-left:auto;display:flex;gap:12px;font-size:13px;flex-wrap:wrap"><a href="${up}near/">Near me</a><a href="${up}places/">All places</a><a href="${up}changes/">Changes</a><a href="${up}contribute/">Contribute</a><a href="${up}press/">Press</a><a href="${up}new/">Make your file</a><a href="${up}sign.html">Free door sign</a><a href="${up}spec.html">Spec</a><a href="${up}developers/">Developers</a></nav></header>
+<nav style="margin-left:auto;display:flex;gap:12px;font-size:13px;flex-wrap:wrap"><a href="${up}near/">Near me</a><a href="${up}places/">All places</a><a href="${up}changes/">Changes</a><a href="${up}stories/">Stories</a><a href="${up}contribute/">Contribute</a><a href="${up}press/">Press</a><a href="${up}new/">Make your file</a><a href="${up}sign.html">Free door sign</a><a href="${up}spec.html">Spec</a><a href="${up}developers/">Developers</a></nav></header>
 <main>${body}</main>
 <footer><p class="disclaimer">${esc(core.DISCLAIMER.replace(/ Terms: \S+$/, ''))}</p><a href="${up}contribute/">Contribute</a> · <a href="${up}credits/">Credits</a> · <a href="${up}badges/">Badges</a> · <a href="${up}developers/">Developers</a> · <a href="${up}validate/">Validate a file</a> · <a href="${up}terms.html">Terms of Use</a> · <a href="${up}privacy.html">Privacy</a> · <a href="${up}data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X</a> · Data ODbL-1.0 · spec CC-BY-4.0 · code MIT</footer>
 </body></html>`;
@@ -816,6 +816,61 @@ for p in nearest(13.7500, 100.4913):  # Bangkok
 <p><a href="../validate/">Validate a place-rules.json</a> · <a href="../spec.html">Spec</a> · <a href="../spec/place-rules.schema.json">JSON Schema</a> · MCP server tools <code>check_place_rules</code> and <code>search_place_rules</code> · <a href="../llms.txt">llms.txt</a> · <a href="../badges/">Badges</a></p>` }));
   urls.push('/developers/');
 }
+// Data stories: /stories/ and /stories/<slug>/ (lib/stories.js), rebuilt from the data at every build
+{
+  const st = require(path.join(root, 'lib/stories.js'));
+  const OGC = require(path.join(root, 'lib/og_card.js')).COUNTRY;
+  const plainName = (cc) => OGC[cc] || cname(cc).replace(/^the /, '');
+  const { Resvg } = require('@resvg/resvg-js');
+  const { FONTS } = require(path.join(root, 'scripts/build_og.js'));
+  const dataDate = String(seed.generated || TODAY).slice(0, 10);
+  const domain = (u) => { try { return new URL(u).host.replace(/^www\./, ''); } catch { return u || ''; } };
+  const cards = [];
+  for (const story of st.STORIES) {
+    const s = st.compute(story, entries, plainName);
+    const base = `stories/${story.slug}/`, url = `${SITE}/${base}`;
+    const svg = st.chartSvg(story, s, seed.generated);
+    write(base + 'chart.svg', svg);
+    write(base + 'chart.png', new Resvg(svg, { fitTo: { mode: 'zoom', value: 2 }, font: { fontFiles: FONTS, loadSystemFonts: false, defaultFontFamily: 'DejaVu Sans' } }).render().asPng());
+    const H = Number(/height="(\d+)"/.exec(svg)[1]);
+    write(base + 'data.csv', ['id,name,country,' + story.activity + ',source_url,source_type,retrieved,page'].concat(s.list.map((e) => [e.id, e.name, e.country, st.valueOf(e, story.activity), e.source && e.source.url, e.source && e.source.type, e.retrieved, `${SITE}/p/${e.id}/`].map(csvq).join(','))).join('\n') + '\n');
+    const alt = `${story.title}: bar chart of ${s.total} entries in ${s.jurisdictions} jurisdictions by what the source says`;
+    const embed = `<a href="${url}"><img src="${url}chart.svg" alt="${esc(alt)}" width="960" height="${H}" style="max-width:100%;height:auto"></a>`;
+    const cite = `OpenPlaceRules contributors (${dataDate.slice(0, 4)}). "${story.title}". OpenPlaceRules, data of ${dataDate}. ${url}. Data licence ODbL-1.0.`;
+    const lede = story.lede(s);
+    const table = `<table><tr><th>Place</th><th>Jurisdiction</th><th>What the source says</th><th>Source</th></tr>${s.list.map((e) => { const v = st.valueOf(e, story.activity);
+      return `<tr><td><a href="../../p/${esc(e.id)}/">${esc(e.name)}</a></td><td>${esc(plainName(e.country))}</td><td><span class="pill ${v}">${st.WORD[v]}</span></td><td><a href="${esc(e.source && e.source.url)}" rel="nofollow noopener">${esc(domain(e.source && e.source.url))}</a> <span class="muted">(${esc((e.source && e.source.type) || '')}, ${esc(String(e.retrieved || '').slice(0, 10))})</span></td></tr>`; }).join('')}</table>`;
+    write(base + 'index.html', page({ rel: base + 'index.html', depth: 2, title: `${story.title} · OpenPlaceRules data story`,
+      desc: lede.slice(0, 290),
+      jsonld: { '@context': 'https://schema.org', '@type': 'Dataset', name: story.title, description: lede, url, license: 'https://opendatacommons.org/licenses/odbl/1-0/', creator: { '@type': 'Organization', name: 'OpenPlaceRules', url: SITE + '/' }, dateModified: dataDate,
+        distribution: [{ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: url + 'data.csv' }], isAccessibleForFree: true },
+      body: `<p class="muted"><a href="../">Data stories</a> · data of ${esc(dataDate)}, rebuilt with the site</p>
+<h1>${esc(story.title)}</h1>
+<p style="font-size:18px">${esc(lede)}</p>
+<p><img src="chart.svg" alt="${esc(alt)}" width="960" height="${H}" style="max-width:100%;height:auto;border:1px solid #e3e3e3;border-radius:8px"></p>
+<p class="muted">Chart: <a href="chart.svg">SVG</a> · <a href="chart.png">PNG</a> · data: <a href="data.csv">CSV</a></p>
+<h2>All ${s.total} entries</h2>${table}
+<h2>Method</h2>
+<p>This page lists ${esc(story.rule)} in the OpenPlaceRules registry, and what each one's public source says about ${esc(story.short.toLowerCase())}. The counts are worked out from the published dataset (<a href="../../data/seed.json">seed.json</a>) every time the site is built, so they change when entries are added or corrected. Each entry links to its own source.</p>
+<h2>Caveats</h2>
+<ul><li>This is what the registry holds, not a census: it covers rules we, and contributors, found in public sources, mostly in English. Many places with rules are not listed yet. <a href="../../contribute/">Add one</a>.</li>
+<li>Entries are reported from those sources and are unverified by the places themselves unless marked owner-verified.</li>
+${story.caveats.map((c) => `<li>${esc(c)}</li>`).join('')}
+<li>"Not stated" means the source says nothing about it. It never means allowed.</li></ul>
+<p class="muted">Information only, not legal advice or permission. Local law and the signs on site always come first.</p>
+<div class="box"><b>Embed this chart</b><textarea id="emb-${esc(story.slug)}" readonly rows="3" style="width:100%;font:13px ui-monospace,monospace">${esc(embed)}</textarea><button type="button" class="btn alt" data-copy="emb-${esc(story.slug)}">Copy embed code</button>
+<br><b>Cite</b><textarea id="cite-${esc(story.slug)}" readonly rows="2" style="width:100%;font:13px ui-monospace,monospace">${esc(cite)}</textarea><button type="button" class="btn alt" data-copy="cite-${esc(story.slug)}">Copy citation</button>
+<p class="muted">Free to reuse under ODbL-1.0 with credit to “OpenPlaceRules” and a link to this page.</p></div>${copyJs}` }));
+    urls.push('/' + base);
+    cards.push({ story, s, base });
+  }
+  write('stories/index.html', page({ rel: 'stories/index.html', depth: 1, title: 'Data stories: smart glasses, drones and recording rules in numbers · OpenPlaceRules',
+    desc: 'Short data stories built from the open OpenPlaceRules registry at every update: exam smart-glasses bans, drone rules near airports and recording rules in courts. Charts, tables, sources and method.',
+    body: `<h1>Data stories</h1><p>Each story is rebuilt from the registry every time the site updates, with a chart, the full table of sources, the method and the caveats. Reuse them under ODbL-1.0 with credit to “OpenPlaceRules”.</p>
+${cards.map(({ story, s, base }) => `<div class="box"><h2 style="margin-top:0"><a href="${base.replace('stories/', '')}">${esc(story.title)}</a></h2><p>${esc(story.lede(s))}</p><a href="${base.replace('stories/', '')}"><img src="${base.replace('stories/', '')}chart.svg" alt="" style="max-width:100%;height:auto;border:1px solid #eee;border-radius:6px"></a></div>`).join('')}
+<p class="muted">Information only, not legal advice. Counts describe the registry, not every rule that exists.</p>` }));
+  urls.push('/stories/');
+}
 // Reported entries replaced by an owner file keep a working badge and page link.
 for (const old of seed.superseded || []) {
   const owner = entries.find((e) => e.id === old.superseded_by);
@@ -863,6 +918,7 @@ Places publish https://<their-domain>/.well-known/place-rules.json. This site al
 - [Check a point](${SITE}/check.html?lat=13.7500&lng=100.4913&a=camera_glasses): ?lat=&lng=&a=camera_glasses|recording|ai_capture|robots|drones
 - [Full dataset, ODbL](${SITE}/data/seed.json), [CSV](${SITE}/data/places.csv), [stats](${SITE}/data/stats.json) (stable copy at ${SITE}/api/stats.json)
 - [Press page](${SITE}/press/): figures, citation and licence
+- [Data stories](${SITE}/stories/): exam smart-glasses bans, drone rules near airports, recording rules in courts; charts, tables and sources rebuilt at every update
 - [Contribute](${SITE}/contribute/): discussions, good first issues, and how venues claim a place
 - [Credits](${SITE}/credits/): opt-in contributor list
 - [Changes feed](${SITE}/changes.xml): new, expiring and ended rules

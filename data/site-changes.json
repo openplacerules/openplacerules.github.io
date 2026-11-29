@@ -3,6 +3,15 @@
   "updates": [
     {
       "date": "2026-11-29",
+      "id": "data-stories",
+      "title": "Data stories",
+      "summary": "New /stories/ section with three pages rebuilt from the registry at every update: where smart glasses are banned in exams, drone rules near airports by country, and recording rules in courts. Each has a chart (SVG and PNG), the full table with source links, a CSV, the method, caveats, and an embed and citation snippet.",
+      "links": [
+        "/stories/"
+      ]
+    },
+    {
+      "date": "2026-11-29",
       "id": "share-cards",
       "title": "Share cards for every place",
       "summary": "Every place page now has its own 1200x630 share image at /og/<id>.png, showing the place, its country, what the source says for glasses, recording, AI capture, robots and drones (\"Not stated\" where the source says nothing) and the source domain. Links shared on social apps and chat show this card.",
