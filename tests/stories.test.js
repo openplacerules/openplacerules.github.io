@@ -1,7 +1,7 @@
 'use strict';
 // /stories/: data stories rebuilt from the registry at every build.
 const test = require('node:test'), assert = require('node:assert');
-const { execFileSync } = require('child_process'), fs = require('fs'), os = require('os'), path = require('path');
+const { execFileSync } = require('child_process'), fs = (require('./tmp_cleanup'), require('fs')), os = require('os'), path = require('path');
 const root = path.join(__dirname, '..');
 const st = require('../lib/stories.js');
 const core = require('../lib/core.js');

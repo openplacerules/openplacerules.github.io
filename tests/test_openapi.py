@@ -23,6 +23,8 @@ for name, s in spec["components"]["schemas"].items():
     Draft202012Validator.check_schema(s)
 
 out = tempfile.mkdtemp(prefix="pr-openapi-")
+import atexit, shutil
+atexit.register(shutil.rmtree, out, True)
 env = dict(os.environ, SITE_URL="https://openplacerules.org")
 subprocess.run(["node", os.path.join(ROOT, "scripts", "build_static.js"), out], check=True, env=env, capture_output=True)
 subprocess.run(["node", os.path.join(ROOT, "scripts", "build_growth.js"), out], check=True, env=env, capture_output=True)

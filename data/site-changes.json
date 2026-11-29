@@ -3,6 +3,18 @@
   "updates": [
     {
       "date": "2026-11-29",
+      "id": "verify-your-place",
+      "title": "Verify your place: free, automatic owner verification",
+      "summary": "A listed place can now mark its entry verified by owner by itself. On /verify/ it picks its entry and gets a token, then publishes it on its official domain in a small /.well-known/place-rules.json file or a DNS TXT record at _openplacerules.<domain>. A daily automated check confirms it (or straight away via an optional GitHub issue), with no account and no maintainer merge. The entry page, badge, widget, embed and API then show verified by owner with the date. The check repeats daily, and an entry goes back to listed, with a note, if the proof disappears. The domain must be the entry’s official source domain; lookalikes, shared sites and news sources are refused. API: new owner_verification field (OpenAPI 1.1.0). Spec: optional openplacerules property and section 7.3.",
+      "links": [
+        "/verify/",
+        "/badges/",
+        "/developers/#owner-verification",
+        "/spec/SPEC.md"
+      ]
+    },
+    {
+      "date": "2026-11-29",
       "id": "nevada-under-review",
       "title": "Nevada delivery-robot entry marked under review",
       "summary": "The Nevada personal delivery device entry now says plainly that it is under review. The rule may be narrower than earlier reported, possibly limited to Nevada System of Higher Education campuses and the sidewalks next to them (NRS 484B.787). The official statute site was unavailable, so the entry stays flagged until the text can be re-read.",

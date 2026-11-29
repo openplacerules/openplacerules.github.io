@@ -1,6 +1,6 @@
 'use strict';
 const test = require('node:test'), assert = require('node:assert');
-const { execFileSync } = require('child_process'), fs = require('fs'), os = require('os'), path = require('path');
+const { execFileSync } = require('child_process'), fs = (require('./tmp_cleanup'), require('fs')), os = require('os'), path = require('path');
 const root = path.join(__dirname, '..');
 const badge = require('../lib/badge.js');
 const registry = require('../lib/registry');
@@ -21,7 +21,7 @@ function assertValidBadge(svg, status, msg) {
   assert.ok(svg.startsWith('<svg xmlns="http://www.w3.org/2000/svg"'), msg);
   assert.match(svg, /role="img"/, msg);
   const title = svg.match(/<title>([^<]*)<\/title>/);
-  assert.ok(title && title[1].startsWith(`Place rules: OpenPlaceRules, ${status}`), msg + ' title');
+  assert.ok(title && title[1].startsWith(`Place rules: OpenPlaceRules, ${status === 'owner-verified' ? 'verified by owner' : status}`), msg + ' title');
   assert.match(svg, />Place rules<\/text>/, msg); assert.match(svg, />OpenPlaceRules<\/text>/, msg);
   assert.ok(svg.includes(`>${badge.STATUS[status].text}</text>`), msg + ' status text');
   assert.ok(svg.includes('fill="#EA580C"'), msg + ' orange');
@@ -60,6 +60,8 @@ test('badge status: listed for reported entries, owner-verified only for owner f
 test('badge SVGs are accessible, self-contained and readable', () => {
   for (const st of ['listed', 'owner-verified']) assertValidBadge(badge.venueBadgeSvg(st, 'A & B <Museum>'), st, st);
   assert.ok(badge.venueBadgeSvg('listed', 'A & B <Museum>').includes('A &amp; B &lt;Museum&gt;'), 'escaped name');
+  assert.match(badge.venueBadgeSvg('owner-verified', 'X', '2026-12-01'), />verified by owner ✓ 2026-12-01<\/text>/);
+  assert.doesNotMatch(badge.venueBadgeSvg('owner-verified', 'X', 'bad<date'), /bad/);
   const svg = badge.venueBadgeSvg('owner-verified');
   const pairs = [...svg.matchAll(/<rect x="\d+" width="\d+" height="20" fill="(#[0-9A-F]{6})"\/>/g)].map((m) => m[1]);
   const inks = [...svg.matchAll(/<text [^>]*fill="(#[0-9A-F]{6})"/g)].map((m) => m[1]);
@@ -108,7 +110,7 @@ test('build: every entry gets /badge/<id>.svg and a "Badge for your website" box
 test('build: /badges/ explainer, footer link and sitemap entry', () => {
   const dir = build();
   const page = fs.readFileSync(path.join(dir, 'badges/index.html'), 'utf8');
-  for (const s of ['not an endorsement', 'not legal advice', '<b>listed</b>', '<b>owner-verified</b>', 'href="../claim.html"', 'issues/new?template=claim.md&amp;labels=claim', 'src="../badge/rijksmuseum.svg"', 'data-copy="ex-html"'])
+  for (const s of ['not an endorsement', 'not legal advice', '<b>listed</b>', '<b>verified by owner</b>', 'href="../verify/"', 'href="../claim.html"', 'issues/new?template=claim.md&amp;labels=claim', 'src="../badge/rijksmuseum.svg"', 'data-copy="ex-html"'])
     assert.ok(page.includes(s), s);
   assert.ok(fs.existsSync(path.join(root, '.github/ISSUE_TEMPLATE/claim.md')), 'the claim issue form the page links to');
   assertValidBadge(fs.readFileSync(path.join(dir, 'badges/listed.svg'), 'utf8'), 'listed', 'sample listed');

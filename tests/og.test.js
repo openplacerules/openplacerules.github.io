@@ -1,7 +1,7 @@
 'use strict';
 // /og/<id>.png share cards: one 1200x630 PNG per entry, wired into og:image / twitter:image.
 const test = require('node:test'), assert = require('node:assert');
-const { execFileSync } = require('child_process'), fs = require('fs'), os = require('os'), path = require('path');
+const { execFileSync } = require('child_process'), fs = (require('./tmp_cleanup'), require('fs')), os = require('os'), path = require('path');
 const root = path.join(__dirname, '..');
 const { cardSvg } = require('../lib/og_card.js');
 const entries = require('../lib/registry').loadPublished(path.join(root, 'data')).entries;

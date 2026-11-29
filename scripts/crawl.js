@@ -96,7 +96,7 @@ async function main() {
   const crawl = await crawlDomains(arg('--domains', path.join(DATA, 'crawl-domains.txt')));
   const seed = JSON.parse(fs.readFileSync(path.join(DATA, 'seed.json'), 'utf8'));
   const links = args.includes('--no-links') ? store.readJson(path.join(DATA, 'link_check.json'), null) : await checkLinks(seed.entries);
-  const owners = store.listOwners().map((o) => ({ ...store.ownerToEntry(o), stale: o.stale }));
+  const owners = store.listOwnerFiles().map((o) => ({ ...store.ownerToEntry(o), stale: o.stale }));
   const rep = { ...lifecycleReport([...seed.entries, ...owners], links), crawl };
   store.writeJson(path.join(DATA, 'refresh-report.json'), rep);
   fs.writeFileSync(path.join(DATA, 'refresh-report.md'), toMarkdown(rep, crawl));

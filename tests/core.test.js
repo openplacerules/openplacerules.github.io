@@ -50,11 +50,20 @@ test('bad input rejected', () => {
   assert.throws(() => core.check([], { lat: 1, lng: 1, activity: 'teleport' }));
 });
 
-test('seed data sanity: 150+ entries, every entry sourced and marked unverified', () => {
+test('seed data sanity: 150+ entries, every entry sourced; unverified unless a committed owner record backs it', () => {
   assert.ok(seed.entries.length >= 150, `only ${seed.entries.length}`);
+  // seed.json itself is always strict; owner verification is applied from data/owner/ at load time.
+  for (const e of seed.entries) assert.equal(e.verification, 'reported, unverified by owner', e.id);
+  const pub = require('../lib/registry').loadPublished(require('path').join(__dirname, '..', 'data'));
+  const recs = require('../lib/registry').loadOwnerRecords(require('path').join(__dirname, '..', 'data'));
+  const backed = new Set(recs.filter((r) => r.kind === 'entry-verification').flatMap((r) => Object.entries(r.entries || {}).filter(([, v]) => v.status === 'verified').map(([id]) => id)));
+  for (const e of pub.entries) {
+    if (e.id.startsWith('owner-')) { assert.match(e.verification, /^verified by owner \((well-known|meta|dns), \d{4}-\d{2}-\d{2}\)$/, e.id); continue; }
+    if (backed.has(e.id)) { assert.match(e.verification, /^verified by owner \((well-known|dns), \d{4}-\d{2}-\d{2}\)$/, e.id); assert.equal(e.owner_verification.status, 'verified', e.id); }
+    else assert.equal(e.verification, 'reported, unverified by owner', e.id);
+  }
   for (const e of seed.entries) {
     assert.match(e.source.url, /^https?:\/\//, e.id);
-    assert.equal(e.verification, 'reported, unverified by owner');
     assert.ok(Object.keys(e.rules).length > 0, e.id);
     for (const v of Object.values(e.rules)) assert.ok(core.VALUES.includes(v), e.id);
   }

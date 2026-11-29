@@ -1,0 +1,77 @@
+# Self-serve owner verification (SPEC §7.3, https://openplacerules.org/verify/).
+# - daily: re-checks every verified entry (downgrades after two definite misses)
+#   and looks for new proofs on every entry's official domain;
+# - issue form "Verify my place" (label verify-owner) or a manual run: checks one entry now.
+# On a change it commits data/owner/<domain>.json straight to main (no PR: the
+# proof is automatic and only flips an existing entry's status) and starts the
+# pages workflow, because pushes made with GITHUB_TOKEN do not trigger workflows.
+# No names, emails or GitHub usernames are written to the repository.
+name: verify-owner
+on:
+  schedule:
+    - cron: '23 2 * * *' # daily 02:23 UTC
+  issues:
+    types: [opened, edited, reopened]
+  workflow_dispatch:
+    inputs:
+      entry_id: { description: 'Entry id (empty = full scan)', required: false, default: '' }
+      domain: { description: 'Domain where the proof is published', required: false, default: '' }
+      dry_run: { description: 'Do not commit', type: boolean, default: false }
+permissions:
+  contents: write
+  issues: write
+  actions: write
+concurrency:
+  group: verify-owner
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.event_name != 'issues' || contains(github.event.issue.labels.*.name, 'verify-owner')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - name: Check
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EVENT: ${{ github.event_name }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          IN_ID: ${{ inputs.entry_id }}
+          IN_DOMAIN: ${{ inputs.domain }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENT" = "issues" ]; then
+            gh issue view "$ISSUE_NUMBER" --json body > /tmp/issue.json
+            node scripts/verify_owner.js --issue-json /tmp/issue.json --result-file /tmp/result.json
+          elif [ "$EVENT" = "workflow_dispatch" ] && [ -n "$IN_ID" ]; then
+            node scripts/verify_owner.js --id "$IN_ID" --domain "$IN_DOMAIN" --result-file /tmp/result.json
+          else
+            node scripts/verify_owner.js --scan --result-file /tmp/result.json
+          fi
+      - name: Commit and rebuild the site
+        if: ${{ !inputs.dry_run }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain -- data/owner)" ]; then echo "No changes."; exit 0; fi
+          git config user.name "OpenPlaceRules"
+          git config user.email "hello@openplacerules.org"
+          git add -- data/owner
+          git commit -m "Owner verification: $(node -p "const r=require('/tmp/result.json'); r.status==='scanned' ? 'daily check (' + r.changed.join(', ') + ')' : r.id + ' via ' + r.method + ' on ' + r.domain")"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          gh workflow run pages.yml --ref main
+      - name: Reply on the issue
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          set -euo pipefail
+          gh label create verify-owner --color 1e8449 --description "Self-serve owner verification request" 2>/dev/null || true
+          node -e "const r=require('/tmp/result.json'); require('fs').writeFileSync('/tmp/comment.md', '<!-- opr-verify-owner -->\n' + r.comment + '\n')"
+          ID="$(gh api "repos/${{ github.repository }}/issues/$ISSUE_NUMBER/comments" --jq '.[] | select(.body | contains("<!-- opr-verify-owner -->")) | .id' | tail -n 1 || true)"
+          if [ -n "${ID:-}" ]; then gh api -X PATCH "repos/${{ github.repository }}/issues/comments/$ID" -F body=@/tmp/comment.md >/dev/null; else gh issue comment "$ISSUE_NUMBER" --body-file /tmp/comment.md; fi
+          if [ "$(node -p "require('/tmp/result.json').ok")" = "true" ]; then gh issue close "$ISSUE_NUMBER" --reason completed; fi

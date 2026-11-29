@@ -1,7 +1,7 @@
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert');
-const fs = require('fs');
+const fs = (require('./tmp_cleanup'), require('fs'));
 const os = require('os');
 const path = require('path');
 const { parseClaim, processClaim, domainRelated } = require('../scripts/verify_claim');

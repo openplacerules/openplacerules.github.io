@@ -1,4 +1,4 @@
-const fs = require('fs');
+const fs = (require('./tmp_cleanup'), require('fs'));
 const os = require('os');
 const path = require('path');
 // Fresh temp data dir with a copy of the real seed, so tests never touch ./data.

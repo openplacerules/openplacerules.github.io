@@ -1,6 +1,6 @@
 'use strict';
 const test = require('node:test'), assert = require('node:assert');
-const { execFileSync } = require('child_process'), fs = require('fs'), os = require('os'), path = require('path');
+const { execFileSync } = require('child_process'), fs = (require('./tmp_cleanup'), require('fs')), os = require('os'), path = require('path');
 const root = path.join(__dirname, '..');
 const core = require('../lib/core.js');
 test('growth layer: one indexable, shareable page per entry, merged sitemap, badges, sign + check pages', () => {

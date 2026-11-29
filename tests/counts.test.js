@@ -1,7 +1,7 @@
 'use strict';
 // Counts on the site must come from the build-time stats (same as /data/stats.json), never be typed in.
 const test = require('node:test'), assert = require('node:assert');
-const { execFileSync } = require('child_process'), fs = require('fs'), os = require('os'), path = require('path');
+const { execFileSync } = require('child_process'), fs = (require('./tmp_cleanup'), require('fs')), os = require('os'), path = require('path');
 const root = path.join(__dirname, '..');
 
 // "315 entries", "35 jurisdictions", "287 from official sources", "1,200 source-linked rules", "in 42 countries"...

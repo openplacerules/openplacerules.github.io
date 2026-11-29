@@ -3,7 +3,7 @@
   "jsonSchemaDialect": "https://json-schema.org/draft/2020-12/schema",
   "info": {
     "title": "OpenPlaceRules static API",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "summary": "Read-only JSON files describing what public sources say about camera glasses, recording, AI capture, robots and drones at places.",
     "description": "Every endpoint is a static file generated when the site is built, served by GitHub Pages over HTTPS with `Access-Control-Allow-Origin: *`. There is no query string, no authentication and no rate limit beyond the host's. Data is informational, not legal advice or permission: an omitted activity is unspecified and never means allowed, and local law and on-site signs prevail. Data licence ODbL-1.0; please credit \"OpenPlaceRules\" and keep the per-entry source links. See https://openplacerules.org/developers/.",
     "termsOfService": "https://openplacerules.org/terms.html",
@@ -563,7 +563,8 @@
           "source",
           "retrieved",
           "page",
-          "url"
+          "url",
+          "owner_verification"
         ],
         "properties": {
           "id": {
@@ -646,7 +647,7 @@
           },
           "owner_verified": {
             "type": "boolean",
-            "description": "True only for entries built from an owner-verified place-rules.json."
+            "description": "True when the entry is verified by owner: built from an owner's place-rules.json (claim flow) or verified on /verify/ (see owner_verification)."
           },
           "verification": {
             "type": [
@@ -675,6 +676,9 @@
             "type": "string",
             "format": "uri",
             "description": "This entry's /api/v1/places/{id}.json."
+          },
+          "owner_verification": {
+            "$ref": "#/components/schemas/OwnerVerification"
           }
         },
         "additionalProperties": false
@@ -749,7 +753,7 @@
           },
           "owner_verified": {
             "type": "boolean",
-            "description": "True only for entries built from an owner-verified place-rules.json."
+            "description": "True when the entry is verified by owner: built from an owner's place-rules.json (claim flow) or verified on /verify/ (see owner_verification)."
           },
           "url": {
             "type": "string",
@@ -884,7 +888,7 @@
           },
           "verification": {
             "type": "string",
-            "description": "'reported, unverified by owner' or 'verified by owner (method, date)'"
+            "description": "'reported, unverified by owner', or 'verified by owner (<method>, <YYYY-MM-DD>)'."
           },
           "retrieved": {
             "type": [
@@ -902,6 +906,9 @@
           "url": {
             "type": "string",
             "format": "uri"
+          },
+          "owner_verification": {
+            "$ref": "#/components/schemas/OwnerVerification"
           }
         },
         "additionalProperties": true,
@@ -1255,6 +1262,66 @@
         ],
         "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$",
         "description": "YYYY, YYYY-MM or YYYY-MM-DD (sources are not always day-precise)."
+      },
+      "OwnerVerification": {
+        "type": [
+          "object",
+          "null"
+        ],
+        "description": "Self-serve owner verification (SPEC section 7.3, https://openplacerules.org/verify/). null when nobody has verified the entry. status 'verified' means the place proved control of `domain`; 'lapsed' means the proof disappeared and the entry is shown as reported again.",
+        "required": [
+          "status",
+          "domain"
+        ],
+        "properties": {
+          "status": {
+            "enum": [
+              "verified",
+              "lapsed"
+            ]
+          },
+          "domain": {
+            "type": "string"
+          },
+          "method": {
+            "enum": [
+              "well-known",
+              "dns",
+              null
+            ]
+          },
+          "verified_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "last_checked": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "lapsed_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "rules_from_owner": {
+            "type": "boolean",
+            "description": "True when the rules come from the owner's own valid place-rules.json."
+          }
+        }
       }
     },
     "headers": {

@@ -14,7 +14,7 @@ for (const f of fs.existsSync(out) ? fs.readdirSync(out) : []) if (!['server.jso
 fs.mkdirSync(out, { recursive: true });
 const cp = (from, to = from) => { fs.mkdirSync(path.dirname(path.join(out, to)), { recursive: true }); fs.copyFileSync(path.join(root, from), path.join(out, to)); };
 cp('mcp-server.js');
-for (const f of ['core.js', 'registry.js', 'store.js', 'validate.js']) cp(`lib/${f}`);
+for (const f of ['core.js', 'registry.js', 'store.js', 'validate.js', 'owner_verify.js']) cp(`lib/${f}`);
 cp('data/seed.json'); cp('data/ATTRIBUTION.md');
 cp('LICENSE'); for (const f of fs.readdirSync(path.join(root, 'licenses'))) cp(`licenses/${f}`);
 fs.chmodSync(path.join(out, 'mcp-server.js'), 0o755);

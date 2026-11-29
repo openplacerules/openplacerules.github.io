@@ -1,7 +1,7 @@
 'use strict';
 // The /validate/ page (lib/schema_check.js + lib/validate.js in the browser) must agree with the repo's validators.
 const test = require('node:test'), assert = require('node:assert');
-const fs = require('fs'), path = require('path'), vm = require('vm'), os = require('os');
+const fs = (require('./tmp_cleanup'), require('fs')), path = require('path'), vm = require('vm'), os = require('os');
 const { execFileSync } = require('child_process');
 const root = path.join(__dirname, '..');
 const schema = require('../spec/place-rules.schema.json');

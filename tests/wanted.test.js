@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert');
-const fs = require('fs');
+const fs = (require('./tmp_cleanup'), require('fs'));
 const os = require('os');
 const path = require('path');
 const { execFileSync } = require('child_process');

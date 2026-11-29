@@ -1,6 +1,6 @@
 'use strict';
 const test = require('node:test'), assert = require('node:assert');
-const { execFileSync } = require('child_process'), fs = require('fs'), os = require('os'), path = require('path');
+const { execFileSync } = require('child_process'), fs = (require('./tmp_cleanup'), require('fs')), os = require('os'), path = require('path');
 const core = require('../lib/core.js');
 test('static build produces a self-contained site whose data runs check() client-side', () => {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'pr-static-'));

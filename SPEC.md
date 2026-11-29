@@ -88,6 +88,34 @@ Everything else in a registry is **reported, unverified by owner** and must carr
 * If the file later becomes unreachable or invalid, the registry marks it **stale** and answers "unknown", not the old rules.
 * Meta tag and DNS only prove control of the domain. The rules themselves are always read from `/.well-known/place-rules.json`.
 
+### 7.3 Verifying an existing registry entry (OpenPlaceRules)
+
+A place that is already listed can be marked **verified by owner** without a new file of rules:
+
+1. **Token.** `/verify/` derives it in the browser from the entry id and the domain:
+   `"opr-" + base64url(SHA-256("openplacerules-verify/v1\n" + id + "\n" + domain))[0..24]`,
+   with the domain in lower case and without `www.`. It is deterministic and public; it only ties the
+   proof to one entry. The proof is control of the domain.
+2. **Proof**, either or both:
+   * `https://<domain>/.well-known/place-rules.json` containing
+     `{"openplacerules": {"id": "<id>", "token": "<token>"}}` (or an array of such objects, one per entry).
+     The file may contain only this property. If it is also a valid `place-rules/0.1` document and proves
+     exactly one entry, its rules replace the reported ones for that entry.
+   * a DNS TXT record at `_openplacerules.<domain>` (or at `<domain>`) with the value
+     `openplacerules-verify=<id>:<token>`. DNS alone verifies the entry; the rules stay the reported ones.
+3. **Domain rule.** The domain must be the host of the entry's official source (or official website), or a
+   parent of that host down to its registrable domain. Example: a source on `visit.museum.org.uk` allows
+   `visit.museum.org.uk` or `museum.org.uk`, never `org.uk`, `other.museum.org.uk`, `museurn.org.uk`,
+   `museum-org.uk` or `museum.org.uk.example.com`. Punycode (`xn--`) only matches exactly. Public suffixes,
+   shared platforms (cloud storage, social networks, document hosts) and secondary sources never match.
+4. **Check.** `.github/workflows/verify-owner.yml` runs daily and on request (an issue form or a manual run).
+   It fetches the file over HTTPS (redirects must stay on the domain, 64 KB max) and looks up both TXT names
+   over DNS-over-HTTPS. On success it commits `data/owner/<domain>.json` (kind `entry-verification`) with
+   `verified_at`. No names, emails or usernames are stored.
+5. **Re-verification.** The daily run re-checks every verified entry. After two definite misses in a row
+   (not timeouts or server errors) the entry is downgraded: it reads "reported, unverified by owner" again and
+   carries a note saying when and why the proof lapsed.
+
 ### 7.2 How a point query is answered ("can I record here?")
 
 1. Collect entries whose geometry contains the point (circle: distance ≤ radius; polygon: point-in-polygon).

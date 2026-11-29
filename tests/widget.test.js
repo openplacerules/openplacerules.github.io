@@ -2,7 +2,7 @@
 // Venue widget: render core (lib/widget.js), the /widget/v1.js bundle, /embed/<id>/ pages and links.
 const test = require('node:test');
 const assert = require('node:assert');
-const fs = require('fs');
+const fs = (require('./tmp_cleanup'), require('fs'));
 const os = require('os');
 const path = require('path');
 const vm = require('vm');
@@ -32,7 +32,8 @@ test('render: name, all five rules with "Not stated", sources, disclaimer, link 
   assert.match(h, /Informational, not legal advice/);
   assert.match(h, /href="https:\/\/openplacerules\.org\/p\/x-museum\/"/);
   assert.match(h, />Listed</);
-  assert.match(W.html(place({ owner_verified: true })), />Owner-verified</);
+  assert.match(W.html(place({ owner_verified: true })), />Verified by owner</);
+  assert.match(W.html(place({ owner_verified: true, owner_verification: { status: 'verified', domain: 'x.test', verified_at: '2026-12-01' } })), /proved its domain on 2026-12-01/);
   assert.match(h, /aria-labelledby="opr-h-x-museum"/);
   assert.match(h, /aria-label="Device rules"/);
 });

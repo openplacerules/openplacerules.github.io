@@ -1,0 +1,28 @@
+name: Verify my place (owner check now)
+description: Ask the automated check to look for your verification token right away. Optional; the daily check finds it anyway.
+title: "Verify: <entry id>"
+labels: [verify-owner]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Get your token on https://openplacerules.org/verify/ and publish it on your domain first.
+        **This issue is public, and your GitHub username is visible on it.** The registry does not store your username, name or email: the record holds only the domain, the entry id, the method and the dates.
+        You do not need to open this issue at all: the daily check finds the token by itself.
+  - type: input
+    id: entry_id
+    attributes:
+      label: Entry id
+      description: The part after /p/ in your place's page address, e.g. rijksmuseum
+    validations:
+      required: true
+  - type: input
+    id: domain
+    attributes:
+      label: Your domain
+      description: The official domain where you published the token, e.g. rijksmuseum.nl
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: The check comments here within a few minutes. Informational only, not legal advice.

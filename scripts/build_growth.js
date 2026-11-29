@@ -184,12 +184,22 @@ function widgetBox(e) {
 <label for="widget-if-${id}"><b>Iframe</b></label> <button type="button" class="btn alt" data-copy="widget-if-${id}">Copy iframe</button>
 <textarea id="widget-if-${id}" readonly rows="3" style="width:100%;font:13px ui-monospace,monospace">${esc(w.iframe)}</textarea></div>`;
 }
+// ---------- owner verification wording (one wording everywhere: "verified by owner") ----------
+const OV = (e) => e.owner_verification || null;
+const verifyUrl = (e, depth) => `${'../'.repeat(depth)}verify/?id=${encodeURIComponent(e.id)}`;
+function ownerLine(e, depth) {
+  const o = OV(e);
+  if (/^verified/.test(e.verification || '') && o && o.status === 'verified') return `<b>Verified by owner</b> on ${esc(o.verified_at)}: the place proved control of <code>${esc(o.domain)}</code> (${esc(o.method === 'dns' ? 'DNS TXT record' : 'well-known file')}), last checked ${esc(o.last_checked || o.verified_at)}.${o.rules_from_owner ? ' The rules come from the owner\'s own file.' : ' The rules below are still the reported ones, from the source.'}`;
+  if (/^verified/.test(e.verification || '')) return '<b>Verified by owner.</b>';
+  const lapsed = o && o.status === 'lapsed' ? ` <b>Note:</b> ${esc(o.note || 'Owner verification lapsed.')}` : '';
+  return `Reported from a public source, <b>unverified by owner</b>.${lapsed} <a href="${verifyUrl(e, depth)}">Is this your venue? Verify it</a>.`;
+}
 // ---------- venue badge (/badge/<id>.svg) ----------
 const copyJs = `<script>document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy'));if(!t)return;var v=t.value!=null?t.value:t.textContent,done=function(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1500)};if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(v).then(done,function(){t.select&&t.select()});else{t.select&&t.select();try{document.execCommand('copy');done()}catch(_){}}});</script>`;
 function badgeBox(e) {
   const sn = venueBadge.snippets(e, SITE), st = venueBadge.badgeStatus(e);
   return `<div class="box" id="badge"><b>Badge for your website</b>
-<p class="muted" style="margin:.3em 0">Status: <b>${st}</b>. ${st === 'owner-verified' ? 'This place proved control of its domain and publishes its own rules file.' : 'This place is listed from a public source. It becomes owner-verified after a <a href="../../claim.html?id=' + encodeURIComponent(e.id) + '">claim</a> is checked and merged.'} The badge links back to this page. It is not an endorsement and not legal advice. <a href="../../badges/">What the badge means</a>.</p>
+<p class="muted" style="margin:.3em 0">Status: <b>${st === 'owner-verified' ? 'verified by owner' + (OV(e) && OV(e).verified_at ? ' on ' + esc(OV(e).verified_at) : '') : 'listed'}</b>. ${st === 'owner-verified' ? 'This place proved control of its domain.' : 'This place is listed from a public source. It becomes verified by owner once the place <a href="../../verify/?id=' + encodeURIComponent(e.id) + '">verifies it</a> (free, automatic, no account needed).'} The badge links back to this page. It is not an endorsement and not legal advice. <a href="../../badges/">What the badge means</a>.</p>
 <p><a href="${esc(sn.page)}"><img src="../../badge/${encodeURIComponent(e.id)}.svg" alt="${esc(sn.alt)}" height="20"></a></p>
 <label for="badge-html-${esc(e.id)}"><b>HTML</b></label> <button type="button" class="btn alt" data-copy="badge-html-${esc(e.id)}">Copy HTML</button>
 <textarea id="badge-html-${esc(e.id)}" readonly rows="3" style="width:100%;font:13px ui-monospace,monospace">${esc(sn.html)}</textarea>
@@ -229,14 +239,14 @@ for (const e of entries) {
 <h1>${esc(q)}</h1>
 <p style="font-size:18px">${esc(e.summary)}</p>${e.lifecycle_note ? `<p class="muted"><b>Note:</b> ${esc(e.lifecycle_note)}</p>` : ''}
 <div class="rules">${chips}</div>
-<p class="muted">${verified ? '<b>Verified by the place owner.</b>' : 'Reported from a public source, <b>unverified by the owner</b>.'} “Not stated” never means allowed: local law and on-site signs still apply.${life ? '<br>' + life : ''}</p>
+<p class="muted">${ownerLine(e, 2)} “Not stated” never means allowed: local law and on-site signs still apply.${life ? '<br>' + life : ''}</p>
 ${zones}
 <div class="box"><b>Source</b>: <a href="${esc(e.source && e.source.url)}" rel="nofollow noopener">${esc((e.source && e.source.publisher) || (e.source && e.source.url))}</a> (${esc((e.source && e.source.type) || 'source')}; retrieved ${esc(e.retrieved || '')})</div>
 <p class="muted"><a href="${esc(correctionHref(e, url))}">Report a correction</a> if this entry is wrong or out of date. <a href="${esc(claimEntryHref(e, url))}">Claim this entry</a> if you work here (museum or venue staff): confirm or correct it, and you can publish your own <code>place-rules.json</code>. Both links open a prefilled GitHub issue.</p>
 <div class="box"><b>Share this rule</b><br>${shareRow(url, q + ' ' + ans + '.')}
 ${checkUrl ? `<br><a class="btn" href="${checkUrl}">Check the exact spot</a>` : ''}${L.lat != null ? `<a class="btn" href="../../#${L.lat},${L.lng},14">See it on the map</a>` : ''}</div>
-<div class="box"><b>Run this place?</b> Publish your own <code>/.well-known/place-rules.json</code> and verify it; your file overrides anything reported here.
-<br><a class="btn" href="../../sign.html?id=${encodeURIComponent(e.id)}">Make a free door sign + rules file</a><a class="btn alt" href="../../claim.html?id=${encodeURIComponent(e.id)}">Claim this place</a></div>
+<div class="box"><b>Is this your venue? Verify it.</b> Prove you control your domain with a small file or a DNS record, and this entry is marked verified by owner. Free, automatic, no account needed.
+<br><a class="btn" href="../../verify/?id=${encodeURIComponent(e.id)}">Verify this place</a><a class="btn alt" href="../../sign.html?id=${encodeURIComponent(e.id)}">Make a free door sign + rules file</a></div>
 <div class="box"><b>Rule status badge</b> <img src="badge.svg" alt="" style="vertical-align:middle"><pre>${esc(embed)}</pre>
 <b>Live widget</b> (updates when the rule changes):<pre>${esc(`<div data-openplacerules data-id="${e.id}"></div>\n<script async src="${SITE}/embed.js"></script>`)}</pre>
 <b>For apps &amp; AI agents</b>: <a href="rules.json">rules.json</a> · ${L.lat != null ? `<code>GET /api/check?lat=${L.lat}&amp;lng=${L.lng}&amp;activity=${top || 'recording'}</code> · ` : ''}MCP tool <code>check_place_rules</code></div>
@@ -244,7 +254,7 @@ ${badgeBox(e)}
 ${widgetBox(e)}`;
   const ogAlt = `${e.name} (${cname(e.country)}): ${ACTS.map((a) => `${SHORT[a]} ${ruleOf(e, a) === 'unspecified' ? 'not stated' : displayVal(ruleOf(e, a)).replace('source: ', '')}`).join(', ')}. OpenPlaceRules share card.`;
   write(rel, page({ rel, title, desc, body, jsonld, depth: 2, ogImage: `/og/${e.id}.png`, ogAlt }));
-  write(`badge/${e.id}.svg`, venueBadge.venueBadgeSvg(venueBadge.badgeStatus(e), e.name));
+  write(`badge/${e.id}.svg`, venueBadge.venueBadgeSvg(venueBadge.badgeStatus(e), e.name, OV(e) && OV(e).verified_at));
   write(`p/${e.id}/badge.svg`, badgeSvg(top ? LABEL[top].split(' /')[0].toLowerCase() : 'place rules', top ? displayVal(ruleOf(e, top)) : 'none', COLOR[top ? ruleOf(e, top) : 'unspecified']));
   write(`p/${e.id}/card.html`, `<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;width:1200px;height:630px;background:#111;color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:60px 70px;box-sizing:border-box;display:flex;flex-direction:column}
 .k{font-size:28px;color:#9cf}.q{font-size:${q.length > 70 ? 50 : 60}px;line-height:1.08;font-weight:800;margin:18px 0 26px}.a{display:inline-block;font-size:56px;font-weight:900;padding:10px 30px;border-radius:18px;text-transform:uppercase;align-self:flex-start}
@@ -408,7 +418,7 @@ ${scripts('', ['sign.js'])}` }));
 // R4: claim + submit (static edition; the Node server in server.js does the same with a real API when hosted)
 write('claim.html', page({ rel: 'claim.html', depth: 0, title: 'Claim your place: verify your domain and publish your own rules · OpenPlaceRules',
   desc: 'Prove you run a place (DNS TXT, meta tag or the well-known file) so your own place-rules.json overrides anything reported about you.',
-  body: `${FORM_CSS}<h1>Claim your place</h1><p>Your own file always wins over anything we reported. Three steps, no account.</p>
+  body: `${FORM_CSS}<h1>Claim your place</h1><p><b>Already listed?</b> Use <a href="verify/">Verify your place</a> instead: it marks your existing entry verified by owner with a file or a DNS record, checked automatically. This page is for places that want to publish a new rules file of their own.</p><p>Your own file always wins over anything we reported. Three steps, no account.</p>
 <div class="f box"><label>Your domain<input id="dom" placeholder="mycafe.co.th"></label><label>Registry entry you're claiming (optional)<input id="entry" placeholder="e.g. the id in the page URL /p/&lt;id&gt;/"></label></div>
 <div id="steps" style="display:none"><div class="box"><b>1 · Publish your file</b> at <code>https://<span class="d"></span>/.well-known/place-rules.json</code> (<a href="new/">make one</a>). Put this in it: <code>"verification": {"method": "well-known", "token": "<span class="t"></span>"}</code></div>
 <div class="box"><b>2 · Or prove the domain another way</b> (useful on Shopify, Squarespace or Wix):<br>
@@ -637,11 +647,11 @@ for (const e of ownerVerified) { // per-domain badge for owner-verified places: 
   const claimIssue = `${REPO}/issues/new?template=claim.md&labels=claim`;
   write('badges/index.html', page({ rel: 'badges/index.html', depth: 1,
     title: 'Place rules badge for your website · OpenPlaceRules',
-    desc: 'A free "Place rules: OpenPlaceRules" badge for any place in the registry, with status listed or owner-verified. What it means, what it does not mean, and how a place becomes owner-verified.',
+    desc: 'A free "Place rules: OpenPlaceRules" badge for any place in the registry, with status listed or verified by owner. What it means, what it does not mean, and how a place becomes verified by owner.',
     jsonld: { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Place rules badge · OpenPlaceRules', url: SITE + '/badges/', isPartOf: { '@type': 'WebSite', name: 'OpenPlaceRules', url: SITE + '/' } },
     body: `<h1>Place rules badge</h1>
 <p>Every place in the registry has a small badge it can show on its own website. The badge links to the place's page on OpenPlaceRules, where visitors, apps and AI agents can read what sources say about camera glasses, recording, AI capture, robots and drones there.</p>
-<p><img src="listed.svg" alt="Badge: Place rules: OpenPlaceRules, listed" height="20"> &nbsp; <img src="owner-verified.svg" alt="Badge: Place rules: OpenPlaceRules, owner-verified" height="20"></p>
+<p><img src="listed.svg" alt="Badge: Place rules: OpenPlaceRules, listed" height="20"> &nbsp; <img src="owner-verified.svg" alt="Badge: Place rules: OpenPlaceRules, verified by owner" height="20"></p>
 <h2>What it means</h2>
 <ul><li>The place has an entry in the open OpenPlaceRules registry, and the badge links to it.</li>
 <li>The entry is source-linked: it says where each rule comes from and when it was retrieved.</li></ul>
@@ -652,13 +662,13 @@ for (const e of ownerVerified) { // per-domain badge for owner-verified places: 
 <h2>The two statuses</h2>
 <table><tr><th>Status</th><th>Meaning</th></tr>
 <tr><td><img src="listed.svg" alt="listed" height="20"></td><td><b>listed</b>: reported from a public source and unverified by the owner. This is every entry until its place completes a claim.</td></tr>
-<tr><td><img src="owner-verified.svg" alt="owner-verified" height="20"></td><td><b>owner-verified</b>: the operator proved control of the place's domain and publishes its own <code>/.well-known/place-rules.json</code>. Its file overrides the reported entry.</td></tr></table>
-<p class="muted">The status is read at build time from each entry's <code>verification</code> field. An entry is owner-verified only when it comes from a committed owner file in <code>data/owner/</code>. Right now ${ownerVerified.length ? ownerVerified.length + ' place' + (ownerVerified.length === 1 ? ' is' : 's are') + ' owner-verified' : 'no place is owner-verified yet'}. The badge image updates by itself when the status changes, so you never need to change the snippet.</p>
-<h2>How to become owner-verified</h2>
-<ol><li>Publish your rules file at <code>https://&lt;your-domain&gt;/.well-known/place-rules.json</code>. The <a href="../new/">generator</a> makes one for you.</li>
-<li>Get a claim token on the <a href="../claim.html">claim page</a> and prove you control the domain with the file, a meta tag or a DNS TXT record.</li>
-<li>The claim page prefills a GitHub claim issue for you, or you can open a <a href="${esc(claimIssue)}">claim issue</a> on GitHub. An automated check (<code>verify-claim</code>) verifies the domain and the file and opens a pull request that adds your owner file.</li>
-<li>Once a maintainer merges it, the next site build shows your place as owner-verified, and your badge changes to <b>owner-verified</b>.</li></ol>
+<tr><td><img src="owner-verified.svg" alt="verified by owner" height="20"></td><td><b>verified by owner</b>: the operator proved control of the place's official domain on <a href="../verify/">/verify/</a>. A place's own badge also shows the date, for example “verified by owner ✓ 2026-12-01”. If the place also publishes a valid <code>/.well-known/place-rules.json</code>, its own rules replace the reported ones.</td></tr></table>
+<p class="muted">The status is read at build time from each entry's <code>verification</code> field. An entry is verified by owner only when a committed record in <code>data/owner/</code> backs it, written by the automated check. Right now ${ownerVerified.length ? ownerVerified.length + ' place' + (ownerVerified.length === 1 ? ' is' : 's are') + ' verified by owner' : 'no place is verified by owner yet'}. The image URL and the status value <code>owner-verified</code> stay the same. The badge image updates by itself when the status changes, so you never need to change the snippet.</p>
+<h2>How to become verified by owner</h2>
+<ol><li>Open <a href="../verify/">Verify your place</a>, pick your entry and type your domain. The page gives you a token for that entry.</li>
+<li>Publish the token on your domain: a small <code>/.well-known/place-rules.json</code> file, or a DNS TXT record at <code>_openplacerules.&lt;your domain&gt;</code>.</li>
+<li>An automated check runs every day (or straight away if you ask on GitHub). When it finds the token, the entry and your badge read <b>verified by owner</b> with the date. No account and no maintainer approval are needed.</li></ol>
+<p class="muted">Not listed yet? <a href="../claim.html">Claim your place</a> with your own rules file (<a href="${esc(claimIssue)}">claim issue</a>).</p>
 <h2>Example</h2>
 <p>The badge for <a href="../p/${esc(ex.id)}/">${esc(ex.name)}</a>:</p>
 <p><a href="../p/${esc(ex.id)}/"><img src="../badge/${esc(ex.id)}.svg" alt="${esc(sn.alt)}" height="20"></a></p>
@@ -831,6 +841,7 @@ for p in nearest(13.7500, 100.4913):  # Bangkok
 <ul><li><a href="https://github.com/openplacerules/android-sample"><b>Place Rules</b> for Android</a>: an open-source Kotlin / Jetpack Compose reference app. It reads the near tile for your position plus its 8 neighbours, caches tiles for offline use, and has no tracking. MIT licence. Releases: <a href="https://github.com/openplacerules/android-sample/releases">github.com/openplacerules/android-sample/releases</a>.</li>
 <li><a href="https://github.com/openplacerules/validate-action"><b>validate-action</b></a>: a GitHub Action that checks a <code>place-rules.json</code> in your repository, like the <a href="../validate/">validate page</a> does in the browser. On <a href="https://github.com/marketplace/actions/openplacerules-validate">GitHub Marketplace</a> as “OpenPlaceRules Validate” (<code>uses: openplacerules/validate-action@v1</code>).</li></ul>
 <h2 id="widget">Embeddable widget</h2><p>Show one place's rules on any website with <code>&lt;script src="${esc(SITE)}/widget/v1.js" data-place="&lt;id&gt;"&gt;&lt;/script&gt;</code> (Shadow DOM, only calls this API), or an iframe at <code>/embed/&lt;id&gt;/</code>. Preview and snippets: <a href="../widget/">/widget/</a>.</p>
+<h2 id="owner-verification">Owner verification fields</h2><p>Every place record has <code>owner_verified</code> (boolean), <code>verification</code> (<code>"reported, unverified by owner"</code> or <code>"verified by owner (&lt;method&gt;, &lt;YYYY-MM-DD&gt;)"</code>) and <code>owner_verification</code>: <code>null</code>, or <code>{status: "verified"|"lapsed", domain, method: "well-known"|"dns", verified_at, last_checked, lapsed_at, note, rules_from_owner}</code>. A place verifies itself on <a href="../verify/">/verify/</a>: it publishes <code>{"openplacerules": {"id", "token"}}</code> in <code>/.well-known/place-rules.json</code> or a TXT record <code>openplacerules-verify=&lt;id&gt;:&lt;token&gt;</code> at <code>_openplacerules.&lt;domain&gt;</code>, and a daily GitHub Actions check confirms it (<a href="../spec/SPEC.md">SPEC §7.3</a>). A lapsed entry reads as reported again and carries a note.</p>
 <h2>Licence and attribution</h2>
 <ul><li>Data: <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL-1.0</a>. Credit “OpenPlaceRules” with a link to ${esc(SITE)}, keep each entry's <code>source.url</code>, and share derived databases under the same licence. Boundaries and geocodes: © OpenStreetMap contributors. Details in <a href="../data/ATTRIBUTION.md">ATTRIBUTION.md</a>.</li>
 <li>Spec: CC-BY-4.0. Code: MIT. Every API file carries <code>licence</code>, <code>attribution</code> and <code>terms</code> fields.</li>
@@ -937,7 +948,7 @@ ${items.length ? `<div style="overflow-x:auto"><table><thead><tr><th>Request</th
   write('widget/index.html', page({ rel: 'widget/index.html', depth: 1, title: 'Place rules widget for your website · OpenPlaceRules',
     desc: 'A free, embeddable widget that shows a place’s rules on camera glasses, recording, AI capture, robots and drones, with sources. Script tag or iframe; no cookies or tracking.',
     body: `<h1>Place rules widget</h1>
-<p>Put your place's rules on your own website: camera glasses, recording, AI capture, robots and drones. Each one shows “not stated” when the entry doesn't cover it. The widget also shows the source, the status (listed or owner-verified), a link back to the entry, and the note that this is informational, not legal advice.</p>
+<p>Put your place's rules on your own website: camera glasses, recording, AI capture, robots and drones. Each one shows “not stated” when the entry doesn't cover it. The widget also shows the source, the status (listed or verified by owner), a link back to the entry, and the note that this is informational, not legal advice.</p>
 <h2>Try it</h2>
 <p><label for="w-place"><b>Place</b></label><br><select id="w-place" style="max-width:100%">${opts}</select></p>
 <p><label for="w-theme"><b>Theme</b></label><br><select id="w-theme"><option value="auto">Auto (follows the visitor's light/dark setting)</option><option value="light">Light</option><option value="dark">Dark</option></select></p>
@@ -951,8 +962,8 @@ ${items.length ? `<div style="overflow-x:auto"><table><thead><tr><th>Request</th
 <h2>Privacy and accessibility</h2>
 <ul><li>No cookies, no local storage, no analytics, no third-party requests. Requests are sent without credentials or a referrer.</li>
 <li>A real heading, a labelled list of rules, visible keyboard focus, text contrast of at least 4.5:1 in both themes, and it wraps on small screens.</li>
-<li>Free to use. Code MIT, data ODbL-1.0. The widget is not an endorsement and not legal advice.</li></ul>
-<p class="muted">Is your entry wrong or missing? <a href="../claim.html">Claim your place</a> or <a href="../contribute/">contribute a correction</a>. Prefer a simple image? Use the <a href="../badges/">badge</a>.</p>
+<li>Free to use, no account needed: copy a snippet and paste it. Code MIT, data ODbL-1.0. The widget is not an endorsement and not legal advice.</li></ul>
+<p class="muted">Is this your venue? <a href="../verify/">Verify it</a> so the widget shows “verified by owner”. Entry wrong or missing? <a href="../claim.html">Claim your place</a> or <a href="../contribute/">contribute a correction</a>. Prefer a simple image? Use the <a href="../badges/">badge</a>.</p>
 ${copyJs}
 <script>(function(){var S=${JSON.stringify(SITE)},p=document.getElementById('w-place'),t=document.getElementById('w-theme'),d=document.getElementById('w-demo'),js=document.getElementById('w-js'),fr=document.getElementById('w-if');
 var q=/[?&]id=([a-z0-9-]+)/.exec(location.search);if(q&&p.querySelector('option[value="'+q[1]+'"]'))p.value=q[1];
@@ -962,6 +973,93 @@ fr.value='<iframe src="'+S+'/embed/'+id+'/'+(th!=='auto'?'?theme='+th:'')+'" tit
 d.innerHTML='';var h=document.createElement('div');d.appendChild(h);if(window.OpenPlaceRulesWidget)OpenPlaceRulesWidget.mount(h,id,{theme:th,base:'..'});}
 p.addEventListener('change',up);t.addEventListener('change',up);up();})();</script>` }));
   urls.push('/widget/');
+}
+// /verify/: self-serve owner verification of an existing entry (lib/owner_verify.js, SPEC §7.3).
+// Page copy adapted from the Growth Marketer's draft (outreach ready/19-venue-verification.md).
+{
+  const jsonTag = (id, v) => `<script type="application/json" id="${id}">${JSON.stringify(v).replace(/</g, '\\u003c')}</script>`;
+  const OPRVsrc = fs.readFileSync(path.join(root, 'lib/owner_verify.js'), 'utf8');
+  write('lib/owner_verify.js', OPRVsrc);
+  const list = entries.filter((e) => !e.id.startsWith('owner-')).map((e) => ({ id: e.id, n: e.name, s: e.source && e.source.url, t: e.source && e.source.type, w: e.website || undefined, v: OV(e) && OV(e).status === 'verified' ? OV(e).verified_at : undefined }))
+    .sort((a, b) => a.n.localeCompare(b.n));
+  const issueBase = `${REPO}/issues/new?template=verify-owner.yml`;
+  write('verify/index.html', page({ rel: 'verify/index.html', depth: 1, title: 'Verify your place · OpenPlaceRules',
+    desc: 'Free, automatic owner verification for places listed on OpenPlaceRules. Prove your domain with a small file or a DNS record and your entry is marked verified by owner. No account needed.',
+    jsonld: { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Verify your place · OpenPlaceRules', url: SITE + '/verify/', isPartOf: { '@type': 'WebSite', name: 'OpenPlaceRules', url: SITE + '/' } },
+    body: `<h1>Verify your place</h1>
+<p>OpenPlaceRules is a free, open, source-linked registry of place rules on camera glasses, recording, AI capture, robots and drones. Anyone can read it. Most listings are reported from a public source. A listing becomes <b>verified by owner</b> when the organisation that runs the place proves it controls the place's official domain.</p>
+<p>Verification is free. There is no fee, no waitlist, nothing to buy and no account to create. We do not sell personal data, and we do not use it for advertising.</p>
+<p class="muted">This registry is information only. It is not legal advice, and it is not a permit. Your own signs, terms and the law always come first. An activity we do not list is unspecified: readers must not treat an omission as permission.</p>
+
+<h2>Verify in three steps</h2>
+<ol><li><b>Pick your place and type your domain below.</b> This page makes a token for that entry and domain, here in your browser. Nothing is sent anywhere.</li>
+<li><b>Publish the token on your domain</b>, in one of two ways:
+ <ul><li>a file at <code>https://&lt;your domain&gt;/.well-known/place-rules.json</code> containing <code>{"openplacerules": {"id": "&lt;entry id&gt;", "token": "&lt;token&gt;"}}</code>, or</li>
+ <li>a DNS TXT record named <code>_openplacerules.&lt;your domain&gt;</code> with the value <code>openplacerules-verify=&lt;entry id&gt;:&lt;token&gt;</code>.</li></ul></li>
+<li><b>Wait for the daily check</b>, or press “Ask for a check now”. When the token is found, your entry, its badge and its widget read <b>verified by owner</b> with the date. No maintainer approval is needed.</li></ol>
+
+<div class="box" id="v-form"><b>Get your token</b>
+<p><label for="v-place"><b>Your place</b> (type to search)</label><br><input id="v-place" list="v-ids" autocomplete="off" style="width:100%;max-width:520px" placeholder="Start typing the name, e.g. Rijksmuseum"><datalist id="v-ids"></datalist></p>
+<p><label for="v-domain"><b>Your domain</b></label><br><input id="v-domain" autocomplete="off" style="width:100%;max-width:520px" placeholder="yourplace.org"><br><span class="muted" id="v-hint"></span></p>
+<p><button type="button" class="btn" id="v-go">Get my token</button></p>
+<div id="v-out" aria-live="polite"></div></div>
+
+<h2>What “verified by owner” means</h2>
+<p>It means the place has shown that the listing comes from it, by proving control of its official domain. The entry keeps its address and its badge and widget snippets keep working; they now read “verified by owner” with the date.</p>
+<p>If you only publish the token, the rules shown stay the reported ones, with their public source, and the page says so. If your <code>/.well-known/place-rules.json</code> is also a full, valid <a href="../spec.html">place-rules file</a> (<a href="../new/">free generator</a>, <a href="../validate/">checker</a>), your own rules replace the reported ones for that entry. A DNS record on its own verifies the entry, but the rules are only ever read from that file.</p>
+<p>You do not have to verify a listing for it to stay on the registry. A correction is always welcome, with or without verification.</p>
+
+<h2>What we check</h2>
+<ul><li><b>The domain must be your place's official domain.</b> That is the domain of the official source the entry cites (or its official website), or a parent of it down to the main domain. Example: a source on <code>visit.museum.org.uk</code> can be verified from <code>visit.museum.org.uk</code> or <code>museum.org.uk</code>, but not from <code>org.uk</code>, a sister subdomain, or lookalikes such as <code>museurn.org.uk</code>, <code>museum-org.uk</code> or <code>museum.org.uk.example.com</code>. Shared platforms (cloud storage, social networks, document hosts) and news sources never count. If your entry cites a news report rather than your own website, <a href="${esc(REPO)}/issues/new?template=correction.md&amp;labels=correction">open an issue</a> and we will add your official source first.</li>
+<li><b>The file</b> is fetched over HTTPS, at most 64 KB, and any redirect must stay on your domain.</li>
+<li><b>DNS</b> is looked up over DNS-over-HTTPS, at <code>_openplacerules.&lt;domain&gt;</code> and at <code>&lt;domain&gt;</code> itself.</li>
+<li><b>Every day</b> the check runs again. Keep the token in place: if it is gone on two checks in a row (timeouts don't count), the entry goes back to “listed” and says when and why.</li>
+<li>The token is not a secret. It is worked out from the entry id and the domain, so anyone can calculate it. What proves ownership is that only you can publish it on your domain.</li></ul>
+<p>We do <b>not</b> treat an email from your official domain, on its own, as proof. You can still write to us from that address to ask a question or request a correction.</p>
+
+<h2>Corrections</h2>
+<p>If a listing is wrong, incomplete or out of date, you do not need to verify first. Use “Report a correction” on the place's page, open a <a href="${esc(REPO)}/issues/new?template=correction.md&amp;labels=correction">correction issue</a>, or write to <a href="mailto:hello@openplacerules.org">hello@openplacerules.org</a> with the place, what is wrong, the wording you want, and a public source we can cite. We update entries from a public source. We will not quietly change a listing without one.</p>
+
+<h2>Cost, data and accounts</h2>
+<p>Verification, the widget, the badge, the generator and the registry are free. Verifying needs no account. The daily check finds your token by itself. The only optional extra is “Ask for a check now”, which opens a <b>public GitHub issue</b>: that needs a GitHub account, and your GitHub username is visible on the issue. We do not copy it, or any name or email, into the registry: the stored record holds only the domain, the entry id, the method and the dates. Details: <a href="../privacy.html">privacy policy</a> and <a href="../terms.html">terms of use</a>.</p>
+
+<h2>Show the entry on your site</h2>
+<p>If you wish, the free <a href="../widget/">widget</a> shows your listing on your own website: the rules, the source, the status and a link back. It is small, sets no cookies, loads only this site's public API, and needs no account. Or use the <a href="../badges/">badge</a>. Both are optional, not an endorsement, and not legal advice.</p>
+
+<h2>Short FAQ</h2>
+<p><b>Do I have to verify our listing?</b><br>No. Reported listings stay up. Verification is optional, and it is how a listing is marked as coming from you.</p>
+<p><b>Is this legal advice?</b><br>No. The registry is information only. It is not a substitute for your own terms, signs or counsel.</p>
+<p><b>We already have house rules on our website.</b><br>That is usually how the reported listing was built. Publishing the token (and, if you like, your own rules file) is what lets the registry mark the entry verified by owner.</p>
+<p><b>Do I need a GitHub account?</b><br>No. The daily check is enough. GitHub is only for the optional “Ask for a check now” button.</p>
+<p><b>What about the old claim page and its meta tag?</b><br>The <a href="../claim.html">claim page</a> is still there for places that want to publish a brand-new rules file; it also accepts a home-page meta tag, and a maintainer merges the result. To verify a listing that already exists, use this page: it accepts the file or DNS only, and needs no merge.</p>
+<p><b>Can I just email you from our official address?</b><br>Yes, to ask a question or request a correction. An official email is not, on its own, a way to mark the entry verified by owner.</p>
+<p><b>Will you sell our data?</b><br>No.</p>
+<p><b>Who do I contact?</b><br><a href="mailto:hello@openplacerules.org">hello@openplacerules.org</a>. The OpenPlaceRules contributors.</p>
+${jsonTag('v-data', list)}
+${copyJs}
+<script src="../lib/owner_verify.js"></script>
+<script>(function(){var L=JSON.parse(document.getElementById('v-data').textContent),by={},dl=document.getElementById('v-ids'),pl=document.getElementById('v-place'),dm=document.getElementById('v-domain'),hint=document.getElementById('v-hint'),out=document.getElementById('v-out'),ISSUE=${JSON.stringify(issueBase)};
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+L.forEach(function(e){by[e.id]=e;var o=document.createElement('option');o.value=e.n+' ('+e.id+')';dl.appendChild(o);});
+function cur(){var m=/\\(([a-z0-9-]+)\\)\\s*$/.exec(pl.value)||[0,pl.value.trim()];return by[m[1]]||null}
+function ent(e){return{id:e.id,website:e.w,source:{url:e.s,type:e.t}}}
+function suggest(){var e=cur();out.innerHTML='';if(!e){hint.textContent='';return}var h=OPRV.officialHosts(ent(e));
+ if(e.v){hint.innerHTML='This entry is already verified by owner (since '+esc(e.v)+').';}
+ else if(!h.length){hint.textContent='This entry cites a secondary source, so it cannot be verified by domain yet. Open a correction issue with your official page.';}
+ else{var r=OPRV.registrable(h[0]);hint.textContent='Official domain for this entry: '+(r&&r!==h[0]?h[0]+' or '+r:h[0])+'.';if(!dm.value)dm.value=r&&OPRV.matchDomain(r,ent(e)).ok?r:h[0];}}
+pl.addEventListener('change',suggest);pl.addEventListener('input',function(){if(cur())suggest()});
+var q=/[?&]id=([a-z0-9-]+)/.exec(location.search);if(q&&by[q[1]]){pl.value=by[q[1]].n+' ('+q[1]+')';suggest();}
+function box(id,label,val,rows){return '<p><label for="'+id+'"><b>'+label+'</b></label> <button type="button" class="btn alt" data-copy="'+id+'">Copy</button><br><textarea id="'+id+'" readonly rows="'+rows+'" style="width:100%;font:13px ui-monospace,monospace">'+esc(val)+'</textarea></p>'}
+document.getElementById('v-go').addEventListener('click',function(){var e=cur();if(!e){out.innerHTML='<p><b>Pick your place from the list first.</b></p>';pl.focus();return}
+ var m=OPRV.matchDomain(dm.value,ent(e));if(!m.ok){out.innerHTML='<p role="alert"><b>'+esc(m.reason)+'</b></p>';dm.focus();return}
+ if(!window.crypto||!crypto.subtle){out.innerHTML='<p role="alert">This browser cannot make the token (it needs a secure https page and Web Crypto).</p>';return}
+ OPRV.tokenAsync(e.id,m.domain).then(function(t){var sn=OPRV.snippets(e.id,m.domain,t);
+  out.innerHTML='<p>Your token for <b>'+esc(e.n)+'</b> on <b>'+esc(m.domain)+'</b>: <code>'+esc(t)+'</code></p>'
+  +'<p><b>Option A: file.</b> Publish this at <code>'+esc(sn.wellKnownUrl)+'</code>. If you already have a place-rules file there, add the <code>"openplacerules"</code> property to it.</p>'+box('v-wk','place-rules.json',sn.wellKnown,6)
+  +'<p><b>Option B: DNS.</b> Add a TXT record:</p>'+box('v-txtn','Name',sn.txtName,1)+box('v-txtv','Value',sn.txtValue,1)
+  +'<p><b>Then:</b> the daily check will find it (within about 24 hours, plus a few minutes for the site to rebuild). Or <a class="btn alt" href="'+esc(ISSUE+'&title='+encodeURIComponent('Verify: '+e.id)+'&entry_id='+encodeURIComponent(e.id)+'&domain='+encodeURIComponent(m.domain))+'" target="_blank" rel="noopener">Ask for a check now</a> <span class="muted">(opens a public GitHub issue; needs a GitHub account, and your username is visible there)</span>.</p>';});});
+})();</script>` }));
+  urls.push('/verify/');
 }
 // Reported entries replaced by an owner file keep a working badge and page link.
 for (const old of seed.superseded || []) {
@@ -1025,7 +1123,8 @@ Places publish https://<their-domain>/.well-known/place-rules.json. This site al
 - [Validate a file](${SITE}/validate/): checks a place-rules.json in the browser against the JSON Schema
 - [Make a file](${SITE}/new/), [print a door sign](${SITE}/sign.html), [claim your place](${SITE}/claim.html)
 - [Widget](${SITE}/widget/): embed a place's rules with ${SITE}/widget/v1.js (data-place=<id>) or an iframe at ${SITE}/embed/<id>/
-- [Website badge](${SITE}/badges/): ${SITE}/badge/<id>.svg, status listed or owner-verified (not an endorsement)
+- [Website badge](${SITE}/badges/): ${SITE}/badge/<id>.svg, status listed or verified by owner (status value owner-verified; not an endorsement)
+- [Verify your place](${SITE}/verify/): a listed place proves its official domain with {"openplacerules":{"id","token"}} in /.well-known/place-rules.json or a DNS TXT record openplacerules-verify=<id>:<token> at _openplacerules.<domain>; a daily check marks the entry verified by owner (API fields owner_verified, verification, owner_verification)
 
 ## Places by jurisdiction
 ${countries.map((cc) => `- [${cname(cc)}](${SITE}/c/${cc.toLowerCase()}/): ${byCountry[cc].length} places`).join('\n')}
