@@ -149,7 +149,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#111111">
 <style>${CSS}</style></head><body>
 <header><a class="brand" href="${up}"><img src="${up}favicon.svg" width="28" height="28" alt="">OpenPlaceRules</a><span style="opacity:.75;font-size:13px">robots.txt for the physical world</span>
-<nav style="margin-left:auto;display:flex;gap:12px;font-size:13px;flex-wrap:wrap"><a href="${up}places/">All places</a><a href="${up}changes/">Changes</a><a href="${up}contribute/">Contribute</a><a href="${up}press/">Press</a><a href="${up}new/">Make your file</a><a href="${up}sign.html">Free door sign</a><a href="${up}spec.html">Spec</a></nav></header>
+<nav style="margin-left:auto;display:flex;gap:12px;font-size:13px;flex-wrap:wrap"><a href="${up}near/">Near me</a><a href="${up}places/">All places</a><a href="${up}changes/">Changes</a><a href="${up}contribute/">Contribute</a><a href="${up}press/">Press</a><a href="${up}new/">Make your file</a><a href="${up}sign.html">Free door sign</a><a href="${up}spec.html">Spec</a></nav></header>
 <main>${body}</main>
 <footer><p class="disclaimer">${esc(core.DISCLAIMER.replace(/ Terms: \S+$/, ''))}</p><a href="${up}contribute/">Contribute</a> · <a href="${up}credits/">Credits</a> · <a href="${up}terms.html">Terms of Use</a> · <a href="${up}privacy.html">Privacy</a> · <a href="${up}data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X</a> · Data ODbL-1.0 · spec CC-BY-4.0 · code MIT</footer>
 </body></html>`;
@@ -258,6 +258,48 @@ const u=location.origin+location.pathname+'?lat='+pos.lat+'&lng='+pos.lng+'&a='+
 history.replaceState(null,'','?lat='+pos.lat+'&lng='+pos.lng+'&a='+a);const s=document.getElementById('share');s.style.display='block';
 s.innerHTML='<b>Share this check</b><br><a class="btn alt" href="https://x.com/intent/post?text='+encodeURIComponent(t)+'&url='+encodeURIComponent(u)+'">X</a><a class="btn alt" href="https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(u)+'">LINE</a><a class="btn alt" href="https://wa.me/?text='+encodeURIComponent(t+' '+u)+'">WhatsApp</a><a class="btn" href="./#'+pos.lat+','+pos.lng+',15">Map</a>';}
 </script>` }));
+
+// ---------- near/ (nearest entries to the visitor; location stays in the browser) ----------
+{
+  const NEAR_CSS = `<style>.near-hero{background:#fff;border:1px solid #e3e3e3;border-top:4px solid #EA580C;border-radius:10px;padding:14px 16px;margin:14px 0}
+.near-go{display:block;width:100%;padding:14px 16px;border:0;border-radius:10px;background:#EA580C;color:#fff;font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+.near-go:hover{background:#c2410c}.near-go:disabled{opacity:.6;cursor:wait}.near-go:focus-visible,.near-btn:focus-visible{outline:3px solid #fdba74;outline-offset:2px}
+.near-privacy{display:flex;gap:8px;align-items:flex-start;font-size:14px;color:#444;margin:12px 0 0}.near-privacy b{color:#1c1c1c}
+.near-status{background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:10px 12px;margin:12px 0;font-size:14px}.near-status.warn{background:#fef2f2;border-color:#fecaca}
+details.near-fb{background:#fff;border:1px solid #e3e3e3;border-radius:10px;padding:10px 14px;margin:12px 0}details.near-fb summary{cursor:pointer;font-weight:600}
+.near-fb form{display:flex;gap:8px;margin:10px 0;flex-wrap:wrap}.near-fb label{display:block;width:100%;font-size:14px;font-weight:600}
+.near-fb select,.near-fb input{flex:1 1 180px;min-width:0;padding:10px;border:1px solid #ccc;border-radius:8px;font:inherit;background:#fff}
+.near-btn{padding:10px 14px;border-radius:8px;border:1px solid #EA580C;background:#fff;color:#c2410c;font:inherit;font-weight:600;cursor:pointer}
+.near-list{list-style:none;padding:0;margin:10px 0}.near-card{background:#fff;border:1px solid #e3e3e3;border-radius:10px;padding:12px 14px;margin:10px 0}
+.near-top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.near-name{font-weight:700;font-size:17px;color:#1c1c1c}
+.near-dist{flex:none;font-weight:700;color:#c2410c;font-size:14px;white-space:nowrap}.near-dist.cw{color:#666;font-weight:600}
+.near-sum{margin:6px 0}.near-rules{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.near-rule{border-radius:8px;padding:4px 9px;color:#fff;font-size:13px}.near-rule b{font-weight:700}
+.near-unset{font-size:13px}.near-links{font-size:14px;margin-top:6px;overflow-wrap:anywhere}
+#near-more{width:100%}h2{font-size:19px;margin:22px 0 4px}
+@media(min-width:700px){.near-go{display:inline-block;width:auto;padding:12px 22px}}</style>`;
+  const located = entries.filter((e) => e.location && e.location.lat != null).length;
+  const rel = 'near/index.html';
+  write(rel, page({ rel, depth: 1, title: 'Place rules near me: smart glasses, recording & drone rules nearby · OpenPlaceRules',
+    desc: 'Find the nearest places with source-linked rules for camera glasses, recording, AI capture, robots and drones. Your location stays on your device.',
+    body: `${NEAR_CSS}<h1>Place rules near me</h1>
+<p>See the nearest places in the registry with rules for camera glasses, recording, AI capture, robots and drones, each with its source.</p>
+<div class="near-hero" id="near-app" data-up="../">
+<button type="button" class="near-go" id="near-go">📍 Find rules near me</button>
+<p class="near-privacy"><span aria-hidden="true">🔒</span><span><b>Your location never leaves your device.</b> Your browser asks first, and only after you tap. The registry is downloaded and sorted by distance right here in your browser. Nothing is sent, stored or added to the link, and this page has no analytics or tracking.</span></p>
+</div>
+<details class="near-fb" id="near-fallback"><summary>No location? Pick a country or type a city</summary>
+<form id="near-country-form"><label for="near-country">Country or area</label><select id="near-country"><option value="">Choose…</option>${countries.slice().sort((a, b) => cname(a).replace(/^the /, '').localeCompare(cname(b).replace(/^the /, ''))).map((cc) => `<option value="${esc(cc)}">${esc(cname(cc).replace(/^the /, ''))} (${byCountry[cc].length})</option>`).join('')}</select><button class="near-btn" type="submit">Show</button></form>
+<form id="near-city-form"><label for="near-city">City or place</label><input id="near-city" type="text" placeholder="e.g. Bangkok, Tokyo, Amsterdam" autocomplete="off" maxlength="80"><button class="near-btn" type="submit">Search</button></form>
+<p class="muted">The city search matches places already in the registry. It runs in your browser and uses no map or geocoding service.</p></details>
+<div id="near-status" class="near-status" role="status" aria-live="polite" hidden></div>
+<ul class="near-list" id="near-list"></ul>
+<button type="button" class="near-btn" id="near-more" hidden>Show 20 more</button>
+<div id="near-cw"></div>
+<p class="muted">${located} of ${entries.length} entries have a map point. Entries without one are shown as country-wide rules. Distances are straight-line from a representative point, so a large area may cover you even if its point is far away. <b>Informational only, not legal advice.</b> “Not stated” never means allowed; local law and on-site signs still apply. For an exact spot, use <a href="../check.html">Can I record here?</a></p>
+<script src="../growth/near.js"></script>` }));
+  urls.push('/near/');
+}
 
 // ---------- shared client scripts ----------
 fs.mkdirSync(path.join(out, 'growth'), { recursive: true });
@@ -555,6 +597,7 @@ Places publish https://<their-domain>/.well-known/place-rules.json. This site al
 - [JSON Schema](${SITE}/spec/place-rules.schema.json) and [examples](${SITE}/spec/examples/)
 
 ## Data and lookups
+- [Near me](${SITE}/near/): nearest entries to your location, sorted in the browser
 - [Check a point](${SITE}/check.html?lat=13.7500&lng=100.4913&a=camera_glasses): ?lat=&lng=&a=camera_glasses|recording|ai_capture|robots|drones
 - [Full dataset, ODbL](${SITE}/data/seed.json), [CSV](${SITE}/data/places.csv), [stats](${SITE}/data/stats.json) (stable copy at ${SITE}/api/stats.json)
 - [Press page](${SITE}/press/): figures, citation and licence
