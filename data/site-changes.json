@@ -6,6 +6,9 @@
       "id": "slim-tile-index-and-sample-apps",
       "title": "Smaller tile index and sample apps",
       "summary": "/api/v1/near/index.json is now a short list of tile keys such as \"13/100\" with url_template, tile_size, count and generated_at, instead of a URL and count for every tile. The tile files themselves are unchanged. /developers/ now links the open-source Place Rules Android sample app (Kotlin/Compose, near tiles plus 8 neighbours, offline cache, MIT, no tracking) and the validate-action GitHub Action.",
+      "commits": [
+        "a532e01"
+      ],
       "links": [
         "/developers/#sample-apps",
         "/api/v1/near/index.json"
