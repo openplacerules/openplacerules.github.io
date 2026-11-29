@@ -999,7 +999,7 @@ p.addEventListener('change',up);t.addEventListener('change',up);up();})();</scri
 <li><b>Wait for the daily check</b>, or press “Ask for a check now”. When the token is found, your entry, its badge and its widget read <b>verified by owner</b> with the date. No maintainer approval is needed.</li></ol>
 
 <div class="box" id="v-form"><b>Get your token</b>
-<p><label for="v-place"><b>Your place</b> (type to search)</label><br><input id="v-place" list="v-ids" autocomplete="off" style="width:100%;max-width:520px" placeholder="Start typing the name, e.g. Rijksmuseum"><datalist id="v-ids"></datalist></p>
+<p><label for="v-place"><b>Your place</b> (type to search)</label><br><input id="v-place" list="v-ids" autocomplete="off" style="width:100%;max-width:520px" placeholder="Start typing your place's name"><datalist id="v-ids"></datalist></p>
 <p><label for="v-domain"><b>Your domain</b></label><br><input id="v-domain" autocomplete="off" style="width:100%;max-width:520px" placeholder="yourplace.org"><br><span class="muted" id="v-hint"></span></p>
 <p><button type="button" class="btn" id="v-go">Get my token</button></p>
 <div id="v-out" aria-live="polite"></div></div>
