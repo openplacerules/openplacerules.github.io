@@ -3,6 +3,15 @@
   "updates": [
     {
       "date": "2026-11-29",
+      "id": "nevada-under-review",
+      "title": "Nevada delivery-robot entry marked under review",
+      "summary": "The Nevada personal delivery device entry now says plainly that it is under review. The rule may be narrower than earlier reported, possibly limited to Nevada System of Higher Education campuses and the sidewalks next to them (NRS 484B.787). The official statute site was unavailable, so the entry stays flagged until the text can be re-read.",
+      "links": [
+        "/p/nevada-sidewalks-state-delivery-robot-law/"
+      ]
+    },
+    {
+      "date": "2026-11-29",
       "id": "venue-widget",
       "title": "Place rules widget",
       "summary": "Venues can now show their rules on their own website. The widget lists camera glasses, recording, AI capture, robots and drones (marking any rule the entry does not cover as not stated), plus the source, the status (listed or owner-verified), a link back and an informational, not-legal-advice note. Use a script tag (/widget/v1.js, about 3 KB gzipped, Shadow DOM, light or dark) or an iframe at /embed/<id>/. No cookies, tracking or third-party requests. Every place page has the snippets, and /widget/ has a live preview.",
