@@ -6493,7 +6493,7 @@
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": null,
+   "lifecycle_note": "Stale source: Source check on 2026-11-29: the enrolled SB 422 PDF now returns 404, and the Nevada Legislature's site (leg.state.nv.us, which hosts NRS 484B and the 2023 Statutes) was returning 503 for every page, so no official replacement could be fetched. Search-engine copies of the official text (NRS 484B.044 and 484B.787, from SB 422 of 2023) suggest personal delivery devices may only operate at Nevada System of Higher Education institutions or on sidewalks and crosswalks directly next to them. That is narrower than the summary above, which came from Delivery Tech Watch. Treat the summary as unconfirmed until the official text is re-read. See https://github.com/openplacerules/openplacerules.github.io/issues/16",
    "source": {
     "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB422_EN.pdf",
     "publisher": "Nevada (official statute/agency text)",
@@ -15541,7 +15541,7 @@
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": null,
+   "lifecycle_note": "Stale source: Source check on 2026-11-29: the EAC News article now fails with a TLS certificate error, and no official replacement could be fetched. The APSARA National Authority's code-of-conduct page (apsaraauthority.gov.kh/download-category/code-of-conduct/) links to images on apsaraauthority.info that no longer load. The rules are kept as last reported (retrieved 2026-11-21) until an official source is found. See https://github.com/openplacerules/openplacerules.github.io/issues/13",
    "source": {
     "url": "https://eacnews.asia/home/details/18661",
     "publisher": "EAC News (secondary, quoting the APSARA Authority spokesperson)",

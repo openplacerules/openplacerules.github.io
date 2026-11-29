@@ -209,7 +209,7 @@ for (const e of entries) {
     isBasedOn: e.source && e.source.url, license: 'https://opendatacommons.org/licenses/odbl/1-0/' };
   const body = `<p class="muted"><a href="../../c/${e.country.toLowerCase()}/">${esc(cname(e.country))}</a>${e.region ? ' · ' + esc(e.region) : ''} · ${esc(String(e.kind).replace(/_/g, ' '))}</p>
 <h1>${esc(q)}</h1>
-<p style="font-size:18px">${esc(e.summary)}</p>
+<p style="font-size:18px">${esc(e.summary)}</p>${e.lifecycle_note ? `<p class="muted"><b>Note:</b> ${esc(e.lifecycle_note)}</p>` : ''}
 <div class="rules">${chips}</div>
 <p class="muted">${verified ? '<b>Verified by the place owner.</b>' : 'Reported from a public source, <b>unverified by the owner</b>.'} “Not stated” never means allowed: local law and on-site signs still apply.${life ? '<br>' + life : ''}</p>
 ${zones}
