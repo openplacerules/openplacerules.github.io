@@ -11,6 +11,11 @@ test('MCP package builds, server.json is OCI, and the packed server answers over
   const df = fs.readFileSync(path.join(root, 'Dockerfile'), 'utf8');
   assert.strictEqual(pkg.name, '@openplacerules/mcp');
   assert.strictEqual(pkg.mcpName, srv.name);
+  assert.strictEqual(pkg.repository.directory, 'packages/mcp');
+  assert.deepStrictEqual(pkg.bin, { 'openplacerules-mcp': 'mcp-server.js' });
+  assert.strictEqual(pkg.publishConfig.access, 'public');
+  assert.ok(!pkg.private, 'publishable');
+  assert.match(fs.readFileSync(path.join(pkgDir, 'README.md'), 'utf8'), /npx -y @openplacerules\/mcp/);
   assert.strictEqual(srv.name, 'org.openplacerules/mcp');
   assert.strictEqual(srv.packages[0].registryType, 'oci');
   assert.strictEqual(srv.packages[0].identifier, `ghcr.io/openplacerules/mcp:${pkg.version}`);

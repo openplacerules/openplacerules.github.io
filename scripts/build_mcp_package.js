@@ -26,6 +26,8 @@ const pkg = {
   mcpName: MCP_NAME,
   keywords: ['mcp', 'model-context-protocol', 'smart-glasses', 'drones', 'robots', 'privacy', 'place-rules', 'openplacerules'],
   homepage: 'https://openplacerules.org',
+  repository: { type: 'git', url: 'git+https://github.com/openplacerules/openplacerules.github.io.git', directory: 'packages/mcp' },
+  bugs: { url: 'https://github.com/openplacerules/openplacerules.github.io/issues' },
   author: 'The OpenPlaceRules contributors',
   license: '(MIT AND ODbL-1.0)',
   bin: { 'openplacerules-mcp': 'mcp-server.js' },
@@ -45,6 +47,13 @@ camera glasses, recording, AI capture, robots and drones. Agents call it before 
 \`\`\`json
 { "mcpServers": { "openplacerules": { "command": "npx", "args": ["-y", "@openplacerules/mcp"] } } }
 \`\`\`
+
+The same entry works in Claude Desktop (\`claude_desktop_config.json\`), Cursor (\`.cursor/mcp.json\`), Windsurf and other
+clients that read \`mcpServers\`. VS Code uses \`"servers"\` in \`.vscode/mcp.json\` with the same command and args.
+Claude Code: \`claude mcp add openplacerules -- npx -y @openplacerules/mcp\`.
+
+No Node? The same server ships as a container:
+\`{ "command": "docker", "args": ["run", "-i", "--rm", "ghcr.io/openplacerules/mcp:${VERSION}"] }\`.
 
 Tools:
 - \`check_place_rules(lat, lng, activity, date?)\` returns allowed | restricted | prohibited | unknown, with sources. Unknown never means allowed.
