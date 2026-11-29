@@ -1431,7 +1431,6 @@
   "lng": -3.18837,
   "osm_name": "City of Edinburgh, Alba / Scotland, United Kingdom"
  },
- "Hong Kong Examinations and Assessment Authority, Wan Chai, Hong Kong": null,
  "Sydney, New South Wales, Australia": {
   "lat": -33.86984,
   "lng": 151.20828,
@@ -1461,5 +1460,80 @@
   "lat": 22.27901,
   "lng": 114.17248,
   "osm_name": "\u7063\u4ed4 Wan Chai, \u7063\u4ed4\u5340 Wan Chai District, \u9999\u6e2f\u5cf6 Hong Kong Island, \u9999\u6e2f Hong Kong, \u4e2d\u56fd"
+ },
+ "High Court Building, 38 Queensway, Admiralty, Hong Kong": {
+  "lat": 22.27825,
+  "lng": 114.16328,
+  "osm_name": "\u9ad8\u7b49\u6cd5\u9662\u5927\u6a13 High Court Building, 38, \u91d1\u9418\u9053 Queensway, \u6dfb\u99ac Tamar, \u91d1\u9418 Admiralty, \u4e2d\u897f\u5340 Central and Western District, \u9999\u6e2f\u5cf6 Hong Kong Island, \u9999\u6e2f Hong Kong, \u4e2d\u56fd"
+ },
+ "361 University Avenue, Toronto, Ontario, Canada": {
+  "lat": 43.65303,
+  "lng": -79.38605,
+  "osm_name": "Toronto Courthouse, 361, University Avenue, Yonge-Bay Corridor, Downtown, Spadina\u2014Fort York, Toronto, Ontario, M5G 2J5, Canada"
+ },
+ "Parliament House, Edinburgh, United Kingdom": {
+  "lat": 55.94888,
+  "lng": -3.19114,
+  "osm_name": "Parliament House, Old Fishmarket Close, Abbeyhill, Old Town, City of Edinburgh, Alba / Scotland, EH1 1AE, United Kingdom"
+ },
+ "Montgomery County Courthouse, Norristown, Pennsylvania, USA": {
+  "lat": 40.11467,
+  "lng": -75.34325,
+  "osm_name": "Montgomery County Justice Center, Strawberry Place, Norristown, Montgomery County, Pennsylvania, 19401, United States"
+ },
+ "Adams County Courthouse, Gettysburg, Pennsylvania, USA": {
+  "lat": 39.82954,
+  "lng": -77.23151,
+  "osm_name": "Adams County Courthouse, 117, Baltimore Street, Gettysburg, Adams County, Pennsylvania, 17325, United States"
+ },
+ "Asklepios Klinik St. Georg, Hamburg, Germany": {
+  "lat": 53.55989,
+  "lng": 10.01769,
+  "osm_name": "Asklepios Klinik St. Georg, 5, Lohm\u00fchlenstra\u00dfe, St. Georg, Hamburg-Mitte, Hamburg, 20099, Deutschland"
+ },
+ "Mayo Clinic, Rochester, Minnesota, USA": {
+  "lat": 44.02254,
+  "lng": -92.46661,
+  "osm_name": "Mayo Clinic, 7 Level Skyway, Rochester, Olmsted County, Minnesota, 55903, United States"
+ },
+ "Royal Liverpool University Hospital, Liverpool, United Kingdom": {
+  "lat": 53.40923,
+  "lng": -2.96235,
+  "osm_name": "Royal Liverpool University Hospital, Mount Vernon Street, Knowledge Quarter, Edge Hill, Liverpool, Liverpool City Region, England, L7 8YE, United Kingdom"
+ },
+ "Melbourne Cricket Ground, Melbourne, Australia": {
+  "lat": -37.81991,
+  "lng": 144.98323,
+  "osm_name": "Melbourne Cricket Ground, 120, Barassi Way, East Melbourne, Melbourne, Victoria, 3000, Australia"
+ },
+ "Tokyo Dome, Bunkyo, Tokyo, Japan": {
+  "lat": 35.70557,
+  "lng": 139.75197,
+  "osm_name": "\u6771\u4eac\u30c9\u30fc\u30e0, 61, \u5f8c\u697d\u4e00\u4e01\u76ee, \u5f8c\u697d, \u6587\u4eac\u533a, \u6771\u4eac\u90fd, 112-0004, \u65e5\u672c"
+ },
+ "Johan Cruijff ArenA, Amsterdam, Netherlands": {
+  "lat": 52.31435,
+  "lng": 4.94284,
+  "osm_name": "Johan Cruijff ArenA, 1, Johan Cruijff Boulevard, Zuidoost, Amsterdam, Noord-Holland, Nederland, 1100 DL, Nederland"
+ },
+ "Pride Park Stadium, Derby, United Kingdom": {
+  "lat": 52.91495,
+  "lng": -1.44732,
+  "osm_name": "Pride Park Stadium, Pride Parkway, Pride Park, Derby, East Midlands, England, DE24 8XL, United Kingdom"
+ },
+ "Supreme Court of Singapore": {
+  "lat": 1.29031,
+  "lng": 103.85064,
+  "osm_name": "Supreme Court of Singapore, Parliament Place, City Hall, Civic District, Downtown Core, Central Region, Singapore, 179104, Singapore"
+ },
+ "Queens Square, Sydney, Australia": {
+  "lat": -33.86946,
+  "lng": 151.21173,
+  "osm_name": "Queens Square, Sydney, New South Wales, 2000, Australia"
+ },
+ "Springfield, Illinois, USA": {
+  "lat": 39.79902,
+  "lng": -89.64396,
+  "osm_name": "Springfield, Sangamon County, Illinois, United States"
  }
 }

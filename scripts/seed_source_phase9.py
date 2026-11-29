@@ -118,3 +118,145 @@ add(name="Boulder Valley School District",
     date="2026-09-14", status="in_force",
     source="https://www.bvsd.org/about/news/news-article/~board/district-news/post/personal-technology-and-smart-glasses-in-our-classrooms",
     publisher="Boulder Valley School District")
+
+# --- Batch B: courts ---
+
+add(name="Singapore court buildings (Judiciary)",
+    kind="court", scope="multi_site", country="SG", region=None,
+    geo="Supreme Court of Singapore",
+    rules={"recording": "prohibited"},
+    summary="The Singapore Courts' guide to attending court says recording devices such as cameras, video cameras and voice recorders are not allowed into the court buildings and must be left at the security counter on entry. In the courtroom, people must not take photos, video recordings or audio recordings; all unauthorised recordings will be deleted, and the judge may order anyone who fails to comply to leave.",
+    status="in_force",
+    source="https://www.judiciary.gov.sg/attending-court/guide-to-attending-court",
+    publisher="Singapore Courts (Judiciary)")
+
+add(name="Federal Court of Australia (court premises)",
+    kind="court", scope="multi_site", country="AU", region=None,
+    geo="Queens Square, Sydney, Australia",
+    rules={"recording": "prohibited"},
+    summary="On Federal Court of Australia premises, audio and video recording and transmission, and the use of cameras, mobile phones, tablets or other equipment to take photographs, are prohibited without express approval. During a hearing, devices must not cause a disturbance, and recording the hearing (including to make a transcript) is strictly prohibited. Unauthorised photographs or recordings may be deleted and the device confiscated while on Court premises (Federal Court Rules 2011 r 6.11; Court Security Act 2013 s 17).",
+    status="in_force",
+    source="https://www.fedcourt.gov.au/law-and-practice/communication-devices",
+    publisher="Federal Court of Australia")
+
+add(name="Hong Kong court premises (Judiciary)",
+    kind="court", scope="multi_site", country="HK", region=None,
+    geo="High Court Building, 38 Queensway, Admiralty, Hong Kong",
+    rules={"recording": "prohibited"},
+    summary="The Hong Kong Judiciary's House Rules for the Maintenance of Order and Security on Court Premises say no one shall record any court premises or any person on court premises, or publish such a recording, and no one shall record or publish a court proceeding broadcast outside a courtroom (including in the court lobby).",
+    status="in_force",
+    source="https://www.judiciary.hk/en/court_services_facilities/cs_house_rule.html",
+    publisher="Hong Kong Judiciary")
+
+add(name="Ontario Superior Court of Justice courthouses",
+    kind="court", scope="multi_site", country="CA", region="Ontario",
+    geo="361 University Avenue, Toronto, Ontario, Canada",
+    rules={"camera_glasses": "restricted", "recording": "prohibited"},
+    summary="The Ontario Superior Court of Justice's rules on electronic devices define them to include smart glasses as well as phones, smartwatches, cameras and laptops. Members of the public observing a hearing may not use electronic devices in a courtroom; devices must be turned off and kept out of sight. The public may not take photographs or make video or audio recordings inside a courtroom, whether or not a hearing is under way (an offence under s. 136 of the Courts of Justice Act), and no one may photograph or record elsewhere in the courthouse without authorisation from the Regional Senior Justice. Counsel, parties and media may use devices discreetly in silent mode unless the judge orders otherwise.",
+    status="in_force",
+    source="https://www.ontariocourts.ca/scj/guides-and-service-resources/rules-about-use-of-electronic-devices-in-court/",
+    publisher="Ontario Superior Court of Justice")
+
+add(name="Scottish courts and tribunals (SCTS)",
+    kind="court", scope="multi_site", country="GB", region="Scotland",
+    geo="Parliament House, Edinburgh, United Kingdom",
+    rules={"recording": "prohibited"},
+    summary="The Scottish Courts and Tribunals Service's guidance on coming to court tells court users not to make audio or video recordings or take photographs in the courtroom unless they have the court's authority to do so, and to switch off mobile phones before entering the courtroom.",
+    status="in_force",
+    source="https://www.scotcourts.gov.uk/coming-to-court/general-information-for-attending-court/guidance-on-coming-to-court/",
+    publisher="Scottish Courts and Tribunals Service")
+
+add(name="Montgomery County judicial facilities (Pennsylvania)",
+    kind="court", scope="multi_site", country="US", region="Pennsylvania",
+    geo="Montgomery County Courthouse, Norristown, Pennsylvania, USA",
+    rules={"camera_glasses": "prohibited"},
+    summary="Montgomery County Administrative Order 2026-00001 (27 April 2026, published in the Pennsylvania Bulletin on 9 May 2026) prohibits smart, Meta or AI glasses with recording capability, prescription or non-prescription, inside any Montgomery County judicial facility without the Court's express written permission. No one wearing or possessing these glasses will be permitted in, and violations may be treated as contempt of court. This is in addition to the existing recording prohibitions in Pennsylvania law and court rules.",
+    date="2026-04-27", status="in_force",
+    source="https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-19/651.html",
+    publisher="Pennsylvania Bulletin (Montgomery County court order)")
+
+add(name="Adams County judicial facilities (Pennsylvania)",
+    kind="court", scope="multi_site", country="US", region="Pennsylvania",
+    geo="Adams County Courthouse, Gettysburg, Pennsylvania, USA",
+    rules={"camera_glasses": "prohibited", "recording": "prohibited"},
+    summary="Adams County Rule of Judicial Administration 1910, replaced by Administrative Order No. 10 of 2026 (27 August 2026, published in the Pennsylvania Bulletin on 12 September 2026), prohibits activating or using any device that can capture, record, transmit or broadcast photographs, video or audio within a judicial facility and its environs unless the rule permits it. Smart, Meta or AI glasses with recording capability are prohibited inside the Adams County Courthouse, the Historic Adams County Courthouse, the Human Services Building and the Magisterial District Courts of the 51st Judicial District without prior written permission of the President Judge.",
+    date="2026-08-27", status="in_force",
+    source="https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-37/1315.html",
+    publisher="Pennsylvania Bulletin (Adams County court order)")
+
+add(name="Illinois state courthouses",
+    kind="court", scope="jurisdiction", country="US", region="Illinois",
+    geo="Springfield, Illinois, USA",
+    rules={"camera_glasses": "restricted", "recording": "prohibited"},
+    summary="The Illinois Supreme Court Policy on Portable Electronic Devices, amended in September 2026 to add smart eyewear to the list of portable electronic devices, requires every courthouse in Illinois to publish a court order, standing order or local rule on device use. Devices must stay in silent mode in courtrooms, and taking photographs or audio and video recordings is generally prohibited without prior approval of a judge or as governed by Supreme Court Rule 44.",
+    date="2026-09", status="in_force",
+    source="https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/820255d5-f4d8-46bc-a1b6-7d93fb7be02d/Illinois%20Supreme%20Court%20Policy%20on%20Portable%20Electronic%20Devices.pdf",
+    publisher="Illinois Supreme Court",
+    via="https://www.illinoiscourts.gov/News/1801/Supreme-Court-updates-Policy-on-Portable-Electronic-Devices-to-include-smart-glasses/news-detail/")
+
+# --- Batch B: hospitals ---
+
+add(name="Asklepios hospitals",
+    kind="hospital", scope="multi_site", country="DE", region="Hamburg",
+    geo="Asklepios Klinik St. Georg, Hamburg, Germany",
+    rules={"camera_glasses": "prohibited"},
+    summary="The Asklepios Group's house rules, amended in August 2026, prohibit the use of operable smart glasses with camera, photo, video or audio recording functions (for example Ray-Ban Meta or Oakley Meta) in all of its facilities, to protect patients, staff and visitors from unnoticed recordings. The group announced the ban on 27 November 2026.",
+    date="2026-11-27", status="in_force",
+    source="https://www.asklepios.com/konzern/unternehmen/aktuelles/meldungen/meldung/20261127-schutz-der-privatsphaere-im-krankenhaus-asklepios-verbietet-smart-glasses-per-hausordnung",
+    publisher="Asklepios Kliniken")
+
+add(name="Mayo Clinic",
+    kind="hospital", scope="multi_site", country="US", region="Minnesota",
+    geo="Mayo Clinic, Rochester, Minnesota, USA",
+    rules={"recording": "restricted"},
+    summary="Mayo Clinic's expectations for patient and visitor behaviour, which apply to everyone using Mayo Clinic property, say patients and visitors are not allowed to record audio or video or take photos in any clinical area, or in non-clinical areas where staff or patients may be captured, without their explicit consent.",
+    status="in_force",
+    source="https://mcforms.mayo.edu/mc6100-mc6199/mc6184-95.pdf",
+    publisher="Mayo Clinic")
+
+add(name="NHS University Hospitals of Liverpool Group",
+    kind="hospital", scope="multi_site", country="GB", region="Merseyside",
+    geo="Royal Liverpool University Hospital, Liverpool, United Kingdom",
+    rules={"camera_glasses": "restricted", "recording": "restricted"},
+    summary="The group's guidance asks patients and visitors not to photograph, film or record other patients, visitors or staff without their permission, and not to share such material on social media without consent. Mobile phones, tablets, smart glasses and other recording devices should be used responsibly, particularly in clinical areas, and anyone wishing to record a consultation should discuss it with the healthcare professional first. Staff may ask people to stop photographing, filming or recording if it could affect privacy, dignity, safety or care.",
+    status="in_force",
+    source="https://www.uhliverpool.nhs.uk/patients-and-visitors/taking-photographs-filming-and-recording-our-hospitals",
+    publisher="NHS University Hospitals of Liverpool Group")
+
+# --- Batch B: stadiums ---
+
+add(name="Melbourne Cricket Ground (MCG)",
+    kind="venue", scope="venue", country="AU", region="Victoria",
+    geo="Melbourne Cricket Ground, Melbourne, Australia",
+    rules={"recording": "restricted", "drones": "prohibited"},
+    summary="The MCG's conditions of entry list drones among items not permitted into the ground and say the carriage and operation of drones (or any such aircraft) is prohibited. Audio recording equipment, video cameras and radio scanners are also not permitted, except that audio-visual equipment may be allowed for parents of children in the Auskick/Little League competition.",
+    status="in_force",
+    source="https://www.mcg.org.au/plan-a-visit/conditions-of-entry",
+    publisher="Melbourne Cricket Club (MCG)")
+
+add(name="Tokyo Dome City",
+    kind="venue", scope="venue", country="JP", region="Tokyo",
+    geo="Tokyo Dome, Bunkyo, Tokyo, Japan",
+    rules={"recording": "restricted", "drones": "prohibited"},
+    summary="Tokyo Dome City's requests to visitors prohibit bringing in or using radio-controlled devices, including drones, and filming or streaming for commercial purposes or in ways that disturb others, anywhere on the site.",
+    status="in_force",
+    source="https://www.tokyo-dome.co.jp/guest/caution",
+    publisher="Tokyo Dome Corporation")
+
+add(name="Johan Cruijff ArenA",
+    kind="venue", scope="venue", country="NL", region="North Holland",
+    geo="Johan Cruijff ArenA, Amsterdam, Netherlands",
+    rules={"recording": "restricted"},
+    summary="Article 9 of the Johan Cruijff ArenA house rules prohibits making, or helping to make, image or sound recordings of the event or of visitors and others present for any purpose other than private use, except for persons authorised by Stadion Amsterdam.",
+    status="in_force",
+    source="https://www.johancruijffarena.nl/huisregels/",
+    publisher="Stadion Amsterdam")
+
+add(name="Pride Park Stadium (Derby County)",
+    kind="venue", scope="venue", country="GB", region="Derbyshire",
+    geo="Pride Park Stadium, Derby, United Kingdom",
+    rules={"recording": "restricted"},
+    summary="Derby County's 2026/2027 Ground Regulations allow mobile phones and other mobile devices in the ground only for personal and private use (not capturing, recording, transmitting or otherwise communicating match material for commercial purposes), and material captured on them may not be published or made available to third parties, including on social networking sites.",
+    date="2026", status="in_force",
+    source="https://www.dcfc.co.uk/media/get/2026-2027_-_Ground_Regulations.pdf",
+    publisher="Derby County Football Club")
