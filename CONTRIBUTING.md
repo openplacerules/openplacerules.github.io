@@ -20,6 +20,11 @@ An example of the expected entry shape is commit [`d7720ef`](https://github.com/
 
 Use the links on a place page, or open an issue with the **Report a wrong rule** template (label `correction`). Every reported change must cite a public source. Please do not submit legal advice or ask us to invent a rule.
 
+
+### Freshness issues
+
+A weekly workflow (`.github/workflows/freshness.yml`) checks every source link and every `expires` date. It opens one issue per entry with the label `freshness` (title `Freshness: <id>`) when a link fails two checks in a row or an entry has expired or is due for review. Fixing the entry closes the issue on the next run. These are good first contributions.
+
 ## Claim a place (owner verification)
 
 A registry entry is marked **verified by owner** only when the place's own domain proves control, as described in `SPEC.md` section 7. There are three accepted methods; in every case the rules themselves are read from `https://<domain>/.well-known/place-rules.json` and must be a valid `place-rules/0.1` file.

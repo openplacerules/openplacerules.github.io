@@ -1,0 +1,67 @@
+const test = require('node:test');
+const assert = require('node:assert');
+const fs = require('fs');
+const path = require('path');
+const F = require('../lib/freshness');
+
+test('classify: ok, dead and bot-blocked answers', () => {
+  assert.strictEqual(F.classify({ status: 200 }), 'ok');
+  assert.strictEqual(F.classify({ status: 301 }), 'ok');
+  assert.strictEqual(F.classify({ status: 404 }), 'dead');
+  assert.strictEqual(F.classify({ status: 410 }), 'dead');
+  assert.strictEqual(F.classify({ status: 503 }), 'dead');
+  assert.strictEqual(F.classify({ error: 'ENOTFOUND' }), 'dead');
+  for (const s of [401, 403, 405, 429]) assert.strictEqual(F.classify({ status: s }), 'blocked');
+  assert.ok(F.needsGetFallback({ status: 405 }) && F.needsGetFallback({ status: 404 }) && !F.needsGetFallback({ status: 200 }));
+});
+
+test('dead only after two consecutive failures', () => {
+  const u = 'https://x.example/a';
+  const dead = new Map([[u, { status: 404 }]]);
+  assert.strictEqual(F.linkProblem(u, dead, new Map()), null, 'one failure is not enough');
+  assert.strictEqual(F.linkProblem(u, dead, new Map([[u, { status: 200 }]])), null, 'recovered on re-check');
+  assert.strictEqual(F.linkProblem(u, new Map([[u, { status: 403 }]]), dead), null, 'blocked is never dead');
+  const p = F.linkProblem(u, dead, dead);
+  assert.strictEqual(p.kind, 'dead-link');
+  assert.match(p.detail, /HTTP 404/);
+});
+
+test('expires and review dates, including partial dates', () => {
+  const now = new Date('2027-04-02T00:00:00Z');
+  assert.strictEqual(F.endOf('2027-03').toISOString(), '2027-03-31T23:59:59.999Z');
+  assert.deepStrictEqual(F.staleProblems({ expires: '2027-03', retrieved: '2026-11-21' }, now).map((p) => p.kind), ['expired']);
+  assert.deepStrictEqual(F.staleProblems({ expires: '2027-04', retrieved: '2026-11-21' }, now), []);
+  assert.deepStrictEqual(F.staleProblems({ retrieved: '2025-01-01' }, now).map((p) => p.kind), ['review']);
+  assert.deepStrictEqual(F.staleProblems({ retrieved: '2025-01-01', verification: 'verified (owner file)' }, now), []);
+  assert.deepStrictEqual(F.staleProblems({ status: 'starts_soon', effective_from: '2027-01-01' }, now).map((p) => p.kind), ['status']);
+});
+
+test('plan: stable titles, dedupe against open issues, cap, close fixed', () => {
+  const mk = (id) => [id, { entry: { id, name: id }, problems: [{ kind: 'expired', detail: 'x' }] }];
+  const problems = new Map(Array.from({ length: 14 }, (_, i) => mk('e' + String(i).padStart(2, '0'))));
+  const open = [
+    { number: 1, title: F.titleFor('e00'), body: F.markerFor('e00') },
+    { number: 2, title: F.titleFor('fixed'), body: F.markerFor('fixed') },
+    { number: 3, title: F.titleFor('unchecked'), body: F.markerFor('unchecked') },
+  ];
+  const pl = F.plan(problems, open, new Set(['fixed']));
+  assert.strictEqual(pl.update.length, 1);
+  assert.strictEqual(pl.update[0].issue.number, 1);
+  assert.strictEqual(pl.create.length, F.MAX_NEW_ISSUES);
+  assert.ok(!pl.create.some((c) => c.id === 'e00'), 'no duplicate for an open issue');
+  assert.strictEqual(pl.deferred.length, 13 - F.MAX_NEW_ISSUES);
+  assert.deepStrictEqual(pl.close.map((c) => c.issue.number), [2], 'closes only checked, fixed entries');
+  assert.strictEqual(F.titleFor('abc'), 'Freshness: abc');
+  assert.strictEqual(F.idFromIssue({ title: 'Freshness: abc', body: '' }), 'abc');
+  const body = F.issueBody('abc', { name: 'ABC', source: { url: 'https://a.example' } }, [{ kind: 'dead-link', detail: 'gone' }]);
+  assert.ok(body.startsWith(F.markerFor('abc')) && /not legal advice/.test(body));
+});
+
+test('workflow: weekly + manual, GITHUB_TOKEN with issues:write only', () => {
+  const y = fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'freshness.yml'), 'utf8');
+  assert.match(y, /schedule:\s*\n\s*- cron: '[^']+'/);
+  assert.match(y, /workflow_dispatch:/);
+  assert.match(y, /permissions:\s*\n\s*contents: read\s*\n\s*issues: write\s*\n/);
+  assert.match(y, /secrets\.GITHUB_TOKEN/);
+  assert.doesNotMatch(y, /secrets\.(?!GITHUB_TOKEN)/);
+});

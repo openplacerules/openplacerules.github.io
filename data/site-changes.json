@@ -3,6 +3,15 @@
   "updates": [
     {
       "date": "2026-11-29",
+      "id": "freshness-check",
+      "title": "Weekly freshness check",
+      "summary": "A scheduled check now runs every week. It visits every source link (HEAD with a GET fallback, retries, one request per site at a time) and flags links that fail two checks in a row, plus entries past their expires or review date. Each problem entry gets one public GitHub issue labelled freshness, which closes itself once the entry is fixed.",
+      "links": [
+        "https://github.com/openplacerules/openplacerules.github.io/issues?q=label%3Afreshness"
+      ]
+    },
+    {
+      "date": "2026-11-29",
       "id": "data-stories",
       "title": "Data stories",
       "summary": "New /stories/ section with three pages rebuilt from the registry at every update: where smart glasses are banned in exams, drone rules near airports by country, and recording rules in courts. Each has a chart (SVG and PNG), the full table with source links, a CSV, the method, caveats, and an embed and citation snippet.",

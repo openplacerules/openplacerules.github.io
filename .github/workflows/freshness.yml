@@ -1,0 +1,33 @@
+# Weekly freshness check: dead source links (two consecutive failures) and
+# entries past their expires/review date. One issue per entry, label "freshness".
+# Uses only the built-in GITHUB_TOKEN. Manual run: Actions → freshness → Run workflow.
+name: freshness
+on:
+  schedule:
+    - cron: '17 3 * * 1' # Mondays 03:17 UTC
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Print the plan without changing issues
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: freshness
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Check sources and sync issues
+        run: node scripts/freshness.js
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
