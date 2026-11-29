@@ -242,7 +242,7 @@ for (const e of entries) {
 <p class="muted">${ownerLine(e, 2)} “Not stated” never means allowed: local law and on-site signs still apply.${life ? '<br>' + life : ''}</p>
 ${zones}
 <div class="box"><b>Source</b>: <a href="${esc(e.source && e.source.url)}" rel="nofollow noopener">${esc((e.source && e.source.publisher) || (e.source && e.source.url))}</a> (${esc((e.source && e.source.type) || 'source')}; retrieved ${esc(e.retrieved || '')})</div>
-<p class="muted"><a href="${esc(correctionHref(e, url))}">Report a correction</a> if this entry is wrong or out of date. <a href="${esc(claimEntryHref(e, url))}">Claim this entry</a> if you work here (museum or venue staff): confirm or correct it, and you can publish your own <code>place-rules.json</code>. Both links open a prefilled GitHub issue.</p>
+<p class="muted"><a href="${esc(correctionHref(e, url))}">Report a correction</a> if this entry is wrong or out of date. It opens a prefilled GitHub issue. Work here? <a href="../../verify/?id=${encodeURIComponent(e.id)}">Verify this entry</a> instead (free, automatic, no account needed).</p>
 <div class="box"><b>Share this rule</b><br>${shareRow(url, q + ' ' + ans + '.')}
 ${checkUrl ? `<br><a class="btn" href="${checkUrl}">Check the exact spot</a>` : ''}${L.lat != null ? `<a class="btn" href="../../#${L.lat},${L.lng},14">See it on the map</a>` : ''}</div>
 <div class="box"><b>Is this your venue? Verify it.</b> Prove you control your domain with a small file or a DNS record, and this entry is marked verified by owner. Free, automatic, no account needed.

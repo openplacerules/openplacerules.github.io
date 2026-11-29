@@ -3,6 +3,15 @@
   "updates": [
     {
       "date": "2026-11-29",
+      "id": "one-route-for-venues",
+      "title": "One route for venues: Verify this entry",
+      "summary": "Place pages no longer show a separate Claim this entry link next to the verify box. Staff are sent to /verify/ with their entry already selected. The claim page is still linked from /verify/ for places that want to publish a whole new rules file. The widget size is now stated as about 3.1 KB gzipped.",
+      "links": [
+        "/verify/"
+      ]
+    },
+    {
+      "date": "2026-11-29",
       "id": "validate-action-v1-1-0",
       "title": "validate-action v1.1.0",
       "summary": "The GitHub Action that checks a place-rules.json now accepts the optional openplacerules verification property used on /verify/, and checks its id and token. Files without it validate as before. Use openplacerules/validate-action@v1.1.0; the v1 tag still points at the older release.",
@@ -36,7 +45,7 @@
       "date": "2026-11-29",
       "id": "venue-widget",
       "title": "Place rules widget",
-      "summary": "Venues can now show their rules on their own website. The widget lists camera glasses, recording, AI capture, robots and drones (marking any rule the entry does not cover as not stated), plus the source, the status (listed or owner-verified), a link back and an informational, not-legal-advice note. Use a script tag (/widget/v1.js, about 3 KB gzipped, Shadow DOM, light or dark) or an iframe at /embed/<id>/. No cookies, tracking or third-party requests. Every place page has the snippets, and /widget/ has a live preview.",
+      "summary": "Venues can now show their rules on their own website. The widget lists camera glasses, recording, AI capture, robots and drones (marking any rule the entry does not cover as not stated), plus the source, the status (listed or owner-verified), a link back and an informational, not-legal-advice note. Use a script tag (/widget/v1.js, about 3.1 KB gzipped, Shadow DOM, light or dark) or an iframe at /embed/<id>/. No cookies, tracking or third-party requests. Every place page has the snippets, and /widget/ has a live preview.",
       "links": [
         "/widget/"
       ]

@@ -131,9 +131,9 @@ test('claim/report/sign pages point at the public repo; every place page has a p
     assert.match(h, /Report a correction/, e.id);
     assert.ok(h.includes(repo + '/issues/new?labels=correction'), e.id);
     assert.ok(h.includes(encodeURIComponent(e.id)) || h.includes(e.id), 'id in correction link for ' + e.id);
-    assert.match(h, /Claim this entry/, e.id);
-    assert.ok(h.includes(repo + '/issues/new?labels=claim'), e.id);
-    assert.match(h, /place-rules\.json/, e.id);
+    assert.match(h, new RegExp(`verify/\\?id=${e.id}"`), e.id);
+    assert.doesNotMatch(h, /claim\.html|Claim this entry/, e.id + ': one route for venues (/verify/)');
+    assert.match(h, /Is this your venue\? Verify it/, e.id);
   }
   const chg = fs.readFileSync(path.join(out, 'changes/index.html'), 'utf8');
   assert.match(chg, /Ban of the Week/);

@@ -186,6 +186,8 @@ test('site: /verify/ page, "Is this your venue? Verify it" on every /p/ page, li
   assert.doesNotMatch(v, /TO CONFIRM|\[TODO/i);
   for (const k of ['_openplacerules.', 'openplacerules-verify=', '.well-known/place-rules.json', 'verified by owner', 'username is visible', 'not legal advice', 'owner_verify.js']) assert.ok(v.includes(k), k);
   assert.ok(fs.existsSync(path.join(out, 'lib/owner_verify.js')));
+  assert.ok(v.includes('href="../claim.html"'), '/verify/ keeps the route to claim.html for a whole new rules file');
+  assert.match(v, /\[\?&\]id=\(\[a-z0-9-\]\+\)\/\.exec\(location\.search\)/, '/verify/ preselects ?id=');
   const ids = require('../data/seed.json').entries.map((e) => e.id);
   for (const id of ids) {
     const h = fs.readFileSync(path.join(out, 'p', id, 'index.html'), 'utf8');
