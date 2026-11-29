@@ -1425,5 +1425,41 @@
   "lat": 39.72436,
   "lng": -104.88252,
   "osm_name": "9101, East Lowry Boulevard, Denver, Colorado, 80230, United States"
+ },
+ "Edinburgh, Scotland, United Kingdom": {
+  "lat": 55.95335,
+  "lng": -3.18837,
+  "osm_name": "City of Edinburgh, Alba / Scotland, United Kingdom"
+ },
+ "Hong Kong Examinations and Assessment Authority, Wan Chai, Hong Kong": null,
+ "Sydney, New South Wales, Australia": {
+  "lat": -33.86984,
+  "lng": 151.20828,
+  "osm_name": "Sydney, New South Wales, Australia"
+ },
+ "Singapore Examinations and Assessment Board, 298 Jalan Bukit Ho Swee, Singapore": {
+  "lat": 1.28789,
+  "lng": 103.83033,
+  "osm_name": "Singapore Examinations and Assessment Board, 298, Jalan Bukit Ho Swee, Bukit Ho Swee, Telok Blangah, Bukit Merah, Central Region, Singapore, 169565, Singapore"
+ },
+ "National Center for University Entrance Examinations, Meguro, Tokyo, Japan": {
+  "lat": 35.65735,
+  "lng": 139.6803,
+  "osm_name": "\u5927\u5b66\u5165\u8a66\u30bb\u30f3\u30bf\u30fc, \u99d2\u5834\u901a\u308a, \u99d2\u5834\u4e8c\u4e01\u76ee, \u99d2\u5834, \u76ee\u9ed2\u533a, \u6771\u4eac\u90fd, 153-0041, \u65e5\u672c"
+ },
+ "Prince William County, Virginia, USA": {
+  "lat": 38.73898,
+  "lng": -77.55367,
+  "osm_name": "Prince William County, Virginia, United States"
+ },
+ "6500 Arapahoe Road, Boulder, Colorado, USA": {
+  "lat": 40.01456,
+  "lng": -105.20134,
+  "osm_name": "6500, Arapahoe Road, Boulder, Boulder County, Colorado, 80303, United States"
+ },
+ "Wan Chai, Hong Kong": {
+  "lat": 22.27901,
+  "lng": 114.17248,
+  "osm_name": "\u7063\u4ed4 Wan Chai, \u7063\u4ed4\u5340 Wan Chai District, \u9999\u6e2f\u5cf6 Hong Kong Island, \u9999\u6e2f Hong Kong, \u4e2d\u56fd"
  }
 }
