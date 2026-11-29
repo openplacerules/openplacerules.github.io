@@ -1,0 +1,28 @@
+{
+  "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
+  "updates": [
+    {
+      "date": "2026-11-29",
+      "id": "badges-and-live-counts",
+      "title": "Venue badges and live counts",
+      "summary": "Every place now has a \"Place rules: OpenPlaceRules\" badge at /badge/<id>.svg, with status listed or owner-verified, and a \"Badge for your website\" box with HTML and Markdown snippets on its page. A new /badges/ page explains what the badge means and how a place becomes owner-verified. Entry and jurisdiction counts on the home page, the press page, llms.txt and the README now come from the same build-time figures as /data/stats.json, and a test stops fixed counts from coming back.",
+      "links": ["/badges/", "/press/", "/data/stats.json"]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "forty-two-official-entries",
+      "title": "42 new entries from official sources",
+      "summary": "42 entries added, all from official sources: 11 exam boards and 2 schools on smart glasses and recording (47e2a68); 8 courts, 4 stadiums and 3 hospitals (d928418); and 14 national drone rules near airports in Europe and Asia (cb7afc4). The mainland China drone boundary now leaves out Hong Kong and Macao.",
+      "commits": ["47e2a68", "d928418", "cb7afc4"],
+      "links": ["/places/", "/stats/"]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "near-me-page",
+      "title": "Near me page",
+      "summary": "New /near/ page lists the nearest source-linked entries to you. Location is used in the browser only and is never sent anywhere. Without location access you can pick a country or search by place or city name.",
+      "commits": ["5a1e86b"],
+      "links": ["/near/"]
+    }
+  ]
+}

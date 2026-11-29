@@ -8,7 +8,8 @@
 //   check.html          share link: check.html?lat=..&lng=..&a=camera_glasses  (runs lib/core.js client-side)
 //   sign.html           free printable door sign + place-rules.json generator (QR back to the registry)
 //   p/<id>/card.html    1200x630 share card (scripts/render_share_cards.js turns it into card.png + og:image)
-//   badge/*.svg         generic "publishes OpenPlaceRules" badges
+//   badge/*.svg         generic "publishes OpenPlaceRules" badges, plus badge/<id>.svg per entry (listed | owner-verified)
+//   badges/             what the venue badge means, its two statuses, how to become owner-verified
 //   sitemap.xml (merged with the one build_static writes), robots.txt Sitemap line if missing, llms.txt
 // Nothing is uploaded or published. SITE_URL env sets the canonical origin (default https://openplacerules.org).
 'use strict';
@@ -59,6 +60,8 @@ function claimEntryHref(e, pageUrl) {
 const qrcode = require(path.join(root, 'web/vendor/qrcode.js'));
 const core = require(path.join(root, 'lib/core.js')); // shared DISCLAIMER / TERMS_URL / withNotice (legal/terms-of-use.md)
 const seed = require(path.join(root, 'lib/registry')).loadPublished(path.join(root, 'data'));
+const siteStats = require(path.join(root, 'lib/site_stats.js')); // every count on the site comes from here (same as /data/stats.json)
+const venueBadge = require(path.join(root, 'lib/badge.js'));     // /badge/<id>.svg "Place rules: OpenPlaceRules" + listed | owner-verified
 const entries = seed.entries;
 const TODAY = new Date().toISOString().slice(0, 10);
 
@@ -151,7 +154,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
 <header><a class="brand" href="${up}"><img src="${up}favicon.svg" width="28" height="28" alt="">OpenPlaceRules</a><span style="opacity:.75;font-size:13px">robots.txt for the physical world</span>
 <nav style="margin-left:auto;display:flex;gap:12px;font-size:13px;flex-wrap:wrap"><a href="${up}near/">Near me</a><a href="${up}places/">All places</a><a href="${up}changes/">Changes</a><a href="${up}contribute/">Contribute</a><a href="${up}press/">Press</a><a href="${up}new/">Make your file</a><a href="${up}sign.html">Free door sign</a><a href="${up}spec.html">Spec</a></nav></header>
 <main>${body}</main>
-<footer><p class="disclaimer">${esc(core.DISCLAIMER.replace(/ Terms: \S+$/, ''))}</p><a href="${up}contribute/">Contribute</a> · <a href="${up}credits/">Credits</a> · <a href="${up}terms.html">Terms of Use</a> · <a href="${up}privacy.html">Privacy</a> · <a href="${up}data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X</a> · Data ODbL-1.0 · spec CC-BY-4.0 · code MIT</footer>
+<footer><p class="disclaimer">${esc(core.DISCLAIMER.replace(/ Terms: \S+$/, ''))}</p><a href="${up}contribute/">Contribute</a> · <a href="${up}credits/">Credits</a> · <a href="${up}badges/">Badges</a> · <a href="${up}terms.html">Terms of Use</a> · <a href="${up}privacy.html">Privacy</a> · <a href="${up}data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X</a> · Data ODbL-1.0 · spec CC-BY-4.0 · code MIT</footer>
 </body></html>`;
 }
 
@@ -161,6 +164,25 @@ function shareRow(url, text) {
     + `<a class="btn alt" href="https://social-plugins.line.me/lineit/share?url=${u}" rel="noopener">LINE</a>`
     + `<a class="btn alt" href="https://wa.me/?text=${encodeURIComponent(text + ' ' + url)}" rel="noopener">WhatsApp</a>`
     + `<button class="btn alt" onclick="navigator.clipboard&&navigator.clipboard.writeText('${esc(url)}');this.textContent='Link copied'">Copy link</button>`;
+}
+
+// ---------- venue badge (/badge/<id>.svg) ----------
+const copyJs = `<script>document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy'));if(!t)return;var v=t.value!=null?t.value:t.textContent,done=function(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1500)};if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(v).then(done,function(){t.select&&t.select()});else{t.select&&t.select();try{document.execCommand('copy');done()}catch(_){}}});</script>`;
+function badgeBox(e) {
+  const sn = venueBadge.snippets(e, SITE), st = venueBadge.badgeStatus(e);
+  return `<div class="box" id="badge"><b>Badge for your website</b>
+<p class="muted" style="margin:.3em 0">Status: <b>${st}</b>. ${st === 'owner-verified' ? 'This place proved control of its domain and publishes its own rules file.' : 'This place is listed from a public source. It becomes owner-verified after a <a href="../../claim.html?id=' + encodeURIComponent(e.id) + '">claim</a> is checked and merged.'} The badge links back to this page. It is not an endorsement and not legal advice. <a href="../../badges/">What the badge means</a>.</p>
+<p><a href="${esc(sn.page)}"><img src="../../badge/${encodeURIComponent(e.id)}.svg" alt="${esc(sn.alt)}" height="20"></a></p>
+<label for="badge-html-${esc(e.id)}"><b>HTML</b></label> <button type="button" class="btn alt" data-copy="badge-html-${esc(e.id)}">Copy HTML</button>
+<textarea id="badge-html-${esc(e.id)}" readonly rows="3" style="width:100%;font:13px ui-monospace,monospace">${esc(sn.html)}</textarea>
+<label for="badge-md-${esc(e.id)}"><b>Markdown</b></label> <button type="button" class="btn alt" data-copy="badge-md-${esc(e.id)}">Copy Markdown</button>
+<textarea id="badge-md-${esc(e.id)}" readonly rows="2" style="width:100%;font:13px ui-monospace,monospace">${esc(sn.markdown)}</textarea>
+${copyJs}</div>`;
+}
+{ // a per-entry badge must never overwrite a generic /badge/*.svg
+  const reserved = new Set([...venueBadge.RESERVED, ...ACTS.flatMap((a) => ['prohibited', 'restricted', 'allowed', 'unspecified'].map((v) => `${a.replace(/_/g, '-')}-${v}`))]);
+  const bad = entries.filter((e) => reserved.has(e.id) || !/^[a-z0-9][a-z0-9-]*$/.test(e.id));
+  if (bad.length) throw new Error('entry ids clash with generic badge names or are not URL-safe: ' + bad.map((e) => e.id).join(', '));
 }
 
 // ---------- per-place pages ----------
@@ -197,10 +219,12 @@ ${zones}
 ${checkUrl ? `<br><a class="btn" href="${checkUrl}">Check the exact spot</a>` : ''}${L.lat != null ? `<a class="btn" href="../../#${L.lat},${L.lng},14">See it on the map</a>` : ''}</div>
 <div class="box"><b>Run this place?</b> Publish your own <code>/.well-known/place-rules.json</code> and verify it; your file overrides anything reported here.
 <br><a class="btn" href="../../sign.html?id=${encodeURIComponent(e.id)}">Make a free door sign + rules file</a><a class="btn alt" href="../../claim.html?id=${encodeURIComponent(e.id)}">Claim this place</a></div>
-<div class="box"><b>Embed this badge</b> <img src="badge.svg" alt="" style="vertical-align:middle"><pre>${esc(embed)}</pre>
+<div class="box"><b>Rule status badge</b> <img src="badge.svg" alt="" style="vertical-align:middle"><pre>${esc(embed)}</pre>
 <b>Live widget</b> (updates when the rule changes):<pre>${esc(`<div data-openplacerules data-id="${e.id}"></div>\n<script async src="${SITE}/embed.js"></script>`)}</pre>
-<b>For apps &amp; AI agents</b>: <a href="rules.json">rules.json</a> · ${L.lat != null ? `<code>GET /api/check?lat=${L.lat}&amp;lng=${L.lng}&amp;activity=${top || 'recording'}</code> · ` : ''}MCP tool <code>check_place_rules</code></div>`;
+<b>For apps &amp; AI agents</b>: <a href="rules.json">rules.json</a> · ${L.lat != null ? `<code>GET /api/check?lat=${L.lat}&amp;lng=${L.lng}&amp;activity=${top || 'recording'}</code> · ` : ''}MCP tool <code>check_place_rules</code></div>
+${badgeBox(e)}`;
   write(rel, page({ rel, title, desc, body, jsonld, depth: 2 }));
+  write(`badge/${e.id}.svg`, venueBadge.venueBadgeSvg(venueBadge.badgeStatus(e), e.name));
   write(`p/${e.id}/badge.svg`, badgeSvg(top ? LABEL[top].split(' /')[0].toLowerCase() : 'place rules', top ? displayVal(ruleOf(e, top)) : 'none', COLOR[top ? ruleOf(e, top) : 'unspecified']));
   write(`p/${e.id}/card.html`, `<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;width:1200px;height:630px;background:#111;color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:60px 70px;box-sizing:border-box;display:flex;flex-direction:column}
 .k{font-size:28px;color:#9cf}.q{font-size:${q.length > 70 ? 50 : 60}px;line-height:1.08;font-weight:800;margin:18px 0 26px}.a{display:inline-block;font-size:56px;font-weight:900;padding:10px 30px;border-radius:18px;text-transform:uppercase;align-self:flex-start}
@@ -213,7 +237,7 @@ ${checkUrl ? `<br><a class="btn" href="${checkUrl}">Check the exact spot</a>` : 
 
 // ---------- country pages + index ----------
 const row = (e, up) => `<tr><td><a href="${up}p/${e.id}/">${esc(e.name)}</a><br><span class="muted">${esc(e.summary)}</span></td><td>${ACTS.filter((a) => e.rules[a]).map((a) => `<span class="pill ${e.rules[a]}">${SHORT[a]}: ${displayVal(e.rules[a])}</span>`).join('')}</td></tr>`;
-const countries = Object.keys(byCountry).sort((a, b) => byCountry[b].length - byCountry[a].length);
+const countries = siteStats.countriesOf(entries).countries;
 for (const cc of countries) {
   const list = byCountry[cc].slice().sort((a, b) => a.name.localeCompare(b.name));
   const n = (a) => list.filter((e) => e.rules[a]).length;
@@ -405,10 +429,7 @@ write('data/places.csv', ['id,name,kind,country,region,lat,lng,' + ACTS.join(','
   .concat(entries.map((e) => [e.id, e.name, e.kind, e.country, e.region, e.location && e.location.lat, e.location && e.location.lng, ...ACTS.map((a) => e.rules[a] || ''),
     e.status, e.expires, e.verification, e.source && e.source.type, e.source && e.source.url, e.retrieved].map(csvq).join(','))).join('\n') + '\n');
 const ownerVerified = entries.filter((e) => /^verified/.test(e.verification || ''));
-const stats = { generated: seed.generated, entries: entries.length, jurisdictions: countries.length, owner_verified: ownerVerified.length,
-  official_sources: entries.filter((e) => e.source && e.source.type === 'official').length,
-  by_activity: Object.fromEntries(ACTS.map((a) => [a, Object.fromEntries(['prohibited', 'restricted', 'allowed'].map((v) => [v, entries.filter((e) => e.rules[a] === v).length]))])),
-  by_jurisdiction: Object.fromEntries(countries.map((cc) => [cc, byCountry[cc].length])) };
+const stats = siteStats.compute(seed);
 write('data/stats.json', JSON.stringify(stats, null, 2));
 write('api/stats.json', JSON.stringify(stats, null, 2));
 write('stats/index.html', page({ rel: 'stats/index.html', depth: 1, title: `Smart-glasses, recording & drone rules: ${entries.length} places, ${countries.length} jurisdictions · OpenPlaceRules`,
@@ -543,6 +564,12 @@ const tagsOf = (e, bucket) => {
   return t.join(' ');
 };
 const li = (e, d, bucket) => `<li data-tags="${tagsOf(e, bucket)}"><a href="../p/${e.id}/">${esc(e.name)}</a> <span class="muted">(${esc(cname(e.country))}${d ? ', ' + esc(d) : ''})</span> ${botwIds.has(e.id) ? '<span class="pill botw">Ban of the Week</span> ' : ''}${ACTS.filter((a) => e.rules[a]).map((a) => `<span class="pill ${e.rules[a]}">${SHORT[a]}: ${displayVal(e.rules[a])}</span>`).join('')}</li>`;
+const siteChanges = JSON.parse(fs.readFileSync(path.join(root, 'data/site-changes.json'), 'utf8')).updates
+  .slice().sort((a, b) => b.date.localeCompare(a.date));
+const siteLink = (u) => `<a href="..${esc(u)}">${esc(u)}</a>`;
+const siteSect = siteChanges.length ? `<section data-section id="site-updates"><h2>Site and data updates</h2><ul>${siteChanges.map((c) => `<li data-tags="site" id="update-${esc(c.id)}"><b>${esc(c.date)}: ${esc(c.title)}.</b> ${esc(c.summary)}`
+  + `${(c.commits || []).length ? ` <span class="muted">Commits: ${c.commits.map((h) => `<a href="${REPO}/commit/${esc(h)}"><code>${esc(h)}</code></a>`).join(', ')}.</span>` : ''}`
+  + `${(c.links || []).length ? ` <span class="muted">See ${c.links.map(siteLink).join(', ')}.</span>` : ''}</li>`).join('')}</ul></section>` : '';
 const sect = (h, list, f, bucket) => list.length ? `<section data-section><h2>${h}</h2><ul>${list.map((e) => li(e, f(e), bucket)).join('')}</ul></section>` : '';
 const botwBox = botw.length ? `<div class="box" id="ban-of-the-week"><h2 style="margin-top:0">Ban of the Week</h2>
 <p class="muted">The most recently dated in-force ${glassBans.length ? 'smart-glasses prohibition' : 'prohibition'} in the registry${botwDate ? ' (reported ' + esc(botwDate) + ')' : ''}. Source-linked, unverified by the owner, and not legal advice. Filter the list below, or <a href="?tag=botw">open this tag</a>.</p>
@@ -550,10 +577,10 @@ const botwBox = botw.length ? `<div class="box" id="ban-of-the-week"><h2 style="
 const filterJs = `<script>(function(){var btns=[].slice.call(document.querySelectorAll('#chg-filters [data-filter]')),items=[].slice.call(document.querySelectorAll('#chg-list li[data-tags]')),sects=[].slice.call(document.querySelectorAll('#chg-list section[data-section]'));function apply(f){btns.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-filter')===f)});items.forEach(function(li){var tags=(li.getAttribute('data-tags')||'').split(/\\s+/);li.hidden=!(f==='all'||tags.indexOf(f)!==-1)});sects.forEach(function(s){s.hidden=![].slice.call(s.querySelectorAll('li[data-tags]')).some(function(li){return !li.hidden})})}btns.forEach(function(b){b.addEventListener('click',function(){var f=b.getAttribute('data-filter');history.replaceState(null,'','?tag='+encodeURIComponent(f));apply(f)})});var q=new URLSearchParams(location.search).get('tag');apply(q&&btns.some(function(b){return b.getAttribute('data-filter')===q})?q:'all')})();</script>`;
 write('changes/index.html', page({ rel: 'changes/index.html', depth: 1, title: 'Smart-glasses & drone ban tracker: new, expiring and expired rules · OpenPlaceRules',
   desc: 'Ban of the Week and a live, source-linked changelog of rules for camera glasses, recording, AI capture, robots and drones: new rules, temporary bans about to expire, and rules that ended.',
-  body: `<h1>What changed</h1><p>New, expiring and ended rules, from the registry's own dates. Subscribe: <a href="../changes.xml">Atom/RSS feed</a>.</p>
+  body: `<h1>What changed</h1><p>New, expiring and ended rules, from the registry's own dates, plus dated site and data updates. Subscribe: <a href="../changes.xml">Atom/RSS feed</a>.</p>
 ${botwBox}
-<div id="chg-filters" role="tablist" aria-label="Filter changes"><button type="button" data-filter="all">All</button><button type="button" data-filter="botw">Ban of the Week</button><button type="button" data-filter="camera_glasses">Smart glasses</button><button type="button" data-filter="drones">Drones</button><button type="button" data-filter="recording">Recording</button><button type="button" data-filter="expiring">Expiring</button><button type="button" data-filter="ban">All bans</button></div>
-<div id="chg-list">${sect('Expiring in the next 60 days', expiring, (e) => 'expires ' + e.expires, 'expiring')}${sect('Coming into force', upcoming, (e) => 'from ' + e.effective_from, 'upcoming')}
+<div id="chg-filters" role="tablist" aria-label="Filter changes"><button type="button" data-filter="all">All</button><button type="button" data-filter="botw">Ban of the Week</button><button type="button" data-filter="camera_glasses">Smart glasses</button><button type="button" data-filter="drones">Drones</button><button type="button" data-filter="recording">Recording</button><button type="button" data-filter="expiring">Expiring</button><button type="button" data-filter="ban">All bans</button><button type="button" data-filter="site">Site updates</button></div>
+<div id="chg-list">${siteSect}${sect('Expiring in the next 60 days', expiring, (e) => 'expires ' + e.expires, 'expiring')}${sect('Coming into force', upcoming, (e) => 'from ' + e.effective_from, 'upcoming')}
 ${sect('Newest rules', recent, (e) => e.effective_or_reported_date, 'new')}${sect('Ended', expired.slice(0, 20), (e) => 'ended ' + e.expires, 'ended')}</div>
 ${filterJs}` }));
 urls.push('/changes/');
@@ -561,6 +588,7 @@ const feedItems = [...expiring.map((e) => ({ e, kind: 'Expiring', d: e.expires }
 const xml = (t) => esc(t);
 write('changes.xml', `<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><title>OpenPlaceRules: rule changes</title><link href="${SITE}/changes/"/><link rel="self" href="${SITE}/changes.xml"/>
 <id>${SITE}/changes.xml</id><updated>${new Date(seed.generated || Date.now()).toISOString()}</updated><author><name>OpenPlaceRules</name></author>
+${siteChanges.map((c) => `<entry><title>${xml('Site update: ' + c.title)}</title><link href="${SITE}/changes/#update-${c.id}"/><id>${SITE}/changes/#update-${c.id}</id><updated>${c.date}T00:00:00Z</updated><summary>${xml(c.summary)}</summary></entry>`).join('\n')}
 ${feedItems.map(({ e, kind, d }) => `<entry><title>${xml(kind + ': ' + e.name)}</title><link href="${SITE}/p/${e.id}/"/><id>${SITE}/p/${e.id}/#${slug(kind)}-${d}</id><updated>${d}T00:00:00Z</updated><summary>${xml(e.summary)}</summary></entry>`).join('\n')}
 </feed>\n`);
 
@@ -572,6 +600,67 @@ for (const a of ACTS) for (const v of ['prohibited', 'restricted', 'allowed'])
 for (const e of ownerVerified) { // per-domain badge for owner-verified places: /badge/<domain>.svg
   const host = e.source && e.source.url ? new URL(e.source.url).host.replace(/^www\./, '') : null;
   if (host) write(`badge/${host}.svg`, badgeSvg('place rules', 'verified ✓', '#1e8449'));
+}
+// Venue badges explainer: /badges/
+{
+  write('badges/listed.svg', venueBadge.venueBadgeSvg('listed'));
+  write('badges/owner-verified.svg', venueBadge.venueBadgeSvg('owner-verified'));
+  const ex = entries.find((e) => e.id === 'rijksmuseum') || entries.find((e) => venueBadge.badgeStatus(e) === 'listed') || entries[0];
+  const sn = venueBadge.snippets(ex, SITE);
+  const claimIssue = `${REPO}/issues/new?template=claim.md&labels=claim`;
+  write('badges/index.html', page({ rel: 'badges/index.html', depth: 1,
+    title: 'Place rules badge for your website · OpenPlaceRules',
+    desc: 'A free "Place rules: OpenPlaceRules" badge for any place in the registry, with status listed or owner-verified. What it means, what it does not mean, and how a place becomes owner-verified.',
+    jsonld: { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Place rules badge · OpenPlaceRules', url: SITE + '/badges/', isPartOf: { '@type': 'WebSite', name: 'OpenPlaceRules', url: SITE + '/' } },
+    body: `<h1>Place rules badge</h1>
+<p>Every place in the registry has a small badge it can show on its own website. The badge links to the place's page on OpenPlaceRules, where visitors, apps and AI agents can read what sources say about camera glasses, recording, AI capture, robots and drones there.</p>
+<p><img src="listed.svg" alt="Badge: Place rules: OpenPlaceRules, listed" height="20"> &nbsp; <img src="owner-verified.svg" alt="Badge: Place rules: OpenPlaceRules, owner-verified" height="20"></p>
+<h2>What it means</h2>
+<ul><li>The place has an entry in the open OpenPlaceRules registry, and the badge links to it.</li>
+<li>The entry is source-linked: it says where each rule comes from and when it was retrieved.</li></ul>
+<h2>What it does not mean</h2>
+<ul><li>It is <b>not an endorsement</b> or certification of the place by OpenPlaceRules, and not a rating.</li>
+<li>It is <b>not legal advice</b> and does not grant permission. Local law and the signs on site always come first. An activity that is not stated is unknown, not allowed.</li>
+<li>A listed entry has not been checked by the place. It reports a public source and may be out of date. Please <a href="../contribute/">send a correction</a> if it is wrong.</li></ul>
+<h2>The two statuses</h2>
+<table><tr><th>Status</th><th>Meaning</th></tr>
+<tr><td><img src="listed.svg" alt="listed" height="20"></td><td><b>listed</b>: reported from a public source and unverified by the owner. This is every entry until its place completes a claim.</td></tr>
+<tr><td><img src="owner-verified.svg" alt="owner-verified" height="20"></td><td><b>owner-verified</b>: the operator proved control of the place's domain and publishes its own <code>/.well-known/place-rules.json</code>. Its file overrides the reported entry.</td></tr></table>
+<p class="muted">The status is read at build time from each entry's <code>verification</code> field. An entry is owner-verified only when it comes from a committed owner file in <code>data/owner/</code>. Right now ${ownerVerified.length ? ownerVerified.length + ' place' + (ownerVerified.length === 1 ? ' is' : 's are') + ' owner-verified' : 'no place is owner-verified yet'}. The badge image updates by itself when the status changes, so you never need to change the snippet.</p>
+<h2>How to become owner-verified</h2>
+<ol><li>Publish your rules file at <code>https://&lt;your-domain&gt;/.well-known/place-rules.json</code>. The <a href="../new/">generator</a> makes one for you.</li>
+<li>Get a claim token on the <a href="../claim.html">claim page</a> and prove you control the domain with the file, a meta tag or a DNS TXT record.</li>
+<li>The claim page prefills a GitHub claim issue for you, or you can open a <a href="${esc(claimIssue)}">claim issue</a> on GitHub. An automated check (<code>verify-claim</code>) verifies the domain and the file and opens a pull request that adds your owner file.</li>
+<li>Once a maintainer merges it, the next site build shows your place as owner-verified, and your badge changes to <b>owner-verified</b>.</li></ol>
+<h2>Example</h2>
+<p>The badge for <a href="../p/${esc(ex.id)}/">${esc(ex.name)}</a>:</p>
+<p><a href="../p/${esc(ex.id)}/"><img src="../badge/${esc(ex.id)}.svg" alt="${esc(sn.alt)}" height="20"></a></p>
+<label for="ex-html"><b>HTML</b></label> <button type="button" class="btn alt" data-copy="ex-html">Copy HTML</button>
+<textarea id="ex-html" readonly rows="3" style="width:100%;font:13px ui-monospace,monospace">${esc(sn.html)}</textarea>
+<label for="ex-md"><b>Markdown</b></label> <button type="button" class="btn alt" data-copy="ex-md">Copy Markdown</button>
+<textarea id="ex-md" readonly rows="2" style="width:100%;font:13px ui-monospace,monospace">${esc(sn.markdown)}</textarea>
+<p>To get the badge for your place, open its page from <a href="../places/">all places</a> or <a href="../near/">near me</a> and copy the snippet from the <b>Badge for your website</b> box. The image is a small self-contained SVG at <code>${esc(SITE)}/badge/&lt;id&gt;.svg</code>. It loads no fonts, scripts or trackers.</p>
+${copyJs}` }));
+  urls.push('/badges/');
+}
+// Reported entries replaced by an owner file keep a working badge and page link.
+for (const old of seed.superseded || []) {
+  const owner = entries.find((e) => e.id === old.superseded_by);
+  if (!owner) continue;
+  write(`badge/${old.id}.svg`, venueBadge.venueBadgeSvg(venueBadge.badgeStatus(owner), owner.name));
+  if (!fs.existsSync(path.join(out, 'p', old.id, 'index.html'))) write(`p/${old.id}/index.html`, `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${esc(owner.name)} · OpenPlaceRules</title><link rel="canonical" href="${SITE}/p/${owner.id}/"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=../${owner.id}/"></head><body><p>This entry is now published by the place itself: <a href="../${owner.id}/">${esc(owner.name)}</a>.</p></body></html>`);
+}
+// Home page (copied from web/index.html by build_static): fill the visible counts and the
+// meta descriptions from the same stats as /data/stats.json.
+{
+  const f = path.join(out, 'index.html');
+  if (fs.existsSync(f)) {
+    const figs = { entries: stats.entries, jurisdictions: stats.jurisdictions, owner_verified: stats.owner_verified, official_sources: stats.official_sources };
+    const line = ` ${stats.entries} source-linked entries in ${stats.jurisdictions} jurisdictions.`;
+    let h = fs.readFileSync(f, 'utf8').replace(/(<[a-z]+ data-stat="([a-z_]+)">)[^<]*(<\/[a-z]+>)/g, (m, open, k, close) => (k in figs ? open + figs[k] + close : m));
+    h = h.replace(/(<meta (?:name|property)="(?:description|og:description|twitter:description)" content=")([^"]*)(")/g, (m, a, d, b) => a + d.replace(/ Map, API and MCP server\.$/, line + ' Map, API and MCP server.') + b);
+    fs.writeFileSync(f, h);
+  }
 }
 // R10: markdown docs for agents
 write('llms-full.txt', fs.readFileSync(path.join(root, 'SPEC.md'), 'utf8'));
@@ -609,6 +698,7 @@ Places publish https://<their-domain>/.well-known/place-rules.json. This site al
 
 ## For places
 - [Make a file](${SITE}/new/), [print a door sign](${SITE}/sign.html), [claim your place](${SITE}/claim.html)
+- [Website badge](${SITE}/badges/): ${SITE}/badge/<id>.svg, status listed or owner-verified (not an endorsement)
 
 ## Places by jurisdiction
 ${countries.map((cc) => `- [${cname(cc)}](${SITE}/c/${cc.toLowerCase()}/): ${byCountry[cc].length} places`).join('\n')}
