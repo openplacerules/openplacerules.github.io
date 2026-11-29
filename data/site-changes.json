@@ -6,6 +6,7 @@
       "id": "badges-and-live-counts",
       "title": "Venue badges and live counts",
       "summary": "Every place now has a \"Place rules: OpenPlaceRules\" badge at /badge/<id>.svg, with status listed or owner-verified, and a \"Badge for your website\" box with HTML and Markdown snippets on its page. A new /badges/ page explains what the badge means and how a place becomes owner-verified. Entry and jurisdiction counts on the home page, the press page, llms.txt and the README now come from the same build-time figures as /data/stats.json, and a test stops fixed counts from coming back.",
+      "commits": ["99a961c"],
       "links": ["/badges/", "/press/", "/data/stats.json"]
     },
     {
