@@ -3,6 +3,16 @@
   "updates": [
     {
       "date": "2026-11-29",
+      "id": "validate-action-v1-1-0",
+      "title": "validate-action v1.1.0",
+      "summary": "The GitHub Action that checks a place-rules.json now accepts the optional openplacerules verification property used on /verify/, and checks its id and token. Files without it validate as before. Use openplacerules/validate-action@v1.1.0; the v1 tag still points at the older release.",
+      "links": [
+        "https://github.com/openplacerules/validate-action/releases/tag/v1.1.0",
+        "/developers/#sample-apps"
+      ]
+    },
+    {
+      "date": "2026-11-29",
       "id": "verify-your-place",
       "title": "Verify your place: free, automatic owner verification",
       "summary": "A listed place can now mark its entry verified by owner by itself. On /verify/ it picks its entry and gets a token, then publishes it on its official domain in a small /.well-known/place-rules.json file or a DNS TXT record at _openplacerules.<domain>. A daily automated check confirms it (or straight away via an optional GitHub issue), with no account and no maintainer merge. The entry page, badge, widget, embed and API then show verified by owner with the date. The check repeats daily, and an entry goes back to listed, with a note, if the proof disappears. The domain must be the entry’s official source domain; lookalikes, shared sites and news sources are refused. API: new owner_verification field (OpenAPI 1.1.0). Spec: optional openplacerules property and section 7.3.",
