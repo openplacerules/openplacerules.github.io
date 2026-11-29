@@ -50,3 +50,12 @@ test('seed: Punjab extension end date is derived and labelled', () => {
   assert.strictEqual(p.expires, '2026-12-18');
   assert.match(p.lifecycle_note, /derived, not published/);
 });
+
+test('seed: mainland China drone rules exclude Hong Kong and Macao', () => {
+  const cn = byName(/^China \(drone controlled airspace/)[0];
+  assert.ok(cn && cn.geometry.type === 'MultiPolygon');
+  const hit = (lat, lng) => core.check(E, { lat, lng, activity: 'drones' }).matches.some((m) => m.id === cn.id);
+  assert.ok(hit(39.9, 116.4), 'Beijing');
+  assert.ok(!hit(22.30, 114.17), 'Hong Kong');
+  assert.ok(!hit(22.19, 113.54), 'Macao');
+});

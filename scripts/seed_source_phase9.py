@@ -260,3 +260,132 @@ add(name="Pride Park Stadium (Derby County)",
     date="2026", status="in_force",
     source="https://www.dcfc.co.uk/media/get/2026-2027_-_Ground_Regulations.pdf",
     publisher="Derby County Football Club")
+
+# --- Batch C: national drone rules near airports (EU and Asia) ---
+
+add(name="Germany (drones near airfields and airports)",
+    kind="jurisdiction", scope="jurisdiction", country="DE", region=None,
+    boundary="Germany",
+    rules={"drones": "restricted"},
+    summary="Under § 21h of the German Air Traffic Regulations (LuftVO), drone operation within 1.5 km of the boundary of an airfield that is not an airport is allowed only in the specific category or with the consent of the air supervision, flight control or airfield operator. Within 1,000 m of the boundary of an airport, and within 1,000 m either side of the runway centrelines extended 5 km in both approach and departure directions, operation is allowed only in the specific category.",
+    status="in_force",
+    source="https://www.gesetze-im-internet.de/luftvo_2015/__21h.html",
+    publisher="German Federal Ministry of Justice (gesetze-im-internet.de)")
+
+add(name="Austria (drones near airfields and heliports)",
+    kind="jurisdiction", scope="jurisdiction", country="AT", region=None,
+    boundary="Austria",
+    rules={"drones": "restricted"},
+    summary="Austro Control's Dronespace says that since 15 May 2025 UAS operations within the radius defined in Annex E of the Austrian Aviation Rules 2014 (LVR 2014) around the aerodrome reference point of an airfield or heliport are generally only permitted outside the aerodrome's operational hours, which operators must check (for example in the AIP or NOTAMs) before flying. Airports have their own UAS geographical zones.",
+    effective_from="2025-05-15", status="in_force",
+    source="https://dronespace.at/jart/prj3/dronespace/main.jart?content-id=1726777315501&rel=en&reserve-mode=active",
+    publisher="Austro Control (Dronespace)")
+
+add(name="Switzerland (drones near aerodromes)",
+    kind="jurisdiction", scope="jurisdiction", country="CH", region=None,
+    boundary="Switzerland",
+    rules={"drones": "restricted"},
+    summary="The Federal Office of Civil Aviation (FOCA) says the restrictions shown on its drone map and in the Swiss Daily Airspace Bulletin (DABS) apply, and that flying a drone weighing more than 250 g in the 5 km zone around an aerodrome requires authorisation, for which aerodromes may charge.",
+    status="in_force",
+    source="https://www.bazl.admin.ch/en/faq-drones-en",
+    publisher="Federal Office of Civil Aviation (FOCA)")
+
+add(name="Netherlands (drone no-fly zones)",
+    kind="jurisdiction", scope="jurisdiction", country="NL", region=None,
+    boundary="Netherlands",
+    rules={"drones": "restricted"},
+    summary="The Dutch government says drones cannot be flown at all above palaces and other Royal House buildings, protected nature conservation areas or the Wadden Sea. In the open category they also cannot be flown above areas around airports, government buildings, military sites, events, roads with a limit of 80 km/h or more, railways, hospital helipads, large sea ports and other listed areas, except that A1 drones up to 250 g and A2 drones up to 4 kg may fly there at a maximum of 30 m above the ground. Maps show the no-fly zones.",
+    status="in_force",
+    source="https://www.government.nl/documents/question-and-answer/aviation/where-can-i-fly-a-drone",
+    publisher="Government of the Netherlands")
+
+add(name="Denmark (drones near airfields)",
+    kind="jurisdiction", scope="jurisdiction", country="DK", region=None,
+    boundary="Denmark",
+    rules={"drones": "restricted"},
+    summary="Since the Danish drone rules changed in July 2025, drones may not fly closer than 8 km to publicly approved airfields used for instrument flights (IMC) and 4 km to airfields used only for visual flights (VMC), unless the remote pilot holds an A2 certificate of competency. Even then there is no flying within 2 km without permission, and height limits apply in the outer bands (for IMC airfields 30 m at 2–3 km, 40 m at 3–6 km and up to 100–120 m at 6–8 km above runway level). Thisted airfield has a 6 km zone.",
+    date="2025-07", status="in_force",
+    source="https://www.trafikstyrelsen.dk/nyheder/2025/jul/aendringer-til-dronereglerne-er-traadt-i-kraft",
+    publisher="Danish Civil Aviation and Railway Authority (Trafikstyrelsen)")
+
+add(name="Sweden (drones near airports)",
+    kind="jurisdiction", scope="jurisdiction", country="SE", region=None,
+    boundary="Sweden",
+    rules={"drones": "restricted"},
+    summary="The Swedish Transport Agency says controlled airspace surrounds many airports and flying a drone there often requires permission. In the open category a drone may fly without permission inside a control zone only if it flies slowly (under 25 m/s or 90 km/h), at least 5 km from the airport's runways, and below 50 m above the ground (below 10 m in military airports' control zones); the 50 m limit also applies in flight information zones (FIZ).",
+    status="in_force",
+    source="https://www.transportstyrelsen.se/sv/luftfart/luftfartyg-och-luftvardighet/dronare/flyga-dronare-i-luftrummet/",
+    publisher="Swedish Transport Agency (Transportstyrelsen)")
+
+add(name="Italy (drone UAS geographical zones near airports)",
+    kind="jurisdiction", scope="jurisdiction", country="IT", region=None,
+    boundary="Italy",
+    rules={"drones": "restricted"},
+    summary="ENAC says UAS geographical zones set up for safety reasons, including around airports, are shown on d-flight in coloured sectors that start at different heights (for example red from 0 m, orange from 25 m), and open-category UAS flights are prohibited inside them. Operations there must instead be conducted in the specific category under ENAC's rules, and some red zones set up for other reasons allow open-category flights only with clearance from the body that requested the zone.",
+    status="in_force",
+    source="https://www.enac.gov.it/sicurezza-aerea/droni/zone-geografiche-space/voli-con-droni-uas-limitazioni-riserve-dello/",
+    publisher="Ente Nazionale per l'Aviazione Civile (ENAC)")
+
+add(name="Finland (drones near airports)",
+    kind="jurisdiction", scope="jurisdiction", country="FI", region=None,
+    boundary="Finland",
+    rules={"drones": "restricted"},
+    summary="Fintraffic, Finland's air navigation service provider, says drone pilots near controlled airports must check whether a flight needs permission from air traffic services. A separate notification and permission is needed, for example, to fly closer than 1 km to the edge of the runways, within 1–3 km of the runways higher than 15 m above a nearby obstacle, or higher than the published limits in an airport's CTR, FIZ or RMZ. Flights near Jyväskylä and Utti must always be agreed separately, and the limits still apply when the airport is closed.",
+    status="in_force",
+    source="https://www.fintraffic.fi/en/ans/ans-services/flying-drones-near-airports-and-controlled-airspace",
+    publisher="Fintraffic Air Navigation Services")
+
+add(name="Norway (drones near airports)",
+    kind="jurisdiction", scope="jurisdiction", country="NO", region=None,
+    boundary="Norway",
+    rules={"drones": "restricted"},
+    summary="The Civil Aviation Authority of Norway says it is not permitted to fly a drone closer than 5 km to an airport without permission from the air traffic service (the airport tower); most airports use the NinoxDrone2 app for permits. Other restricted areas include restricted airspace, ongoing emergency operations, some nature conservation areas, prisons, embassies and military areas.",
+    status="in_force",
+    source="https://www.luftfartstilsynet.no/en/drones/no-drone-zones/",
+    publisher="Civil Aviation Authority of Norway (Luftfartstilsynet)")
+
+add(name="Portugal (drones near aerodromes)",
+    kind="jurisdiction", scope="jurisdiction", country="PT", region=None,
+    boundary="Portugal",
+    rules={"drones": "restricted"},
+    summary="ANAC says open-category drones may not fly in the prohibited zones or operational restriction zones of airports and heliports (Article 11 and Annex of ANAC Regulation 1093/2016), must stay below 120 m above the terrain, and may operate at civil aerodromes and heliports without a CTR (or with an ATZ/TRMZ in uncontrolled airspace) up to 120 m only with the aerodrome director's authorisation.",
+    status="in_force",
+    source="https://www.anac.pt/vPT/Generico/drones/categoria_aberta/Paginas/CategoriaAberta.aspx",
+    publisher="Autoridade Nacional da Aviação Civil (ANAC)")
+
+add(name="Poland (drone geographical zones around airports)",
+    kind="jurisdiction", scope="jurisdiction", country="PL", region=None,
+    boundary="Poland",
+    rules={"drones": "restricted"},
+    summary="PANSA, Poland's air navigation services agency, designates UAS geographical zones under ULC guidelines: in DRA-P zones drone operations may not be carried out (apart from listed state operations), and in DRA-R zones around controlled aerodromes (CTR) PANSA's approval is required, usually by filing a flight plan in the KISD Mission Creator, apart from the listed exceptions. Zones are shown in the DroneTower app.",
+    status="in_force",
+    source="https://www.pansa.pl/strefy-geograficzne/",
+    publisher="Polish Air Navigation Services Agency (PANSA)")
+
+add(name="China (drone controlled airspace around airports)",
+    kind="jurisdiction", scope="jurisdiction", country="CN", region=None,
+    boundary="China",
+    holes=["Hong Kong", "Macau"],
+    rules={"drones": "restricted"},
+    summary="Mainland China's Interim Regulations on the Flight Management of Unmanned Aircraft (the map area excludes Hong Kong and Macao, which have their own rules), in force since 1 January 2024, designate airspace above airports and a surrounding area as unmanned-aircraft controlled airspace, together with airspace above 120 m, restricted and prohibited areas, border areas, military sites and key infrastructure (Article 19). Unless an exemption applies, flights require an application to the air traffic management authority by 12:00 the day before (Article 26).",
+    effective_from="2024-01-01", status="in_force",
+    source="https://www.caac.gov.cn/XXGK/XXGK/FLFG/202401/t20240115_222642.html",
+    publisher="Civil Aviation Administration of China (CAAC)")
+
+add(name="Indonesia (drones near airports)",
+    kind="jurisdiction", scope="jurisdiction", country="ID", region=None,
+    boundary="Indonesia",
+    rules={"drones": "restricted"},
+    summary="Indonesia's Directorate General of Civil Aviation says drones must be registered in SIDOPI GO, flown by a pilot with a Remote Pilot Certificate, kept to a maximum of 120 m (400 ft) above ground in uncontrolled airspace, and flown outside airports' flight operation safety areas (KKOP). Flying in an airport KKOP, military installations or national vital objects is prohibited without official permission (PM 37/2020 and PM 63/2021).",
+    status="in_force",
+    source="https://hubud.kemenhub.go.id/faq",
+    publisher="Directorate General of Civil Aviation, Ministry of Transportation (Indonesia)")
+
+add(name="South Korea (drone flight approval areas)",
+    kind="jurisdiction", scope="jurisdiction", country="KR", region=None,
+    boundary="South Korea",
+    rules={"drones": "restricted"},
+    summary="Korea's Ministry of Land, Infrastructure and Transport says that, regardless of a drone's weight or purpose, permission is required before flying in an airfield control zone (9.3 km radius), in no-fly zones (northern Seoul, near the armistice line and around nuclear power plants), or above 150 m. Control zones around airports and areas around nuclear plants require flight approval and are monitored by drone detection systems.",
+    status="in_force",
+    source="https://drone.onestop.go.kr/introduce/systemintro1",
+    publisher="Ministry of Land, Infrastructure and Transport (Drone One-Stop)")

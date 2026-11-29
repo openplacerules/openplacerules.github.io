@@ -35,12 +35,12 @@ def geocode(q):
 def rnd(c):  # round nested coordinate arrays to 4 dp (~11 m)
     return [rnd(x) for x in c] if isinstance(c[0], list) else [round(c[0], 4), round(c[1], 4)]
 
-def boundary(q):
-    """Simplified admin boundary polygon from OSM (GeoJSON, [lng,lat]); countries use the coarse threshold."""
+def boundary(q, threshold=0.05):
+    """Simplified admin boundary polygon from OSM (GeoJSON, [lng,lat]); countries use the coarse threshold, small holes a fine one."""
     if q in bcache:
         return bcache[q]
     try:
-        r = nominatim({"q": q, "polygon_geojson": 1, "polygon_threshold": 0.05})
+        r = nominatim({"q": q, "polygon_geojson": 1, "polygon_threshold": threshold})
         g = r and r.get("geojson")
         if g and g["type"] in ("Polygon", "MultiPolygon"):
             bcache[q] = {"type": g["type"], "coordinates": rnd(g["coordinates"]), "osm": f'{r["osm_type"]}/{r["osm_id"]}',
@@ -52,6 +52,31 @@ def boundary(q):
         return None
     json.dump(bcache, open(BCACHE, "w"))
     return bcache[q]
+
+def in_ring(lng, lat, ring):
+    inside = False
+    j = len(ring) - 1
+    for i in range(len(ring)):
+        (xi, yi), (xj, yj) = ring[i], ring[j]
+        if (yi > lat) != (yj > lat) and lng < (xj - xi) * (lat - yi) / (yj - yi) + xi:
+            inside = not inside
+        j = i
+    return inside
+
+def cut_holes(geom, holes):
+    """Cut other admin areas (e.g. Hong Kong and Macao out of China) as interior rings."""
+    polys = geom["coordinates"] if geom["type"] == "MultiPolygon" else [geom["coordinates"]]
+    for q in holes:
+        h = boundary(q, 0.005)
+        if not h:
+            print("NO HOLE BOUNDARY", q)
+            continue
+        hpolys = h["coordinates"] if h["type"] == "MultiPolygon" else [h["coordinates"]]
+        clat, clng = h["center"]
+        target = next((p for p in polys if in_ring(clng, clat, p[0])), max(polys, key=lambda p: len(p[0])))
+        target.extend(hp[0] for hp in hpolys)
+    return {**geom, "coordinates": polys if geom["type"] == "MultiPolygon" else polys[0],
+            "source": geom["source"] + ", minus " + " and ".join(holes)}
 
 def slug(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
@@ -78,7 +103,9 @@ for e in seed_source_phase9.E:
     if e.get("boundary"):
         b = boundary(e["boundary"])
         if b:
-            geom = {"type": b["type"], "coordinates": b["coordinates"], "source": "OpenStreetMap " + b["osm"] + " (simplified)"}
+            geom = {"type": b["type"], "coordinates": json.loads(json.dumps(b["coordinates"])), "source": "OpenStreetMap " + b["osm"] + " (simplified)"}
+            if e.get("holes"):
+                geom = cut_holes(geom, e["holes"])
             if lat is None:
                 lat, lng = b["center"]
             prec = "admin_boundary"
