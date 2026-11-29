@@ -140,14 +140,14 @@ footer{max-width:820px;margin:30px auto;padding:0 16px 30px;color:#777;font-size
 #chg-filters button.on{background:#1a5fb4;color:#fff}
 .pill.botw{background:#111;color:#fff}`;
 
-function page({ rel, title, desc, body, jsonld, ogImage = '/og.png', depth }) {
+function page({ rel, title, desc, body, jsonld, ogImage = '/og.png', ogAlt = 'OpenPlaceRules: open rules for camera glasses, recording, AI capture, robots and drones at a place', depth }) {
   const up = depth ? '../'.repeat(depth) : './';
   const url = SITE + '/' + rel.replace(/index\.html$/, '');
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${esc(url)}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="OpenPlaceRules"><meta property="og:title" content="${esc(title)}">
-<meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${esc(url)}"><meta property="og:image" content="${SITE}${ogImage}">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${SITE}${ogImage}">
+<meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${esc(url)}"><meta property="og:image" content="${SITE}${ogImage}"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(ogAlt)}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${SITE}${ogImage}"><meta name="twitter:image:alt" content="${esc(ogAlt)}">
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#111111">
 <style>${CSS}</style></head><body>
@@ -223,7 +223,8 @@ ${checkUrl ? `<br><a class="btn" href="${checkUrl}">Check the exact spot</a>` : 
 <b>Live widget</b> (updates when the rule changes):<pre>${esc(`<div data-openplacerules data-id="${e.id}"></div>\n<script async src="${SITE}/embed.js"></script>`)}</pre>
 <b>For apps &amp; AI agents</b>: <a href="rules.json">rules.json</a> · ${L.lat != null ? `<code>GET /api/check?lat=${L.lat}&amp;lng=${L.lng}&amp;activity=${top || 'recording'}</code> · ` : ''}MCP tool <code>check_place_rules</code></div>
 ${badgeBox(e)}`;
-  write(rel, page({ rel, title, desc, body, jsonld, depth: 2 }));
+  const ogAlt = `${e.name} (${cname(e.country)}): ${ACTS.map((a) => `${SHORT[a]} ${ruleOf(e, a) === 'unspecified' ? 'not stated' : displayVal(ruleOf(e, a)).replace('source: ', '')}`).join(', ')}. OpenPlaceRules share card.`;
+  write(rel, page({ rel, title, desc, body, jsonld, depth: 2, ogImage: `/og/${e.id}.png`, ogAlt }));
   write(`badge/${e.id}.svg`, venueBadge.venueBadgeSvg(venueBadge.badgeStatus(e), e.name));
   write(`p/${e.id}/badge.svg`, badgeSvg(top ? LABEL[top].split(' /')[0].toLowerCase() : 'place rules', top ? displayVal(ruleOf(e, top)) : 'none', COLOR[top ? ruleOf(e, top) : 'unspecified']));
   write(`p/${e.id}/card.html`, `<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;width:1200px;height:630px;background:#111;color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:60px 70px;box-sizing:border-box;display:flex;flex-direction:column}
@@ -432,6 +433,8 @@ const ownerVerified = entries.filter((e) => /^verified/.test(e.verification || '
 const stats = siteStats.compute(seed);
 write('data/stats.json', JSON.stringify(stats, null, 2));
 write('api/stats.json', JSON.stringify(stats, null, 2));
+// Share cards: /og/<id>.png for every entry (scripts/build_og.js, cached by content hash in .og-cache/)
+require(path.join(root, 'scripts/build_og.js')).renderAll(out, entries);
 // Static versioned API: /api/v1/ (lib/api_v1.js), described by the hand-written web/api/v1/openapi.json
 const apiV1 = require(path.join(root, 'lib/api_v1.js')).build(out, seed, { site: SITE });
 fs.copyFileSync(path.join(root, 'web/api/v1/openapi.json'), path.join(out, 'api/v1/openapi.json'));

@@ -3,6 +3,16 @@
   "updates": [
     {
       "date": "2026-11-29",
+      "id": "share-cards",
+      "title": "Share cards for every place",
+      "summary": "Every place page now has its own 1200x630 share image at /og/<id>.png, showing the place, its country, what the source says for glasses, recording, AI capture, robots and drones (\"Not stated\" where the source says nothing) and the source domain. Links shared on social apps and chat show this card.",
+      "links": [
+        "/og/rijksmuseum.png",
+        "/p/rijksmuseum/"
+      ]
+    },
+    {
+      "date": "2026-11-29",
       "id": "slim-tile-index-and-sample-apps",
       "title": "Smaller tile index and sample apps",
       "summary": "/api/v1/near/index.json is now a short list of tile keys such as \"13/100\" with url_template, tile_size, count and generated_at, instead of a URL and count for every tile. The tile files themselves are unchanged. /developers/ now links the open-source Place Rules Android sample app (Kotlin/Compose, near tiles plus 8 neighbours, offline cache, MIT, no tracking) and the validate-action GitHub Action.",

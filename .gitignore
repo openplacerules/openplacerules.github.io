@@ -1,4 +1,5 @@
 node_modules/
+.og-cache/
 dist/
 # third-party page copies used during source verification (not redistributable)
 research/

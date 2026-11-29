@@ -20,9 +20,17 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: pip install jsonschema
+      - run: npm ci
+      # /og/<id>.png share cards are cached by content hash (scripts/build_og.js)
+      - uses: actions/cache@v4
+        with:
+          path: .og-cache
+          key: og-${{ hashFiles('lib/og_card.js', 'scripts/build_og.js', 'scripts/og-fonts/**', 'data/seed.json', 'data/owner/**') }}
+          restore-keys: og-
       - run: npm test
       - run: node scripts/build_static.js dist
       - run: node scripts/build_growth.js dist
+        env: { OG_PRUNE: '1' }
       - uses: actions/upload-pages-artifact@v3
         with: { path: dist }
   deploy:
