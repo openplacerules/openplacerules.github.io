@@ -1,0 +1,1309 @@
+{
+  "openapi": "3.1.0",
+  "jsonSchemaDialect": "https://json-schema.org/draft/2020-12/schema",
+  "info": {
+    "title": "OpenPlaceRules static API",
+    "version": "1.0.0",
+    "summary": "Read-only JSON files describing what public sources say about camera glasses, recording, AI capture, robots and drones at places.",
+    "description": "Every endpoint is a static file generated when the site is built, served by GitHub Pages over HTTPS with `Access-Control-Allow-Origin: *`. There is no query string, no authentication and no rate limit beyond the host's. Data is informational, not legal advice or permission: an omitted activity is unspecified and never means allowed, and local law and on-site signs prevail. Data licence ODbL-1.0; please credit \"OpenPlaceRules\" and keep the per-entry source links. See https://openplacerules.org/developers/.",
+    "termsOfService": "https://openplacerules.org/terms.html",
+    "contact": {
+      "name": "OpenPlaceRules",
+      "email": "hello@openplacerules.org",
+      "url": "https://openplacerules.org/developers/"
+    },
+    "license": {
+      "name": "Data: ODbL-1.0",
+      "url": "https://opendatacommons.org/licenses/odbl/1-0/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://openplacerules.org/api/v1",
+      "description": "GitHub Pages"
+    }
+  ],
+  "externalDocs": {
+    "description": "Developer guide",
+    "url": "https://openplacerules.org/developers/"
+  },
+  "paths": {
+    "/index.json": {
+      "get": {
+        "operationId": "getIndex",
+        "summary": "API index: version, build time, counts, endpoint URLs and the near-tile scheme.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Access-Control-Allow-Origin": {
+                "$ref": "#/components/headers/CORS"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiIndex"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/places.json": {
+      "get": {
+        "operationId": "listPlaces",
+        "summary": "Every entry as a compact record (no geometry). About 0.5 MB.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Access-Control-Allow-Origin": {
+                "$ref": "#/components/headers/CORS"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlacesList"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/places/{id}.json": {
+      "get": {
+        "operationId": "getPlace",
+        "summary": "One full entry, with geometry and zones.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Access-Control-Allow-Origin": {
+                "$ref": "#/components/headers/CORS"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlaceFile"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No such file (unknown id or code, or an empty tile)."
+          }
+        }
+      },
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "description": "Entry id, as in /p/{id}/.",
+          "schema": {
+            "$ref": "#/components/schemas/Id"
+          },
+          "example": "rijksmuseum"
+        }
+      ]
+    },
+    "/countries.json": {
+      "get": {
+        "operationId": "listCountries",
+        "summary": "Every jurisdiction with its entry count.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Access-Control-Allow-Origin": {
+                "$ref": "#/components/headers/CORS"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CountriesList"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/countries/{cc}.json": {
+      "get": {
+        "operationId": "getCountry",
+        "summary": "All entries for one jurisdiction, including organisation- and nationwide rules that have no map point.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Access-Control-Allow-Origin": {
+                "$ref": "#/components/headers/CORS"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CountryFile"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No such file (unknown id or code, or an empty tile)."
+          }
+        }
+      },
+      "parameters": [
+        {
+          "name": "cc",
+          "in": "path",
+          "required": true,
+          "description": "Lower-case ISO 3166-1 alpha-2 code, or eu.",
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-z]{2}$"
+          },
+          "example": "th"
+        }
+      ]
+    },
+    "/near/index.json": {
+      "get": {
+        "operationId": "listTiles",
+        "summary": "The near-tile scheme and every published tile.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Access-Control-Allow-Origin": {
+                "$ref": "#/components/headers/CORS"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/NearIndex"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/near/{lat}/{lng}.json": {
+      "get": {
+        "operationId": "getTile",
+        "summary": "Entries whose point is in, or whose area touches, one 1x1 degree tile.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Access-Control-Allow-Origin": {
+                "$ref": "#/components/headers/CORS"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Tile"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No such file (unknown id or code, or an empty tile)."
+          }
+        },
+        "description": "lat = floor(latitude) in -90..89, lng = floor(longitude) in -180..179. For nearest-place lookups read this tile and its neighbours (listed in the response). Empty tiles are not published and return 404."
+      },
+      "parameters": [
+        {
+          "name": "lat",
+          "in": "path",
+          "required": true,
+          "description": "floor(latitude)",
+          "schema": {
+            "type": "integer",
+            "minimum": -90,
+            "maximum": 89
+          },
+          "example": 13
+        },
+        {
+          "name": "lng",
+          "in": "path",
+          "required": true,
+          "description": "floor(longitude)",
+          "schema": {
+            "type": "integer",
+            "minimum": -180,
+            "maximum": 179
+          },
+          "example": 100
+        }
+      ]
+    }
+  },
+  "components": {
+    "schemas": {
+      "RuleValue": {
+        "enum": [
+          "allowed",
+          "restricted",
+          "prohibited"
+        ],
+        "description": "What the source says. 'allowed' means the source states it is permitted."
+      },
+      "Rules": {
+        "type": "object",
+        "description": "Activity -> value. An omitted activity is unspecified: it never means allowed.",
+        "additionalProperties": false,
+        "properties": {
+          "camera_glasses": {
+            "$ref": "#/components/schemas/RuleValue"
+          },
+          "recording": {
+            "$ref": "#/components/schemas/RuleValue"
+          },
+          "ai_capture": {
+            "$ref": "#/components/schemas/RuleValue"
+          },
+          "robots": {
+            "$ref": "#/components/schemas/RuleValue"
+          },
+          "drones": {
+            "$ref": "#/components/schemas/RuleValue"
+          }
+        }
+      },
+      "Id": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "Country": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}$",
+        "description": "ISO 3166-1 alpha-2 (EU for the European Union)."
+      },
+      "Source": {
+        "type": "object",
+        "required": [
+          "url",
+          "publisher",
+          "type"
+        ],
+        "properties": {
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "uri"
+          },
+          "publisher": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "type": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "official, secondary or owner"
+          },
+          "found_via": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false
+      },
+      "Geometry": {
+        "description": "A circle (center [lat, lng] + radius) or a GeoJSON Polygon/MultiPolygon ([lng, lat]).",
+        "oneOf": [
+          {
+            "type": "object",
+            "required": [
+              "type",
+              "center",
+              "radius_m"
+            ],
+            "properties": {
+              "type": {
+                "const": "circle"
+              },
+              "center": {
+                "type": "array",
+                "prefixItems": [
+                  {
+                    "type": "number",
+                    "minimum": -90,
+                    "maximum": 90
+                  },
+                  {
+                    "type": "number",
+                    "minimum": -180,
+                    "maximum": 180
+                  }
+                ],
+                "minItems": 2,
+                "maxItems": 2,
+                "description": "[lat, lng]"
+              },
+              "radius_m": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "type",
+              "coordinates"
+            ],
+            "properties": {
+              "type": {
+                "const": "Polygon"
+              },
+              "coordinates": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number",
+                        "minimum": -180,
+                        "maximum": 180
+                      },
+                      {
+                        "type": "number",
+                        "minimum": -90,
+                        "maximum": 90
+                      }
+                    ],
+                    "minItems": 2,
+                    "description": "[lng, lat]"
+                  },
+                  "minItems": 4
+                },
+                "minItems": 1
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "type",
+              "coordinates"
+            ],
+            "properties": {
+              "type": {
+                "const": "MultiPolygon"
+              },
+              "coordinates": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "number",
+                          "minimum": -180,
+                          "maximum": 180
+                        },
+                        {
+                          "type": "number",
+                          "minimum": -90,
+                          "maximum": 90
+                        }
+                      ],
+                      "minItems": 2,
+                      "description": "[lng, lat]"
+                    },
+                    "minItems": 4
+                  },
+                  "minItems": 1
+                },
+                "minItems": 1
+              }
+            }
+          }
+        ]
+      },
+      "Meta": {
+        "type": "object",
+        "required": [
+          "api",
+          "version",
+          "generated_at",
+          "data_generated",
+          "licence",
+          "licence_url",
+          "attribution",
+          "disclaimer",
+          "terms"
+        ],
+        "properties": {
+          "api": {
+            "type": "string",
+            "const": "OpenPlaceRules static API"
+          },
+          "version": {
+            "type": "string",
+            "const": "v1"
+          },
+          "generated_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "When this file was built."
+          },
+          "data_generated": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "When the underlying dataset was generated."
+          },
+          "licence": {
+            "type": "string",
+            "const": "ODbL-1.0"
+          },
+          "licence_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "attribution": {
+            "type": "string"
+          },
+          "disclaimer": {
+            "type": "string",
+            "description": "Information only, not legal advice or permission."
+          },
+          "terms": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "additionalProperties": true,
+        "description": "Fields every /api/v1 file except the near tiles carries."
+      },
+      "TileMeta": {
+        "type": "object",
+        "required": [
+          "version",
+          "generated_at",
+          "licence",
+          "attribution",
+          "terms"
+        ],
+        "properties": {
+          "version": {
+            "type": "string",
+            "const": "v1"
+          },
+          "generated_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "When this file was built."
+          },
+          "licence": {
+            "type": "string",
+            "const": "ODbL-1.0"
+          },
+          "attribution": {
+            "type": "string"
+          },
+          "terms": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "additionalProperties": true,
+        "description": "Shorter header used by near tiles."
+      },
+      "PlaceSummary": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "kind",
+          "scope",
+          "country",
+          "region",
+          "lat",
+          "lng",
+          "precision",
+          "geometry_type",
+          "rules",
+          "status",
+          "effective_from",
+          "expires",
+          "temporary",
+          "reported_date",
+          "owner_verified",
+          "verification",
+          "summary",
+          "source",
+          "retrieved",
+          "page",
+          "url"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/components/schemas/Id"
+          },
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "description": "e.g. museum, court, airport, jurisdiction, owner_published"
+          },
+          "scope": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "country": {
+            "$ref": "#/components/schemas/Country"
+          },
+          "region": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "lat": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": -90,
+            "maximum": 90
+          },
+          "lng": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": -180,
+            "maximum": 180
+          },
+          "precision": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "official_coordinates, landmark, representative_point, admin_boundary, owner_geometry or none"
+          },
+          "geometry_type": {
+            "enum": [
+              "circle",
+              "Polygon",
+              "MultiPolygon",
+              null
+            ]
+          },
+          "rules": {
+            "$ref": "#/components/schemas/Rules"
+          },
+          "status": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "in_force, in_force_temporary, starts_soon, ..."
+          },
+          "effective_from": {
+            "$ref": "#/components/schemas/PartialDate"
+          },
+          "expires": {
+            "$ref": "#/components/schemas/PartialDate"
+          },
+          "temporary": {
+            "type": "boolean"
+          },
+          "reported_date": {
+            "$ref": "#/components/schemas/PartialDate"
+          },
+          "owner_verified": {
+            "type": "boolean",
+            "description": "True only for entries built from an owner-verified place-rules.json."
+          },
+          "verification": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "summary": {
+            "type": "string"
+          },
+          "source": {
+            "$ref": "#/components/schemas/Source"
+          },
+          "retrieved": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "page": {
+            "type": "string",
+            "format": "uri",
+            "description": "Human page for this entry."
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "This entry's /api/v1/places/{id}.json."
+          }
+        },
+        "additionalProperties": false
+      },
+      "TilePlace": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "kind",
+          "country",
+          "lat",
+          "lng",
+          "geometry_type",
+          "rules",
+          "status",
+          "expires",
+          "owner_verified",
+          "url",
+          "match"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/components/schemas/Id"
+          },
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "description": "e.g. museum, court, airport, jurisdiction, owner_published"
+          },
+          "country": {
+            "$ref": "#/components/schemas/Country"
+          },
+          "lat": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": -90,
+            "maximum": 90
+          },
+          "lng": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": -180,
+            "maximum": 180
+          },
+          "geometry_type": {
+            "enum": [
+              "circle",
+              "Polygon",
+              "MultiPolygon",
+              null
+            ]
+          },
+          "rules": {
+            "$ref": "#/components/schemas/Rules"
+          },
+          "status": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "in_force, in_force_temporary, starts_soon, ..."
+          },
+          "expires": {
+            "$ref": "#/components/schemas/PartialDate"
+          },
+          "owner_verified": {
+            "type": "boolean",
+            "description": "True only for entries built from an owner-verified place-rules.json."
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "This entry's /api/v1/places/{id}.json."
+          },
+          "match": {
+            "enum": [
+              "point",
+              "area"
+            ],
+            "description": "point: the entry's map point is in this tile; area: only its circle or polygon touches it."
+          }
+        },
+        "additionalProperties": false
+      },
+      "Place": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "kind",
+          "country",
+          "location",
+          "rules",
+          "source",
+          "verification",
+          "owner_verified",
+          "page",
+          "url"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/components/schemas/Id"
+          },
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "country": {
+            "$ref": "#/components/schemas/Country"
+          },
+          "region": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "location": {
+            "type": "object",
+            "properties": {
+              "lat": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "lng": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "precision": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "radius_m": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "lat",
+              "lng"
+            ]
+          },
+          "geometry": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Geometry"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "rules": {
+            "$ref": "#/components/schemas/Rules"
+          },
+          "zones": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "description": "A named zone with its own activity values (and optional hours or geometry).",
+              "properties": {
+                "zone": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "summary": {
+            "type": "string"
+          },
+          "effective_or_reported_date": {
+            "$ref": "#/components/schemas/PartialDate"
+          },
+          "status": {
+            "type": "string"
+          },
+          "effective_from": {
+            "$ref": "#/components/schemas/PartialDate"
+          },
+          "expires": {
+            "$ref": "#/components/schemas/PartialDate"
+          },
+          "temporary": {
+            "type": "boolean"
+          },
+          "source": {
+            "$ref": "#/components/schemas/Source"
+          },
+          "verification": {
+            "type": "string",
+            "description": "'reported, unverified by owner' or 'verified by owner (method, date)'"
+          },
+          "retrieved": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "owner_verified": {
+            "type": "boolean"
+          },
+          "page": {
+            "type": "string",
+            "format": "uri"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "additionalProperties": true,
+        "description": "A full registry entry, including geometry and zones. Owner-published entries may also carry contact, exceptions, supersedes and stale."
+      },
+      "ApiIndex": {
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/Meta"
+          },
+          {
+            "type": "object",
+            "required": [
+              "stats",
+              "endpoints",
+              "near_tiles"
+            ],
+            "properties": {
+              "stats": {
+                "type": "object",
+                "required": [
+                  "entries",
+                  "jurisdictions",
+                  "owner_verified",
+                  "tiles"
+                ],
+                "properties": {
+                  "entries": {
+                    "type": "integer"
+                  },
+                  "jurisdictions": {
+                    "type": "integer"
+                  },
+                  "owner_verified": {
+                    "type": "integer"
+                  },
+                  "tiles": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "endpoints": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string"
+                }
+              },
+              "near_tiles": {
+                "type": "object",
+                "required": [
+                  "tile_size_deg",
+                  "key",
+                  "url_template",
+                  "membership",
+                  "neighbours",
+                  "missing_tiles"
+                ],
+                "properties": {
+                  "tile_size_deg": {
+                    "const": 1
+                  },
+                  "key": {
+                    "type": "string"
+                  },
+                  "url_template": {
+                    "type": "string"
+                  },
+                  "membership": {
+                    "type": "string"
+                  },
+                  "neighbours": {
+                    "type": "string"
+                  },
+                  "missing_tiles": {
+                    "type": "string"
+                  }
+                }
+              },
+              "cors": {
+                "type": "string"
+              },
+              "country_codes": {
+                "type": "string"
+              }
+            }
+          }
+        ]
+      },
+      "PlacesList": {
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/Meta"
+          },
+          {
+            "type": "object",
+            "required": [
+              "count",
+              "places"
+            ],
+            "properties": {
+              "count": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "places": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/PlaceSummary"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "PlaceFile": {
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/Meta"
+          },
+          {
+            "type": "object",
+            "required": [
+              "place"
+            ],
+            "properties": {
+              "place": {
+                "$ref": "#/components/schemas/Place"
+              }
+            }
+          }
+        ]
+      },
+      "CountriesList": {
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/Meta"
+          },
+          {
+            "type": "object",
+            "required": [
+              "count",
+              "countries"
+            ],
+            "properties": {
+              "count": {
+                "type": "integer"
+              },
+              "countries": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "code",
+                    "count",
+                    "url"
+                  ],
+                  "properties": {
+                    "code": {
+                      "$ref": "#/components/schemas/Country"
+                    },
+                    "count": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "url": {
+                      "type": "string",
+                      "format": "uri"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              }
+            }
+          }
+        ]
+      },
+      "CountryFile": {
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/Meta"
+          },
+          {
+            "type": "object",
+            "required": [
+              "code",
+              "count",
+              "places"
+            ],
+            "properties": {
+              "code": {
+                "$ref": "#/components/schemas/Country"
+              },
+              "count": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "places": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/PlaceSummary"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "NearIndex": {
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/Meta"
+          },
+          {
+            "type": "object",
+            "required": [
+              "scheme",
+              "count",
+              "tiles"
+            ],
+            "properties": {
+              "scheme": {
+                "type": "object",
+                "required": [
+                  "tile_size_deg",
+                  "key",
+                  "url_template",
+                  "membership",
+                  "neighbours",
+                  "missing_tiles"
+                ],
+                "properties": {
+                  "tile_size_deg": {
+                    "const": 1
+                  },
+                  "key": {
+                    "type": "string"
+                  },
+                  "url_template": {
+                    "type": "string"
+                  },
+                  "membership": {
+                    "type": "string"
+                  },
+                  "neighbours": {
+                    "type": "string"
+                  },
+                  "missing_tiles": {
+                    "type": "string"
+                  }
+                }
+              },
+              "count": {
+                "type": "integer"
+              },
+              "tiles": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "lat",
+                    "lng",
+                    "url"
+                  ],
+                  "properties": {
+                    "lat": {
+                      "type": "integer",
+                      "minimum": -90,
+                      "maximum": 89
+                    },
+                    "lng": {
+                      "type": "integer",
+                      "minimum": -180,
+                      "maximum": 179
+                    },
+                    "url": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "count": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              }
+            }
+          }
+        ]
+      },
+      "Tile": {
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/TileMeta"
+          },
+          {
+            "type": "object",
+            "required": [
+              "tile",
+              "neighbours",
+              "count",
+              "places"
+            ],
+            "properties": {
+              "tile": {
+                "type": "object",
+                "required": [
+                  "lat",
+                  "lng",
+                  "bbox",
+                  "size_deg"
+                ],
+                "properties": {
+                  "lat": {
+                    "type": "integer",
+                    "minimum": -90,
+                    "maximum": 89
+                  },
+                  "lng": {
+                    "type": "integer",
+                    "minimum": -180,
+                    "maximum": 179
+                  },
+                  "bbox": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 4,
+                    "maxItems": 4,
+                    "description": "[west, south, east, north]"
+                  },
+                  "size_deg": {
+                    "const": 1
+                  }
+                }
+              },
+              "neighbours": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "lat",
+                    "lng",
+                    "url"
+                  ],
+                  "properties": {
+                    "lat": {
+                      "type": "integer",
+                      "minimum": -90,
+                      "maximum": 89
+                    },
+                    "lng": {
+                      "type": "integer",
+                      "minimum": -180,
+                      "maximum": 179
+                    },
+                    "url": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "count": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "additionalProperties": false
+                },
+                "maxItems": 8,
+                "description": "The published tiles among the 8 around this one."
+              },
+              "count": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "places": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/TilePlace"
+                },
+                "minItems": 1
+              }
+            }
+          }
+        ]
+      },
+      "PartialDate": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$",
+        "description": "YYYY, YYYY-MM or YYYY-MM-DD (sources are not always day-precise)."
+      }
+    },
+    "headers": {
+      "CORS": {
+        "description": "GitHub Pages sends * for static files.",
+        "schema": {
+          "type": "string",
+          "const": "*"
+        }
+      }
+    }
+  }
+}

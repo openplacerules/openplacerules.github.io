@@ -152,9 +152,9 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#111111">
 <style>${CSS}</style></head><body>
 <header><a class="brand" href="${up}"><img src="${up}favicon.svg" width="28" height="28" alt="">OpenPlaceRules</a><span style="opacity:.75;font-size:13px">robots.txt for the physical world</span>
-<nav style="margin-left:auto;display:flex;gap:12px;font-size:13px;flex-wrap:wrap"><a href="${up}near/">Near me</a><a href="${up}places/">All places</a><a href="${up}changes/">Changes</a><a href="${up}contribute/">Contribute</a><a href="${up}press/">Press</a><a href="${up}new/">Make your file</a><a href="${up}sign.html">Free door sign</a><a href="${up}spec.html">Spec</a></nav></header>
+<nav style="margin-left:auto;display:flex;gap:12px;font-size:13px;flex-wrap:wrap"><a href="${up}near/">Near me</a><a href="${up}places/">All places</a><a href="${up}changes/">Changes</a><a href="${up}contribute/">Contribute</a><a href="${up}press/">Press</a><a href="${up}new/">Make your file</a><a href="${up}sign.html">Free door sign</a><a href="${up}spec.html">Spec</a><a href="${up}developers/">Developers</a></nav></header>
 <main>${body}</main>
-<footer><p class="disclaimer">${esc(core.DISCLAIMER.replace(/ Terms: \S+$/, ''))}</p><a href="${up}contribute/">Contribute</a> · <a href="${up}credits/">Credits</a> · <a href="${up}badges/">Badges</a> · <a href="${up}terms.html">Terms of Use</a> · <a href="${up}privacy.html">Privacy</a> · <a href="${up}data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X</a> · Data ODbL-1.0 · spec CC-BY-4.0 · code MIT</footer>
+<footer><p class="disclaimer">${esc(core.DISCLAIMER.replace(/ Terms: \S+$/, ''))}</p><a href="${up}contribute/">Contribute</a> · <a href="${up}credits/">Credits</a> · <a href="${up}badges/">Badges</a> · <a href="${up}developers/">Developers</a> · <a href="${up}validate/">Validate a file</a> · <a href="${up}terms.html">Terms of Use</a> · <a href="${up}privacy.html">Privacy</a> · <a href="${up}data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X</a> · Data ODbL-1.0 · spec CC-BY-4.0 · code MIT</footer>
 </body></html>`;
 }
 
@@ -432,6 +432,9 @@ const ownerVerified = entries.filter((e) => /^verified/.test(e.verification || '
 const stats = siteStats.compute(seed);
 write('data/stats.json', JSON.stringify(stats, null, 2));
 write('api/stats.json', JSON.stringify(stats, null, 2));
+// Static versioned API: /api/v1/ (lib/api_v1.js), described by the hand-written web/api/v1/openapi.json
+const apiV1 = require(path.join(root, 'lib/api_v1.js')).build(out, seed, { site: SITE });
+fs.copyFileSync(path.join(root, 'web/api/v1/openapi.json'), path.join(out, 'api/v1/openapi.json'));
 write('stats/index.html', page({ rel: 'stats/index.html', depth: 1, title: `Smart-glasses, recording & drone rules: ${entries.length} places, ${countries.length} jurisdictions · OpenPlaceRules`,
   desc: `Open statistics: ${entries.length} source-linked rules in ${countries.length} jurisdictions; ${ownerVerified.length} places publish their own verified file.`,
   body: `<h1>The numbers</h1><div class="rules"><div class="rule prohibited"><b>Places publishing their own file</b><span>${ownerVerified.length}</span></div>
@@ -643,6 +646,170 @@ for (const e of ownerVerified) { // per-domain badge for owner-verified places: 
 ${copyJs}` }));
   urls.push('/badges/');
 }
+// /validate/ and /developers/
+{
+  const schemaText = fs.readFileSync(path.join(root, 'spec/place-rules.schema.json'), 'utf8');
+  const validSample = JSON.parse(fs.readFileSync(path.join(root, 'spec/examples/museum-with-zones.json'), 'utf8'));
+  const invalidSample = {
+    spec: 'place-rules/0.1', updated: '2026-11-21T09:00:00+00:00',
+    place: { name: 'Example Café', geometry: { type: 'Polygon', coordinates: [[[100.49, 13.75], [100.5, 13.75], [100.5, 13.76], [100.49, 13.76]]] } },
+    rules: { camera_glasses: 'maybe', recording: 'restricted', selfies: 'allowed' },
+    zones: [{ name: 'Terrace', hours: [{ days: ['weekend'], from: '25:00', to: '18:00' }], rules: { drones: 'prohibited' } }],
+    contact: { email: 'not-an-email' }, opening_hours: '9-5',
+  };
+  const jsonTag = (id, v) => `<script type="application/json" id="${id}">${(typeof v === 'string' ? v : JSON.stringify(v)).replace(/</g, '\\u003c')}</script>`;
+  const vcss = `<style>.good{border-color:#1e8449;background:#f0faf3}.bad{border-color:#c0392b;background:#fdf2f1}.errs li,.warns li{margin:4px 0}.errs code{color:#8a1c12}
+textarea.src{width:100%;min-height:300px;font:13px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace;padding:10px;border:1px solid #ccc;border-radius:8px;box-sizing:border-box}
+.privacy{display:flex;gap:8px;align-items:flex-start;background:#eef5ff;border:1px solid #c9dcf5;border-radius:10px;padding:10px 12px}</style>`;
+  write('validate/index.html', page({ rel: 'validate/index.html', depth: 1,
+    title: 'Validate a place-rules.json file · OpenPlaceRules',
+    desc: 'Paste or choose your /.well-known/place-rules.json and check it against the place-rules/0.1 JSON Schema, in your browser. Nothing is uploaded. Plus how to publish and verify the file.',
+    jsonld: { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'place-rules.json validator', url: SITE + '/validate/', applicationCategory: 'DeveloperApplication', operatingSystem: 'Any (web browser)', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } },
+    body: `${vcss}<h1>Validate a place-rules.json file</h1>
+<p class="privacy"><span aria-hidden="true">🔒</span><span><b>Nothing is uploaded.</b> The check runs in this browser tab against the <a href="../spec/place-rules.schema.json">place-rules/0.1 JSON Schema</a>, which is built into this page. Pasted text and chosen files stay on your device.</span></p>
+<p><label for="file"><b>Choose a file</b></label> <input type="file" id="file" accept=".json,application/json"> or paste it below.
+<br><button type="button" class="btn alt" data-sample="valid">Load a valid sample</button><button type="button" class="btn alt" data-sample="invalid">Load a sample with mistakes</button><button type="button" class="btn" id="check">Check</button></p>
+<label for="src" class="muted">place-rules.json</label>
+<textarea id="src" class="src" spellcheck="false" placeholder='{"spec": "place-rules/0.1", ...}'></textarea>
+<div id="result" class="box" role="status" aria-live="polite"></div>
+<p class="muted">The result means the file has the right shape. It does not check that the rules are correct for your place, and it is not legal advice.</p>
+<h2 id="publish">How to publish your file</h2>
+<ol>
+<li><b>Make the file.</b> Start from the <a href="../new/">generator</a> or a sample above, then check it here.</li>
+<li><b>Put it at <code>https://&lt;your-domain&gt;/.well-known/place-rules.json</code></b>, over HTTPS, on the place's own domain. Keep it under 64 KB.</li>
+<li><b>Serve it as JSON:</b> <code>Content-Type: application/json</code> (UTF-8). Most hosts do this for <code>.json</code> files. Check with <code>curl -sI https://&lt;your-domain&gt;/.well-known/place-rules.json</code>.</li>
+<li><b>Allow other sites to read it:</b> send <code>Access-Control-Allow-Origin: *</code> so browser apps and maps can fetch it. On GitHub Pages this is already on. On Netlify or Cloudflare Pages add it in a <code>_headers</code> file; on nginx use <code>add_header Access-Control-Allow-Origin "*";</code> in a <code>location /.well-known/</code> block.</li>
+<li><b>Keep <code>updated</code> current</b> and set <code>expires</code> for temporary rules, so readers know when to fetch again.</li>
+</ol>
+<h2>Claim and verify your place</h2>
+<ol>
+<li>Get a token on the <a href="../claim.html">claim page</a>.</li>
+<li>Prove you control the domain in one of three ways: put <code>"verification": {"method": "well-known", "token": "&lt;token&gt;"}</code> in the file, add <code>&lt;meta name="place-rules-verification" content="&lt;token&gt;"&gt;</code> to your home page, or add a DNS TXT record <code>_place-rules.&lt;domain&gt;</code> with <code>place-rules-verification=&lt;token&gt;</code>.</li>
+<li>The claim page prefills a GitHub claim issue. An automated check reads your <code>/.well-known/place-rules.json</code>, confirms the token and opens a pull request with your owner file. Once it is merged, your file overrides any reported entry for your place.</li>
+<li>Your <a href="../badges/">website badge</a> then reads <b>owner-verified</b>.</li>
+</ol>
+<p class="muted">Readers fetch your file and the registry with plain GETs; see the <a href="../developers/">developer guide</a> and the <a href="../spec.html">spec</a>.</p>
+${jsonTag('opr-schema', schemaText)}${jsonTag('opr-samples', { valid: validSample, invalid: invalidSample })}
+<script src="../lib/schema_check.js"></script><script src="../lib/place_rules_validate.js"></script><script src="../growth/validate.js"></script>` }));
+  fs.mkdirSync(path.join(out, 'lib'), { recursive: true });
+  fs.copyFileSync(path.join(root, 'lib/schema_check.js'), path.join(out, 'lib/schema_check.js'));
+  write('lib/place_rules_validate.js', `// Browser build of lib/validate.js (same code, wrapped).\n(function(){var module={exports:{}};\n${fs.readFileSync(path.join(root, 'lib/validate.js'), 'utf8')}\nself.PlaceRulesValidate=module.exports;})();\n`);
+  urls.push('/validate/');
+
+  const B = SITE + '/api/v1';
+  const exId = entries.some((e) => e.id === 'rijksmuseum') ? 'rijksmuseum' : entries[0].id;
+  const curl = `# API index: version, build time, counts and the near-tile scheme
+curl -s ${B}/index.json
+
+# One place (full entry with geometry and zones)
+curl -s ${B}/places/${exId}.json
+
+# Everything in one jurisdiction (lower-case code)
+curl -s ${B}/countries/th.json
+
+# The 1x1 degree tile around Amsterdam (lat 52.37, lng 4.89 -> 52/4)
+curl -s ${B}/near/52/4.json
+
+# CORS: GitHub Pages sends Access-Control-Allow-Origin: *
+curl -sI ${B}/places.json | grep -i -E '^(access-control-allow-origin|content-type):'`;
+  const js = `// Nearest entries to a point, from the tile and its 8 neighbours.
+const BASE = '${B}';
+const wrap = (x) => ((x + 180) % 360 + 360) % 360 - 180;
+
+function km(a, b, c, d) {
+  const r = Math.PI / 180, x = Math.sin((c - a) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin((d - b) * r / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(x));
+}
+
+async function nearest(lat, lng, n = 5) {
+  const y = Math.floor(lat), x = Math.floor(lng), urls = [];
+  for (const dy of [-1, 0, 1]) for (const dx of [-1, 0, 1]) {
+    if (y + dy < -90 || y + dy > 89) continue;
+    urls.push(\`\${BASE}/near/\${y + dy}/\${wrap(x + dx)}.json\`);
+  }
+  // Empty tiles are not published, so a 404 just means "nothing there".
+  const tiles = await Promise.all(urls.map((u) => fetch(u).then((r) => (r.ok ? r.json() : null))));
+  const byId = new Map();
+  for (const t of tiles) if (t) for (const p of t.places) if (p.lat != null) byId.set(p.id, p);
+  return [...byId.values()]
+    .map((p) => ({ ...p, km: km(lat, lng, p.lat, p.lng) }))
+    .sort((a, b) => a.km - b.km)
+    .slice(0, n);
+}
+
+nearest(52.3600, 4.8852).then((list) => {
+  for (const p of list) console.log(p.km.toFixed(1) + ' km', p.name, JSON.stringify(p.rules));
+});`;
+  const py = `# Python 3, standard library only.
+import json, math, urllib.error, urllib.request
+
+BASE = "${B}"
+
+def get(url):
+    try:
+        with urllib.request.urlopen(url, timeout=20) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        if e.code == 404:  # empty tiles are not published
+            return None
+        raise
+
+def km(a, b, c, d):
+    r = math.pi / 180
+    x = math.sin((c - a) * r / 2) ** 2 + math.cos(a * r) * math.cos(c * r) * math.sin((d - b) * r / 2) ** 2
+    return 12742 * math.asin(math.sqrt(x))
+
+def nearest(lat, lng, n=5):
+    y, x = math.floor(lat), math.floor(lng)
+    seen = {}
+    for dy in (-1, 0, 1):
+        for dx in (-1, 0, 1):
+            if not -90 <= y + dy <= 89:
+                continue
+            tile = get(f"{BASE}/near/{y + dy}/{(x + dx + 180) % 360 - 180}.json")
+            for p in (tile or {}).get("places", []):
+                if p["lat"] is not None:
+                    seen[p["id"]] = p
+    return sorted(seen.values(), key=lambda p: km(lat, lng, p["lat"], p["lng"]))[:n]
+
+index = get(f"{BASE}/index.json")
+print(index["version"], index["generated_at"], index["stats"])
+place = get(f"{BASE}/places/${exId}.json")["place"]
+print(place["name"], place["rules"], place["source"]["url"])
+for p in nearest(13.7500, 100.4913):  # Bangkok
+    print(round(km(13.75, 100.4913, p["lat"], p["lng"]), 1), "km", p["name"], p["rules"])`;
+  write('developers/index.html', page({ rel: 'developers/index.html', depth: 1,
+    title: 'Developers: static JSON API for place rules · OpenPlaceRules',
+    desc: 'Free static JSON API (v1) for camera-glasses, recording, AI-capture, robot and drone rules: every place, one place, a jurisdiction, and 1° near tiles. OpenAPI 3.1, CORS enabled, ODbL data. Not legal advice.',
+    jsonld: { '@context': 'https://schema.org', '@type': 'TechArticle', name: 'OpenPlaceRules developer guide', url: SITE + '/developers/', isPartOf: { '@type': 'WebSite', name: 'OpenPlaceRules', url: SITE + '/' } },
+    body: `<h1>Developers</h1>
+<p>The registry is published as static JSON files, rebuilt with the site. There is no key, no sign-up and no query string: every endpoint is a plain <code>GET</code> on GitHub Pages, and browsers can call it from any site (<code>Access-Control-Allow-Origin: *</code>).</p>
+<p class="muted">Informational only, not legal advice or permission. Entries report what a public source says and are unverified by the owner unless marked <code>owner_verified</code>. An activity that is not listed is unspecified, never allowed. Local law and signs on site come first.</p>
+<h2>Endpoints (v1)</h2>
+<table><tr><th>GET</th><th>What</th></tr>
+<tr><td><a href="../api/v1/index.json"><code>/api/v1/index.json</code></a></td><td>Version, <code>generated_at</code>, counts, endpoint list, the tile scheme</td></tr>
+<tr><td><a href="../api/v1/openapi.json"><code>/api/v1/openapi.json</code></a></td><td>OpenAPI 3.1 description of every file and its schema</td></tr>
+<tr><td><a href="../api/v1/places.json"><code>/api/v1/places.json</code></a></td><td>Every entry as a compact record without geometry (${entries.length} now, about ${Math.round(fs.statSync(path.join(out, 'api/v1/places.json')).size / 1024)} KB)</td></tr>
+<tr><td><code>/api/v1/places/{id}.json</code></td><td>One full entry, with geometry and zones, e.g. <a href="../api/v1/places/${esc(exId)}.json">${esc(exId)}</a></td></tr>
+<tr><td><a href="../api/v1/countries.json"><code>/api/v1/countries.json</code></a>, <code>/api/v1/countries/{cc}.json</code></td><td>Jurisdictions, and every entry in one (lower-case code, e.g. <a href="../api/v1/countries/th.json">th</a>, <a href="../api/v1/countries/eu.json">eu</a>), including nationwide rules with no map point</td></tr>
+<tr><td><a href="../api/v1/near/index.json"><code>/api/v1/near/index.json</code></a>, <code>/api/v1/near/{lat}/{lng}.json</code></td><td>1°×1° tiles for nearby lookups (${apiV1.tiles} published tiles)</td></tr>
+<tr><td><a href="../api/stats.json"><code>/api/stats.json</code></a>, <a href="../data/seed.json"><code>/data/seed.json</code></a>, <a href="../data/places.csv"><code>/data/places.csv</code></a></td><td>Unversioned files from before v1; they keep working</td></tr></table>
+<h2 id="tiles">Near tiles</h2>
+<ul><li>A tile is keyed by <code>lat = floor(latitude)</code> and <code>lng = floor(longitude)</code>, and covers <code>[lat, lat+1) × [lng, lng+1)</code>. For example, Bangkok (13.75, 100.49) is <a href="../api/v1/near/13/100.json"><code>/near/13/100.json</code></a> and Sydney (−33.87, 151.21) is <code>/near/-34/151.json</code>.</li>
+<li>An entry is listed in the tile that holds its map point (<code>"match": "point"</code>) and in every tile its circle or polygon touches (<code>"match": "area"</code>). An area match means "may apply here": fetch the place file and test its geometry for an exact answer.</li>
+<li>For the nearest places, read the tile and its 8 neighbours (lng wraps at ±180). Each tile lists the neighbours that exist. Empty tiles are not published and return 404, and <code>near/index.json</code> lists every tile that exists.</li>
+<li>Entries with no point and no area (exam boards, nationwide rules) are in no tile; get them from <code>/countries/{cc}.json</code>.</li></ul>
+<h2>curl</h2><pre data-example="curl">${esc(curl)}</pre>
+<h2>JavaScript (fetch)</h2><p class="muted">Works in browsers and Node 18+.</p><pre data-example="js">${esc(js)}</pre>
+<h2>Python</h2><pre data-example="python">${esc(py)}</pre>
+<h2>Licence and attribution</h2>
+<ul><li>Data: <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL-1.0</a>. Credit “OpenPlaceRules” with a link to ${esc(SITE)}, keep each entry's <code>source.url</code>, and share derived databases under the same licence. Boundaries and geocodes: © OpenStreetMap contributors. Details in <a href="../data/ATTRIBUTION.md">ATTRIBUTION.md</a>.</li>
+<li>Spec: CC-BY-4.0. Code: MIT. Every API file carries <code>licence</code>, <code>attribution</code> and <code>terms</code> fields.</li>
+<li>Please cache: the data changes at most a few times a day. Use <code>generated_at</code> to tell versions apart.</li></ul>
+<h2>More</h2>
+<p><a href="../validate/">Validate a place-rules.json</a> · <a href="../spec.html">Spec</a> · <a href="../spec/place-rules.schema.json">JSON Schema</a> · MCP server tools <code>check_place_rules</code> and <code>search_place_rules</code> · <a href="../llms.txt">llms.txt</a> · <a href="../badges/">Badges</a></p>` }));
+  urls.push('/developers/');
+}
 // Reported entries replaced by an owner file keep a working badge and page link.
 for (const old of seed.superseded || []) {
   const owner = entries.find((e) => e.id === old.superseded_by);
@@ -694,9 +861,11 @@ Places publish https://<their-domain>/.well-known/place-rules.json. This site al
 - [Credits](${SITE}/credits/): opt-in contributor list
 - [Changes feed](${SITE}/changes.xml): new, expiring and ended rules
 - One page per place: ${SITE}/p/<id>/ (machine copy at ${SITE}/p/<id>/rules.json)
+- [Static JSON API v1](${SITE}/developers/): ${SITE}/api/v1/index.json, places.json, places/<id>.json, countries/<cc>.json, near/<floor(lat)>/<floor(lng)>.json; OpenAPI 3.1 at ${SITE}/api/v1/openapi.json; CORS enabled
 - MCP server (stdio): check_place_rules, search_place_rules, get_place_rule, validate_place_rules_file
 
 ## For places
+- [Validate a file](${SITE}/validate/): checks a place-rules.json in the browser against the JSON Schema
 - [Make a file](${SITE}/new/), [print a door sign](${SITE}/sign.html), [claim your place](${SITE}/claim.html)
 - [Website badge](${SITE}/badges/): ${SITE}/badge/<id>.svg, status listed or owner-verified (not an endorsement)
 

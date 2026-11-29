@@ -17,4 +17,20 @@ for i, d in enumerate(docs):
     if py != node[i]:
         fail += 1; print("MISMATCH", i, py, node[i], json.dumps(d)[:120])
 print(f"schema cross-check: {len(docs)} documents, {fail} mismatches")
-sys.exit(1 if fail else 0)
+
+# The /validate/ page's schema checker (lib/schema_check.js) must give the same verdict as jsonschema
+# on the shared corpus (tests/fixtures/validator_corpus.js), and lib/validate.js must too wherever
+# no format or ring-closure rule is involved (those are lib/validate.js extras the schema does not state).
+corpus = json.loads(subprocess.run(["node", "tests/fixtures/validator_corpus.js"], capture_output=True, text=True, cwd=ROOT, check=True).stdout)
+js = subprocess.run(["node", "-e", "const sc=require('./lib/schema_check');const {validate}=require('./lib/validate');const s=require('./spec/place-rules.schema.json');"
+                     "const d=JSON.parse(require('fs').readFileSync(0));console.log(JSON.stringify(d.map(x=>[sc.check(s,x.doc).valid,validate(x.doc).valid])))"],
+                    input=json.dumps(corpus), capture_output=True, text=True, cwd=ROOT, check=True)
+verdicts = json.loads(js.stdout)
+v = jsonschema.Draft202012Validator(schema)
+fail2 = 0
+for item, (page_ok, lib_ok) in zip(corpus, verdicts):
+    py = v.is_valid(item["doc"])
+    if py != page_ok or (item["formatSafe"] and py != lib_ok):
+        fail2 += 1; print("MISMATCH", item["name"], "jsonschema", py, "schema_check", page_ok, "lib/validate", lib_ok)
+print(f"validator corpus: {len(corpus)} documents, {fail2} mismatches (jsonschema vs schema_check vs lib/validate)")
+sys.exit(1 if fail or fail2 else 0)

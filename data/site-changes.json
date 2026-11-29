@@ -3,27 +3,56 @@
   "updates": [
     {
       "date": "2026-11-29",
+      "id": "static-api-v1-and-validator",
+      "title": "Static JSON API v1 and a file validator",
+      "summary": "New read-only API at /api/v1/, rebuilt with the site: every place, one place, one jurisdiction, and 1° near tiles for nearby lookups, described by an OpenAPI 3.1 file and served with CORS open to any site. A developer guide has curl, JavaScript and Python examples. A new /validate/ page checks a place-rules.json against the JSON Schema in your browser, uploads nothing, and explains how to publish and verify the file. Older endpoints such as /api/stats.json and /data/ keep working.",
+      "links": [
+        "/developers/",
+        "/validate/",
+        "/api/v1/index.json",
+        "/api/v1/openapi.json"
+      ]
+    },
+    {
+      "date": "2026-11-29",
       "id": "badges-and-live-counts",
       "title": "Venue badges and live counts",
       "summary": "Every place now has a \"Place rules: OpenPlaceRules\" badge at /badge/<id>.svg, with status listed or owner-verified, and a \"Badge for your website\" box with HTML and Markdown snippets on its page. A new /badges/ page explains what the badge means and how a place becomes owner-verified. Entry and jurisdiction counts on the home page, the press page, llms.txt and the README now come from the same build-time figures as /data/stats.json, and a test stops fixed counts from coming back.",
-      "commits": ["99a961c"],
-      "links": ["/badges/", "/press/", "/data/stats.json"]
+      "commits": [
+        "99a961c"
+      ],
+      "links": [
+        "/badges/",
+        "/press/",
+        "/data/stats.json"
+      ]
     },
     {
       "date": "2026-11-29",
       "id": "forty-two-official-entries",
       "title": "42 new entries from official sources",
       "summary": "42 entries added, all from official sources: 11 exam boards and 2 schools on smart glasses and recording (47e2a68); 8 courts, 4 stadiums and 3 hospitals (d928418); and 14 national drone rules near airports in Europe and Asia (cb7afc4). The mainland China drone boundary now leaves out Hong Kong and Macao.",
-      "commits": ["47e2a68", "d928418", "cb7afc4"],
-      "links": ["/places/", "/stats/"]
+      "commits": [
+        "47e2a68",
+        "d928418",
+        "cb7afc4"
+      ],
+      "links": [
+        "/places/",
+        "/stats/"
+      ]
     },
     {
       "date": "2026-11-29",
       "id": "near-me-page",
       "title": "Near me page",
       "summary": "New /near/ page lists the nearest source-linked entries to you. Location is used in the browser only and is never sent anywhere. Without location access you can pick a country or search by place or city name.",
-      "commits": ["5a1e86b"],
-      "links": ["/near/"]
+      "commits": [
+        "5a1e86b"
+      ],
+      "links": [
+        "/near/"
+      ]
     }
   ]
 }

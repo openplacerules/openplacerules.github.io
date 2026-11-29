@@ -167,6 +167,10 @@ Community conversation is in [GitHub Discussions](https://github.com/openplaceru
 - Please follow the [Code of Conduct](CODE_OF_CONDUCT.md). See [CONTRIBUTING.md](CONTRIBUTING.md) for the full process.
 - Contributors are listed on the [credits page](https://openplacerules.org/credits/) only if they opt in.
 
+## Static API and validator
+* `/api/v1/` is a read-only JSON API written at build time by `lib/api_v1.js`: `index.json`, `places.json`, `places/<id>.json`, `countries.json`, `countries/<cc>.json`, `near/index.json` and 1° tiles `near/<floor(lat)>/<floor(lng)>.json`. It is described by the hand-written OpenAPI 3.1 file `web/api/v1/openapi.json` (served at `/api/v1/openapi.json`). Guide and examples: [openplacerules.org/developers/](https://openplacerules.org/developers/). `/api/stats.json` and `/data/*` stay as they were.
+* [openplacerules.org/validate/](https://openplacerules.org/validate/) checks a `place-rules.json` in the browser with `lib/schema_check.js` (a small JSON Schema checker that reads `spec/place-rules.schema.json`) plus `lib/validate.js`. Nothing is uploaded. `tests/validator.test.js` and `tests/test_schema.py` check that it agrees with `lib/validate.js` and with Python `jsonschema`; `tests/test_openapi.py` checks the OpenAPI file and the generated API files.
+
 ## Badges and counts
 * Every entry has a website badge at `/badge/<id>.svg` ("Place rules: OpenPlaceRules" + **listed** or **owner-verified**) and copy-paste HTML/Markdown on its `/p/<id>/` page; [openplacerules.org/badges/](https://openplacerules.org/badges/) explains it. The status is derived in `lib/badge.js` from the `verification` field the claim flow sets (`data/owner/README.md`). It is not an endorsement and not legal advice.
 * Counts on the site (home page, `/press/`, `/stats/`, `llms.txt`, meta descriptions) are filled at build time from `lib/site_stats.js`, the same numbers as [`/data/stats.json`](https://openplacerules.org/data/stats.json). The README's counts sit in `<!-- stats:... -->` blocks: run `npm run readme-stats` after a data change. `tests/counts.test.js` fails if a typed count comes back or the README is stale.
