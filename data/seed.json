@@ -1,9 +1,9 @@
 {
  "dataset": "OpenPlaceRules seed",
  "version": "0.2.0",
- "generated": "2026-11-29T09:54:33+0000",
+ "generated": "2026-11-29T11:31:33+0000",
  "notice": "Every entry is reported from a public source and is UNVERIFIED BY THE OWNER of the place. Not legal advice. Coordinates for multi-site entries are a representative point only; admin boundaries are simplified OpenStreetMap polygons.",
- "count": 435,
+ "count": 439,
  "entries": [
   {
    "id": "u-s-district-court-for-the-district-of-maryland",
@@ -89170,6 +89170,685 @@
    "source": {
     "url": "https://drone.onestop.go.kr/introduce/systemintro1",
     "publisher": "Ministry of Land, Infrastructure and Transport (Drone One-Stop)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-11-29"
+  },
+  {
+   "id": "inner-west-council-premises",
+   "name": "Inner West Council premises",
+   "kind": "local_government",
+   "scope": "multi_site",
+   "country": "AU",
+   "region": "New South Wales",
+   "location": {
+    "lat": -33.89001,
+    "lng": 151.14541,
+    "precision": "representative_point",
+    "geocode_query": "Inner West Council, New South Wales, Australia",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "prohibited",
+    "recording": "restricted"
+   },
+   "zones": [
+    {
+     "zone": "toilets, change rooms, showers and other areas signed as no-recording areas",
+     "camera_glasses": "prohibited",
+     "recording": "prohibited"
+    }
+   ],
+   "summary": "Inner West Council's Filming and Recording on Council Premises Policy covers Council buildings, libraries, customer service centres, community facilities, aquatic centres and other Council-managed premises. Wearable recording devices, including AI smart glasses, are prohibited unless the device is used as an accessibility device, Council has authorised it, or the law requires it. Ordinary personal photos and video of your own family, friends or children are allowed with their consent. Recording other people needs their consent, and recording Council staff at work or for commercial, media or organisational purposes needs Council approval. All recording is prohibited in toilets, change rooms, showers and signed no-recording areas. Staff can direct a person to stop recording or to leave. Drones are not stated.",
+   "effective_or_reported_date": "2026-11-10",
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Council adopted the policy on 10 November 2026 and put it on public exhibition. Comments close 20 December 2026, and Council may amend the policy if feedback requires it. The policy document is linked from the source page.",
+   "source": {
+    "url": "https://yoursay.innerwest.nsw.gov.au/recording-and-filming-council-premises-policy",
+    "publisher": "Inner West Council (Your Say Inner West)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-11-29"
+  },
+  {
+   "id": "inner-west-council-aquatic-and-recreation-centres",
+   "name": "Inner West Council aquatic and recreation centres",
+   "kind": "pool",
+   "scope": "multi_site",
+   "country": "AU",
+   "region": "New South Wales",
+   "location": {
+    "lat": -33.89001,
+    "lng": 151.14541,
+    "precision": "representative_point",
+    "geocode_query": "Inner West Council, New South Wales, Australia",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "prohibited",
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "Under the conditions of entry for Inner West aquatic and recreation facilities (including Annette Kellerman, Ashfield, Leichhardt Park and Fanny Durack aquatic centres and Dawn Fraser Baths), recording devices are prohibited. That covers cameras of any kind, mobile phones used for recording, video equipment and wearable recording devices such as smart glasses. Council may confiscate equipment and ask patrons to leave. Photography and filming are also prohibited in the pool area during Learn to Swim lessons, though there is a photo banner for families. Drones are not stated.",
+   "effective_or_reported_date": "2026-11-16",
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": null,
+   "source": {
+    "url": "https://www.innerwest.nsw.gov.au/aquatics/frequently-asked-questions",
+    "publisher": "Inner West Council",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-11-29"
+  },
+  {
+   "id": "inner-west-council-area-filming-and-photography-permits",
+   "name": "Inner West Council area: filming and photography permits",
+   "kind": "jurisdiction",
+   "scope": "jurisdiction",
+   "country": "AU",
+   "region": "New South Wales",
+   "location": {
+    "lat": -33.89001,
+    "lng": 151.14541,
+    "precision": "admin_boundary",
+    "geocode_query": "Inner West Council, New South Wales, Australia",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       151.1123,
+       -33.8956
+      ],
+      [
+       151.1251,
+       -33.8957
+      ],
+      [
+       151.1221,
+       -33.9063
+      ],
+      [
+       151.126,
+       -33.9076
+      ],
+      [
+       151.1286,
+       -33.9047
+      ],
+      [
+       151.1344,
+       -33.9058
+      ],
+      [
+       151.135,
+       -33.9131
+      ],
+      [
+       151.1401,
+       -33.9164
+      ],
+      [
+       151.1368,
+       -33.9198
+      ],
+      [
+       151.1374,
+       -33.9214
+      ],
+      [
+       151.1417,
+       -33.9227
+      ],
+      [
+       151.1476,
+       -33.9211
+      ],
+      [
+       151.1503,
+       -33.923
+      ],
+      [
+       151.1538,
+       -33.9229
+      ],
+      [
+       151.157,
+       -33.9293
+      ],
+      [
+       151.156,
+       -33.9316
+      ],
+      [
+       151.1604,
+       -33.9337
+      ],
+      [
+       151.1664,
+       -33.9298
+      ],
+      [
+       151.1691,
+       -33.9309
+      ],
+      [
+       151.1796,
+       -33.9203
+      ],
+      [
+       151.1767,
+       -33.9178
+      ],
+      [
+       151.1813,
+       -33.9159
+      ],
+      [
+       151.1815,
+       -33.9069
+      ],
+      [
+       151.1778,
+       -33.8991
+      ],
+      [
+       151.1812,
+       -33.8957
+      ],
+      [
+       151.1753,
+       -33.8831
+      ],
+      [
+       151.1768,
+       -33.8781
+      ],
+      [
+       151.175,
+       -33.8756
+      ],
+      [
+       151.1753,
+       -33.8724
+      ],
+      [
+       151.1735,
+       -33.8712
+      ],
+      [
+       151.185,
+       -33.8687
+      ],
+      [
+       151.1875,
+       -33.8637
+      ],
+      [
+       151.1793,
+       -33.8665
+      ],
+      [
+       151.1868,
+       -33.8613
+      ],
+      [
+       151.1924,
+       -33.8606
+      ],
+      [
+       151.1903,
+       -33.8602
+      ],
+      [
+       151.1908,
+       -33.8587
+      ],
+      [
+       151.1963,
+       -33.86
+      ],
+      [
+       151.1958,
+       -33.857
+      ],
+      [
+       151.1936,
+       -33.8543
+      ],
+      [
+       151.1889,
+       -33.8568
+      ],
+      [
+       151.1846,
+       -33.8537
+      ],
+      [
+       151.1905,
+       -33.8518
+      ],
+      [
+       151.1826,
+       -33.8494
+      ],
+      [
+       151.1824,
+       -33.8483
+      ],
+      [
+       151.1869,
+       -33.847
+      ],
+      [
+       151.1854,
+       -33.846
+      ],
+      [
+       151.1808,
+       -33.8478
+      ],
+      [
+       151.1751,
+       -33.853
+      ],
+      [
+       151.1714,
+       -33.8528
+      ],
+      [
+       151.1711,
+       -33.8548
+      ],
+      [
+       151.1687,
+       -33.8551
+      ],
+      [
+       151.1692,
+       -33.8581
+      ],
+      [
+       151.1532,
+       -33.8662
+      ],
+      [
+       151.151,
+       -33.8722
+      ],
+      [
+       151.1482,
+       -33.8699
+      ],
+      [
+       151.1453,
+       -33.8697
+      ],
+      [
+       151.1372,
+       -33.8731
+      ],
+      [
+       151.1276,
+       -33.8742
+      ],
+      [
+       151.1194,
+       -33.8709
+      ],
+      [
+       151.1182,
+       -33.8767
+      ],
+      [
+       151.1207,
+       -33.877
+      ],
+      [
+       151.1126,
+       -33.8866
+      ],
+      [
+       151.1123,
+       -33.8956
+      ]
+     ]
+    ],
+    "source": "OpenStreetMap relation/1251053 (simplified)"
+   },
+   "rules": {
+    "recording": "restricted",
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "A Council permit is needed to film or take still photographs on or affecting Council-owned property, or in open spaces and outdoor areas such as footpaths, roads and parks in the Inner West Council area. Applications must be lodged at least 7 working days ahead. Low-key 'No Impact' filming may not need approval if it meets set criteria: six people or fewer, no sets, daylight in open space, no blocked pedestrians and no drones. All drone filming must follow CASA rules. Taking off or landing on Council land needs pilot accreditation, $20 million public liability insurance, a flight-path map and a marked 30 m buffer zone, submitted with the application. This is about productions and commercial shoots. Smart glasses are not stated.",
+   "effective_or_reported_date": "2026-11-17",
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": null,
+   "source": {
+    "url": "https://www.innerwest.nsw.gov.au/venues-hire/filming-and-photography",
+    "publisher": "Inner West Council",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-11-29"
+  },
+  {
+   "id": "inner-west-council-parks-drones-and-model-aircraft",
+   "name": "Inner West Council parks: drones and model aircraft",
+   "kind": "park",
+   "scope": "jurisdiction",
+   "country": "AU",
+   "region": "New South Wales",
+   "location": {
+    "lat": -33.89001,
+    "lng": 151.14541,
+    "precision": "admin_boundary",
+    "geocode_query": "Inner West Council, New South Wales, Australia",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       151.1123,
+       -33.8956
+      ],
+      [
+       151.1251,
+       -33.8957
+      ],
+      [
+       151.1221,
+       -33.9063
+      ],
+      [
+       151.126,
+       -33.9076
+      ],
+      [
+       151.1286,
+       -33.9047
+      ],
+      [
+       151.1344,
+       -33.9058
+      ],
+      [
+       151.135,
+       -33.9131
+      ],
+      [
+       151.1401,
+       -33.9164
+      ],
+      [
+       151.1368,
+       -33.9198
+      ],
+      [
+       151.1374,
+       -33.9214
+      ],
+      [
+       151.1417,
+       -33.9227
+      ],
+      [
+       151.1476,
+       -33.9211
+      ],
+      [
+       151.1503,
+       -33.923
+      ],
+      [
+       151.1538,
+       -33.9229
+      ],
+      [
+       151.157,
+       -33.9293
+      ],
+      [
+       151.156,
+       -33.9316
+      ],
+      [
+       151.1604,
+       -33.9337
+      ],
+      [
+       151.1664,
+       -33.9298
+      ],
+      [
+       151.1691,
+       -33.9309
+      ],
+      [
+       151.1796,
+       -33.9203
+      ],
+      [
+       151.1767,
+       -33.9178
+      ],
+      [
+       151.1813,
+       -33.9159
+      ],
+      [
+       151.1815,
+       -33.9069
+      ],
+      [
+       151.1778,
+       -33.8991
+      ],
+      [
+       151.1812,
+       -33.8957
+      ],
+      [
+       151.1753,
+       -33.8831
+      ],
+      [
+       151.1768,
+       -33.8781
+      ],
+      [
+       151.175,
+       -33.8756
+      ],
+      [
+       151.1753,
+       -33.8724
+      ],
+      [
+       151.1735,
+       -33.8712
+      ],
+      [
+       151.185,
+       -33.8687
+      ],
+      [
+       151.1875,
+       -33.8637
+      ],
+      [
+       151.1793,
+       -33.8665
+      ],
+      [
+       151.1868,
+       -33.8613
+      ],
+      [
+       151.1924,
+       -33.8606
+      ],
+      [
+       151.1903,
+       -33.8602
+      ],
+      [
+       151.1908,
+       -33.8587
+      ],
+      [
+       151.1963,
+       -33.86
+      ],
+      [
+       151.1958,
+       -33.857
+      ],
+      [
+       151.1936,
+       -33.8543
+      ],
+      [
+       151.1889,
+       -33.8568
+      ],
+      [
+       151.1846,
+       -33.8537
+      ],
+      [
+       151.1905,
+       -33.8518
+      ],
+      [
+       151.1826,
+       -33.8494
+      ],
+      [
+       151.1824,
+       -33.8483
+      ],
+      [
+       151.1869,
+       -33.847
+      ],
+      [
+       151.1854,
+       -33.846
+      ],
+      [
+       151.1808,
+       -33.8478
+      ],
+      [
+       151.1751,
+       -33.853
+      ],
+      [
+       151.1714,
+       -33.8528
+      ],
+      [
+       151.1711,
+       -33.8548
+      ],
+      [
+       151.1687,
+       -33.8551
+      ],
+      [
+       151.1692,
+       -33.8581
+      ],
+      [
+       151.1532,
+       -33.8662
+      ],
+      [
+       151.151,
+       -33.8722
+      ],
+      [
+       151.1482,
+       -33.8699
+      ],
+      [
+       151.1453,
+       -33.8697
+      ],
+      [
+       151.1372,
+       -33.8731
+      ],
+      [
+       151.1276,
+       -33.8742
+      ],
+      [
+       151.1194,
+       -33.8709
+      ],
+      [
+       151.1182,
+       -33.8767
+      ],
+      [
+       151.1207,
+       -33.877
+      ],
+      [
+       151.1126,
+       -33.8866
+      ],
+      [
+       151.1123,
+       -33.8956
+      ]
+     ]
+    ],
+    "source": "OpenStreetMap relation/1251053 (simplified)"
+   },
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "Inner West Council's Events in Parks Policy lists flying drones or model aircraft, and filming, among the activities that need Council approval and may not be done as casual use of Council parks, reserves and sporting grounds. CASA rules also apply. The policy does not cover the State-managed Callan Park and Ballast Point Park. Smart glasses and personal photography are not stated.",
+   "effective_or_reported_date": "2018-11-27",
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "The policy was adopted on 27 November 2018 (next review date listed as November 2020) and is still published on Council's website.",
+   "source": {
+    "url": "https://www.innerwest.nsw.gov.au/sites/default/files/2026-01/Events%20in%20parks%20policy_1.pdf",
+    "publisher": "Inner West Council",
     "found_via": null,
     "type": "official"
    },

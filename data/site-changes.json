@@ -3,6 +3,18 @@
   "updates": [
     {
       "date": "2026-11-29",
+      "id": "inner-west-council",
+      "title": "Inner West Council, Sydney: 4 entries",
+      "summary": "Added Inner West Council (NSW, Australia) from its own pages: the newly adopted Filming and Recording on Council Premises Policy, which bans AI smart glasses and other wearable recording devices in Council premises except accessibility use (public comment open until 20 December 2026); the aquatic centres ban on recording devices, including smart glasses; filming and photography permits and drone-filming conditions across the council area; and the parks policy requiring approval to fly drones.",
+      "links": [
+        "/p/inner-west-council-premises/",
+        "/p/inner-west-council-aquatic-and-recreation-centres/",
+        "/p/inner-west-council-area-filming-and-photography-permits/",
+        "/p/inner-west-council-parks-drones-and-model-aircraft/"
+      ]
+    },
+    {
+      "date": "2026-11-29",
       "id": "most-wanted",
       "title": "Most-wanted places",
       "summary": "New /wanted/ page listing places people have asked us to add, taken from open request issues and the Add a place discussions, with the date, a link and the real 👍 count from GitHub. It is rebuilt with the site every day. When there are no open requests it says so and links to request or add a place. Machine copy at /wanted/requests.json.",

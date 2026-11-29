@@ -1535,5 +1535,10 @@
   "lat": 39.79902,
   "lng": -89.64396,
   "osm_name": "Springfield, Sangamon County, Illinois, United States"
+ },
+ "Inner West Council, New South Wales, Australia": {
+  "lat": -33.89001,
+  "lng": 151.14541,
+  "osm_name": "Inner West Council, Inner West, Sydney, New South Wales, Australia"
  }
 }
