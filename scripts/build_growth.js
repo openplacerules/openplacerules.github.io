@@ -166,6 +166,24 @@ function shareRow(url, text) {
     + `<button class="btn alt" onclick="navigator.clipboard&&navigator.clipboard.writeText('${esc(url)}');this.textContent='Link copied'">Copy link</button>`;
 }
 
+
+// ---------- venue widget (/widget/v1.js script, /embed/<id>/ iframe) ----------
+const OPRW = require(path.join(root, 'lib/widget.js'));
+// Iframe height: enough for the five rules plus listed zones (visitors can scroll inside if text wraps more).
+const widgetHeight = (e) => Math.min(900, 440 + 48 * ((e.zones || []).length));
+const widgetSnippets = (e) => ({
+  script: `<script src="${SITE}/widget/v1.js" data-place="${e.id}" async></script>`,
+  iframe: `<iframe src="${SITE}/embed/${e.id}/" title="Place rules for ${String(e.name).replace(/"/g, '&quot;')} (OpenPlaceRules)" width="100%" height="${widgetHeight(e)}" style="max-width:480px;border:0" loading="lazy"></iframe>`,
+});
+function widgetBox(e) {
+  const w = widgetSnippets(e), id = esc(e.id);
+  return `<div class="box" id="widget"><b>Widget for your website</b>
+<p class="muted" style="margin:.3em 0">Shows this place's five rules, the source, its status and a link back here. No cookies, no tracking; it only loads this site's open API. <a href="../../widget/?id=${encodeURIComponent(e.id)}">Preview and options</a>.</p>
+<label for="widget-js-${id}"><b>Script</b></label> <button type="button" class="btn alt" data-copy="widget-js-${id}">Copy script</button>
+<textarea id="widget-js-${id}" readonly rows="2" style="width:100%;font:13px ui-monospace,monospace">${esc(w.script)}</textarea>
+<label for="widget-if-${id}"><b>Iframe</b></label> <button type="button" class="btn alt" data-copy="widget-if-${id}">Copy iframe</button>
+<textarea id="widget-if-${id}" readonly rows="3" style="width:100%;font:13px ui-monospace,monospace">${esc(w.iframe)}</textarea></div>`;
+}
 // ---------- venue badge (/badge/<id>.svg) ----------
 const copyJs = `<script>document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy'));if(!t)return;var v=t.value!=null?t.value:t.textContent,done=function(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1500)};if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(v).then(done,function(){t.select&&t.select()});else{t.select&&t.select();try{document.execCommand('copy');done()}catch(_){}}});</script>`;
 function badgeBox(e) {
@@ -222,7 +240,8 @@ ${checkUrl ? `<br><a class="btn" href="${checkUrl}">Check the exact spot</a>` : 
 <div class="box"><b>Rule status badge</b> <img src="badge.svg" alt="" style="vertical-align:middle"><pre>${esc(embed)}</pre>
 <b>Live widget</b> (updates when the rule changes):<pre>${esc(`<div data-openplacerules data-id="${e.id}"></div>\n<script async src="${SITE}/embed.js"></script>`)}</pre>
 <b>For apps &amp; AI agents</b>: <a href="rules.json">rules.json</a> · ${L.lat != null ? `<code>GET /api/check?lat=${L.lat}&amp;lng=${L.lng}&amp;activity=${top || 'recording'}</code> · ` : ''}MCP tool <code>check_place_rules</code></div>
-${badgeBox(e)}`;
+${badgeBox(e)}
+${widgetBox(e)}`;
   const ogAlt = `${e.name} (${cname(e.country)}): ${ACTS.map((a) => `${SHORT[a]} ${ruleOf(e, a) === 'unspecified' ? 'not stated' : displayVal(ruleOf(e, a)).replace('source: ', '')}`).join(', ')}. OpenPlaceRules share card.`;
   write(rel, page({ rel, title, desc, body, jsonld, depth: 2, ogImage: `/og/${e.id}.png`, ogAlt }));
   write(`badge/${e.id}.svg`, venueBadge.venueBadgeSvg(venueBadge.badgeStatus(e), e.name));
@@ -648,6 +667,7 @@ for (const e of ownerVerified) { // per-domain badge for owner-verified places: 
 <label for="ex-md"><b>Markdown</b></label> <button type="button" class="btn alt" data-copy="ex-md">Copy Markdown</button>
 <textarea id="ex-md" readonly rows="2" style="width:100%;font:13px ui-monospace,monospace">${esc(sn.markdown)}</textarea>
 <p>To get the badge for your place, open its page from <a href="../places/">all places</a> or <a href="../near/">near me</a> and copy the snippet from the <b>Badge for your website</b> box. The image is a small self-contained SVG at <code>${esc(SITE)}/badge/&lt;id&gt;.svg</code>. It loads no fonts, scripts or trackers.</p>
+<h2>Want more than a badge?</h2><p>The <a href="../widget/">place rules widget</a> shows all five rules, the source and the status on your site, with a script tag or an iframe.</p>
 ${copyJs}` }));
   urls.push('/badges/');
 }
@@ -810,6 +830,7 @@ for p in nearest(13.7500, 100.4913):  # Bangkok
 <h2 id="sample-apps">Sample apps and tools</h2>
 <ul><li><a href="https://github.com/openplacerules/android-sample"><b>Place Rules</b> for Android</a>: an open-source Kotlin / Jetpack Compose reference app. It reads the near tile for your position plus its 8 neighbours, caches tiles for offline use, and has no tracking. MIT licence. Releases: <a href="https://github.com/openplacerules/android-sample/releases">github.com/openplacerules/android-sample/releases</a>.</li>
 <li><a href="https://github.com/openplacerules/validate-action"><b>validate-action</b></a>: a GitHub Action that checks a <code>place-rules.json</code> in your repository, like the <a href="../validate/">validate page</a> does in the browser. On <a href="https://github.com/marketplace/actions/openplacerules-validate">GitHub Marketplace</a> as “OpenPlaceRules Validate” (<code>uses: openplacerules/validate-action@v1</code>).</li></ul>
+<h2 id="widget">Embeddable widget</h2><p>Show one place's rules on any website with <code>&lt;script src="${esc(SITE)}/widget/v1.js" data-place="&lt;id&gt;"&gt;&lt;/script&gt;</code> (Shadow DOM, only calls this API), or an iframe at <code>/embed/&lt;id&gt;/</code>. Preview and snippets: <a href="../widget/">/widget/</a>.</p>
 <h2>Licence and attribution</h2>
 <ul><li>Data: <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL-1.0</a>. Credit “OpenPlaceRules” with a link to ${esc(SITE)}, keep each entry's <code>source.url</code>, and share derived databases under the same licence. Boundaries and geocodes: © OpenStreetMap contributors. Details in <a href="../data/ATTRIBUTION.md">ATTRIBUTION.md</a>.</li>
 <li>Spec: CC-BY-4.0. Code: MIT. Every API file carries <code>licence</code>, <code>attribution</code> and <code>terms</code> fields.</li>
@@ -898,6 +919,50 @@ ${items.length ? `<div style="overflow-x:auto"><table><thead><tr><th>Request</th
   write('wanted/requests.json', JSON.stringify(w || { fetched_at: null, sources: { issues: false, discussions: false }, notes: ['not loaded at build time'], count: 0, items: [] }, null, 2) + '\n');
   urls.push('/wanted/');
 }
+// /widget/v1.js (lib/widget.js + lib/widget_loader.js), /embed/<id>/ iframe pages, /widget/ explainer
+{
+  const strip = (src) => src.split('\n').filter((l) => !/^\s*\/\//.test(l) && !/^if \(typeof module/.test(l)).map((l) => l.trim()).join('\n');
+  const js = '/*! OpenPlaceRules widget v1 · MIT · https://openplacerules.org/widget/ · no cookies, no tracking */\n(function(){\n'
+    + strip(fs.readFileSync(path.join(root, 'lib/widget.js'), 'utf8')) + '\n' + strip(fs.readFileSync(path.join(root, 'lib/widget_loader.js'), 'utf8')) + '\n})();\n';
+  write('widget/v1.js', js);
+  const embedCss = OPRW.css('body') + 'body{margin:0;padding:4px;background:transparent}';
+  for (const e of entries) {
+    const rec = Object.assign({}, e, { owner_verified: core.isOwner(e), page: `${SITE}/p/${e.id}/` });
+    write(`embed/${e.id}/index.html`, `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Place rules for ${esc(e.name)} · OpenPlaceRules</title><base target="_blank"><style>${embedCss}</style></head><body>${OPRW.html(rec, { theme: 'auto' })}<script>var t=/[?&]theme=(light|dark)\\b/.exec(location.search);if(t)document.querySelector('.opr').setAttribute('data-theme',t[1]);</script></body></html>\n`);
+  }
+  const demo = entries.find((e) => e.id === 'rijksmuseum') || entries[0];
+  const opts = [...entries].sort((a, b) => a.name.localeCompare(b.name)).map((e) => `<option value="${esc(e.id)}" data-h="${widgetHeight(e)}"${e.id === demo.id ? ' selected' : ''}>${esc(e.name)}</option>`).join('');
+  const gz = require('zlib').gzipSync(js).length;
+  const w = widgetSnippets(demo);
+  write('widget/index.html', page({ rel: 'widget/index.html', depth: 1, title: 'Place rules widget for your website · OpenPlaceRules',
+    desc: 'A free, embeddable widget that shows a place’s rules on camera glasses, recording, AI capture, robots and drones, with sources. Script tag or iframe; no cookies or tracking.',
+    body: `<h1>Place rules widget</h1>
+<p>Put your place's rules on your own website: camera glasses, recording, AI capture, robots and drones. Each one shows “not stated” when the entry doesn't cover it. The widget also shows the source, the status (listed or owner-verified), a link back to the entry, and the note that this is informational, not legal advice.</p>
+<h2>Try it</h2>
+<p><label for="w-place"><b>Place</b></label><br><select id="w-place" style="max-width:100%">${opts}</select></p>
+<p><label for="w-theme"><b>Theme</b></label><br><select id="w-theme"><option value="auto">Auto (follows the visitor's light/dark setting)</option><option value="light">Light</option><option value="dark">Dark</option></select></p>
+<div id="w-demo" aria-live="polite"></div><script src="../widget/v1.js"></script>
+<h2>Script version</h2>
+<p>One small file (${(gz / 1024).toFixed(1)} KB gzipped). It renders inside a Shadow DOM, so your site's CSS can't break it, and it fetches only <code>${esc(SITE)}/api/v1/places/&lt;id&gt;.json</code>. Add <code>data-theme="light"</code> or <code>"dark"</code> to fix the theme.</p>
+<button type="button" class="btn alt" data-copy="w-js">Copy script</button><textarea id="w-js" readonly rows="2" style="width:100%;font:13px ui-monospace,monospace" aria-label="Script snippet">${esc(w.script)}</textarea>
+<h2>Iframe version</h2>
+<p>No JavaScript on your page. Add <code>?theme=light</code> or <code>?theme=dark</code> to the address to fix the theme, and change <code>height</code> if your place lists many zones.</p>
+<button type="button" class="btn alt" data-copy="w-if">Copy iframe</button><textarea id="w-if" readonly rows="3" style="width:100%;font:13px ui-monospace,monospace" aria-label="Iframe snippet">${esc(w.iframe)}</textarea>
+<h2>Privacy and accessibility</h2>
+<ul><li>No cookies, no local storage, no analytics, no third-party requests. Requests are sent without credentials or a referrer.</li>
+<li>A real heading, a labelled list of rules, visible keyboard focus, text contrast of at least 4.5:1 in both themes, and it wraps on small screens.</li>
+<li>Free to use. Code MIT, data ODbL-1.0. The widget is not an endorsement and not legal advice.</li></ul>
+<p class="muted">Is your entry wrong or missing? <a href="../claim.html">Claim your place</a> or <a href="../contribute/">contribute a correction</a>. Prefer a simple image? Use the <a href="../badges/">badge</a>.</p>
+${copyJs}
+<script>(function(){var S=${JSON.stringify(SITE)},p=document.getElementById('w-place'),t=document.getElementById('w-theme'),d=document.getElementById('w-demo'),js=document.getElementById('w-js'),fr=document.getElementById('w-if');
+var q=/[?&]id=([a-z0-9-]+)/.exec(location.search);if(q&&p.querySelector('option[value="'+q[1]+'"]'))p.value=q[1];
+function up(){var id=p.value,th=t.value,name=p.options[p.selectedIndex].text.replace(/&/g,'&amp;').replace(/"/g,'&quot;');
+js.value='<script src="'+S+'/widget/v1.js" data-place="'+id+'"'+(th!=='auto'?' data-theme="'+th+'"':'')+' async><'+'/script>';
+fr.value='<iframe src="'+S+'/embed/'+id+'/'+(th!=='auto'?'?theme='+th:'')+'" title="Place rules for '+name+' (OpenPlaceRules)" width="100%" height="'+p.options[p.selectedIndex].getAttribute('data-h')+'" style="max-width:480px;border:0" loading="lazy"></iframe>';
+d.innerHTML='';var h=document.createElement('div');d.appendChild(h);if(window.OpenPlaceRulesWidget)OpenPlaceRulesWidget.mount(h,id,{theme:th,base:'..'});}
+p.addEventListener('change',up);t.addEventListener('change',up);up();})();</script>` }));
+  urls.push('/widget/');
+}
 // Reported entries replaced by an owner file keep a working badge and page link.
 for (const old of seed.superseded || []) {
   const owner = entries.find((e) => e.id === old.superseded_by);
@@ -959,6 +1024,7 @@ Places publish https://<their-domain>/.well-known/place-rules.json. This site al
 ## For places
 - [Validate a file](${SITE}/validate/): checks a place-rules.json in the browser against the JSON Schema
 - [Make a file](${SITE}/new/), [print a door sign](${SITE}/sign.html), [claim your place](${SITE}/claim.html)
+- [Widget](${SITE}/widget/): embed a place's rules with ${SITE}/widget/v1.js (data-place=<id>) or an iframe at ${SITE}/embed/<id>/
 - [Website badge](${SITE}/badges/): ${SITE}/badge/<id>.svg, status listed or owner-verified (not an endorsement)
 
 ## Places by jurisdiction

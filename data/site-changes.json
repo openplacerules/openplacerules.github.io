@@ -3,6 +3,15 @@
   "updates": [
     {
       "date": "2026-11-29",
+      "id": "venue-widget",
+      "title": "Place rules widget",
+      "summary": "Venues can now show their rules on their own website. The widget lists camera glasses, recording, AI capture, robots and drones (marking any rule the entry does not cover as not stated), plus the source, the status (listed or owner-verified), a link back and an informational, not-legal-advice note. Use a script tag (/widget/v1.js, about 3 KB gzipped, Shadow DOM, light or dark) or an iframe at /embed/<id>/. No cookies, tracking or third-party requests. Every place page has the snippets, and /widget/ has a live preview.",
+      "links": [
+        "/widget/"
+      ]
+    },
+    {
+      "date": "2026-11-29",
       "id": "fixes-gb15",
       "title": "Fixes: Discussions links, link checks, stale-source notes, Marketplace",
       "summary": "The Contribute page now links to the real Discussions categories, including Add a place. The weekly link check no longer counts timeouts or dropped connections as dead links. Place pages now show an entry's lifecycle note, including an honest stale-source note where a source link broke and no official replacement could be fetched yet (Angkor, Nevada). The validate-action GitHub Action is listed on GitHub Marketplace, linked from /developers/.",
