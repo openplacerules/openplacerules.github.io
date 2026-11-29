@@ -3,6 +3,15 @@
   "updates": [
     {
       "date": "2026-11-29",
+      "id": "most-wanted",
+      "title": "Most-wanted places",
+      "summary": "New /wanted/ page listing places people have asked us to add, taken from open request issues and the Add a place discussions, with the date, a link and the real 👍 count from GitHub. It is rebuilt with the site every day. When there are no open requests it says so and links to request or add a place. Machine copy at /wanted/requests.json.",
+      "links": [
+        "/wanted/"
+      ]
+    },
+    {
+      "date": "2026-11-29",
       "id": "freshness-check",
       "title": "Weekly freshness check",
       "summary": "A scheduled check now runs every week. It visits every source link (HEAD with a GET fallback, retries, one request per site at a time) and flags links that fail two checks in a row, plus entries past their expires or review date. Each problem entry gets one public GitHub issue labelled freshness, which closes itself once the entry is fixed.",

@@ -25,3 +25,4 @@ deploy/worker/dist/
 launch/
 legal/legal-memo.md
 legal/token-design-checklist.md
+.wanted/

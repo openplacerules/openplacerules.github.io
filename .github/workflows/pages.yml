@@ -3,8 +3,10 @@
 name: pages
 on:
   push: { branches: [main] }
+  schedule:
+    - cron: '41 4 * * *' # daily rebuild so /wanted/ and dated pages stay current
   workflow_dispatch:
-permissions: { contents: read, pages: write, id-token: write }
+permissions: { contents: read, pages: write, id-token: write, issues: read, discussions: read }
 concurrency: { group: pages, cancel-in-progress: true }
 jobs:
   build:
@@ -29,6 +31,9 @@ jobs:
           restore-keys: og-
       - run: npm test
       - run: node scripts/build_static.js dist
+      # /wanted/: open place requests (issues + "Add a place" discussions); fails soft
+      - run: node scripts/fetch_wanted.js
+        env: { GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}' }
       - run: node scripts/build_growth.js dist
         env: { OG_PRUNE: '1' }
       - uses: actions/upload-pages-artifact@v3

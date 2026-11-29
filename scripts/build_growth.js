@@ -154,7 +154,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
 <header><a class="brand" href="${up}"><img src="${up}favicon.svg" width="28" height="28" alt="">OpenPlaceRules</a><span style="opacity:.75;font-size:13px">robots.txt for the physical world</span>
 <nav style="margin-left:auto;display:flex;gap:12px;font-size:13px;flex-wrap:wrap"><a href="${up}near/">Near me</a><a href="${up}places/">All places</a><a href="${up}changes/">Changes</a><a href="${up}stories/">Stories</a><a href="${up}contribute/">Contribute</a><a href="${up}press/">Press</a><a href="${up}new/">Make your file</a><a href="${up}sign.html">Free door sign</a><a href="${up}spec.html">Spec</a><a href="${up}developers/">Developers</a></nav></header>
 <main>${body}</main>
-<footer><p class="disclaimer">${esc(core.DISCLAIMER.replace(/ Terms: \S+$/, ''))}</p><a href="${up}contribute/">Contribute</a> · <a href="${up}credits/">Credits</a> · <a href="${up}badges/">Badges</a> · <a href="${up}developers/">Developers</a> · <a href="${up}validate/">Validate a file</a> · <a href="${up}terms.html">Terms of Use</a> · <a href="${up}privacy.html">Privacy</a> · <a href="${up}data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X</a> · Data ODbL-1.0 · spec CC-BY-4.0 · code MIT</footer>
+<footer><p class="disclaimer">${esc(core.DISCLAIMER.replace(/ Terms: \S+$/, ''))}</p><a href="${up}contribute/">Contribute</a> · <a href="${up}credits/">Credits</a> · <a href="${up}badges/">Badges</a> · <a href="${up}wanted/">Most wanted</a> · <a href="${up}developers/">Developers</a> · <a href="${up}validate/">Validate a file</a> · <a href="${up}terms.html">Terms of Use</a> · <a href="${up}privacy.html">Privacy</a> · <a href="${up}data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X</a> · Data ODbL-1.0 · spec CC-BY-4.0 · code MIT</footer>
 </body></html>`;
 }
 
@@ -518,6 +518,7 @@ write('contribute/index.html', page({ rel: 'contribute/index.html', depth: 1,
 <p>Community conversation is in <a href="${discussions}">GitHub Discussions</a>. Read the <a href="${discussions}/12">Start here</a> post, then pick a path below. Please follow our <a href="${REPO}/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</a>.</p>
 <ul>
 <li><b>Add a sourced rule</b> for a place you know, using the <a href="../new/">generator</a>. Open an <a href="${REPO}/issues/new?template=report.md">Add a place rule (with source)</a> issue, a Discussions thread, or a pull request. Sourcing standard: link an official page, sign or document; no guesses.</li>
+<li><b>Most-wanted places</b> — places people asked for that still need a source: <a href="../wanted/">see the list</a>.</li>
 <li><b>Good first issues</b> — planned, self-contained tasks: <a href="${issuesFirst}">open good first issues</a>.</li>
 <li><b>Correct an entry</b> — each place page has “Report a correction”, which opens a <a href="${REPO}/issues/new?template=correction.md">Report a wrong rule</a> issue.</li>
 <li><b>Build an integration</b> (MCP, app or glasses SDK) and share it in Discussions, under Show and tell.</li>
@@ -871,6 +872,31 @@ ${cards.map(({ story, s, base }) => `<div class="box"><h2 style="margin-top:0"><
 <p class="muted">Information only, not legal advice. Counts describe the registry, not every rule that exists.</p>` }));
   urls.push('/stories/');
 }
+// /wanted/: open place requests (lib/wanted.js), fetched at deploy time by
+// scripts/fetch_wanted.js. Missing or failed fetches show an honest empty state.
+{
+  const wf = process.env.WANTED_JSON || path.join(root, '.wanted', 'requests.json');
+  let w = null;
+  try { w = JSON.parse(fs.readFileSync(wf, 'utf8')); } catch (_) { w = null; }
+  const reqNew = REPO + '/issues/new?template=report.md';
+  const addCat = REPO + '/discussions/categories/add-a-place';
+  const items = (w && Array.isArray(w.items)) ? w.items : [];
+  const loaded = !!(w && w.sources && (w.sources.issues || w.sources.discussions));
+  const when = w && w.fetched_at ? String(w.fetched_at).slice(0, 16).replace('T', ' ') + ' UTC' : null;
+  const srcNote = !w ? 'Requests could not be loaded when this page was built.'
+    : `Loaded ${when}: request issues ${w.sources.issues ? 'included' : 'unavailable this build'}, “Add a place” discussions ${w.sources.discussions ? 'included' : 'unavailable this build'}.`;
+  const cta = `<p><a class="btn" href="${reqNew}">Request a place</a><a class="btn alt" href="${addCat}">Suggest it in Discussions</a><a class="btn alt" href="../contribute/">Add it yourself</a></p>`;
+  const rows = items.map((it) => `<tr><td><a href="${esc(it.url)}">${esc(it.title)}</a></td><td>${esc(it.date)}</td><td>${it.source === 'discussion' ? 'Discussion' : 'Issue'}</td><td>${it.thumbs ? esc(it.thumbs) + ' 👍' : '—'}</td><td><a href="${esc(it.url)}">Help source it</a></td></tr>`).join('');
+  const body = `<h1>Most-wanted places</h1>
+<p>Places people have asked us to add, taken straight from open <a href="${REPO}/issues?q=is%3Aissue+is%3Aopen+label%3Areport">request issues</a> and the <a href="${addCat}">“Add a place” discussions</a>. Each one needs a public source (an official page, sign or document) before it can be added. 👍 counts are the real reactions on GitHub; we don't estimate demand.</p>
+${items.length ? `<div style="overflow-x:auto"><table><thead><tr><th>Request</th><th>Opened</th><th>Where</th><th>👍 on GitHub</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>${cta}`
+  : `<div class="box"><b>${loaded ? 'No open requests right now.' : 'The request list is not available right now.'}</b><p>${loaded ? 'Nobody has an open request at the moment. Know a place with rules on photos, recording, smart glasses, robots or drones? Ask for it, or add it with a source.' : 'You can still see requests on GitHub directly, or add one.'}</p>${cta}</div>`}
+<p class="muted">${esc(srcNote)} This page is rebuilt with the site. Information only, not legal advice.</p>`;
+  write('wanted/index.html', page({ rel: 'wanted/index.html', depth: 1, title: 'Most-wanted places · OpenPlaceRules',
+    desc: 'Open requests for places to add to OpenPlaceRules, from GitHub issues and Discussions. Help source one, or request a place.', body }));
+  write('wanted/requests.json', JSON.stringify(w || { fetched_at: null, sources: { issues: false, discussions: false }, notes: ['not loaded at build time'], count: 0, items: [] }, null, 2) + '\n');
+  urls.push('/wanted/');
+}
 // Reported entries replaced by an owner file keep a working badge and page link.
 for (const old of seed.superseded || []) {
   const owner = entries.find((e) => e.id === old.superseded_by);
@@ -919,6 +945,7 @@ Places publish https://<their-domain>/.well-known/place-rules.json. This site al
 - [Full dataset, ODbL](${SITE}/data/seed.json), [CSV](${SITE}/data/places.csv), [stats](${SITE}/data/stats.json) (stable copy at ${SITE}/api/stats.json)
 - [Press page](${SITE}/press/): figures, citation and licence
 - [Data stories](${SITE}/stories/): exam smart-glasses bans, drone rules near airports, recording rules in courts; charts, tables and sources rebuilt at every update
+- [Most-wanted places](${SITE}/wanted/): open place requests from GitHub issues and Discussions ([JSON](${SITE}/wanted/requests.json))
 - [Contribute](${SITE}/contribute/): discussions, good first issues, and how venues claim a place
 - [Credits](${SITE}/credits/): opt-in contributor list
 - [Changes feed](${SITE}/changes.xml): new, expiring and ended rules
