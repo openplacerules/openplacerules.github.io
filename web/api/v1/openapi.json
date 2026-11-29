@@ -177,7 +177,7 @@
     "/near/index.json": {
       "get": {
         "operationId": "listTiles",
-        "summary": "The near-tile scheme and every published tile.",
+        "summary": "Keys (\"lat/lng\") of every published tile, plus the URL template.",
         "responses": {
           "200": {
             "description": "OK",
@@ -1109,87 +1109,48 @@
         ]
       },
       "NearIndex": {
-        "allOf": [
-          {
-            "$ref": "#/components/schemas/Meta"
+        "type": "object",
+        "description": "Compact list of the published near tiles. Build a tile URL by putting a key's lat and lng into url_template.",
+        "required": [
+          "version",
+          "generated_at",
+          "tile_size",
+          "url_template",
+          "count",
+          "tiles"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "version": {
+            "type": "string",
+            "const": "v1"
           },
-          {
-            "type": "object",
-            "required": [
-              "scheme",
-              "count",
-              "tiles"
-            ],
-            "properties": {
-              "scheme": {
-                "type": "object",
-                "required": [
-                  "tile_size_deg",
-                  "key",
-                  "url_template",
-                  "membership",
-                  "neighbours",
-                  "missing_tiles"
-                ],
-                "properties": {
-                  "tile_size_deg": {
-                    "const": 1
-                  },
-                  "key": {
-                    "type": "string"
-                  },
-                  "url_template": {
-                    "type": "string"
-                  },
-                  "membership": {
-                    "type": "string"
-                  },
-                  "neighbours": {
-                    "type": "string"
-                  },
-                  "missing_tiles": {
-                    "type": "string"
-                  }
-                }
-              },
-              "count": {
-                "type": "integer"
-              },
-              "tiles": {
-                "type": "array",
-                "items": {
-                  "type": "object",
-                  "required": [
-                    "lat",
-                    "lng",
-                    "url"
-                  ],
-                  "properties": {
-                    "lat": {
-                      "type": "integer",
-                      "minimum": -90,
-                      "maximum": 89
-                    },
-                    "lng": {
-                      "type": "integer",
-                      "minimum": -180,
-                      "maximum": 179
-                    },
-                    "url": {
-                      "type": "string",
-                      "format": "uri"
-                    },
-                    "count": {
-                      "type": "integer",
-                      "minimum": 1
-                    }
-                  },
-                  "additionalProperties": false
-                }
-              }
+          "generated_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "tile_size": {
+            "const": 1,
+            "description": "Tile edge in degrees."
+          },
+          "url_template": {
+            "type": "string",
+            "description": "e.g. https://openplacerules.org/api/v1/near/{lat}/{lng}.json"
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "tiles": {
+            "type": "array",
+            "uniqueItems": true,
+            "description": "Keys \"lat/lng\" (floor of latitude / floor of longitude) of every published tile, sorted by lat then lng.",
+            "items": {
+              "type": "string",
+              "pattern": "^-?\\d{1,2}/-?\\d{1,3}$"
             }
           }
-        ]
+        }
       },
       "Tile": {
         "allOf": [

@@ -74,7 +74,15 @@ test('near tiles cover every located entry, and the tile index matches the files
     if (y === 'index.json') continue;
     for (const f of fs.readdirSync(path.join(dir(), 'api/v1/near', y))) onDisk.push(`${y}/${f.replace(/\.json$/, '')}`);
   }
-  assert.deepStrictEqual(ni.tiles.map((t) => `${t.lat}/${t.lng}`).sort(), onDisk.sort());
+  assert.deepStrictEqual(Object.keys(ni).sort(), ['count', 'generated_at', 'tile_size', 'tiles', 'url_template', 'version'], 'slim index only');
+  assert.strictEqual(ni.version, 'v1'); assert.strictEqual(ni.tile_size, 1); assert.ok(!isNaN(Date.parse(ni.generated_at)));
+  assert.strictEqual(ni.url_template, `${SITE}/api/v1/near/{lat}/{lng}.json`);
+  assert.ok(ni.tiles.every((k) => typeof k === 'string' && /^-?\d+\/-?\d+$/.test(k)));
+  const num = (k) => k.split('/').map(Number);
+  assert.deepStrictEqual(ni.tiles, ni.tiles.slice().sort((a, b) => num(a)[0] - num(b)[0] || num(a)[1] - num(b)[1]), 'sorted by lat then lng');
+  assert.deepStrictEqual(ni.tiles.slice().sort(), onDisk.sort());
+  for (const k of ni.tiles.slice(0, 50)) { const [lat, lng] = num(k); assert.ok(fs.existsSync(path.join(dir(), ni.url_template.replace(SITE, '').replace('{lat}', lat).replace('{lng}', lng)))); }
+  assert.ok(fs.statSync(path.join(dir(), 'api/v1/near/index.json')).size < 100 * 1024, 'index stays small');
   assert.strictEqual(ni.count, onDisk.length); assert.strictEqual(read('api/v1/index.json').stats.tiles, onDisk.length);
   const have = new Set(onDisk);
   const tileOf = new Map();
@@ -133,9 +141,12 @@ test('developer page and nav: live URLs, examples, licence and disclaimer', () =
   const html = fs.readFileSync(path.join(dir(), 'developers/index.html'), 'utf8');
   for (const s of ['data-example="curl"', 'data-example="js"', 'data-example="python"', 'https://example.test/api/v1/near/', 'ODbL-1.0', 'not legal advice', 'Access-Control-Allow-Origin', 'href="../api/v1/openapi.json"'])
     assert.ok(html.includes(s), s);
+  for (const s of ['id="sample-apps"', 'href="https://github.com/openplacerules/android-sample"', 'href="https://github.com/openplacerules/android-sample/releases"', 'href="https://github.com/openplacerules/validate-action"', 'MIT licence', 'no tracking'])
+    assert.ok(html.includes(s), s);
   const sm = fs.readFileSync(path.join(dir(), 'sitemap.xml'), 'utf8');
   for (const u of ['/developers/', '/validate/']) assert.ok(sm.includes(`<loc>${SITE}${u}</loc>`), u);
   const llms = fs.readFileSync(path.join(dir(), 'llms.txt'), 'utf8');
+  assert.ok(llms.includes('https://github.com/openplacerules/android-sample') && llms.includes('https://github.com/openplacerules/validate-action'));
   assert.ok(llms.includes(`${SITE}/developers/`) && llms.includes(`${SITE}/api/v1/openapi.json`) && llms.includes(`${SITE}/validate/`));
   assert.ok(/href="\.\.\/developers\/">Developers<\/a>/.test(fs.readFileSync(path.join(dir(), 'press/index.html'), 'utf8')));
   assert.ok(fs.readFileSync(path.join(dir(), 'index.html'), 'utf8').includes('href="developers/"'));

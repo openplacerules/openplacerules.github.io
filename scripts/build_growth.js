@@ -797,11 +797,14 @@ for p in nearest(13.7500, 100.4913):  # Bangkok
 <h2 id="tiles">Near tiles</h2>
 <ul><li>A tile is keyed by <code>lat = floor(latitude)</code> and <code>lng = floor(longitude)</code>, and covers <code>[lat, lat+1) × [lng, lng+1)</code>. For example, Bangkok (13.75, 100.49) is <a href="../api/v1/near/13/100.json"><code>/near/13/100.json</code></a> and Sydney (−33.87, 151.21) is <code>/near/-34/151.json</code>.</li>
 <li>An entry is listed in the tile that holds its map point (<code>"match": "point"</code>) and in every tile its circle or polygon touches (<code>"match": "area"</code>). An area match means "may apply here": fetch the place file and test its geometry for an exact answer.</li>
-<li>For the nearest places, read the tile and its 8 neighbours (lng wraps at ±180). Each tile lists the neighbours that exist. Empty tiles are not published and return 404, and <code>near/index.json</code> lists every tile that exists.</li>
+<li>For the nearest places, read the tile and its 8 neighbours (lng wraps at ±180). Each tile lists the neighbours that exist. Empty tiles are not published and return 404. <a href="../api/v1/near/index.json"><code>near/index.json</code></a> is a small list of every published tile key (<code>"13/100"</code>, ...) plus <code>url_template</code>, <code>tile_size</code>, <code>count</code> and <code>generated_at</code>, so an app can skip tiles that do not exist.</li>
 <li>Entries with no point and no area (exam boards, nationwide rules) are in no tile; get them from <code>/countries/{cc}.json</code>.</li></ul>
 <h2>curl</h2><pre data-example="curl">${esc(curl)}</pre>
 <h2>JavaScript (fetch)</h2><p class="muted">Works in browsers and Node 18+.</p><pre data-example="js">${esc(js)}</pre>
 <h2>Python</h2><pre data-example="python">${esc(py)}</pre>
+<h2 id="sample-apps">Sample apps and tools</h2>
+<ul><li><a href="https://github.com/openplacerules/android-sample"><b>Place Rules</b> for Android</a>: an open-source Kotlin / Jetpack Compose reference app. It reads the near tile for your position plus its 8 neighbours, caches tiles for offline use, and has no tracking. MIT licence. Releases: <a href="https://github.com/openplacerules/android-sample/releases">github.com/openplacerules/android-sample/releases</a>.</li>
+<li><a href="https://github.com/openplacerules/validate-action"><b>validate-action</b></a>: a GitHub Action that checks a <code>place-rules.json</code> in your repository, like the <a href="../validate/">validate page</a> does in the browser.</li></ul>
 <h2>Licence and attribution</h2>
 <ul><li>Data: <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL-1.0</a>. Credit “OpenPlaceRules” with a link to ${esc(SITE)}, keep each entry's <code>source.url</code>, and share derived databases under the same licence. Boundaries and geocodes: © OpenStreetMap contributors. Details in <a href="../data/ATTRIBUTION.md">ATTRIBUTION.md</a>.</li>
 <li>Spec: CC-BY-4.0. Code: MIT. Every API file carries <code>licence</code>, <code>attribution</code> and <code>terms</code> fields.</li>
@@ -862,6 +865,8 @@ Places publish https://<their-domain>/.well-known/place-rules.json. This site al
 - [Changes feed](${SITE}/changes.xml): new, expiring and ended rules
 - One page per place: ${SITE}/p/<id>/ (machine copy at ${SITE}/p/<id>/rules.json)
 - [Static JSON API v1](${SITE}/developers/): ${SITE}/api/v1/index.json, places.json, places/<id>.json, countries/<cc>.json, near/<floor(lat)>/<floor(lng)>.json; OpenAPI 3.1 at ${SITE}/api/v1/openapi.json; CORS enabled
+- [Place Rules Android sample app](https://github.com/openplacerules/android-sample): open-source Kotlin/Compose reference app using the near tiles plus 8 neighbours, offline cache, MIT, no tracking; releases at https://github.com/openplacerules/android-sample/releases
+- [validate-action](https://github.com/openplacerules/validate-action): GitHub Action that validates a place-rules.json
 - MCP server (stdio): check_place_rules, search_place_rules, get_place_rule, validate_place_rules_file
 
 ## For places

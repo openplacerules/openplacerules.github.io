@@ -3,6 +3,16 @@
   "updates": [
     {
       "date": "2026-11-29",
+      "id": "slim-tile-index-and-sample-apps",
+      "title": "Smaller tile index and sample apps",
+      "summary": "/api/v1/near/index.json is now a short list of tile keys such as \"13/100\" with url_template, tile_size, count and generated_at, instead of a URL and count for every tile. The tile files themselves are unchanged. /developers/ now links the open-source Place Rules Android sample app (Kotlin/Compose, near tiles plus 8 neighbours, offline cache, MIT, no tracking) and the validate-action GitHub Action.",
+      "links": [
+        "/developers/#sample-apps",
+        "/api/v1/near/index.json"
+      ]
+    },
+    {
+      "date": "2026-11-29",
       "id": "static-api-v1-and-validator",
       "title": "Static JSON API v1 and a file validator",
       "summary": "New read-only API at /api/v1/, rebuilt with the site: every place, one place, one jurisdiction, and 1° near tiles for nearby lookups, described by an OpenAPI 3.1 file and served with CORS open to any site. A developer guide has curl, JavaScript and Python examples. A new /validate/ page checks a place-rules.json against the JSON Schema in your browser, uploads nothing, and explains how to publish and verify the file. Older endpoints such as /api/stats.json and /data/ keep working.",
