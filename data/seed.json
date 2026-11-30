@@ -1843,24 +1843,25 @@
    },
    "geometry": null,
    "rules": {
-    "drones": "prohibited"
+    "drones": "prohibited",
+    "recording": "restricted"
    },
    "zones": [],
-   "summary": "Drones, paragliders and any small aircraft are banned; no flyovers (Ministry of Culture rules, RM 216-2018-MC art. 19). Secondary source.",
-   "effective_or_reported_date": "2026-11-05",
+   "summary": "Official visitor conduct rules: flights \"with paragliders, drones or any type of small aircraft\" are prohibited (rule 25). Tripods, stands and extensions for cameras or phones are not allowed (rule 5), and filming or photography for advertising is not allowed (rule 16). Personal photos are not restricted by these rules.",
+   "effective_or_reported_date": "2018",
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": null,
+   "lifecycle_note": "Rules from the Regulation for sustainable use and tourist visits (RM 216-2018-MC, art. 19.2).",
    "source": {
-    "url": "https://cuscoperu.site/en/what-not-to-bring-to-machu-picchu/",
-    "publisher": "cuscoperu.site (summarising Peru Ministry of Culture rules)",
-    "found_via": null,
-    "type": "secondary"
+    "url": "https://www.machupicchu.gob.pe/normas-de-conducta/",
+    "publisher": "Ministerio de Cultura del Peru (Machupicchu: Normas de Conducta)",
+    "found_via": "https://cuscoperu.site/en/what-not-to-bring-to-machu-picchu/",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "toronto-sidewalks-and-cycle-tracks",
@@ -14843,7 +14844,7 @@
     "recording": "restricted"
    },
    "zones": [],
-   "summary": "Residents closed this private lane to tourists; photographing geiko and maiko without permission is not allowed.",
+   "summary": "Residents ask tourists not to enter this private lane (Kosode-koji) and have closed it to tourists. \"It is inappropriate to take photos of geiko and maiko without permission\"; the site asks visitors to respect this photo ban.",
    "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
@@ -14852,12 +14853,12 @@
    "lifecycle_note": null,
    "source": {
     "url": "https://gionminami.jp/?page_id=578",
-    "publisher": "Gion Minami (residents' site supported by Kyoto city)",
-    "found_via": null,
-    "type": "secondary"
+    "publisher": "Gion-Machi South District Council (Gion Minami residents' site, supported by Kyoto city)",
+    "found_via": "https://gionminami.jp/?page_id=578",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "singapore-national-drone-rules",
@@ -15443,7 +15444,7 @@
      "drones": "restricted (separate aerial-photography approval via Drone One-Stop)"
     }
    ],
-   "summary": "Seoul's Hangang drone park (27,000 m², open since 2016): hobby drones up to 25 kg with free advance online booking; 08:00-16:00 Oct-Mar, 08:00-18:00 Apr-Sep, no flights after sunset; under 150 m, line of sight, not over crowds. Camera-equipped drones need separate aerial-photography approval.",
+   "summary": "Seoul's Hangang drone park at Gwangnaru (27,000 m², open since 25 Jun 2016): hobby drones up to 25 kg, individuals by advance online booking, groups of 30 or more by approval. Hours 08:00-16:00 (Oct-Mar) and 08:00-18:00 (Apr-Sep), no flights after sunset; fly below 150 m within line of sight and not over crowds. Drones fitted with a camera need separate aerial-photography approval via the Drone One-Stop portal.",
    "effective_or_reported_date": "2016-06-25",
    "status": "in_force",
    "effective_from": null,
@@ -15452,12 +15453,12 @@
    "lifecycle_note": null,
    "source": {
     "url": "https://hangang.seoul.go.kr/www/contents/760.do?mid=512",
-    "publisher": "Seoul Future Hangang Headquarters (official)",
-    "found_via": "https://www.seoulwindow.com/en/guides/drone-rules-korea-seoul/",
-    "type": "secondary"
+    "publisher": "Seoul Future Hangang Headquarters (Hangang drone park)",
+    "found_via": "https://hangang.seoul.go.kr/www/contents/760.do?mid=512",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "hangang-parks-seoul-drones",
@@ -15479,7 +15480,7 @@
     "drones": "prohibited"
    },
    "zones": [],
-   "summary": "The Hangang park area is a zone where unapproved drone flights are prohibited (punishable under the Aviation Safety Act); hobby drones up to 25 kg may use the Gwangnaru drone park, elsewhere flight approval (and aerial-photography approval for camera drones) via MOLIT's Drone One-Stop portal is required.",
+   "summary": "The Hangang park area is a zone where unapproved drone flights are prohibited, punishable under the Aviation Safety Act. Hobby drones up to 25 kg may use the Gwangnaru drone park; elsewhere, flight approval from MOLIT's Drone One-Stop portal is needed, plus aerial-photography approval for any drone fitted with a camera.",
    "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
@@ -15488,12 +15489,12 @@
    "lifecycle_note": null,
    "source": {
     "url": "https://hangang.seoul.go.kr/www/bbsPost/7/530/detail.do?mid=590",
-    "publisher": "Seoul Future Hangang Headquarters (official FAQ)",
-    "found_via": null,
-    "type": "secondary"
+    "publisher": "Seoul Future Hangang Headquarters (FAQ: Can I fly a drone in Hangang Park?)",
+    "found_via": "https://hangang.seoul.go.kr/www/bbsPost/7/530/detail.do?mid=590",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "gimpo-international-airport-control-zone-seoul",
@@ -15522,21 +15523,21 @@
     "drones": "restricted"
    },
    "zones": [],
-   "summary": "Airfield control zones extend 9.3 km; unauthorized flight in a control zone that disrupts aircraft is a criminal offence.",
-   "effective_or_reported_date": "2026-01",
+   "summary": "Airfield control zones (9.3 km radius), including Gimpo's, require permission before any drone flight, whatever the drone's weight or purpose; apply through the Drone One-Stop portal. Drone detection systems operate around airports.",
+   "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": null,
+   "lifecycle_note": "Correction 2026-11-30: the earlier wording about criminal penalties came from a secondary guide and is not on the official page checked.",
    "source": {
-    "url": "https://www.seoulwindow.com/en/guides/drone-rules-korea-seoul/",
-    "publisher": "Seoul Window (secondary)",
-    "found_via": null,
-    "type": "secondary"
+    "url": "https://drone.onestop.go.kr/introduce/systemintro1",
+    "publisher": "Ministry of Land, Infrastructure and Transport (Drone One-Stop portal)",
+    "found_via": "https://www.seoulwindow.com/en/guides/drone-rules-korea-seoul/",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "angkor-archaeological-park",
