@@ -2,6 +2,16 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2026-11-30",
+      "id": "secondary-entries-checked",
+      "title": "22 entries moved to official sources, six still secondary",
+      "summary": "We checked the 28 entries that cited only news reports or guides and found the official page for 22 of them. Each now quotes only what that page says, so several are narrower than before. Yarra City Council has not banned smart glasses: the minutes show a request for a report, so the entry is now marked as proposed. The HMCTS, ATG and Irish courts pages do not mention glasses, so only their stated recording rules are shown. Fremont's robot permit now runs through October 2027. Six entries have no official page we could fetch and say so in their notes: ICE, UK Comic Con, the Senedd, Punjab, West Virginia and Angkor.",
+      "links": [
+        "/p/yarra-city-council-pools-gyms-playgrounds-and-childcare/",
+        "/p/fremont-ca-doordash-robot-encroachment-permit/"
+      ]
+    },
+    {
       "date": "2026-11-29",
       "id": "one-route-for-venues",
       "title": "One route for venues: Verify this entry",

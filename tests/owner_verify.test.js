@@ -39,6 +39,8 @@ test('domain rule: official host or its parents only; lookalikes, suffixes, shar
   assert.ok(V.matchDomain('innerwest.nsw.gov.au', official('i', 'https://yoursay.innerwest.nsw.gov.au/x')).ok);
   assert.ok(!V.matchDomain('nsw.gov.au', official('i', 'https://yoursay.innerwest.nsw.gov.au/x')).ok);
   assert.ok(!V.matchDomain('amazonaws.com', official('s', 'https://bucket.s3.amazonaws.com/a.pdf')).ok, 'shared platform');
+  assert.ok(!V.matchDomain('culver-city.legistar.com', official('s', 'https://culver-city.legistar.com/LegislationDetail.aspx?ID=1')).ok, 'council agenda host');
+  assert.ok(!V.matchDomain('korea.kr', official('s', 'https://www.korea.kr/news/policyNewsView.do?newsId=1')).ok, 'national government portal');
   assert.ok(!V.matchDomain('news.example', { id: 'n', source: { url: 'https://news.example/a', type: 'secondary' } }).ok, 'secondary source');
   assert.ok(V.matchDomain('venue.example', { id: 'w', website: 'https://www.venue.example/', source: { url: 'https://news.example/a', type: 'secondary' } }).ok, 'official website field');
   // every real entry with an official source can be verified from its own source host
