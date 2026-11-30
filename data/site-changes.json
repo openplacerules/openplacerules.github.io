@@ -3,6 +3,17 @@
   "updates": [
     {
       "date": "2026-11-30",
+      "id": "chains-and-proposed-status",
+      "title": "Chains and operators count only at their own sites; new proposed status",
+      "summary": "101 entries that cover many sites with one representative point (theatre groups, clubs, gym chains, court and school systems, exam rooms) now apply only at their own sites. They no longer decide nearby lookups by distance from that point, so a chain drawn at central London no longer makes the area \"not permitted\". Six of them list sites from their official pages (for example The Park, Queensway, and the four Tate galleries) and count there. Near me shows the rest under \"Chains and operators with rules here\". A new status, proposed, marks rules the official record shows under consideration, not adopted: Yarra City Council, and the Culver City and Concord delivery-robot items. The API adds applies_at, sites and tile operators (API 1.2.0); existing fields keep their meaning.",
+      "links": [
+        "/p/atg-theatres-uk/",
+        "/p/yarra-city-council-pools-gyms-playgrounds-and-childcare/",
+        "/developers/#chains-and-operators"
+      ]
+    },
+    {
+      "date": "2026-11-30",
       "id": "phase-11-high-traffic-places",
       "title": "28 high-traffic places added",
       "summary": "New entries for theme parks (the Disney parks in Florida, California, Hong Kong, Shanghai and Tokyo, Universal Studios Japan, Ocean Park), stadiums and events (Allianz Arena, Anfield, Lambeau Field, Madison Square Garden, Wimbledon, the Masters), landmarks and towers (Sydney Opera House, BridgeClimb, Empire State Building, CN Tower, Space Needle, Golden Gate Bridge, Christ the Redeemer, Table Mountain Cableway, Petra), Cologne and Milan cathedrals, Pisa, the Grand Egyptian Museum, teamLab Planets and Heathrow. Each quotes the place's own policy page; anything the page does not cover is marked not stated.",
