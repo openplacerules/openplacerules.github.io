@@ -69,7 +69,7 @@ test('near: display copy never grants permission, distances format, cards escape
 test('near: real data has enough located entries and every located entry gets a finite distance', () => {
   const seed = require('../lib/registry').loadPublished(path.join(root, 'data'));
   const r = near.nearest(seed.entries, BKK[0], BKK[1], { today: '2000-01-01' });
-  assert.strictEqual(r.length, seed.entries.filter((e) => near.pointOf(e)).length);
+  assert.strictEqual(r.length, seed.entries.filter((e) => near.isOwnSites(e) ? near.sitesOf(e).length : near.pointOf(e)).length);
   assert.ok(r.length >= seed.entries.length * 0.6, 'most entries have coordinates');
   assert.ok(r.every((x) => Number.isFinite(x.km)));
 });
@@ -96,4 +96,21 @@ test('near: the built /near/ page asks before locating, sends nothing, and is li
   assert.ok(fs.readFileSync(path.join(out, 'index.html'), 'utf8').includes('href="near/">Near me</a>'), 'home page links /near/');
   assert.ok(fs.readFileSync(path.join(out, 'sitemap.xml'), 'utf8').includes('<loc>https://example.test/near/</loc>'));
   assert.ok(!/presale|pre-sale|deflationary|\btoken sale\b|airdrop|cryptocurrency/i.test(html), 'no token talk');
+});
+
+test('near: chains and operators are listed separately and count only at their listed sites', () => {
+  const seed = require('../lib/registry').loadPublished(path.join(root, 'data'));
+  for (const e of seed.entries) { const bare = Object.assign({}, e); delete bare.applies_at; assert.strictEqual(near.isOwnSites(e), core.isOwnSites(e), e.id); assert.strictEqual(near.isOwnSites(bare), core.isOwnSites(bare), 'detected ' + e.id); }
+  const CX = [51.5074, -0.1278]; // Charing Cross
+  const main = near.nearest(seed.entries, CX[0], CX[1], { today: '2026-12-01' });
+  assert.ok(!main.some((x) => near.isOwnSites(x.e) && !x.site), 'no chain by its representative point in the main list');
+  const jk = main.find((x) => x.e.id === 'jeremy-king-restaurants-london');
+  assert.ok(jk && jk.site.name === 'The Park' && jk.km > 3, 'Jeremy King listed at The Park, Queensway, not at central London');
+  const chains = near.chainsNear(seed.entries, CX[0], CX[1], { today: '2026-12-01' });
+  for (const id of ['atg-theatres-uk', 'soho-house-uk', 'courts-and-tribunals-of-england-and-wales-hmcts']) assert.ok(chains.some((x) => x.e.id === id), id);
+  assert.ok(!chains.some((x) => x.e.id === 'jeremy-king-restaurants-london'), 'a chain with a nearby listed site is in the main list instead');
+  const card = near.cardHtml(chains[0].e, chains[0].km, '../', { chain: true });
+  assert.match(card, /Applies only at .*own sites/);
+  const prop = near.cardHtml({ id: 'p', name: 'P', status: 'proposed', rules: {}, source: {} }, 1, '../');
+  assert.match(prop, /Proposed, not in force/);
 });

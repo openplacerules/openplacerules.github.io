@@ -1681,5 +1681,70 @@
   "lat": 51.39614,
   "lng": -0.2261,
   "osm_name": "All England Club Community Sports Ground, Grand Drive, West Barnes, London Borough of Merton, Greater London, England, SW20 9NB, United Kingdom"
+ },
+ "Queensway, London W2 3RX": {
+  "lat": 51.51047,
+  "lng": -0.18723,
+  "osm_name": "Queensway, Bayswater Road, Kensal Town, Bayswater, City of Westminster, Greater London, England, W2 4RH, United Kingdom"
+ },
+ "Tate Modern, Bankside, London": {
+  "lat": 51.50743,
+  "lng": -0.09934,
+  "osm_name": "Tate Modern, Bankside, Southwark, London Borough of Southwark, Greater London, England, SE1 9TG, United Kingdom"
+ },
+ "Tate Britain, Millbank, London": {
+  "lat": 51.49112,
+  "lng": -0.12782,
+  "osm_name": "Tate Britain, Millbank, Tachbrook Estate, Millbank, City of Westminster, Greater London, England, SW1P 4RG, United Kingdom"
+ },
+ "RIBA North, Mann Island, Liverpool": {
+  "lat": 53.40351,
+  "lng": -2.99365,
+  "osm_name": "RIBA North, Mann Island, Waterfront, Vauxhall, Liverpool, Liverpool City Region, England, L3 1AH, United Kingdom"
+ },
+ "Tate St Ives, Porthmeor, St Ives": {
+  "lat": 50.21455,
+  "lng": -5.48478,
+  "osm_name": "Porthmeor Beach & Tate Gallery, Porthmeor Hill, Carbis Bay, St. Ives, Kernow / Cornwall, England, TR26 1JU, United Kingdom"
+ },
+ "Op\u00e9ra Bastille, Paris": {
+  "lat": 48.8515,
+  "lng": 2.37074,
+  "osm_name": "Op\u00e9ra Bastille, Rue de Lyon, Quartier des Quinze-Vingts, Paris 12e Arrondissement, Paris, \u00cele-de-France, France m\u00e9tropolitaine, 75012, France"
+ },
+ "Getty Villa, Pacific Palisades": {
+  "lat": 34.04498,
+  "lng": -118.56502,
+  "osm_name": "The Getty Villa, 17985, Pacific Coast Highway, Los Angeles County, California, 90272, United States"
+ },
+ "Dirksen Federal Building, Chicago": {
+  "lat": 41.87884,
+  "lng": -87.62897,
+  "osm_name": "Dirksen Federal Building and US Courthouse, 219, South Dearborn Street, Financial District, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60604, United States"
+ },
+ "327 South Church Street, Rockford, Illinois": {
+  "lat": 42.26972,
+  "lng": -89.09836,
+  "osm_name": "Stanley J. Roszkowski Federal Courthouse, 327, South Church Street, Downtown Rockford, Rockford, Rockford Township, Winnebago County, Illinois, 61101, United States"
+ },
+ "Kluczynski Federal Building, Chicago": {
+  "lat": 41.87846,
+  "lng": -87.6299,
+  "osm_name": "Kluczynski Federal Building, 230, South Dearborn Street, Financial District, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60604, United States"
+ },
+ "801 Warrenville Road, Lisle, Illinois": {
+  "lat": 41.80826,
+  "lng": -88.0638,
+  "osm_name": "801, Warrenville Road, Lisle, DuPage County, Illinois, 60532, United States"
+ },
+ "Tokyo Disneyland, Urayasu": {
+  "lat": 35.63266,
+  "lng": 139.88142,
+  "osm_name": "\u6771\u4eac\u30c7\u30a3\u30ba\u30cb\u30fc\u30e9\u30f3\u30c9, \u821e\u6d5c(\u5927\u5b57), \u821e\u6d5c, \u6d66\u5b89\u5e02, \u5343\u8449\u770c, 279-0031, \u65e5\u672c"
+ },
+ "Tokyo DisneySea, Urayasu": {
+  "lat": 35.62726,
+  "lng": 139.88441,
+  "osm_name": "\u6771\u4eac\u30c7\u30a3\u30ba\u30cb\u30fc\u30b7\u30fc, \u821e\u6d5c(\u5927\u5b57), \u821e\u6d5c, \u6d66\u5b89\u5e02, \u5343\u8449\u770c, 279-0031, \u65e5\u672c"
  }
 }

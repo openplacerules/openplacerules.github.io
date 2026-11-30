@@ -3,7 +3,7 @@
   "jsonSchemaDialect": "https://json-schema.org/draft/2020-12/schema",
   "info": {
     "title": "OpenPlaceRules static API",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "summary": "Read-only JSON files describing what public sources say about camera glasses, recording, AI capture, robots and drones at places.",
     "description": "Every endpoint is a static file generated when the site is built, served by GitHub Pages over HTTPS with `Access-Control-Allow-Origin: *`. There is no query string, no authentication and no rate limit beyond the host's. Data is informational, not legal advice or permission: an omitted activity is unspecified and never means allowed, and local law and on-site signs prevail. Data licence ODbL-1.0; please credit \"OpenPlaceRules\" and keep the per-entry source links. See https://openplacerules.org/developers/.",
     "termsOfService": "https://openplacerules.org/terms.html",
@@ -627,11 +627,7 @@
             "$ref": "#/components/schemas/Rules"
           },
           "status": {
-            "type": [
-              "string",
-              "null"
-            ],
-            "description": "in_force, in_force_temporary, starts_soon, ..."
+            "$ref": "#/components/schemas/EntryStatus"
           },
           "effective_from": {
             "$ref": "#/components/schemas/PartialDate"
@@ -679,6 +675,16 @@
           },
           "owner_verification": {
             "$ref": "#/components/schemas/OwnerVerification"
+          },
+          "applies_at": {
+            "$ref": "#/components/schemas/AppliesAt"
+          },
+          "sites": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Site"
+            },
+            "description": "Added in API 1.2.0. Listed sites for own_sites entries (often empty: the registry has no site locations for most chains). Always empty for area entries."
           }
         },
         "additionalProperties": false
@@ -742,11 +748,7 @@
             "$ref": "#/components/schemas/Rules"
           },
           "status": {
-            "type": [
-              "string",
-              "null"
-            ],
-            "description": "in_force, in_force_temporary, starts_soon, ..."
+            "$ref": "#/components/schemas/EntryStatus"
           },
           "expires": {
             "$ref": "#/components/schemas/PartialDate"
@@ -763,9 +765,18 @@
           "match": {
             "enum": [
               "point",
-              "area"
+              "area",
+              "site",
+              "operator"
             ],
-            "description": "point: the entry's map point is in this tile; area: only its circle or polygon touches it."
+            "description": "point: the entry's map point is in this tile; area: only its circle or polygon touches it. site (API 1.2.0): a listed site of a chain or operator lies in this tile; lat/lng and site give that site. operator (API 1.2.0): only in the tile's operators list."
+          },
+          "applies_at": {
+            "$ref": "#/components/schemas/AppliesAt"
+          },
+          "site": {
+            "$ref": "#/components/schemas/Site",
+            "description": "Added in API 1.2.0. For match \"site\": the listed site in this tile (lat/lng are this site's)."
           }
         },
         "additionalProperties": false
@@ -872,7 +883,7 @@
             "$ref": "#/components/schemas/PartialDate"
           },
           "status": {
-            "type": "string"
+            "$ref": "#/components/schemas/EntryStatus"
           },
           "effective_from": {
             "$ref": "#/components/schemas/PartialDate"
@@ -909,6 +920,21 @@
           },
           "owner_verification": {
             "$ref": "#/components/schemas/OwnerVerification"
+          },
+          "applies_at": {
+            "$ref": "#/components/schemas/AppliesAt"
+          },
+          "sites": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "description": "A Site plus coordinates_source (how the coordinates were made).",
+              "required": [
+                "name",
+                "lat",
+                "lng"
+              ]
+            }
           }
         },
         "additionalProperties": true,
@@ -983,6 +1009,9 @@
                     "type": "string"
                   },
                   "missing_tiles": {
+                    "type": "string"
+                  },
+                  "chains_and_operators": {
                     "type": "string"
                   }
                 }
@@ -1242,14 +1271,22 @@
               },
               "count": {
                 "type": "integer",
-                "minimum": 1
+                "minimum": 0,
+                "description": "Number of entries in places. Can be 0 (API 1.2.0) when the tile holds only operators."
               },
               "places": {
                 "type": "array",
                 "items": {
                   "$ref": "#/components/schemas/TilePlace"
                 },
-                "minItems": 1
+                "description": "Entries that apply in this tile: venue and area entries, and chains or operators only through a listed site in this tile (match \"site\"). Use these to decide what applies near a point."
+              },
+              "operators": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/TilePlace"
+                },
+                "description": "Added in API 1.2.0. Chains and operators (applies_at own_sites) with no listed sites whose representative point is in this tile. They apply only at their own sites: list them separately (for example as 'Chains and operators with rules here') and never use them to decide what applies across the tile or at a point. Chains with listed sites appear in places at those sites instead."
               }
             }
           }
@@ -1320,6 +1357,62 @@
           "rules_from_owner": {
             "type": "boolean",
             "description": "True when the rules come from the owner's own valid place-rules.json."
+          }
+        }
+      },
+      "EntryStatus": {
+        "enum": [
+          "in_force",
+          "in_force_temporary",
+          "starts_soon",
+          "proposed",
+          null
+        ],
+        "description": "Entry status. in_force; in_force_temporary (in force for a limited time); starts_soon (adopted, not yet in force); proposed (added in API 1.2.0: the official record shows the rule under consideration, not adopted; it never decides a lookup). Clients should treat any value other than in_force and in_force_temporary as not in force."
+      },
+      "AppliesAt": {
+        "enum": [
+          "area",
+          "own_sites"
+        ],
+        "description": "Added in API 1.2.0. own_sites: a chain, operator or system (multi-site entry, organisation-wide rule, exam rooms, a court or school system) whose rule applies only at its own sites. Its lat/lng is a representative point, not a site: do not apply it by distance from that point and do not let it decide what applies across an area. Use its listed sites instead. area: every other entry (a venue point, a mapped circle or polygon, or an area-wide law)."
+      },
+      "Site": {
+        "type": "object",
+        "required": [
+          "name",
+          "lat",
+          "lng"
+        ],
+        "additionalProperties": false,
+        "description": "Added in API 1.2.0. One site of a chain or operator, from an address or name printed on an official page. Coordinates are an OpenStreetMap geocode of that address.",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "address": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "lat": {
+            "type": "number",
+            "minimum": -90,
+            "maximum": 90
+          },
+          "lng": {
+            "type": "number",
+            "minimum": -180,
+            "maximum": 180
+          },
+          "address_source": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "uri",
+            "description": "Official page that gives the site's name or address."
           }
         }
       }

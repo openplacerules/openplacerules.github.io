@@ -199,7 +199,7 @@ const copyJs = `<script>document.addEventListener('click',function(ev){var b=ev.
 function badgeBox(e) {
   const sn = venueBadge.snippets(e, SITE), st = venueBadge.badgeStatus(e);
   return `<div class="box" id="badge"><b>Badge for your website</b>
-<p class="muted" style="margin:.3em 0">Status: <b>${st === 'owner-verified' ? 'verified by owner' + (OV(e) && OV(e).verified_at ? ' on ' + esc(OV(e).verified_at) : '') : 'listed'}</b>. ${st === 'owner-verified' ? 'This place proved control of its domain.' : 'This place is listed from a public source. It becomes verified by owner once the place <a href="../../verify/?id=' + encodeURIComponent(e.id) + '">verifies it</a> (free, automatic, no account needed).'} The badge links back to this page. It is not an endorsement and not legal advice. <a href="../../badges/">What the badge means</a>.</p>
+<p class="muted" style="margin:.3em 0">Status: <b>${st === 'owner-verified' ? 'verified by owner' + (OV(e) && OV(e).verified_at ? ' on ' + esc(OV(e).verified_at) : '') : st === 'proposed' ? 'listed, proposed (not in force)' : 'listed'}</b>. ${st === 'owner-verified' ? 'This place proved control of its domain.' : 'This place is listed from a public source. It becomes verified by owner once the place <a href="../../verify/?id=' + encodeURIComponent(e.id) + '">verifies it</a> (free, automatic, no account needed).'} The badge links back to this page. It is not an endorsement and not legal advice. <a href="../../badges/">What the badge means</a>.</p>
 <p><a href="${esc(sn.page)}"><img src="../../badge/${encodeURIComponent(e.id)}.svg" alt="${esc(sn.alt)}" height="20"></a></p>
 <label for="badge-html-${esc(e.id)}"><b>HTML</b></label> <button type="button" class="btn alt" data-copy="badge-html-${esc(e.id)}">Copy HTML</button>
 <textarea id="badge-html-${esc(e.id)}" readonly rows="3" style="width:100%;font:13px ui-monospace,monospace">${esc(sn.html)}</textarea>
@@ -230,17 +230,20 @@ for (const e of entries) {
   const checkUrl = L.lat != null ? `../../check.html?lat=${L.lat}&lng=${L.lng}&a=${top || 'recording'}` : null;
   const embed = `<a href="${url}"><img src="${url}badge.svg" alt="${esc(e.name)} — ${esc(ans)} (OpenPlaceRules)"></a>`;
   const zones = (e.zones || []).length ? `<div class="box"><b>Zones</b><ul>${e.zones.map((z) => `<li>${esc(z.zone || z.name || z.id || 'zone')}: ${esc(Object.entries(z.rules || z).filter(([k]) => ACTS.includes(k)).map(([k, v]) => sourceStates(k, v)).join('; '))}</li>`).join('')}</ul></div>` : '';
-  const life = [e.status && `Status: ${esc(e.status.replace(/_/g, ' '))}`, e.effective_from && `from ${esc(e.effective_from)}`, e.expires && `until ${esc(e.expires)}`, e.temporary && 'temporary rule'].filter(Boolean).join(' · ');
+  const sitesList = core.sitesOf(e);
+  const ownBox = core.isOwnSites(e) ? `<div class="box"><b>Applies only at its own sites.</b> This is a chain, operator or system entry: the rule applies at ${esc(e.name)}'s own sites, not across the area around its map point${L.lat != null ? ' (the map point is representative only)' : ''}. Nearby lookups count it only at listed sites.${sitesList.length ? `<ul>${sitesList.map((x) => `<li>${esc(x.name)}${x.address ? ', ' + esc(x.address) : ''}${x.address_source ? ` (<a href="${esc(x.address_source)}" rel="nofollow noopener">address source</a>)` : ''}</li>`).join('')}</ul>` : ' The registry has no site locations for it yet.'}</div>` : '';
+  const proposedBox = e.status === 'proposed' ? `<div class="box" style="border-left:6px solid #b45309;background:#fef3c7"><b>Proposed, not in force.</b> The official record shows this rule under consideration, not adopted. It is listed so you can follow it; it does not decide any lookup.</div>` : '';
+  const life = [e.status && `Status: ${esc(e.status === 'proposed' ? 'proposed (not in force)' : e.status.replace(/_/g, ' '))}`, e.effective_from && `from ${esc(e.effective_from)}`, e.expires && `until ${esc(e.expires)}`, e.temporary && 'temporary rule'].filter(Boolean).join(' · ');
   const jsonld = { '@context': 'https://schema.org', '@type': 'WebPage', name: q, url, description: desc, dateModified: e.retrieved || seed.generated,
     about: Object.assign({ '@type': 'Place', name: e.name, address: { '@type': 'PostalAddress', addressRegion: e.region || undefined, addressCountry: e.country } },
       L.lat != null ? { geo: { '@type': 'GeoCoordinates', latitude: L.lat, longitude: L.lng } } : {}),
     isBasedOn: e.source && e.source.url, license: 'https://opendatacommons.org/licenses/odbl/1-0/' };
   const body = `<p class="muted"><a href="../../c/${e.country.toLowerCase()}/">${esc(cname(e.country))}</a>${e.region ? ' · ' + esc(e.region) : ''} · ${esc(String(e.kind).replace(/_/g, ' '))}</p>
 <h1>${esc(q)}</h1>
-<p style="font-size:18px">${esc(e.summary)}</p>${e.lifecycle_note ? `<p class="muted"><b>Note:</b> ${esc(e.lifecycle_note)}</p>` : ''}
+${proposedBox}<p style="font-size:18px">${esc(e.summary)}</p>${e.lifecycle_note ? `<p class="muted"><b>Note:</b> ${esc(e.lifecycle_note)}</p>` : ''}
 <div class="rules">${chips}</div>
 <p class="muted">${ownerLine(e, 2)} “Not stated” never means allowed: local law and on-site signs still apply.${life ? '<br>' + life : ''}</p>
-${zones}
+${ownBox}${zones}
 <div class="box"><b>Source</b>: <a href="${esc(e.source && e.source.url)}" rel="nofollow noopener">${esc((e.source && e.source.publisher) || (e.source && e.source.url))}</a> (${esc((e.source && e.source.type) || 'source')}; retrieved ${esc(e.retrieved || '')})</div>
 <p class="muted"><a href="${esc(correctionHref(e, url))}">Report a correction</a> if this entry is wrong or out of date. It opens a prefilled GitHub issue. Work here? <a href="../../verify/?id=${encodeURIComponent(e.id)}">Verify this entry</a> instead (free, automatic, no account needed).</p>
 <div class="box"><b>Share this rule</b><br>${shareRow(url, q + ' ' + ans + '.')}
@@ -255,7 +258,8 @@ ${widgetBox(e)}`;
   const ogAlt = `${e.name} (${cname(e.country)}): ${ACTS.map((a) => `${SHORT[a]} ${ruleOf(e, a) === 'unspecified' ? 'not stated' : displayVal(ruleOf(e, a)).replace('source: ', '')}`).join(', ')}. OpenPlaceRules share card.`;
   write(rel, page({ rel, title, desc, body, jsonld, depth: 2, ogImage: `/og/${e.id}.png`, ogAlt }));
   write(`badge/${e.id}.svg`, venueBadge.venueBadgeSvg(venueBadge.badgeStatus(e), e.name, OV(e) && OV(e).verified_at));
-  write(`p/${e.id}/badge.svg`, badgeSvg(top ? LABEL[top].split(' /')[0].toLowerCase() : 'place rules', top ? displayVal(ruleOf(e, top)) : 'none', COLOR[top ? ruleOf(e, top) : 'unspecified']));
+  write(`p/${e.id}/badge.svg`, e.status === 'proposed' ? badgeSvg(top ? LABEL[top].split(' /')[0].toLowerCase() : 'place rules', 'proposed, not in force', '#92400e')
+    : badgeSvg(top ? LABEL[top].split(' /')[0].toLowerCase() : 'place rules', top ? displayVal(ruleOf(e, top)) : 'none', COLOR[top ? ruleOf(e, top) : 'unspecified']));
   write(`p/${e.id}/card.html`, `<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;width:1200px;height:630px;background:#111;color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:60px 70px;box-sizing:border-box;display:flex;flex-direction:column}
 .k{font-size:28px;color:#9cf}.q{font-size:${q.length > 70 ? 50 : 60}px;line-height:1.08;font-weight:800;margin:18px 0 26px}.a{display:inline-block;font-size:56px;font-weight:900;padding:10px 30px;border-radius:18px;text-transform:uppercase;align-self:flex-start}
 .s{font-size:26px;color:#ccc;margin-top:auto}</style></head><body><div class="k">OpenPlaceRules · ${esc(cname(e.country))}</div><div class="q">${esc(q)}</div>
@@ -307,7 +311,7 @@ function run(){if(!data||!pos||!Number.isFinite(pos.lat))return;const a=sel.valu
 const col={prohibited:'#c0392b',restricted:'#b9770e',allowed:'#1e8449'}[r.answer]||'#7f8c8d';
 const shown={allowed:'source: permitted',restricted:'source: restricted',prohibited:'source: not permitted',unknown:'no rule found'};document.getElementById('h').textContent=(LABEL[a])+' here: '+(shown[r.answer]||r.answer);
 document.getElementById('where').textContent=pos.lat+', '+pos.lng+' · confidence: '+r.confidence;
-document.getElementById('out').innerHTML='<div class="box" style="border-left:6px solid '+col+'"><p>'+esc(r.explanation)+'</p>'+(r.matches.slice(0,5).map(m=>'<div>• <a href="p/'+encodeURIComponent(m.id)+'/">'+esc(m.name)+'</a>: '+esc(m.value)+' ('+esc(m.state)+')</div>').join(''))+'<p class="muted">'+esc(r.disclaimer)+'</p></div>';
+document.getElementById('out').innerHTML='<div class="box" style="border-left:6px solid '+col+'"><p>'+esc(r.explanation)+'</p>'+(r.matches.slice(0,5).map(m=>'<div>• <a href="p/'+encodeURIComponent(m.id)+'/">'+esc(m.name)+'</a>: '+esc(m.value)+' ('+esc(m.state.replace(/_/g,' '))+(m.site?', at '+esc(m.site):'')+')</div>').join(''))+((r.chains_and_operators||[]).length?'<p><b>Chains and operators with rules here</b> <span class="muted">(apply only at their own sites, not at this spot unless you are at one of them)</span></p>'+r.chains_and_operators.slice(0,8).map(m=>'<div class="muted">• <a href="p/'+encodeURIComponent(m.id)+'/">'+esc(m.name)+'</a>: '+esc(m.value||'not stated')+'</div>').join(''):'')+'<p class="muted">'+esc(r.disclaimer)+'</p></div>';
 const u=location.origin+location.pathname+'?lat='+pos.lat+'&lng='+pos.lng+'&a='+a,t=LABEL[a]+' here: '+(shown[r.answer]||r.answer);
 history.replaceState(null,'','?lat='+pos.lat+'&lng='+pos.lng+'&a='+a);const s=document.getElementById('share');s.style.display='block';
 s.innerHTML='<b>Share this check</b><br><a class="btn alt" href="https://x.com/intent/post?text='+encodeURIComponent(t)+'&url='+encodeURIComponent(u)+'">X</a><a class="btn alt" href="https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(u)+'">LINE</a><a class="btn alt" href="https://wa.me/?text='+encodeURIComponent(t+' '+u)+'">WhatsApp</a><a class="btn" href="./#'+pos.lat+','+pos.lng+',15">Map</a>';}
@@ -329,7 +333,7 @@ details.near-fb{background:#fff;border:1px solid #e3e3e3;border-radius:10px;padd
 .near-dist{flex:none;font-weight:700;color:#c2410c;font-size:14px;white-space:nowrap}.near-dist.cw{color:#666;font-weight:600}
 .near-sum{margin:6px 0}.near-rules{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
 .near-rule{border-radius:8px;padding:4px 9px;color:#fff;font-size:13px}.near-rule b{font-weight:700}
-.near-unset{font-size:13px}.near-links{font-size:14px;margin-top:6px;overflow-wrap:anywhere}
+.near-unset{font-size:13px}.near-scope{font-size:13px;background:#f5f5f4;border-left:3px solid #78716c;padding:4px 8px;margin:6px 0;border-radius:4px}.near-proposed{background:#fef3c7;border-left-color:#b45309}.near-links{font-size:14px;margin-top:6px;overflow-wrap:anywhere}
 #near-more{width:100%}h2{font-size:19px;margin:22px 0 4px}
 @media(min-width:700px){.near-go{display:inline-block;width:auto;padding:12px 22px}}</style>`;
   const located = entries.filter((e) => e.location && e.location.lat != null).length;
@@ -349,6 +353,7 @@ details.near-fb{background:#fff;border:1px solid #e3e3e3;border-radius:10px;padd
 <div id="near-status" class="near-status" role="status" aria-live="polite" hidden></div>
 <ul class="near-list" id="near-list"></ul>
 <button type="button" class="near-btn" id="near-more" hidden>Show 20 more</button>
+<div id="near-chains"></div>
 <div id="near-cw"></div>
 <p class="muted">${located} of ${entries.length} entries have a map point. Entries without one are shown as country-wide rules. Distances are straight-line from a representative point, so a large area may cover you even if its point is far away. <b>Informational only, not legal advice.</b> “Not stated” never means allowed; local law and on-site signs still apply. For an exact spot, use <a href="../check.html">Can I record here?</a></p>
 <script src="../growth/near.js"></script>` }));
@@ -444,9 +449,9 @@ write('embed.html', `<!doctype html><html lang="en"><head><meta charset="utf-8">
 const L=${JSON.stringify(LABEL)},C=${JSON.stringify(COLOR)},P=new URLSearchParams(location.search),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 fetch('data/seed.json').then(r=>r.json()).then(d=>{const o=document.getElementById('o');let h='';
 if(P.get('id')){const e=d.entries.find(x=>x.id===P.get('id'));if(!e){o.textContent='Unknown place';return}
-h='<b>'+esc(e.name)+'</b><br>'+Object.keys(e.rules).map(a=>L[a]+': <span class="v" style="background:'+C[e.rules[a]]+'">'+e.rules[a]+'</span>').join(' ')+'<br><a target="_blank" rel="noopener" href="p/'+encodeURIComponent(e.id)+'/">Source &amp; details</a>';}
+h='<b>'+esc(e.name)+'</b>'+(e.status==='proposed'?' <span class="m">· proposed, not in force</span>':'')+(e.applies_at==='own_sites'?' <span class="m">· applies only at its own sites</span>':'')+'<br>'+Object.keys(e.rules).map(a=>L[a]+': <span class="v" style="background:'+C[e.rules[a]]+'">'+e.rules[a]+'</span>').join(' ')+'<br><a target="_blank" rel="noopener" href="p/'+encodeURIComponent(e.id)+'/">Source &amp; details</a>';}
 else{const a=L[P.get('a')]?P.get('a'):'camera_glasses',r=PlaceRulesCore.check(d.entries,{lat:+P.get('lat'),lng:+P.get('lng'),activity:a});
-var shown={allowed:'source: permitted',restricted:'source: restricted',prohibited:'source: not permitted',unknown:'no rule found'};h='<b>'+L[a]+' here:</b> <span class="v" style="background:'+(C[r.answer]||'#7f8c8d')+'">'+(shown[r.answer]||r.answer)+'</span><br>'+esc(r.explanation).slice(0,180)+'<br><a target="_blank" rel="noopener" href="check.html?lat='+r.query.lat+'&lng='+r.query.lng+'&a='+a+'">Details</a>';}
+var shown={allowed:'source: permitted',restricted:'source: restricted',prohibited:'source: not permitted',unknown:'no rule found'};h='<b>'+L[a]+' here:</b> <span class="v" style="background:'+(C[r.answer]||'#7f8c8d')+'">'+(shown[r.answer]||r.answer)+'</span><br>'+esc(r.explanation).slice(0,180)+(r.chains_and_operators&&r.chains_and_operators.length?'<br><span class="m">'+r.chains_and_operators.length+' chain/operator rule(s) nearby apply only at their own sites.</span>':'')+'<br><a target="_blank" rel="noopener" href="check.html?lat='+r.query.lat+'&lng='+r.query.lng+'&a='+a+'">Details</a>';}
 o.className='';o.innerHTML=h+' <span class="m">· <a target="_blank" rel="noopener" href="./">OpenPlaceRules</a> · not legal advice · <a target="_blank" rel="noopener" href="terms.html">Terms</a></span>';}).catch(()=>{document.getElementById('o').textContent='Rules unavailable'});
 </script></body></html>`);
 const stamp = String(seed.generated || TODAY).slice(0, 10);
@@ -642,6 +647,7 @@ for (const e of ownerVerified) { // per-domain badge for owner-verified places: 
 {
   write('badges/listed.svg', venueBadge.venueBadgeSvg('listed'));
   write('badges/owner-verified.svg', venueBadge.venueBadgeSvg('owner-verified'));
+  write('badges/proposed.svg', venueBadge.venueBadgeSvg('proposed'));
   const ex = entries.find((e) => e.id === 'rijksmuseum') || entries.find((e) => venueBadge.badgeStatus(e) === 'listed') || entries[0];
   const sn = venueBadge.snippets(ex, SITE);
   const claimIssue = `${REPO}/issues/new?template=claim.md&labels=claim`;
@@ -662,6 +668,7 @@ for (const e of ownerVerified) { // per-domain badge for owner-verified places: 
 <h2>The two statuses</h2>
 <table><tr><th>Status</th><th>Meaning</th></tr>
 <tr><td><img src="listed.svg" alt="listed" height="20"></td><td><b>listed</b>: reported from a public source and unverified by the owner. This is every entry until its place completes a claim.</td></tr>
+<tr><td><img src="proposed.svg" alt="proposed, not in force" height="20"></td><td><b>proposed, not in force</b>: a listed entry whose official record shows the rule only under consideration (for example a council resolution to get a report), not adopted. It never decides a lookup.</td></tr>
 <tr><td><img src="owner-verified.svg" alt="verified by owner" height="20"></td><td><b>verified by owner</b>: the operator proved control of the place's official domain on <a href="../verify/">/verify/</a>. A place's own badge also shows the date, for example “verified by owner ✓ 2026-12-01”. If the place also publishes a valid <code>/.well-known/place-rules.json</code>, its own rules replace the reported ones.</td></tr></table>
 <p class="muted">The status is read at build time from each entry's <code>verification</code> field. An entry is verified by owner only when a committed record in <code>data/owner/</code> backs it, written by the automated check. Right now ${ownerVerified.length ? ownerVerified.length + ' place' + (ownerVerified.length === 1 ? ' is' : 's are') + ' verified by owner' : 'no place is verified by owner yet'}. The image URL and the status value <code>owner-verified</code> stay the same. The badge image updates by itself when the status changes, so you never need to change the snippet.</p>
 <h2>How to become verified by owner</h2>
@@ -833,7 +840,11 @@ for p in nearest(13.7500, 100.4913):  # Bangkok
 <ul><li>A tile is keyed by <code>lat = floor(latitude)</code> and <code>lng = floor(longitude)</code>, and covers <code>[lat, lat+1) × [lng, lng+1)</code>. For example, Bangkok (13.75, 100.49) is <a href="../api/v1/near/13/100.json"><code>/near/13/100.json</code></a> and Sydney (−33.87, 151.21) is <code>/near/-34/151.json</code>.</li>
 <li>An entry is listed in the tile that holds its map point (<code>"match": "point"</code>) and in every tile its circle or polygon touches (<code>"match": "area"</code>). An area match means "may apply here": fetch the place file and test its geometry for an exact answer.</li>
 <li>For the nearest places, read the tile and its 8 neighbours (lng wraps at ±180). Each tile lists the neighbours that exist. Empty tiles are not published and return 404. <a href="../api/v1/near/index.json"><code>near/index.json</code></a> is a small list of every published tile key (<code>"13/100"</code>, ...) plus <code>url_template</code>, <code>tile_size</code>, <code>count</code> and <code>generated_at</code>, so an app can skip tiles that do not exist.</li>
-<li>Entries with no point and no area (exam boards, nationwide rules) are in no tile; get them from <code>/countries/{cc}.json</code>.</li></ul>
+<li>Entries with no point and no area (exam boards, nationwide rules) are in no tile; get them from <code>/countries/{cc}.json</code>.</li>
+<li>Chains and operators (<code>"applies_at": "own_sites"</code>) are in a tile's <code>places</code> only where one of their listed sites lies (<code>"match": "site"</code>, with the site's <code>lat</code>/<code>lng</code> and a <code>site</code> object). If they have no listed sites, their representative point puts them in the tile's separate <code>operators</code> list. Show those as “Chains and operators with rules here” and never use them to decide what applies across an area. A tile can now have <code>"count": 0</code> when it holds only operators.</li></ul>
+<h2 id="chains-and-operators">Chains, operators and the <code>applies_at</code> field (API 1.2.0)</h2>
+<p>Some entries cover many sites but carry one representative point: a theatre group, a members' club, a gym chain, a court or school system, exam rooms. Their rules apply only at their own sites, not across the city around that point. Every place record now has <code>applies_at</code>: <code>"area"</code> (a venue point, a mapped circle or polygon, or an area-wide law) or <code>"own_sites"</code>, and <code>sites</code>: the sites an official page names, each <code>{name, address, lat, lng, address_source}</code> (coordinates are an OpenStreetMap geocode of that address). Most chains have no listed sites yet, so they never match a point. Right now ${entries.filter(core.isOwnSites).length} entries are <code>own_sites</code> and ${entries.filter((e) => core.isOwnSites(e) && core.sitesOf(e).length).length} of them list sites. <code>GET /api/check</code> and the MCP tool count them only within ${core.SITE_REACH_M} m of a listed site (<code>"match": "site"</code>) and list the rest under <code>chains_and_operators</code>, which never decides the answer. All fields are additions: existing fields keep their meaning.</p>
+<h2 id="status">Status values</h2><p><code>status</code> is one of <code>in_force</code>, <code>in_force_temporary</code>, <code>starts_soon</code> (adopted, not yet in force) or <code>proposed</code> (new in API 1.2.0: the official record shows the rule under consideration, not adopted; ${entries.filter((e) => e.status === 'proposed').length} entries today). Only in-force entries decide a lookup. Treat any other value as not in force.</p>
 <h2>curl</h2><pre data-example="curl">${esc(curl)}</pre>
 <h2>JavaScript (fetch)</h2><p class="muted">Works in browsers and Node 18+.</p><pre data-example="js">${esc(js)}</pre>
 <h2>Python</h2><pre data-example="python">${esc(py)}</pre>

@@ -47,7 +47,7 @@ test('claim flow: start, fail, publish token, verify, owner overrides reported e
   const [s, c] = await post('/api/claims', { domain: 'museum.test', entry_id: 'westminster-abbey' });
   assert.equal(s, 201); assert.match(c.token, /^pr-/); assert.ok(c.instructions.dns.includes(c.token));
   const [, before] = await get('/api/check?lat=51.4995&lng=-0.1275&activity=recording');
-  assert.ok(['restricted', 'prohibited'].includes(before.answer), before.answer); assert.equal(before.decided_by, 'reported');
+  assert.equal(before.answer, 'restricted'); assert.equal(before.decided_by, 'reported');
   const [, fail] = await post(`/api/claims/${c.id}/verify`, {}); assert.equal(fail.ok, false);
   sites.sites['museum.test'].home = `<meta name="place-rules-verification" content="${c.token}">`;
   const [, ok] = await post(`/api/claims/${c.id}/verify`, {}); assert.equal(ok.ok, true); assert.equal(ok.method, 'meta');

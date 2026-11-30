@@ -1,7 +1,7 @@
 {
  "dataset": "OpenPlaceRules seed",
  "version": "0.2.0",
- "generated": "2026-11-30T05:14:09+0000",
+ "generated": "2026-11-30T05:27:43+0000",
  "notice": "Every entry is reported from a public source and is UNVERIFIED BY THE OWNER of the place. Not legal advice. Coordinates for multi-site entries are a representative point only; admin boundaries are simplified OpenStreetMap polygons.",
  "count": 467,
  "entries": [
@@ -39,7 +39,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "polk-county-public-schools",
@@ -75,7 +77,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "new-york-state-unified-court-system-all-state-and-local-cour",
@@ -111,7 +115,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "philadelphia-first-judicial-district-courthouses",
@@ -148,7 +154,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "marine-corps-installations-east-mcb-camp-lejeune",
@@ -184,7 +192,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "u-s-district-court-for-the-western-district-of-wisconsin",
@@ -256,7 +266,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "sat-test-centers-college-board",
@@ -293,7 +305,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "royal-caribbean-ships-onboard-zones",
@@ -374,7 +388,9 @@
     "type": "secondary"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "courts-and-tribunals-of-england-and-wales-hmcts",
@@ -410,7 +426,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "gcse-and-a-level-exam-rooms-jcq",
@@ -446,7 +464,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "atg-theatres-uk",
@@ -482,7 +502,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "soho-house-uk",
@@ -519,7 +541,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "jeremy-king-restaurants-london",
@@ -556,7 +580,18 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "applies_at": "own_sites",
+   "sites": [
+    {
+     "name": "The Park",
+     "address": "Queensway, London W2 3RX",
+     "lat": 51.51047,
+     "lng": -0.18723,
+     "address_source": "https://www.theparkrestaurant.com/visit-us/",
+     "coordinates_source": "OpenStreetMap Nominatim geocode of the site name/address printed on the official page"
+    }
+   ]
   },
   {
    "id": "uk-comic-con-monopoly-events",
@@ -593,7 +628,9 @@
     "type": "secondary"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "senedd-siambr-welsh-parliament-debating-chamber",
@@ -665,7 +702,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "city-of-sydney-pools",
@@ -701,7 +740,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "yarra-city-council-pools-gyms-playgrounds-and-childcare",
@@ -725,11 +766,11 @@
    "zones": [],
    "summary": "Proposed, not in force. On 8 Sep 2026 the Council resolved to \"obtain a report before the end of this calendar year\" on updating its conditions of entry and other policies \"to ban the use of smart glasses\" at its leisure centres and all council-run childcare centres and playgrounds, with carve-outs for deaf, low-vision or disabled users. No ban has been adopted in the official record checked.",
    "effective_or_reported_date": "2026-09-08",
-   "status": "starts_soon",
+   "status": "proposed",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": "Correction 2026-11-30: the earlier entry (ABC News) said smart glasses were barred. The official minutes show only a resolution to get a report on a possible ban, so the entry now shows it as proposed. The 10 Nov 2026 meeting page has no smart-glasses item.",
+   "lifecycle_note": "Correction 2026-11-30: the earlier entry (ABC News) said smart glasses were barred. The official minutes show only a resolution to get a report on a possible ban, so the entry now shows it as proposed. The 10 Nov 2026 meeting page has no smart-glasses item. Status set to proposed on 2026-11-30 (the registry's new status for rules the official record shows under consideration, not adopted).",
    "source": {
     "url": "https://www.yarracity.vic.gov.au/sites/default/files/2026-09/ordinary_council_meeting_minutes_-_tuesday_8_september_2026.pdf",
     "publisher": "Yarra City Council (Ordinary Council Meeting minutes, 8 September 2026, item 8.5)",
@@ -737,7 +778,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "brisbane-city-council-public-pools",
@@ -780,7 +823,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "early-childhood-education-and-care-services-australia-staff",
@@ -852,7 +897,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "victoria-government-schools-adults-and-visitors",
@@ -888,7 +935,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "city-of-canterbury-bankstown-leisure-and-aquatic-centres",
@@ -924,7 +973,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "oslo-municipal-schools",
@@ -961,7 +1012,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "punjab-province-pakistan",
@@ -1034,7 +1087,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "csat-exam-rooms-south-korea",
@@ -1106,7 +1161,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "bd-gyms-5-gyms-dublin-and-laois",
@@ -1148,7 +1205,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "flyefit-22-gyms-in-dublin-cork-and-galway",
@@ -1185,7 +1244,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "west-wood-club-6-dublin-clubs",
@@ -1231,7 +1292,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "sistine-chapel",
@@ -1716,7 +1779,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "stonehenge",
@@ -1788,7 +1853,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "national-trust-land-and-properties",
@@ -1824,7 +1891,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "machu-picchu-llaqta-historic-sanctuary",
@@ -10269,13 +10338,13 @@
     "robots": "restricted"
    },
    "zones": [],
-   "summary": "City Council item of 10 Aug 2026: staff recommended approving a one-year pilot for robotic personal delivery devices and authorizing a Service Operator User Agreement and Administrative Operating Regulations. Operators would need a business license, a Public Works Street Use Permit, insurance and fees, and must follow the regulations.",
+   "summary": "Proposed in the official record. City Council item of 10 Aug 2026: staff recommended approving a one-year pilot for robotic personal delivery devices and authorizing a Service Operator User Agreement and Administrative Operating Regulations. Under the proposal, operators would need a business license, a Public Works Street Use Permit, insurance and fees, and must follow the regulations.",
    "effective_or_reported_date": "2026-08-10",
-   "status": "in_force",
+   "status": "proposed",
    "effective_from": null,
    "expires": "2027-08",
    "temporary": true,
-   "lifecycle_note": "The official file shows the staff recommendation; the Council's vote is not shown on that page. Local press reported approval.",
+   "lifecycle_note": "Status proposed (2026-11-30): the official Legistar file 26-937, re-read on 2026-11-30, shows the item on the 10 Aug 2026 agenda with no final action or vote result recorded. Local press reported approval, but the official page does not show it, so the registry does not treat the pilot as in force.",
    "source": {
     "url": "https://culver-city.legistar.com/LegislationDetail.aspx?FullText=1&GUID=8337FD20-515F-451D-84A9-3CBF19CE6C04&ID=8162872",
     "publisher": "City of Culver City (Council file 26-937, 10 Aug 2026)",
@@ -10406,13 +10475,13 @@
     "robots": "restricted"
    },
    "zones": [],
-   "summary": "The City Council agenda for 13 Aug 2019 (item 5.e) lists for consideration \"a Resolution authorizing the City Manager to enter into Delivery Robot Encroachment Permit Agreements.\" Robots in the public right-of-way need such an agreement. The agenda does not give the resolution number, the outcome or the permit terms (not stated).",
+   "summary": "Proposed in the official record. The City Council agenda for 13 Aug 2019 (item 5.e) lists \"Considering – adoption of a Resolution authorizing the City Manager to enter into Delivery Robot Encroachment Permit Agreements\", recommended by the Director of Community and Economic Development. The agenda does not give the outcome, the resolution number or the permit terms (not stated).",
    "effective_or_reported_date": "2019-08-13",
-   "status": "in_force",
+   "status": "proposed",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": "The adopted resolution (reported as No. 19-44) and its terms (liability, insurance, monitoring) were not found on the City's site; they are no longer shown as fact.",
+   "lifecycle_note": "Status proposed (2026-11-30): only the agenda item is online; the minutes for 13 Aug 2019 were not found on the City's site (AgendaCenter minutes link returns 404). The adopted resolution (reported as No. 19-44) and its terms were not found, so adoption is not shown as fact.",
    "source": {
     "url": "https://www.cityofconcord.org/AgendaCenter/ViewFile/Agenda/_08132019-483",
     "publisher": "City of Concord (City Council agenda, 13 Aug 2019, item 5.e)",
@@ -12198,7 +12267,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "hat-noppharat-tharamu-ko-phi-phi-national-park",
@@ -12439,7 +12510,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "national-diet-building-drone-act-zone",
@@ -14786,7 +14859,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "ueno-park-ueno-onshi-koen",
@@ -15494,7 +15569,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "gimpo-international-airport-control-zone-seoul",
@@ -19603,7 +19680,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "new-zealand-public-conservation-land-doc",
@@ -19639,7 +19718,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "parks-canada-places-all-national-parks-and-sites",
@@ -19675,7 +19756,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "banff-national-park",
@@ -19747,7 +19830,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "washington-dc-flight-restricted-zone-15-mile-inner-ring",
@@ -20326,7 +20411,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "disneyland-resort-anaheim-faa-security-tfr-6-6925",
@@ -62806,7 +62893,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "new-zealand-drones-near-aerodromes",
@@ -67697,7 +67786,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "sat-school-day-college-board",
@@ -67735,7 +67826,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "british-museum",
@@ -67856,7 +67949,42 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "applies_at": "own_sites",
+   "sites": [
+    {
+     "name": "Tate Modern",
+     "address": "Bankside, London SE1 9TG",
+     "lat": 51.50743,
+     "lng": -0.09934,
+     "address_source": "https://www.tate.org.uk/visit/tate-modern",
+     "coordinates_source": "OpenStreetMap Nominatim geocode of the site name/address printed on the official page"
+    },
+    {
+     "name": "Tate Britain",
+     "address": "Millbank, London SW1P 4RG",
+     "lat": 51.49112,
+     "lng": -0.12782,
+     "address_source": "https://www.tate.org.uk/visit/tate-britain",
+     "coordinates_source": "OpenStreetMap Nominatim geocode of the site name/address printed on the official page"
+    },
+    {
+     "name": "Tate Liverpool + RIBA North (temporary home while the Royal Albert Dock gallery is redeveloped)",
+     "address": "Mann Island, Liverpool L3 1BP",
+     "lat": 53.40351,
+     "lng": -2.99365,
+     "address_source": "https://www.tate.org.uk/visit/tate-liverpool",
+     "coordinates_source": "OpenStreetMap Nominatim geocode of the site name/address printed on the official page"
+    },
+    {
+     "name": "Tate St Ives",
+     "address": "Porthmeor Beach, St Ives, Cornwall TR26 1TG",
+     "lat": 50.21455,
+     "lng": -5.48478,
+     "address_source": "https://www.tate.org.uk/visit/tate-st-ives",
+     "coordinates_source": "OpenStreetMap Nominatim geocode of the site name/address printed on the official page"
+    }
+   ]
   },
   {
    "id": "victoria-and-albert-museum-v-a",
@@ -68069,7 +68197,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "edinburgh-castle",
@@ -68260,7 +68390,26 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "applies_at": "own_sites",
+   "sites": [
+    {
+     "name": "Palais Garnier",
+     "address": "Place de l'Opéra, 75009 Paris",
+     "lat": 48.87209,
+     "lng": 2.33233,
+     "address_source": "https://www.operadeparis.fr/en/visits/palais-garnier",
+     "coordinates_source": "OpenStreetMap Nominatim geocode of the site name/address printed on the official page"
+    },
+    {
+     "name": "Opéra Bastille",
+     "address": "Place de la Bastille, 75012 Paris",
+     "lat": 48.8515,
+     "lng": 2.37074,
+     "address_source": "https://www.operadeparis.fr/en/visits/palais-garnier",
+     "coordinates_source": "OpenStreetMap Nominatim geocode of the site name/address printed on the official page"
+    }
+   ]
   },
   {
    "id": "museo-nacional-del-prado",
@@ -68512,7 +68661,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "uffizi-galleries",
@@ -68774,7 +68925,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "staatliche-museen-zu-berlin",
@@ -68810,7 +68963,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "j-paul-getty-museum-getty-center-and-getty-villa",
@@ -68847,7 +69002,26 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "applies_at": "own_sites",
+   "sites": [
+    {
+     "name": "Getty Center",
+     "address": "1200 Getty Center Drive, Los Angeles, CA 90049",
+     "lat": 34.07702,
+     "lng": -118.47401,
+     "address_source": "https://www.getty.edu/visit/",
+     "coordinates_source": "OpenStreetMap Nominatim geocode of the site name/address printed on the official page"
+    },
+    {
+     "name": "Getty Villa",
+     "address": "17985 Pacific Coast Highway, Pacific Palisades, CA 90272",
+     "lat": 34.04498,
+     "lng": -118.56502,
+     "address_source": "https://www.getty.edu/visit/",
+     "coordinates_source": "OpenStreetMap Nominatim geocode of the site name/address printed on the official page"
+    }
+   ]
   },
   {
    "id": "san-francisco-museum-of-modern-art-sfmoma",
@@ -69872,7 +70046,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "the-metropolitan-museum-of-art",
@@ -69982,7 +70158,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "national-gallery-of-art-washington",
@@ -70628,7 +70806,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "musee-d-orsay",
@@ -70808,7 +70988,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-11-23",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "kruger-national-park",
@@ -71062,7 +71244,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-11-23",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "club-guy-roni",
@@ -72325,7 +72509,42 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "applies_at": "own_sites",
+   "sites": [
+    {
+     "name": "Everett McKinley Dirksen U.S. Courthouse",
+     "address": "219 S. Dearborn Street, Chicago, IL",
+     "lat": 41.87884,
+     "lng": -87.62897,
+     "address_source": "https://www.ilnd.uscourts.gov/_assets/_documents/Joint%20Courthouse%20Security%20Order.pdf",
+     "coordinates_source": "OpenStreetMap Nominatim geocode of the site name/address printed on the official page"
+    },
+    {
+     "name": "Stanley J. Roszkowski U.S. Courthouse",
+     "address": "327 S. Church Street, Rockford, IL",
+     "lat": 42.26972,
+     "lng": -89.09836,
+     "address_source": "https://www.ilnd.uscourts.gov/_assets/_documents/Joint%20Courthouse%20Security%20Order.pdf",
+     "coordinates_source": "OpenStreetMap Nominatim geocode of the site name/address printed on the official page"
+    },
+    {
+     "name": "Probation Office, John C. Kluczynski Federal Building (34th floor)",
+     "address": "John C. Kluczynski Federal Building, Chicago, IL",
+     "lat": 41.87846,
+     "lng": -87.6299,
+     "address_source": "https://www.ilnd.uscourts.gov/_assets/_documents/Joint%20Courthouse%20Security%20Order.pdf",
+     "coordinates_source": "OpenStreetMap Nominatim geocode of the site name/address printed on the official page"
+    },
+    {
+     "name": "Probation Office, Lisle",
+     "address": "801 Warrenville Road, Suite 753, Lisle, IL",
+     "lat": 41.80826,
+     "lng": -88.0638,
+     "address_source": "https://www.ilnd.uscourts.gov/_assets/_documents/Joint%20Courthouse%20Security%20Order.pdf",
+     "coordinates_source": "OpenStreetMap Nominatim geocode of the site name/address printed on the official page"
+    }
+   ]
   },
   {
    "id": "u-s-district-court-for-the-southern-district-of-iowa",
@@ -72362,7 +72581,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "u-s-district-court-for-the-northern-district-of-mississippi",
@@ -72399,7 +72620,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "u-s-district-court-for-the-southern-district-of-mississippi",
@@ -72436,7 +72659,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "u-s-district-court-for-the-middle-district-of-georgia",
@@ -72473,7 +72698,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "u-s-district-court-for-the-district-of-minnesota",
@@ -72510,7 +72737,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "u-s-district-court-for-the-district-of-south-carolina",
@@ -72547,7 +72776,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "u-s-district-court-for-the-northern-district-of-california",
@@ -72595,7 +72826,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "national-corvette-museum",
@@ -72740,7 +72973,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "california-state-parks-default",
@@ -72776,7 +73011,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "wembley-stadium",
@@ -73141,7 +73378,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "science-museum-london",
@@ -74137,7 +74376,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "sandwell-and-west-birmingham-nhs-trust",
@@ -74174,7 +74415,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "nottingham-university-hospitals-nhs-trust",
@@ -74211,7 +74454,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "memorial-sloan-kettering-cancer-center",
@@ -74248,7 +74493,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "community-memorial-hospitals",
@@ -74285,7 +74532,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "larkin-health",
@@ -74328,7 +74577,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "school-of-visual-arts",
@@ -74403,7 +74654,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "yeshiva-university",
@@ -74446,7 +74699,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "jesus-college-cambridge",
@@ -75177,7 +75432,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "national-5-higher-and-advanced-higher-exam-rooms-qualificati",
@@ -75213,7 +75470,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "hkdse-examination-rooms-hkeaa",
@@ -75250,7 +75509,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "hsc-exam-rooms-nesa-new-south-wales",
@@ -75286,7 +75547,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "gre-test-centres-ets",
@@ -75322,7 +75585,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "preact-and-preact-8-9-test-rooms-act",
@@ -75358,7 +75623,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "lsat-test-centres-lsac",
@@ -75394,7 +75661,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "psle-examination-venues-seab-singapore",
@@ -75430,7 +75699,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "gmat-test-centres-gmac",
@@ -75466,7 +75737,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "cfa-program-exam-testing-rooms-cfa-institute",
@@ -75502,7 +75775,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "cambridge-international-exam-rooms",
@@ -75538,7 +75813,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "common-test-for-university-admissions-exam-rooms-dnc-japan",
@@ -75574,7 +75851,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "prince-william-county-public-schools",
@@ -75611,7 +75890,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "boulder-valley-school-district",
@@ -75647,7 +75928,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "singapore-court-buildings-judiciary",
@@ -75683,7 +75966,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "federal-court-of-australia-court-premises",
@@ -75719,7 +76004,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "hong-kong-court-premises-judiciary",
@@ -75755,7 +76042,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "ontario-superior-court-of-justice-courthouses",
@@ -75792,7 +76081,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "scottish-courts-and-tribunals-scts",
@@ -75828,7 +76119,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "montgomery-county-judicial-facilities-pennsylvania",
@@ -75864,7 +76157,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "adams-county-judicial-facilities-pennsylvania",
@@ -75901,7 +76196,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "illinois-state-courthouses",
@@ -75938,7 +76235,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "asklepios-hospitals",
@@ -75974,7 +76273,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "mayo-clinic",
@@ -76010,7 +76311,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "nhs-university-hospitals-of-liverpool-group",
@@ -76047,7 +76350,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "melbourne-cricket-ground-mcg",
@@ -89242,7 +89547,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "inner-west-council-aquatic-and-recreation-centres",
@@ -89279,7 +89586,9 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "applies_at": "own_sites",
+   "sites": []
   },
   {
    "id": "inner-west-council-area-filming-and-photography-permits",
@@ -90063,7 +90372,26 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "applies_at": "own_sites",
+   "sites": [
+    {
+     "name": "Tokyo Disneyland",
+     "address": "Tokyo Disneyland, Maihama, Urayasu, Chiba",
+     "lat": 35.63266,
+     "lng": 139.88142,
+     "address_source": "https://www.tokyodisneyresort.jp/en/theme_park_terms_of_use.html",
+     "coordinates_source": "OpenStreetMap Nominatim geocode of the site name/address printed on the official page"
+    },
+    {
+     "name": "Tokyo DisneySea",
+     "address": "Tokyo DisneySea, Maihama, Urayasu, Chiba",
+     "lat": 35.62726,
+     "lng": 139.88441,
+     "address_source": "https://www.tokyodisneyresort.jp/en/theme_park_terms_of_use.html",
+     "coordinates_source": "OpenStreetMap Nominatim geocode of the site name/address printed on the official page"
+    }
+   ]
   },
   {
    "id": "universal-studios-japan",

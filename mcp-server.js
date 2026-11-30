@@ -72,7 +72,7 @@ const ready = resolveDb();
 
 const TOOLS = [
   { name: 'check_place_rules',
-    description: 'Answer "can I record / wear camera glasses / use AI capture / run a robot / fly a drone here?" for a lat/lng. Returns allowed | restricted | prohibited | unknown with sources. Owner-verified rules override reported ones. Unknown does NOT mean allowed. Reported entries are unverified by the place owner.',
+    description: 'Answer "can I record / wear camera glasses / use AI capture / run a robot / fly a drone here?" for a lat/lng. Returns allowed | restricted | prohibited | unknown with sources. Owner-verified rules override reported ones. Chains and operators (rules that apply only at their own sites) count only at their listed sites; the others nearby are returned in chains_and_operators and never decide the answer. Proposed rules are listed but never decide. Unknown does NOT mean allowed. Reported entries are unverified by the place owner.',
     inputSchema: { type: 'object', required: ['lat', 'lng'], properties: {
       lat: { type: 'number' }, lng: { type: 'number' },
       activity: { type: 'string', enum: reg.ACTIVITIES, default: 'recording' },

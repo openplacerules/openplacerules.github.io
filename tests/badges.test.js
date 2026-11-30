@@ -44,6 +44,8 @@ test('badge status: listed for reported entries, owner-verified only for owner f
   assert.strictEqual(badge.badgeStatus({ verification: 'verified by owner (dns, 2026-12-01)' }), 'owner-verified');
   assert.strictEqual(badge.badgeStatus({ verification: 'verified by owner (meta, 2026-12-01)', stale: true }), 'listed', 'stale owner file');
   assert.strictEqual(badge.badgeStatus({ verification: 'unverified; verified by owner later?' }), 'listed', 'prefix only');
+  assert.strictEqual(badge.badgeStatus({ verification: 'reported, unverified by owner', status: 'proposed' }), 'proposed', 'proposed entry');
+  assert.strictEqual(badge.badgeStatus({ verification: 'verified by owner (dns, 2026-12-01)', status: 'proposed' }), 'owner-verified');
   // the record scripts/verify_claim.js writes to data/owner/<domain>.json, run through the same merge the build uses
   const rec = { domain: 'museum.example', method: 'well-known', verified_at: '2026-12-01T00:00:00Z', fetched_at: '2026-12-01T00:00:00Z', file_url: 'https://museum.example/.well-known/place-rules.json',
     file: { place: { name: 'Example Museum' }, rules: { recording: 'restricted' }, updated: '2026-12-01' }, supersedes: ['rijksmuseum'] };
@@ -53,12 +55,12 @@ test('badge status: listed for reported entries, owner-verified only for owner f
   assert.deepStrictEqual(store.ownerToEntry(rec).verification.startsWith('verified by owner'), true);
   assert.strictEqual(badge.badgeStatus(owner), 'owner-verified');
   assert.ok(db.superseded.some((e) => e.id === 'rijksmuseum' && e.superseded_by === owner.id));
-  // every published seed entry today is listed
-  for (const e of registry.loadPublished(path.join(root, 'data')).entries) if (!/^verified/.test(e.verification || '')) assert.strictEqual(badge.badgeStatus(e), 'listed', e.id);
+  // every published seed entry today is listed (or proposed, when its official record shows only a proposal)
+  for (const e of registry.loadPublished(path.join(root, 'data')).entries) if (!/^verified/.test(e.verification || '')) assert.strictEqual(badge.badgeStatus(e), e.status === 'proposed' ? 'proposed' : 'listed', e.id);
 });
 
 test('badge SVGs are accessible, self-contained and readable', () => {
-  for (const st of ['listed', 'owner-verified']) assertValidBadge(badge.venueBadgeSvg(st, 'A & B <Museum>'), st, st);
+  for (const st of ['listed', 'owner-verified', 'proposed']) assertValidBadge(badge.venueBadgeSvg(st, 'A & B <Museum>'), st, st);
   assert.ok(badge.venueBadgeSvg('listed', 'A & B <Museum>').includes('A &amp; B &lt;Museum&gt;'), 'escaped name');
   assert.match(badge.venueBadgeSvg('owner-verified', 'X', '2026-12-01'), />verified by owner ✓ 2026-12-01<\/text>/);
   assert.doesNotMatch(badge.venueBadgeSvg('owner-verified', 'X', 'bad<date'), /bad/);
@@ -101,7 +103,7 @@ test('build: every entry gets /badge/<id>.svg and a "Badge for your website" box
     assert.ok(html.includes('<b>Badge for your website</b>'), e.id);
     assert.ok(html.includes(esc(sn.html)) && html.includes(esc(sn.markdown)), e.id + ' snippets');
     assert.ok(sn.html.includes(`href="${SITE}/p/${e.id}/"`) && sn.html.includes(`src="${SITE}/badge/${e.id}.svg"`) && /alt="[^"]+"/.test(sn.html), e.id);
-    assert.ok(html.includes(`Status: <b>${st}</b>`) && html.includes('href="../../badges/"') && html.includes('data-copy="badge-html-'), e.id);
+    assert.ok(html.includes(`Status: <b>${st === 'proposed' ? 'listed, proposed (not in force)' : st}</b>`) && html.includes('href="../../badges/"') && html.includes('data-copy="badge-html-'), e.id);
   }
   // generic badges survive alongside the per-entry ones
   for (const f of ['published.svg', 'verified.svg', 'camera-glasses-prohibited.svg']) assert.ok(fs.readFileSync(path.join(dir, 'badge', f), 'utf8').startsWith('<svg'), f);

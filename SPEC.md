@@ -120,7 +120,11 @@ A place that is already listed can be marked **verified by owner** without a new
 
 1. Collect entries whose geometry contains the point (circle: distance ≤ radius; polygon: point-in-polygon).
    Entries that only have a point fall back to a short reach (about 1 km for a venue) and are labelled low confidence.
-2. Drop entries that are expired, not yet in force, or stale.
+   Chains, operators and systems (registry field `applies_at: "own_sites"`) never match by distance from their
+   representative point: they match only within about 1 km of a site listed in `sites` (from an official page).
+   The others near the point are returned separately as `chains_and_operators` and do not decide the answer.
+2. Drop entries that are expired, not yet in force, proposed (registry status `proposed`: the official record
+   shows the rule under consideration, not adopted), or stale.
 3. If any owner-verified entry matches, decide from those only; otherwise from reported entries.
 4. Return the most restrictive matching value, with every match, its source and its verification status.
 

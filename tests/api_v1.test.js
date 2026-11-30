@@ -88,12 +88,20 @@ test('near tiles cover every located entry, and the tile index matches the files
   const tileOf = new Map();
   for (const k of onDisk) tileOf.set(k, read(`api/v1/near/${k}.json`));
   for (const [k, t] of tileOf) {
-    assert.strictEqual(`${t.tile.lat}/${t.tile.lng}`, k); assert.strictEqual(t.count, t.places.length); assert.ok(t.count > 0, 'no empty tiles');
+    assert.strictEqual(`${t.tile.lat}/${t.tile.lng}`, k); assert.strictEqual(t.count, t.places.length); assert.ok(t.count > 0 || t.operators.length > 0, 'no empty tiles');
+    assert.ok(Array.isArray(t.operators) && t.operators.every((o) => o.match === 'operator' && o.applies_at === 'own_sites'), 'operators list ' + k);
+    assert.ok(t.places.every((p) => p.applies_at === 'area' || p.match === 'site'), 'chains only through listed sites in ' + k);
     assert.deepStrictEqual(t.neighbours.map((n) => `${n.lat}/${n.lng}`).sort(), api.neighbourKeys(k).filter((n) => have.has(n)).sort(), 'neighbours ' + k);
   }
   let located = 0;
   for (const e of published.entries) {
     const L = e.location || {};
+    if (core.isOwnSites(e) && !e.geometry) { // chains and operators: sites in places, representative point in operators
+      for (const s of core.sitesOf(e)) { const t = tileOf.get(api.tileKey(s.lat, s.lng)); assert.ok(t && t.places.some((p) => p.id === e.id && p.match === 'site' && p.site), 'site match for ' + e.id); }
+      if (L.lat != null && !core.sitesOf(e).length) { const t = tileOf.get(api.tileKey(L.lat, L.lng)); assert.ok(t && t.operators.some((p) => p.id === e.id), 'operator listing for ' + e.id);
+        if (!core.sitesOf(e).some((s) => api.tileKey(s.lat, s.lng) === api.tileKey(L.lat, L.lng))) assert.ok(!t.places.some((p) => p.id === e.id), 'representative point is not a place match for ' + e.id); }
+      continue;
+    }
     if (L.lat != null) {
       located++;
       const t = tileOf.get(api.tileKey(L.lat, L.lng));
@@ -110,6 +118,9 @@ test('near tiles cover every located entry, and the tile index matches the files
     for (const k of api.tilesFor(e)) assert.ok(tileOf.get(k).places.some((p) => p.id === e.id), `${e.id} listed in ${k}`);
   }
   assert.ok(located > 300);
+  const lon = tileOf.get('51/-1');
+  for (const id of ['atg-theatres-uk', 'soho-house-uk', 'courts-and-tribunals-of-england-and-wales-hmcts']) { assert.ok(lon.operators.some((p) => p.id === id), id + ' in London operators'); assert.ok(!lon.places.some((p) => p.id === id), id + ' not a London place'); }
+  assert.ok(lon.places.some((p) => p.id === 'jeremy-king-restaurants-london' && p.match === 'site' && p.site.name === 'The Park'), 'listed site counts');
 });
 
 test('existing endpoints keep working', () => {
