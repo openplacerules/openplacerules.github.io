@@ -90656,10 +90656,10 @@
    "country": "GB",
    "region": "England",
    "location": {
-    "lat": 51.39614,
-    "lng": -0.2261,
+    "lat": 51.43385,
+    "lng": -0.21398,
     "precision": "landmark",
-    "geocode_query": "All England Club, Wimbledon",
+    "geocode_query": "Centre Court, Church Road, Wimbledon, London",
     "radius_m": null,
     "coordinates_source": null
    },

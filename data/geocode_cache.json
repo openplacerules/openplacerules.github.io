@@ -1746,5 +1746,10 @@
   "lat": 35.62726,
   "lng": 139.88441,
   "osm_name": "\u6771\u4eac\u30c7\u30a3\u30ba\u30cb\u30fc\u30b7\u30fc, \u821e\u6d5c(\u5927\u5b57), \u821e\u6d5c, \u6d66\u5b89\u5e02, \u5343\u8449\u770c, 279-0031, \u65e5\u672c"
+ },
+ "Centre Court, Church Road, Wimbledon, London": {
+  "lat": 51.43385,
+  "lng": -0.21398,
+  "osm_name": "Centre Court, Church Road, Wimbledon Village, London Borough of Merton, Greater London, England, SW19 5AG, United Kingdom"
  }
 }

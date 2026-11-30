@@ -120,7 +120,7 @@ add(name="Madison Square Garden, New York",
 
 add(name="The Championships, Wimbledon (All England Club)",
     kind="event", scope="venue", country="GB", region="England",
-    geo="All England Club, Wimbledon",
+    geo="Centre Court, Church Road, Wimbledon, London",  # "All England Club, Wimbledon" geocoded to the club's Raynes Park sports ground
     rules={"recording": "restricted"},
     summary="Wimbledon's security page says photographic equipment must not inconvenience others, flash photography from the stands is strictly forbidden, and camera lenses over 300 mm when extended, tripods and monopods may not be brought in. Photos, film and video recorded in the Grounds may not be sold or used commercially unless the AELTC authorises it. The Club tracks drones flying near the Grounds and shares details with the Metropolitan Police; a drone rule for visitors is not stated. Smart glasses are not stated.",
     status="in_force",
