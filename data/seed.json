@@ -366,7 +366,7 @@
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": null,
+   "lifecycle_note": "Secondary only: the rule comes from an internal ICE memo (18 Aug 2026) reported by the press; no public official copy was found on ice.gov or dhs.gov on 2026-11-30.",
    "source": {
     "url": "https://www.nytimes.com/2026/08/18/technology/ice-meta-smart-glasses.html",
     "publisher": "The New York Times",
@@ -374,7 +374,7 @@
     "type": "secondary"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "courts-and-tribunals-of-england-and-wales-hmcts",
@@ -585,7 +585,7 @@
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": null,
+   "lifecycle_note": "Secondary only: Monopoly Events' official site (monopolyevents.co.uk, including its terms and conditions) had no recording-device policy on 2026-11-30, and the UK Comic Con event site could not be reached. The rule is as reported by the BBC.",
    "source": {
     "url": "https://www.bbc.co.uk/news/articles/c204le0nvn3o",
     "publisher": "BBC News",
@@ -593,7 +593,7 @@
     "type": "secondary"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "senedd-siambr-welsh-parliament-debating-chamber",
@@ -621,7 +621,7 @@
    "effective_from": null,
    "expires": null,
    "temporary": true,
-   "lifecycle_note": "Applies until a review is complete; no end date published.",
+   "lifecycle_note": "Secondary only: the official Record (Public Accounts and Public Administration Committee, 9 Nov 2026) confirms a Llywydd letter on smart and AI-enhanced glasses but does not state its terms, and the letter itself was not found online on 2026-11-30. Press reports also say glasses may be used as teleprompters with notice. Applies until a review is complete; no end date published.",
    "source": {
     "url": "https://nation.cymru/news/smart-glasses-banned-in-senedd-until-further-notice/",
     "publisher": "Nation.Cymru",
@@ -629,7 +629,7 @@
     "type": "secondary"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "western-australia-public-schools",
@@ -989,7 +989,7 @@
    "effective_from": "2026-10-20",
    "expires": "2026-12-18",
    "temporary": true,
-   "lifecycle_note": "First 30-day order from 2026-10-20 (Dawn). Extension order issued 2026-11-19 under s.144 CrPC for 30 days, effective immediately, unless withdrawn earlier (Dunya News 2026-11-19; Express Tribune and Pakistan Observer 2026-11-20). Counting 30 days from 19 Nov gives a last day of 18 Dec 2026; the notification text itself was not found online, so the end date is derived, not published. Found by the refresher flagging the first expiry.",
+   "lifecycle_note": "First 30-day order from 2026-10-20 (Dawn). Extension order issued 2026-11-19 under s.144 CrPC for 30 days, effective immediately, unless withdrawn earlier (Dunya News 2026-11-19; Express Tribune and Pakistan Observer 2026-11-20). Counting 30 days from 19 Nov gives a last day of 18 Dec 2026; the notification text itself was not found online, so the end date is derived, not published. Found by the refresher flagging the first expiry. Secondary only: the Punjab government sites (punjab.gov.pk, home.punjab.gov.pk) could not be reached on 2026-11-30.",
    "source": {
     "url": "https://www.dunyanews.tv/en/Pakistan/983738-punjab-extends-ban-on-use-sale-of-cameraenabled-smart-glasses-other",
     "publisher": "Dunya News",
@@ -997,7 +997,7 @@
     "type": "secondary"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "canadian-department-of-national-defence-caf-secure-zones",
