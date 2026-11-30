@@ -393,24 +393,24 @@
    },
    "geometry": null,
    "rules": {
-    "camera_glasses": "prohibited"
+    "recording": "prohibited"
    },
    "zones": [],
-   "summary": "Meta's glasses are prohibited in criminal, civil and family courts and tribunals in England and Wales; they are taken at the entrance and returned on exit.",
-   "effective_or_reported_date": "2026-08-11",
+   "summary": "GOV.UK security guidance for court and tribunal buildings: \"You can take in phones and cameras, but you must not take photos or make videos with them.\" In custody suites most electronic items, such as phones and smart watches, must be handed in. Smart glasses are not mentioned on this page (not stated).",
+   "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": null,
+   "lifecycle_note": "Correction 2026-11-30: the earlier entry said Meta glasses are prohibited and taken at the entrance (The Guardian, 11 Aug 2026). That rule is not on the official GOV.UK page checked, so it is no longer shown as fact; only the stated photo and video rule is.",
    "source": {
-    "url": "https://www.theguardian.com/technology/2026/aug/11/meta-glasses-banned-from-courts-in-england-and-wales",
-    "publisher": "The Guardian",
-    "found_via": "https://vr.org/smart-glasses-bans",
-    "type": "secondary"
+    "url": "https://www.gov.uk/entering-court-or-tribunal-building",
+    "publisher": "GOV.UK (HM Courts & Tribunals Service): Going through security at a court or tribunal building",
+    "found_via": "https://www.theguardian.com/technology/2026/aug/11/meta-glasses-banned-from-courts-in-england-and-wales",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "gcse-and-a-level-exam-rooms-jcq",
@@ -465,24 +465,24 @@
    },
    "geometry": null,
    "rules": {
-    "camera_glasses": "restricted"
+    "recording": "prohibited"
    },
    "zones": [],
-   "summary": "Reported to ask wearers to remove camera glasses (at ATG, during performances).",
-   "effective_or_reported_date": "2026-08-06",
+   "summary": "ATG's help centre: \"For most productions, the use of cameras or phones during the production is not allowed unless encouraged by the cast. The recording of any event is prohibited.\" A camera may be brought in but must stay packed away during the show; for some productions cameras (including phone cameras) are not allowed in the venue. Camera glasses are not mentioned (not stated).",
+   "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": null,
+   "lifecycle_note": "Correction 2026-11-30: the earlier entry said ATG asks wearers to remove camera glasses (press report). ATG's official page does not mention glasses, so that is no longer shown as a rule; only the stated camera and recording rules are.",
    "source": {
-    "url": "https://www.theguardian.com/technology/2026/aug/06/restaurants-pubs-and-theatres-ban-metas-spy-glasses-over-privacy-fears",
-    "publisher": "The Guardian",
-    "found_via": "https://vr.org/smart-glasses-bans",
-    "type": "secondary"
+    "url": "https://help.atgtickets.com/hc/en-gb/articles/19504728735250-Can-I-take-a-camera-to-the-theatre",
+    "publisher": "ATG Tickets help centre (\"Can I take a camera to the theatre?\")",
+    "found_via": "https://www.theguardian.com/technology/2026/aug/06/restaurants-pubs-and-theatres-ban-metas-spy-glasses-over-privacy-fears",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "soho-house-uk",
@@ -501,24 +501,25 @@
    },
    "geometry": null,
    "rules": {
-    "camera_glasses": "restricted"
+    "recording": "prohibited",
+    "camera_glasses": "prohibited"
    },
    "zones": [],
-   "summary": "Reported to ask wearers to remove camera glasses (at ATG, during performances).",
-   "effective_or_reported_date": "2026-08-06",
+   "summary": "House Rules, section 8: \"No cameras, video or other recording devices, whether live-streaming or otherwise and whether on a mobile phone or another medium, may be used while in the Houses.\" Each House may take and confiscate a recording device and any photos or videos taken. Smart glasses are not named; as recording devices, their use is covered.",
+   "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": null,
+   "lifecycle_note": "Earlier summary was a copy error (it described ATG). Corrected from the official House Rules on 2026-11-30.",
    "source": {
-    "url": "https://www.theguardian.com/technology/2026/aug/06/restaurants-pubs-and-theatres-ban-metas-spy-glasses-over-privacy-fears",
-    "publisher": "The Guardian",
-    "found_via": "https://vr.org/smart-glasses-bans",
-    "type": "secondary"
+    "url": "https://www.sohohouse.com/terms-and-policies/house-rules",
+    "publisher": "Soho House (House Rules)",
+    "found_via": "https://www.theguardian.com/technology/2026/aug/06/restaurants-pubs-and-theatres-ban-metas-spy-glasses-over-privacy-fears",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "jeremy-king-restaurants-london",
@@ -537,24 +538,25 @@
    },
    "geometry": null,
    "rules": {
-    "camera_glasses": "restricted"
+    "camera_glasses": "prohibited",
+    "recording": "prohibited"
    },
    "zones": [],
-   "summary": "Reported to ask wearers to remove camera glasses (at ATG, during performances).",
-   "effective_or_reported_date": "2026-08-06",
+   "summary": "The Park, Queensway (a Jeremy King restaurant), FAQ \"May I wear Smart Glasses?\": \"the use of Meta Smart Glasses or any wearable device capable of recording photos, video or audio is not permitted within the restaurant.\" Other restaurants in the group were not checked on their own sites.",
+   "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": null,
+   "lifecycle_note": "Earlier summary was a copy error (it described ATG). Corrected from The Park's official FAQ on 2026-11-30; the official text covers The Park only.",
    "source": {
-    "url": "https://www.theguardian.com/technology/2026/aug/06/restaurants-pubs-and-theatres-ban-metas-spy-glasses-over-privacy-fears",
-    "publisher": "The Guardian",
-    "found_via": "https://vr.org/smart-glasses-bans",
-    "type": "secondary"
+    "url": "https://www.theparkrestaurant.com/visit-us/",
+    "publisher": "The Park (Jeremy King Restaurants), Visit Us FAQ",
+    "found_via": "https://www.theguardian.com/technology/2026/aug/06/restaurants-pubs-and-theatres-ban-metas-spy-glasses-over-privacy-fears",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "uk-comic-con-monopoly-events",
@@ -721,21 +723,21 @@
     "camera_glasses": "prohibited"
    },
    "zones": [],
-   "summary": "Smart glasses barred from council pools, gyms, playgrounds and childcare.",
-   "effective_or_reported_date": "2026-09",
-   "status": "in_force",
+   "summary": "Proposed, not in force. On 8 Sep 2026 the Council resolved to \"obtain a report before the end of this calendar year\" on updating its conditions of entry and other policies \"to ban the use of smart glasses\" at its leisure centres and all council-run childcare centres and playgrounds, with carve-outs for deaf, low-vision or disabled users. No ban has been adopted in the official record checked.",
+   "effective_or_reported_date": "2026-09-08",
+   "status": "starts_soon",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": null,
+   "lifecycle_note": "Correction 2026-11-30: the earlier entry (ABC News) said smart glasses were barred. The official minutes show only a resolution to get a report on a possible ban, so the entry now shows it as proposed. The 10 Nov 2026 meeting page has no smart-glasses item.",
    "source": {
-    "url": "https://www.abc.net.au/news/2026-09-09/yarra-council-bans-smart-glasses-from-pools-playgrounds/107132706",
-    "publisher": "ABC News",
-    "found_via": "https://vr.org/smart-glasses-bans",
-    "type": "secondary"
+    "url": "https://www.yarracity.vic.gov.au/sites/default/files/2026-09/ordinary_council_meeting_minutes_-_tuesday_8_september_2026.pdf",
+    "publisher": "Yarra City Council (Ordinary Council Meeting minutes, 8 September 2026, item 8.5)",
+    "found_via": "https://www.abc.net.au/news/2026-09-09/yarra-council-bans-smart-glasses-from-pools-playgrounds/107132706",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "brisbane-city-council-public-pools",
@@ -754,25 +756,31 @@
    },
    "geometry": null,
    "rules": {
-    "camera_glasses": "allowed",
-    "recording": "prohibited"
+    "recording": "prohibited",
+    "camera_glasses": "restricted"
    },
-   "zones": [],
-   "summary": "Bans filming people without consent at its public pools. Wearing the glasses is still allowed.",
-   "effective_or_reported_date": "2026-08",
+   "zones": [
+    {
+     "zone": "change rooms",
+     "recording": "prohibited",
+     "camera_glasses": "prohibited"
+    }
+   ],
+   "summary": "Conditions of entry, item 13: cameras, including phone, wearable and action cameras and other recording devices, \"must not be used in change rooms\"; \"Video recording, photography, or the capture of still images, including on devices such as smart glasses, is not permitted within these premises without prior consent.\" Wearing glasses is not addressed (not stated).",
+   "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": null,
+   "lifecycle_note": "Correction 2026-11-30: the earlier entry said wearing the glasses is still allowed (ABC News). The official conditions do not say that, so it is no longer shown.",
    "source": {
-    "url": "https://www.abc.net.au/news/2026-08-25/brisbane-bans-non-consensual-filming-at-public-pools/107075886",
-    "publisher": "ABC News",
-    "found_via": "https://vr.org/smart-glasses-bans",
-    "type": "secondary"
+    "url": "https://www.brisbane.qld.gov.au/parks-and-recreation/sports-and-leisure/find-pools-and-water-parks/pool-and-water-park-conditions-of-entry",
+    "publisher": "Brisbane City Council (Pool and water park conditions of entry)",
+    "found_via": "https://www.abc.net.au/news/2026-08-25/brisbane-bans-non-consensual-filming-at-public-pools/107075886",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "early-childhood-education-and-care-services-australia-staff",
@@ -1048,21 +1056,21 @@
     "camera_glasses": "prohibited"
    },
    "zones": [],
-   "summary": "Having smart glasses in the exam room voids that year's exam; wearing them also bars the student from the next year's test.",
-   "effective_or_reported_date": "2026-10",
+   "summary": "Ministry of Education notice for the 2027 CSAT (exam day 19 Nov 2026): all electronic devices, including AI smart glasses, are banned from exam rooms and must be handed in before period 1; anyone caught still holding one has that exam voided. Wearing AI glasses during the exam also bars the student from the next year's CSAT. Students must cooperate when invigilators check for smart glasses.",
+   "effective_or_reported_date": "2026-11-09",
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": null,
+   "lifecycle_note": "Stated for the 2027 CSAT held on 19 Nov 2026. Re-check before the next exam.",
    "source": {
-    "url": "https://www.koreajoongangdaily.com/korea/ai-glasses-could-cost-students-two-csats/12922933",
-    "publisher": "Korea JoongAng Daily",
-    "found_via": "https://vr.org/smart-glasses-bans",
-    "type": "secondary"
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148975290",
+    "publisher": "Korea.kr policy briefing (Ministry of Education), 9 Nov 2026",
+    "found_via": "https://www.koreajoongangdaily.com/korea/ai-glasses-could-cost-students-two-csats/12922933",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "courts-service-of-ireland-court-buildings",
@@ -1081,25 +1089,24 @@
    },
    "geometry": null,
    "rules": {
-    "camera_glasses": "allowed",
     "recording": "prohibited"
    },
    "zones": [],
-   "summary": "Smart glasses are not banned from Irish court buildings, but recording a hearing without a judge's permission can lead to contempt proceedings.",
-   "effective_or_reported_date": "2026-11-12",
+   "summary": "Practice Direction SC18: taking photographs or transmitting court proceedings by video or television is \"strictly prohibited\" without the permission of the President of the court; no one may record proceedings by an electronic device without the presiding judge's permission. Devices may be used in silent mode to take notes (not record). Smart glasses are not named (not stated).",
+   "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": null,
+   "lifecycle_note": "Correction 2026-11-30: the earlier entry said smart glasses are not banned from court buildings (RTE). The official practice direction does not address glasses or buildings, so that is no longer shown.",
    "source": {
-    "url": "https://www.rte.ie/news/business/2026/1112/1599006-smart-glasses-not-allowed-to-record-court-proceedings/",
-    "publisher": "RTE News",
-    "found_via": "https://vr.org/smart-glasses-bans",
-    "type": "secondary"
+    "url": "https://www.courts.ie/practice-directions/full-practice-direction?url=use-of-cameras-and-electronic-devices-in-court-sc",
+    "publisher": "Courts Service of Ireland (Practice Direction SC18: use of cameras and electronic devices in court)",
+    "found_via": "https://www.rte.ie/news/business/2026/1112/1599006-smart-glasses-not-allowed-to-record-court-proceedings/",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "bd-gyms-5-gyms-dublin-and-laois",
@@ -1118,24 +1125,30 @@
    },
    "geometry": null,
    "rules": {
-    "camera_glasses": "prohibited"
+    "camera_glasses": "prohibited",
+    "recording": "restricted"
    },
-   "zones": [],
-   "summary": "Reported to prohibit recordable devices such as smart glasses in its gyms.",
-   "effective_or_reported_date": "2026-10-27",
+   "zones": [
+    {
+     "zone": "changing rooms and toilets",
+     "recording": "prohibited"
+    }
+   ],
+   "summary": "Gym rules: \"Meta smart glasses and other wearable recording devices are strictly prohibited throughout our facilities.\" Photography and videography are strictly prohibited in changing rooms, toilets and other private areas; members may film themselves for personal use, and commercial content needs prior approval.",
+   "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
    "lifecycle_note": null,
    "source": {
-    "url": "https://www.irishtimes.com/ireland/2026/10/27/smart-glasses-people-shouldnt-have-to-worry-about-a-recording-or-where-it-might-end-up/",
-    "publisher": "The Irish Times",
-    "found_via": null,
-    "type": "secondary"
+    "url": "https://bdgyms.com/membership-terms-conditions-gym-rules/",
+    "publisher": "BD Gyms (Membership terms, conditions and gym rules)",
+    "found_via": "https://www.irishtimes.com/ireland/2026/10/27/smart-glasses-people-shouldnt-have-to-worry-about-a-recording-or-where-it-might-end-up/",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "flyefit-22-gyms-in-dublin-cork-and-galway",
@@ -1154,24 +1167,25 @@
    },
    "geometry": null,
    "rules": {
-    "camera_glasses": "prohibited"
+    "camera_glasses": "prohibited",
+    "recording": "prohibited"
    },
    "zones": [],
-   "summary": "Reported to have banned Meta glasses in its gyms.",
-   "effective_or_reported_date": "2026-10-27",
+   "summary": "Gym rules: \"the wearing, and use, of Meta Glasses is also not permitted in the Gym\" and members are asked not to take video calls, photographs or videos on the premises or in the changing rooms. Tripods are not permitted.",
+   "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
    "lifecycle_note": null,
    "source": {
-    "url": "https://www.irishtimes.com/ireland/2026/10/27/smart-glasses-people-shouldnt-have-to-worry-about-a-recording-or-where-it-might-end-up/",
-    "publisher": "The Irish Times",
-    "found_via": null,
-    "type": "secondary"
+    "url": "https://www.flyefit.ie/flyefit-rules/",
+    "publisher": "FLYEfit (Gym rules)",
+    "found_via": "https://www.irishtimes.com/ireland/2026/10/27/smart-glasses-people-shouldnt-have-to-worry-about-a-recording-or-where-it-might-end-up/",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "west-wood-club-6-dublin-clubs",
@@ -1190,24 +1204,34 @@
    },
    "geometry": null,
    "rules": {
+    "recording": "prohibited",
     "camera_glasses": "restricted"
    },
-   "zones": [],
-   "summary": "Reported to prohibit the unauthorised use of wearable devices at its premises.",
-   "effective_or_reported_date": "2026-10-27",
+   "zones": [
+    {
+     "zone": "pool deck and Jacuzzis",
+     "recording": "prohibited"
+    },
+    {
+     "zone": "changing rooms, washrooms, saunas, steam rooms and treatment areas",
+     "recording": "prohibited"
+    }
+   ],
+   "summary": "Member code of conduct, section 3: filming, photography or audio recording of any person is \"strictly prohibited\" anywhere on the premises without prior written consent from Club Management, including with \"wearable devices\". Members may record only themselves for training if no one else is visible or audible. Phones and recording devices are banned from the pool deck and Jacuzzis; filming is forbidden in changing rooms, toilets, saunas and treatment areas.",
+   "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
    "lifecycle_note": null,
    "source": {
-    "url": "https://www.irishtimes.com/ireland/2026/10/27/smart-glasses-people-shouldnt-have-to-worry-about-a-recording-or-where-it-might-end-up/",
-    "publisher": "The Irish Times",
-    "found_via": null,
-    "type": "secondary"
+    "url": "https://westwood.ie/about-us/member-code-of-conduct-policy",
+    "publisher": "West Wood Club (Member code of conduct)",
+    "found_via": "https://www.irishtimes.com/ireland/2026/10/27/smart-glasses-people-shouldnt-have-to-worry-about-a-recording-or-where-it-might-end-up/",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "sistine-chapel",
