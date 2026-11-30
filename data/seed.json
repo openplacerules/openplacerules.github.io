@@ -3960,21 +3960,21 @@
     "robots": "restricted"
    },
    "zones": [],
-   "summary": "State personal delivery device law in force since 2021: robots allowed on sidewalks under conditions (sidewalk speed limit 10 mph; weight limit 500 lb; state authorization not required; cities: limited city-level powers). Conditions as tabulated by Delivery Tech Watch (updated 2026-11-14).",
-   "effective_or_reported_date": "2021",
+   "summary": "Personal Delivery Device Act (Act 926, approved 26 Apr 2021; Ark. Code 27-51-2101 to -2111): devices up to 500 lb (excluding cargo) may run at up to 10 mph in pedestrian areas (sidewalks, crosswalks) and 20 mph on county or municipal streets, not on interstates, state highways or roads posted above 45 mph. They must yield to pedestrians, carry an operator marker and unique ID, have lights at night, and be insured for at least $100,000. Counties and cities may ban them where they would be a safety hazard, but may not regulate design, licensing, insurance or cargo.",
+   "effective_or_reported_date": "2021-04-26",
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
    "lifecycle_note": null,
    "source": {
-    "url": "https://deliverytechwatch.com/states",
-    "publisher": "Delivery Tech Watch (state law table)",
-    "found_via": null,
-    "type": "secondary"
+    "url": "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=ACTS%2F2021R%2FPublic%2FSearchable%2FACT926.pdf",
+    "publisher": "Arkansas General Assembly (Act 926 of 2021, HB1767, Personal Delivery Device Act)",
+    "found_via": "https://deliverytechwatch.com/states",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "district-of-columbia-sidewalks-state-delivery-robot-law",
@@ -5029,21 +5029,21 @@
     "robots": "restricted"
    },
    "zones": [],
-   "summary": "State personal delivery device law in force since 2021: robots allowed on sidewalks under conditions (sidewalk speed limit 10 mph; weight limit 500 lb; state authorization not required; cities: limited city-level powers). Conditions as tabulated by Delivery Tech Watch (updated 2026-11-14).",
-   "effective_or_reported_date": "2021",
+   "summary": "IC 9-21-11.5 (added by P.L.15-2021): personal delivery devices up to 500 lb (excluding cargo) may operate on any county or municipal sidewalk, crosswalk, road or street, at no more than 10 mph on sidewalks and crosswalks, with a unique ID, operator identification, braking and night lighting, and with pedestrian rights on sidewalks. Operators need at least $100,000 liability cover. Local governments may restrict them by ordinance after a public meeting, but may not regulate design, licensing, insurance or cargo.",
+   "effective_or_reported_date": "2021-07-01",
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
    "lifecycle_note": null,
    "source": {
-    "url": "https://deliverytechwatch.com/states",
-    "publisher": "Delivery Tech Watch (state law table)",
-    "found_via": null,
-    "type": "secondary"
+    "url": "https://iga.in.gov/ic/2026/Title_9/Article_21.pdf",
+    "publisher": "Indiana General Assembly (Indiana Code 2026, IC 9-21-11.5)",
+    "found_via": "https://deliverytechwatch.com/states",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "iowa-sidewalks-state-delivery-robot-law",
@@ -8818,7 +8818,7 @@
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": null,
+   "lifecycle_note": "Secondary only for now: the official West Virginia Legislature sites (wvlegislature.gov, code.wvlegislature.gov) could not be reached on 2026-11-30, so the conditions shown are still from Delivery Tech Watch. The official enrolled bill is HB 4675 (2022), WV Code 17C-24.",
    "source": {
     "url": "https://deliverytechwatch.com/states",
     "publisher": "Delivery Tech Watch (state law table)",
@@ -8826,7 +8826,7 @@
     "type": "secondary"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "wisconsin-sidewalks-state-delivery-robot-law",
@@ -9920,21 +9920,21 @@
     "robots": "restricted"
    },
    "zones": [],
-   "summary": "Ordinance No. 187715 (2023) authorized LADOT to run a pilot permit program for delivery robots, with rules on insurance, speed, sidewalk access, hours, fleet size and data sharing.",
-   "effective_or_reported_date": "2023",
+   "summary": "LADOT's Personal Delivery Device permit program (Council File 20-1328, ordinance adopted 6 Dec 2022). Per LADOT's PDD Rules and Guidelines: devices must be zero-emission and weigh no more than 100 lb, travel no faster than 5 mph on sidewalks and crosswalks and 15 mph on road shoulders and roads, carry a unique ID, contact details and a Braille tactile sign, and have lights visible at 300 ft. Fleets are capped at 75 devices per Neighborhood Council area; operators need insurance and must share data in the Mobility Data Specification format.",
+   "effective_or_reported_date": "2023-01-23",
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": null,
+   "lifecycle_note": "LADOT's rules document is dated 2021; the ordinance's effective date (23 Jan 2023) is from the City Council file. LADOT may revise the rules.",
    "source": {
-    "url": "https://deliverytechwatch.com/states/california",
-    "publisher": "Delivery Tech Watch (citing LA Ordinance 187715)",
-    "found_via": null,
-    "type": "secondary"
+    "url": "https://ladot.lacity.gov/sites/default/files/documents/final-personal-delivery-devices-pdd-rules-and-guidelines.pdf",
+    "publisher": "Los Angeles Department of Transportation (Personal Delivery Devices Rules and Guidelines)",
+    "found_via": "https://deliverytechwatch.com/states/california",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "fremont-ca-doordash-robot-encroachment-permit",
@@ -10145,21 +10145,21 @@
     "robots": "restricted"
    },
    "zones": [],
-   "summary": "Phased Public Works encroachment permit lets DoorDash run delivery robots until about March 2027: 5 mph on sidewalks, 16 mph in bike lanes, 20 mph on neighborhood streets.",
-   "effective_or_reported_date": "2026-02-17",
+   "summary": "DoorDash's Dot robots run under a Public Works encroachment permit with a maximum speed of 5 mph on sidewalks, 16 mph in bike lanes and 20 mph on neighborhood streets. Phase 1A (up to three supervised robots) is complete; an amended permit issued in October 2026 lets the robots operate autonomously in the service area, with numbers rising subject to City approval. The permit runs up to one year, through October 2027, and can be revoked at any time.",
+   "effective_or_reported_date": "2026-10",
    "status": "in_force",
    "effective_from": null,
-   "expires": "2027-03",
+   "expires": null,
    "temporary": false,
-   "lifecycle_note": null,
+   "lifecycle_note": "Correction 2026-11-30: the earlier entry said the permit ran until about March 2027 (secondary source). The City's page says the amended permit runs through October 2027.",
    "source": {
-    "url": "https://deliverytechwatch.com/states/california",
-    "publisher": "Delivery Tech Watch (citing Fremont staff report 5643)",
-    "found_via": null,
-    "type": "secondary"
+    "url": "https://www.fremont.gov/government/departments/economic-development/business-assistance/doordash-delivery-robots",
+    "publisher": "City of Fremont (DoorDash Delivery Robots)",
+    "found_via": "https://deliverytechwatch.com/states/california",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "culver-city-sidewalk-delivery-robot-pilot",
@@ -10268,21 +10268,21 @@
     "robots": "restricted"
    },
    "zones": [],
-   "summary": "Council approved a one-year pilot for sidewalk delivery robots under an operator user agreement and administrative regulations.",
+   "summary": "City Council item of 10 Aug 2026: staff recommended approving a one-year pilot for robotic personal delivery devices and authorizing a Service Operator User Agreement and Administrative Operating Regulations. Operators would need a business license, a Public Works Street Use Permit, insurance and fees, and must follow the regulations.",
    "effective_or_reported_date": "2026-08-10",
    "status": "in_force",
    "effective_from": null,
    "expires": "2027-08",
    "temporary": true,
-   "lifecycle_note": null,
+   "lifecycle_note": "The official file shows the staff recommendation; the Council's vote is not shown on that page. Local press reported approval.",
    "source": {
-    "url": "https://deliverytechwatch.com/states/california",
-    "publisher": "Delivery Tech Watch (citing Culver City Council action)",
-    "found_via": null,
-    "type": "secondary"
+    "url": "https://culver-city.legistar.com/LegislationDetail.aspx?FullText=1&GUID=8337FD20-515F-451D-84A9-3CBF19CE6C04&ID=8162872",
+    "publisher": "City of Culver City (Council file 26-937, 10 Aug 2026)",
+    "found_via": "https://deliverytechwatch.com/states/california",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "concord-ca-delivery-robot-encroachment-permits",
@@ -10405,21 +10405,21 @@
     "robots": "restricted"
    },
    "zones": [],
-   "summary": "Resolution 19-44 lets the City Manager enter delivery-robot encroachment permit agreements (operators assume liability, insurance, monitoring).",
+   "summary": "The City Council agenda for 13 Aug 2019 (item 5.e) lists for consideration \"a Resolution authorizing the City Manager to enter into Delivery Robot Encroachment Permit Agreements.\" Robots in the public right-of-way need such an agreement. The agenda does not give the resolution number, the outcome or the permit terms (not stated).",
    "effective_or_reported_date": "2019-08-13",
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": null,
+   "lifecycle_note": "The adopted resolution (reported as No. 19-44) and its terms (liability, insurance, monitoring) were not found on the City's site; they are no longer shown as fact.",
    "source": {
-    "url": "https://deliverytechwatch.com/states/california",
-    "publisher": "Delivery Tech Watch (citing Concord Resolution 19-44)",
-    "found_via": null,
-    "type": "secondary"
+    "url": "https://www.cityofconcord.org/AgendaCenter/ViewFile/Agenda/_08132019-483",
+    "publisher": "City of Concord (City Council agenda, 13 Aug 2019, item 5.e)",
+    "found_via": "https://deliverytechwatch.com/states/california",
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-30"
   },
   {
    "id": "the-grand-palace-and-wat-phra-kaew-temple-of-the-emerald-bud",
