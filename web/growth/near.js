@@ -137,7 +137,7 @@
     const href = safeUrl(src.url);
     return '<li class="near-card">'
       + '<div class="near-top"><a class="near-name" href="' + up + 'p/' + encodeURIComponent(e.id) + '/">' + esc(e.name) + '</a>'
-      + (typeof km === 'number' ? '<span class="near-dist' + (opts.chain ? ' cw' : '') + '">' + (opts.chain ? 'point ' : '') + esc(formatDistance(km)) + '</span>' : km === null ? '<span class="near-dist cw">' + (own ? 'own sites only' : 'country-wide') + '</span>' : '') + '</div>'
+      + (opts.chain ? '<span class="near-dist cw">own sites only</span>' : typeof km === 'number' ? '<span class="near-dist">' + esc(formatDistance(km)) + '</span>' : km === null ? '<span class="near-dist cw">' + (own ? 'own sites only' : 'country-wide') + '</span>' : '') + '</div>'
       + '<div class="muted">' + esc([e.region, e.country].filter(Boolean).join(', ')) + ' · ' + esc(String(e.kind || '').replace(/_/g, ' ')) + (/^verified/.test(e.verification || '') ? ' · verified by owner' : ' · reported, unverified by owner') + '</div>'
       + proposed + scopeLine
       + (e.summary ? '<p class="near-sum">' + esc(e.summary) + '</p>' : '')
