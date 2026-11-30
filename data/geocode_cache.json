@@ -1540,5 +1540,146 @@
   "lat": -33.89001,
   "lng": 151.14541,
   "osm_name": "Inner West Council, Inner West, Sydney, New South Wales, Australia"
+ },
+ "Walt Disney World Resort, Bay Lake, Florida, United States": null,
+ "Disneyland Resort, Anaheim, California, United States": {
+  "lat": 33.81067,
+  "lng": -117.91968,
+  "osm_name": "Disneyland Resort, East Gene Autry Way, Anaheim Resort District, Anaheim, Orange County, California, 92806, United States"
+ },
+ "Hong Kong Disneyland, Lantau Island, Hong Kong": null,
+ "Shanghai Disneyland, Pudong, Shanghai, China": {
+  "lat": 31.14625,
+  "lng": 121.65628,
+  "osm_name": "\u4e0a\u6d77\u8fea\u58eb\u5c3c\u4e50\u56ed, 753, \u7533\u8fea\u5317\u8def, \u9ec4\u697c, \u5ddd\u6c99\u65b0\u9547, \u6d66\u4e1c\u65b0\u533a, \u4e0a\u6d77\u5e02, 201205, \u4e2d\u56fd"
+ },
+ "Tokyo Disney Resort, Urayasu, Chiba, Japan": {
+  "lat": 35.63081,
+  "lng": 139.88124,
+  "osm_name": "\u6771\u4eac\u30c7\u30a3\u30ba\u30cb\u30fc\u30ea\u30be\u30fc\u30c8, \u30b7\u30f3\u30dc\u30eb\u30ed\u30fc\u30c9, \u65e5\u306e\u51fa\u4e94\u4e01\u76ee, \u65e5\u306e\u51fa, \u6d66\u5b89\u5e02, \u5343\u8449\u770c, 279-0013, \u65e5\u672c"
+ },
+ "Universal Studios Japan, Konohana-ku, Osaka, Japan": {
+  "lat": 34.66564,
+  "lng": 135.43245,
+  "osm_name": "\u30e6\u30cb\u30d0\u30fc\u30b5\u30eb\u30fb\u30b9\u30bf\u30b8\u30aa\u30fb\u30b8\u30e3\u30d1\u30f3, 2-1-33, 7th Avenue, \u685c\u5cf6\u4e8c\u4e01\u76ee, \u6b64\u82b1\u533a, \u5927\u962a\u5e02, \u5927\u962a\u5e9c, 554-0031, \u65e5\u672c"
+ },
+ "Ocean Park, Aberdeen, Hong Kong": null,
+ "teamLab Planets, Toyosu, Koto, Tokyo, Japan": null,
+ "Allianz Arena, Munich, Germany": {
+  "lat": 48.21879,
+  "lng": 11.62363,
+  "osm_name": "Allianz Arena, 5, Werner-Heisenberg-Allee, Fr\u00f6ttmaning, Schwabing-Freimann, M\u00fcnchen, Bayern, 80939, Deutschland"
+ },
+ "Anfield, Liverpool, United Kingdom": {
+  "lat": 53.4309,
+  "lng": -2.96097,
+  "osm_name": "Anfield, Anfield Road, Anfield, Liverpool, Liverpool City Region, England, L4 0TH, United Kingdom"
+ },
+ "Lambeau Field, Green Bay, Wisconsin, United States": {
+  "lat": 44.50097,
+  "lng": -88.06197,
+  "osm_name": "Lambeau Field, 1265, Lombardi Avenue, Lombardi, Green Bay, Brown County, Wisconsin, 54304, United States"
+ },
+ "Madison Square Garden, New York, United States": {
+  "lat": 40.75051,
+  "lng": -73.99352,
+  "osm_name": "Madison Square Garden, 4, Pennsylvania Plaza, Chelsea District, Manhattan Community Board 5, Manhattan, New York County, New York, 10001, United States"
+ },
+ "All England Lawn Tennis and Croquet Club, Wimbledon, London, United Kingdom": null,
+ "Augusta National Golf Club, Augusta, Georgia, United States": {
+  "lat": 33.50056,
+  "lng": -82.02258,
+  "osm_name": "Augusta National Golf Club, 2604, Washington Road, Windsor Court, National Hills, Augusta, Richmond County, Georgia, 30904, United States"
+ },
+ "Sydney Opera House, Sydney, Australia": {
+  "lat": -33.8572,
+  "lng": 151.21512,
+  "osm_name": "Sydney Opera House, 2, Macquarie Street, Quay Quarter, Sydney, New South Wales, 2000, Australia"
+ },
+ "Sydney Harbour Bridge, Sydney, Australia": {
+  "lat": -33.85212,
+  "lng": 151.21078,
+  "osm_name": "Sydney Harbour Bridge, Bligh Street, Kirribilli, Lower North Shore, Sydney, New South Wales, 2061, Australia"
+ },
+ "Empire State Building, New York, United States": {
+  "lat": 40.74844,
+  "lng": -73.98566,
+  "osm_name": "Empire State Building, 350, 5th Avenue, Koreatown, Manhattan Community Board 5, Manhattan, New York County, New York, 10118, United States"
+ },
+ "CN Tower, Toronto, Ontario, Canada": {
+  "lat": 43.64256,
+  "lng": -79.38709,
+  "osm_name": "CN Tower, 290, Bremner Boulevard, Harbourfront-CityPlace, Downtown, Spadina\u2014Fort York, Toronto, Ontario, M5V 3L9, Canada"
+ },
+ "Space Needle, Seattle, Washington, United States": {
+  "lat": 47.62051,
+  "lng": -122.3493,
+  "osm_name": "Space Needle, 400, Broad Street, South Lake Union, Cascade, Belltown, Seattle, King County, Washington, 98109, United States"
+ },
+ "Golden Gate Bridge, San Francisco, California, United States": {
+  "lat": 37.81665,
+  "lng": -122.47825,
+  "osm_name": "Golden Gate Bridge, San Francisco, California, 24129, United States"
+ },
+ "Cristo Redentor, Rio de Janeiro, Brazil": {
+  "lat": -22.95192,
+  "lng": -43.21046,
+  "osm_name": "Cristo Redentor, Cristo del Corcovado, Alto da Boa Vista, Rio de Janeiro, Regi\u00e3o Sudeste, 22470-180, Brasil"
+ },
+ "Table Mountain Aerial Cableway, Cape Town, South Africa": {
+  "lat": -33.94611,
+  "lng": 18.40064,
+  "osm_name": "Table Mountain Aerial Cableway, Tafelberg Road, Cape Town Ward 77, Cape Town, City of Cape Town, Western Cape, South Africa"
+ },
+ "Petra, Wadi Musa, Jordan": {
+  "lat": 30.32147,
+  "lng": 35.47853,
+  "osm_name": "Petra, \u0648\u0627\u062f\u064a \u0645\u0648\u0633\u0649, Petra Sub-District, \u0644\u0648\u0627\u0621 \u0627\u0644\u0628\u062a\u0631\u0627\u0621, \u0645\u0639\u0627\u0646, 71810, \u0627\u0644\u0623\u0631\u062f\u0646"
+ },
+ "K\u00f6lner Dom, Cologne, Germany": {
+  "lat": 50.9413,
+  "lng": 6.95814,
+  "osm_name": "K\u00f6lner Dom, 4, Domkloster, Andreasviertel, Altstadt-Nord, Innenstadt, K\u00f6ln, Nordrhein-Westfalen, 50667, Deutschland"
+ },
+ "Duomo di Milano, Milan, Italy": {
+  "lat": 45.46417,
+  "lng": 9.19161,
+  "osm_name": "Duomo di Milano, 1_33051, Cinque Vie, Duomo, Municipio 1, Milano, Rodano, Milano, Lombardia, 20122, Italia"
+ },
+ "Piazza dei Miracoli, Pisa, Italy": {
+  "lat": 43.72309,
+  "lng": 10.39532,
+  "osm_name": "Piazza del Duomo, Santa Maria, Gagno, Pisa, Toscana, 56126, Italia"
+ },
+ "Grand Egyptian Museum, Giza, Egypt": {
+  "lat": 29.99458,
+  "lng": 31.11907,
+  "osm_name": "\u0627\u0644\u0645\u062a\u062d\u0641 \u0627\u0644\u0645\u0635\u0631\u064a \u0627\u0644\u0643\u0628\u064a\u0631, \u0637\u0631\u064a\u0642 \u0627\u0644\u0642\u0627\u0647\u0631\u0629, \u0627\u0644\u0627\u0633\u0643\u0646\u062f\u0631\u064a\u0629 \u0627\u0644\u0635\u062d\u0631\u0627\u0648\u064a, \u0643\u0641\u0631\u0629 \u0646\u0635\u0627\u0631, \u0627\u0644\u062c\u064a\u0632\u0629, 12556, \u0645\u0635\u0631"
+ },
+ "Heathrow Airport, London, United Kingdom": {
+  "lat": 51.46774,
+  "lng": -0.45878,
+  "osm_name": "London Heathrow Airport, Inner Ring East, Harmondsworth, London Borough of Hillingdon, Greater London, England, TW6 1PY, United Kingdom"
+ },
+ "Magic Kingdom, Bay Lake, Florida": {
+  "lat": 28.41908,
+  "lng": -81.58172,
+  "osm_name": "Magic Kingdom, 1180, Seven Seas Drive, Bay Lake, Orange County, Florida, 32830, United States"
+ },
+ "Ocean Park Hong Kong": {
+  "lat": 22.23477,
+  "lng": 114.17082,
+  "osm_name": "\u9999\u6e2f\u6d77\u6d0b\u516c\u5712 Ocean Park Hong Kong, \u9ec3\u7af9\u5751\u9053 Wong Chuk Hang Road, \u9ec3\u7af9\u5751\u65b0\u570d Wong Chuk Hang San Wai, \u5357\u5340 Southern District, \u9999\u6e2f\u5cf6 Hong Kong Island, \u9999\u6e2f Hong Kong, \u4e2d\u56fd"
+ },
+ "teamLab Planets TOKYO": {
+  "lat": 35.64938,
+  "lng": 139.78973,
+  "osm_name": "teamLab Planets, 16, \u7d00\u5c3e\u4e95\u753a6, \u7d00\u5c3e\u4e95\u753a, \u5343\u4ee3\u7530\u533a, \u6771\u4eac\u90fd, 102-0094, \u65e5\u672c"
+ },
+ "All England Lawn Tennis and Croquet Club": null,
+ "All England Club, Wimbledon": {
+  "lat": 51.39614,
+  "lng": -0.2261,
+  "osm_name": "All England Club Community Sports Ground, Grand Drive, West Barnes, London Borough of Merton, Greater London, England, SW20 9NB, United Kingdom"
  }
 }
