@@ -154,6 +154,8 @@ The Docker image uses its bundled snapshot unless you add `"-e", "PLACE_RULES_OF
 
 Tools: `check_place_rules(lat, lng, activity)`, `search_place_rules(q, activity, value, country, limit)`, `get_place_rule(id)`, `validate_place_rules_file(document)`. Worked, tested snippets (static API and MCP) are in [`examples/try-it/`](examples/try-it/).
 
+Mobile and smart-glasses apps: single-file [Swift](examples/swift/) and [Kotlin](examples/kotlin/) helpers, `OpenPlaceRules.check(lat, lon, radiusMeters)`, an advisory check before capturing, recording or streaming (see [developers/#mobile-glasses](https://openplacerules.org/developers/#mobile-glasses)).
+
 ### Rebuild the seed
 ```bash
 python3 scripts/build_seed.py     # re-geocodes only new queries (1 req/s, cached)
