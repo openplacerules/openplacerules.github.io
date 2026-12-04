@@ -1,0 +1,156 @@
+{
+ "Sistine Chapel": {
+  "150": {
+   "applies": [
+    {
+     "id": "italy-drone-uas-geographical-zones-near-airports",
+     "match": "polygon"
+    },
+    {
+     "id": "sistine-chapel",
+     "match": "near_point"
+    }
+   ]
+  },
+  "300": {
+   "applies": [
+    {
+     "id": "italy-drone-uas-geographical-zones-near-airports",
+     "match": "polygon"
+    },
+    {
+     "id": "sistine-chapel",
+     "match": "near_point"
+    }
+   ]
+  }
+ },
+ "Suvarnabhumi Airport": {
+  "150": {
+   "applies": [
+    {
+     "id": "suvarnabhumi-airport-9-km-drone-zone",
+     "match": "circle"
+    },
+    {
+     "id": "thailand-national-drone-rules",
+     "match": "polygon"
+    }
+   ]
+  },
+  "300": {
+   "applies": [
+    {
+     "id": "suvarnabhumi-airport-9-km-drone-zone",
+     "match": "circle"
+    },
+    {
+     "id": "thailand-national-drone-rules",
+     "match": "polygon"
+    }
+   ]
+  }
+ },
+ "Hyde Park (outlined listed site)": {
+  "150": {
+   "applies": [
+    {
+     "id": "central-london-royal-parks-hyde-park-kensington-gardens-st-j",
+     "match": "site"
+    },
+    {
+     "id": "uk-aerodrome-flight-restriction-zones",
+     "match": "polygon"
+    }
+   ]
+  },
+  "300": {
+   "applies": [
+    {
+     "id": "central-london-royal-parks-hyde-park-kensington-gardens-st-j",
+     "match": "site"
+    },
+    {
+     "id": "uk-aerodrome-flight-restriction-zones",
+     "match": "polygon"
+    }
+   ]
+  }
+ },
+ "Aberystwyth Justice Centre (listed site)": {
+  "150": {
+   "applies": [
+    {
+     "id": "courts-and-tribunals-of-england-and-wales-hmcts",
+     "match": "site"
+    },
+    {
+     "id": "uk-aerodrome-flight-restriction-zones",
+     "match": "polygon"
+    }
+   ]
+  },
+  "300": {
+   "applies": [
+    {
+     "id": "courts-and-tribunals-of-england-and-wales-hmcts",
+     "match": "site"
+    },
+    {
+     "id": "uk-aerodrome-flight-restriction-zones",
+     "match": "polygon"
+    }
+   ]
+  }
+ },
+ "Tokyo Disneyland (listed site)": {
+  "150": {
+   "applies": [
+    {
+     "id": "japan-national-drone-flight-rules",
+     "match": "polygon"
+    },
+    {
+     "id": "tokyo-disneyland-and-tokyo-disneysea",
+     "match": "site"
+    }
+   ]
+  },
+  "300": {
+   "applies": [
+    {
+     "id": "japan-national-drone-flight-rules",
+     "match": "polygon"
+    },
+    {
+     "id": "tokyo-disneyland-and-tokyo-disneysea",
+     "match": "site"
+    }
+   ]
+  }
+ },
+ "Mid-Pacific (no entries)": {
+  "150": {
+   "applies": []
+  },
+  "300": {
+   "applies": []
+  }
+ },
+ "Antimeridian": {
+  "150": {
+   "applies": []
+  },
+  "300": {
+   "applies": []
+  }
+ },
+ "Near North Pole": {
+  "150": {
+   "applies": []
+  },
+  "300": {
+   "applies": []
+  }
+ }
+}

@@ -1,0 +1,356 @@
+{
+  "Aberystwyth Justice Centre (listed site)" : {
+    "150" : {
+      "results" : [
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 0,
+          "id" : "courts-and-tribunals-of-england-and-wales-hmcts",
+          "match" : "site",
+          "name" : "Courts and tribunals of England and Wales (HMCTS)",
+          "recording" : "prohibited",
+          "site" : "Aberystwyth Justice Centre",
+          "source" : "https:\/\/www.gov.uk\/entering-court-or-tribunal-building"
+        },
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 0,
+          "id" : "uk-aerodrome-flight-restriction-zones",
+          "match" : "polygon",
+          "name" : "UK aerodrome Flight Restriction Zones",
+          "recording" : null,
+          "site" : null,
+          "source" : "https:\/\/www.caa.co.uk\/drones\/open-category\/moving-on-to-more-advanced-flying\/airspace\/aerodromes-heliports-and-spaceports\/"
+        }
+      ],
+      "seconds" : 0.37544775009155273
+    },
+    "300" : {
+      "results" : [
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 0,
+          "id" : "courts-and-tribunals-of-england-and-wales-hmcts",
+          "match" : "site",
+          "name" : "Courts and tribunals of England and Wales (HMCTS)",
+          "recording" : "prohibited",
+          "site" : "Aberystwyth Justice Centre",
+          "source" : "https:\/\/www.gov.uk\/entering-court-or-tribunal-building"
+        },
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 0,
+          "id" : "uk-aerodrome-flight-restriction-zones",
+          "match" : "polygon",
+          "name" : "UK aerodrome Flight Restriction Zones",
+          "recording" : null,
+          "site" : null,
+          "source" : "https:\/\/www.caa.co.uk\/drones\/open-category\/moving-on-to-more-advanced-flying\/airspace\/aerodromes-heliports-and-spaceports\/"
+        }
+      ],
+      "seconds" : 0.0012513399124145508
+    }
+  },
+  "Antimeridian" : {
+    "150" : {
+      "results" : [
+
+      ],
+      "seconds" : 0.17770731449127197
+    },
+    "300" : {
+      "results" : [
+
+      ],
+      "seconds" : 0.0002002716064453125
+    }
+  },
+  "Hyde Park (outlined listed site)" : {
+    "150" : {
+      "results" : [
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 0,
+          "id" : "uk-aerodrome-flight-restriction-zones",
+          "match" : "polygon",
+          "name" : "UK aerodrome Flight Restriction Zones",
+          "recording" : null,
+          "site" : null,
+          "source" : "https:\/\/www.caa.co.uk\/drones\/open-category\/moving-on-to-more-advanced-flying\/airspace\/aerodromes-heliports-and-spaceports\/"
+        },
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 242,
+          "id" : "central-london-royal-parks-hyde-park-kensington-gardens-st-j",
+          "match" : "site_outline",
+          "name" : "Central London Royal Parks (Hyde Park, Kensington Gardens, St James's Park, Victoria Tower Gardens, Green Park, Regent's Park, Primrose Hill and Brompton Cemetery)",
+          "recording" : null,
+          "site" : "Hyde Park",
+          "source" : "https:\/\/www.royalparks.org.uk\/sites\/default\/files\/2024-12\/Drone%20Policy%202024.pdf"
+        }
+      ],
+      "seconds" : 1.1817659139633179
+    },
+    "300" : {
+      "results" : [
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 0,
+          "id" : "uk-aerodrome-flight-restriction-zones",
+          "match" : "polygon",
+          "name" : "UK aerodrome Flight Restriction Zones",
+          "recording" : null,
+          "site" : null,
+          "source" : "https:\/\/www.caa.co.uk\/drones\/open-category\/moving-on-to-more-advanced-flying\/airspace\/aerodromes-heliports-and-spaceports\/"
+        },
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 242,
+          "id" : "central-london-royal-parks-hyde-park-kensington-gardens-st-j",
+          "match" : "site_outline",
+          "name" : "Central London Royal Parks (Hyde Park, Kensington Gardens, St James's Park, Victoria Tower Gardens, Green Park, Regent's Park, Primrose Hill and Brompton Cemetery)",
+          "recording" : null,
+          "site" : "Hyde Park",
+          "source" : "https:\/\/www.royalparks.org.uk\/sites\/default\/files\/2024-12\/Drone%20Policy%202024.pdf"
+        }
+      ],
+      "seconds" : 0.004057765007019043
+    }
+  },
+  "Mid-Pacific (no entries)" : {
+    "150" : {
+      "results" : [
+
+      ],
+      "seconds" : 0.23083603382110596
+    },
+    "300" : {
+      "results" : [
+
+      ],
+      "seconds" : 0.0012015104293823242
+    }
+  },
+  "Near North Pole" : {
+    "150" : {
+      "results" : [
+
+      ],
+      "seconds" : 0.0735708475112915
+    },
+    "300" : {
+      "results" : [
+
+      ],
+      "seconds" : 0.047516584396362305
+    }
+  },
+  "Sistine Chapel" : {
+    "150" : {
+      "results" : [
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 0,
+          "id" : "sistine-chapel",
+          "match" : "near_point",
+          "name" : "Sistine Chapel",
+          "recording" : "prohibited",
+          "site" : null,
+          "source" : "https:\/\/www.museivaticani.va\/content\/museivaticani\/en\/organizza-visita\/consigli-utili.html"
+        },
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 0,
+          "id" : "italy-drone-uas-geographical-zones-near-airports",
+          "match" : "polygon",
+          "name" : "Italy (drone UAS geographical zones near airports)",
+          "recording" : null,
+          "site" : null,
+          "source" : "https:\/\/www.enac.gov.it\/sicurezza-aerea\/droni\/zone-geografiche-space\/voli-con-droni-uas-limitazioni-riserve-dello\/"
+        }
+      ],
+      "seconds" : 0.2935742139816284
+    },
+    "300" : {
+      "results" : [
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 0,
+          "id" : "sistine-chapel",
+          "match" : "near_point",
+          "name" : "Sistine Chapel",
+          "recording" : "prohibited",
+          "site" : null,
+          "source" : "https:\/\/www.museivaticani.va\/content\/museivaticani\/en\/organizza-visita\/consigli-utili.html"
+        },
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 0,
+          "id" : "italy-drone-uas-geographical-zones-near-airports",
+          "match" : "polygon",
+          "name" : "Italy (drone UAS geographical zones near airports)",
+          "recording" : null,
+          "site" : null,
+          "source" : "https:\/\/www.enac.gov.it\/sicurezza-aerea\/droni\/zone-geografiche-space\/voli-con-droni-uas-limitazioni-riserve-dello\/"
+        },
+        {
+          "ai_capture" : null,
+          "applies_here" : false,
+          "camera_glasses" : null,
+          "distance_m" : 227,
+          "id" : "vatican-museums-excluding-sistine-chapel",
+          "match" : "nearby",
+          "name" : "Vatican Museums (excluding Sistine Chapel)",
+          "recording" : "restricted",
+          "site" : null,
+          "source" : "https:\/\/www.museivaticani.va\/content\/museivaticani\/en\/organizza-visita\/consigli-utili.html"
+        }
+      ],
+      "seconds" : 0.001578688621520996
+    }
+  },
+  "Suvarnabhumi Airport" : {
+    "150" : {
+      "results" : [
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 0,
+          "id" : "suvarnabhumi-airport-9-km-drone-zone",
+          "match" : "circle",
+          "name" : "Suvarnabhumi Airport 9 km drone zone",
+          "recording" : null,
+          "site" : null,
+          "source" : "https:\/\/www.thailand.go.th\/issue-focus-detail\/updated-guide-for-tourists-regarding-flying-a-drone-in-thailand"
+        },
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 0,
+          "id" : "thailand-national-drone-rules",
+          "match" : "polygon",
+          "name" : "Thailand (national drone rules)",
+          "recording" : null,
+          "site" : null,
+          "source" : "https:\/\/www.thailand.go.th\/issue-focus-detail\/updated-guide-for-tourists-regarding-flying-a-drone-in-thailand"
+        }
+      ],
+      "seconds" : 0.6488023996353149
+    },
+    "300" : {
+      "results" : [
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 0,
+          "id" : "suvarnabhumi-airport-9-km-drone-zone",
+          "match" : "circle",
+          "name" : "Suvarnabhumi Airport 9 km drone zone",
+          "recording" : null,
+          "site" : null,
+          "source" : "https:\/\/www.thailand.go.th\/issue-focus-detail\/updated-guide-for-tourists-regarding-flying-a-drone-in-thailand"
+        },
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 0,
+          "id" : "thailand-national-drone-rules",
+          "match" : "polygon",
+          "name" : "Thailand (national drone rules)",
+          "recording" : null,
+          "site" : null,
+          "source" : "https:\/\/www.thailand.go.th\/issue-focus-detail\/updated-guide-for-tourists-regarding-flying-a-drone-in-thailand"
+        }
+      ],
+      "seconds" : 0.0020623207092285156
+    }
+  },
+  "Tokyo Disneyland (listed site)" : {
+    "150" : {
+      "results" : [
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 0,
+          "id" : "tokyo-disneyland-and-tokyo-disneysea",
+          "match" : "site",
+          "name" : "Tokyo Disneyland and Tokyo DisneySea",
+          "recording" : "restricted",
+          "site" : "Tokyo Disneyland",
+          "source" : "https:\/\/www.tokyodisneyresort.jp\/en\/theme_park_terms_of_use.html"
+        },
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 0,
+          "id" : "japan-national-drone-flight-rules",
+          "match" : "polygon",
+          "name" : "Japan (national drone flight rules)",
+          "recording" : null,
+          "site" : null,
+          "source" : "https:\/\/www.mlit.go.jp\/en\/koku\/uas.html"
+        }
+      ],
+      "seconds" : 0.6459109783172607
+    },
+    "300" : {
+      "results" : [
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 0,
+          "id" : "tokyo-disneyland-and-tokyo-disneysea",
+          "match" : "site",
+          "name" : "Tokyo Disneyland and Tokyo DisneySea",
+          "recording" : "restricted",
+          "site" : "Tokyo Disneyland",
+          "source" : "https:\/\/www.tokyodisneyresort.jp\/en\/theme_park_terms_of_use.html"
+        },
+        {
+          "ai_capture" : null,
+          "applies_here" : true,
+          "camera_glasses" : null,
+          "distance_m" : 0,
+          "id" : "japan-national-drone-flight-rules",
+          "match" : "polygon",
+          "name" : "Japan (national drone flight rules)",
+          "recording" : null,
+          "site" : null,
+          "source" : "https:\/\/www.mlit.go.jp\/en\/koku\/uas.html"
+        }
+      ],
+      "seconds" : 0.0025337934494018555
+    }
+  }
+}
