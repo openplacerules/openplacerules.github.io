@@ -2,6 +2,18 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2026-12-04",
+      "id": "royal-parks-sites-venue-reach-chain-lists",
+      "title": "Royal Parks count at the named parks; venue reach is 150 m; official site lists for ATG, HMCTS, PureGym and Irish gyms",
+      "summary": "The Central London Royal Parks entry now lists the eight parks named in The Royal Parks drone policy (Hyde Park, Kensington Gardens, St James's Park, Victoria Tower Gardens, The Green Park, The Regent's Park, Primrose Hill and Brompton Cemetery), each with an OpenStreetMap outline, and the rule applies inside those outlines rather than around a single point. A single venue now counts only within 150 m of its map point, unless its own source defines a larger area (recorded as reach_m and reach_source). Official site lists were added for ATG Tickets venues, HMCTS courts and tribunals in England and Wales, PureGym UK clubs, and the FLYEfit, West Wood Club and BD Gyms entries, from each organisation's own location pages (robots.txt and terms checked; Soho House is still without a list because its website terms forbid automated collection). The API (1.3.0) adds those fields without changing existing ones.",
+      "links": [
+        "/p/central-london-royal-parks-hyde-park-kensington-gardens-st-j/",
+        "/p/atg-theatres-uk/",
+        "/p/courts-and-tribunals-of-england-and-wales-hmcts/",
+        "/developers/#chains-and-operators"
+      ]
+    },
+    {
       "date": "2026-11-30",
       "id": "chains-and-proposed-status",
       "title": "Chains and operators count only at their own sites; new proposed status",
