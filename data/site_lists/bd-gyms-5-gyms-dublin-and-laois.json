@@ -1,0 +1,44 @@
+{
+ "entry_id": "bd-gyms-5-gyms-dublin-and-laois",
+ "source_url": "https://bdgyms.com/clubs/",
+ "retrieved": "2026-11-30",
+ "list_basis": "The five clubs listed on BD Gyms' official site.",
+ "method": "Club pages fetched one at a time, at least 2 seconds apart, user agent naming openplacerules.org; addresses geocoded with Nominatim (at most 1 request per second, cached).",
+ "robots_terms": "robots.txt allows all user agents (Disallow empty). No website terms of use restricting automated access were found; the membership terms page is the entry's own source.",
+ "not_added": [
+  {
+   "name": "BD Gyms Carlisle (Kimmage), 52-54 Kimmage Road West, Dublin D12 X379",
+   "reason": "Nominatim found only the street, not the building; left out rather than guess."
+  },
+  {
+   "name": "BD Gyms Northwood (Santry), Northwood Business Park, Santry Demesne, Dublin 9",
+   "reason": "Nominatim did not find the business park; left out rather than guess."
+  }
+ ],
+ "sites": [
+  {
+   "name": "BD Gyms Blanchardstown",
+   "address": "Blanchardstown Centre, Dublin 15, D15 X624",
+   "lat": 53.39328,
+   "lng": -6.39204,
+   "address_source": "https://bdgyms.com/club/blanchardstown/",
+   "coordinates_source": "OpenStreetMap Nominatim geocode of the shopping centre or business park named in the address on the official club page (the page gives no coordinates), so the point is that complex's centre, not the gym door; © OpenStreetMap contributors"
+  },
+  {
+   "name": "BD Gyms Cherrywood",
+   "address": "Cherrywood Business Park, Cherrywood, Dublin",
+   "lat": 53.24328,
+   "lng": -6.14142,
+   "address_source": "https://bdgyms.com/club/cherrywood/",
+   "coordinates_source": "OpenStreetMap Nominatim geocode of the shopping centre or business park named in the address on the official club page (the page gives no coordinates), so the point is that complex's centre, not the gym door; © OpenStreetMap contributors"
+  },
+  {
+   "name": "BD Gyms Portlaoise",
+   "address": "Unit 11, Lismard Business Park, Borris Little, Portlaoise, Co. Laois",
+   "lat": 53.02738,
+   "lng": -7.28813,
+   "address_source": "https://bdgyms.com/club/portlaoise/",
+   "coordinates_source": "OpenStreetMap Nominatim geocode of the shopping centre or business park named in the address on the official club page (the page gives no coordinates), so the point is that complex's centre, not the gym door; © OpenStreetMap contributors"
+  }
+ ]
+}

@@ -119,9 +119,12 @@ A place that is already listed can be marked **verified by owner** without a new
 ### 7.2 How a point query is answered ("can I record here?")
 
 1. Collect entries whose geometry contains the point (circle: distance ≤ radius; polygon: point-in-polygon).
-   Entries that only have a point fall back to a short reach (about 1 km for a venue) and are labelled low confidence.
+   Entries that only have a point fall back to a short reach (150 m for a single venue) and are labelled low confidence.
+   A venue reaches further only when its own source defines a larger area; the registry then records the reach
+   (`location.reach_m`) and the part of the source that defines it (`location.reach_source`).
    Chains, operators and systems (registry field `applies_at: "own_sites"`) never match by distance from their
-   representative point: they match only within about 1 km of a site listed in `sites` (from an official page).
+   representative point: they match only at a site listed in `sites` (from an official page): inside the site's
+   mapped outline if it has one, otherwise within 150 m of the site's point.
    The others near the point are returned separately as `chains_and_operators` and do not decide the answer.
 2. Drop entries that are expired, not yet in force, proposed (registry status `proposed`: the official record
    shows the rule under consideration, not adopted), or stale.

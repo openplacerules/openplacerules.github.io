@@ -1,0 +1,4002 @@
+{
+ "entry_id": "puregym-uk-clubs",
+ "source_url": "https://www.puregym.com/gyms/",
+ "retrieved": "2026-11-30",
+ "list_basis": "UK clubs listed on PureGym's official gyms directory, each with its own gym page publishing schema.org GeoCoordinates (499 gym pages on the retrieval date).",
+ "method": "One request at a time with a pause of at least 2 seconds and a user agent naming openplacerules.org; the directory and each gym page were fetched once and cached.",
+ "robots_terms": "robots.txt (re-checked 2026-12-04) allows all user agents on /gyms/ and only disallows /cdn-cgi/ and /_server-islands/. The membership terms and conditions (the only terms linked from gym pages) do not restrict reading public location pages.",
+ "sites": [
+  {
+   "name": "Aberdare Gym",
+   "address": "Aberdare, Aberdare, CF44 0AH",
+   "lat": 51.7018,
+   "lng": -3.41989,
+   "address_source": "https://www.puregym.com/gyms/aberdare/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Aberdeen Kittybrewster Gym",
+   "address": "Bedford Road, Aberdeen, AB24 3LJ",
+   "lat": 57.1614,
+   "lng": -2.1123,
+   "address_source": "https://www.puregym.com/gyms/aberdeen-kittybrewster/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Aberdeen Rubislaw Gym",
+   "address": "Hill of Rubislaw, ABERDEEN, AB15 6BL",
+   "lat": 57.14199,
+   "lng": -2.15027,
+   "address_source": "https://www.puregym.com/gyms/aberdeen-rubislaw/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Aberdeen Shiprow Gym",
+   "address": "Aberdeen, ABERDEEN, AB11 5BW",
+   "lat": 57.1466,
+   "lng": -2.0944,
+   "address_source": "https://www.puregym.com/gyms/aberdeen-shiprow/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Aberdeen Wellington Circle Gym",
+   "address": "Aberdeen, Aberdeen, AB12 3QW",
+   "lat": 57.11003,
+   "lng": -2.0959,
+   "address_source": "https://www.puregym.com/gyms/aberdeen-wellington-circle/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Aintree Gym",
+   "address": "Ormskirk Road, Liverpool, L9 5BD",
+   "lat": 53.4754,
+   "lng": -2.954,
+   "address_source": "https://www.puregym.com/gyms/aintree/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Airdrie Gym",
+   "address": "Weavers Road, AIRDRIE, ML6 0AN",
+   "lat": 55.86527,
+   "lng": -3.982,
+   "address_source": "https://www.puregym.com/gyms/airdrie/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Aldershot Westgate Retail Park Gym",
+   "address": "ALDERSHOT, GU11 1WG",
+   "lat": 51.25011,
+   "lng": -0.77013,
+   "address_source": "https://www.puregym.com/gyms/aldershot-westgate-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Alfreton Gym",
+   "address": "Nottingham Road,, Alfreton, DE55 4JJ",
+   "lat": 53.08537,
+   "lng": -1.37617,
+   "address_source": "https://www.puregym.com/gyms/alfreton/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Alloa Gym",
+   "address": "Alloa, FK10 1EA",
+   "lat": 56.11404,
+   "lng": -3.79132,
+   "address_source": "https://www.puregym.com/gyms/alloa/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Alton Gym",
+   "address": "Alton, ALTON, GU34 2QS",
+   "lat": 51.15812,
+   "lng": -0.95498,
+   "address_source": "https://www.puregym.com/gyms/alton/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Altrincham Gym",
+   "address": "Town Centre, Altrincham, WA14 1EJ",
+   "lat": 53.3885,
+   "lng": -2.3479,
+   "address_source": "https://www.puregym.com/gyms/altrincham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Andover Gym",
+   "address": "Hawker Siddeley Way, ANDOVER, SP11 8BF",
+   "lat": 51.21038,
+   "lng": -1.52095,
+   "address_source": "https://www.puregym.com/gyms/andover/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Antrim Gym",
+   "address": "Ballymena Road, Antrim, ANTRIM, BT41 4NY",
+   "lat": 54.72927,
+   "lng": -6.22952,
+   "address_source": "https://www.puregym.com/gyms/antrim/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Ashford Warren Retail Park Gym",
+   "address": "ASHFORD, TN24 8XH",
+   "lat": 51.15809,
+   "lng": 0.8722,
+   "address_source": "https://www.puregym.com/gyms/ashford-warren-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Ashington Gym",
+   "address": "3-4 Freeman Way, ASHINGTON, NE63 0YB",
+   "lat": 55.16735,
+   "lng": -1.54843,
+   "address_source": "https://www.puregym.com/gyms/ashington/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Ashton Under Lyne Gym",
+   "address": "Ashton Retail Park, Ashton-under-Lyne, OL6 6DJ",
+   "lat": 53.4907,
+   "lng": -2.0982,
+   "address_source": "https://www.puregym.com/gyms/ashton-under-lyne/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Aylesbury Gym",
+   "address": "Cambridge Close, AYLESBURY, HP20 1DG",
+   "lat": 51.82035,
+   "lng": -0.81029,
+   "address_source": "https://www.puregym.com/gyms/aylesbury/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bagshot Gym",
+   "address": "London Road, BAGSHOT, GU19 5DG",
+   "lat": 51.35502,
+   "lng": -0.69896,
+   "address_source": "https://www.puregym.com/gyms/bagshot/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Ballymena Gym",
+   "address": "Larne Link Road, Northern Ireland, BT42 3AG",
+   "lat": 54.86239,
+   "lng": -6.27558,
+   "address_source": "https://www.puregym.com/gyms/ballymena/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Banbury Cross Retail Park Gym",
+   "address": "Banbury Cross Retail Park, Banbury, OX16 1LX",
+   "lat": 52.07434,
+   "lng": -1.34194,
+   "address_source": "https://www.puregym.com/gyms/banbury-cross-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bangor Northern Ireland Gym",
+   "address": "Bangor, BT19 1FH",
+   "lat": 54.64525,
+   "lng": -5.68423,
+   "address_source": "https://www.puregym.com/gyms/bangor-northern-ireland/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bangor Wales Gym",
+   "address": "BANGOR, LL57 2RW",
+   "lat": 53.22989,
+   "lng": -4.12555,
+   "address_source": "https://www.puregym.com/gyms/bangor-wales/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Barnsley Gym",
+   "address": "BARNSLEY, S70 3NS",
+   "lat": 53.54248,
+   "lng": -1.43566,
+   "address_source": "https://www.puregym.com/gyms/barnsley/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Barnstaple Gym",
+   "address": "BARNSTAPLE, EX31 2AA",
+   "lat": 51.07825,
+   "lng": -4.06439,
+   "address_source": "https://www.puregym.com/gyms/barnstaple/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Barton Upon Humber Gym",
+   "address": "Barton-Upon-Humber, Barton-upon-Humber, DN18 5JT",
+   "lat": 53.69073,
+   "lng": -0.4417,
+   "address_source": "https://www.puregym.com/gyms/barton-upon-humber/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Basildon Gym",
+   "address": "71 Southernhay, Basildon, SS14 1EB",
+   "lat": 51.56947,
+   "lng": 0.46081,
+   "address_source": "https://www.puregym.com/gyms/basildon/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Basingstoke Gym",
+   "address": "Reading Road, BASINGSTOKE, RG24 8TW",
+   "lat": 51.28288,
+   "lng": -1.07003,
+   "address_source": "https://www.puregym.com/gyms/basingstoke/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bath Spring Wharf Gym",
+   "address": "Spring Wharf, Roseberry Place, BATH, BA2 3BW",
+   "lat": 51.38231,
+   "lng": -2.38144,
+   "address_source": "https://www.puregym.com/gyms/bath-spring-wharf/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bath Victoria Park Gym",
+   "address": "Bath, BA1 3AT",
+   "lat": 51.38526,
+   "lng": -2.37704,
+   "address_source": "https://www.puregym.com/gyms/bath-victoria-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bedford Heights Gym",
+   "address": "Manton Lane, Bedford, MK41 7BJ",
+   "lat": 52.15845,
+   "lng": -0.4704,
+   "address_source": "https://www.puregym.com/gyms/bedford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Belfast Adelaide Street Gym",
+   "address": "BELFAST, BT2 8GD",
+   "lat": 54.59395,
+   "lng": -5.9303,
+   "address_source": "https://www.puregym.com/gyms/belfast-adelaide-street/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Belfast Boucher Road Gym",
+   "address": "Boucher Road, Belfast, BT12 6HH",
+   "lat": 54.5776,
+   "lng": -5.9629,
+   "address_source": "https://www.puregym.com/gyms/belfast-boucher-road/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bicester Gym",
+   "address": "Oxford Road, Bicester, OX26 1BT",
+   "lat": 51.89199,
+   "lng": -1.16504,
+   "address_source": "https://www.puregym.com/gyms/bicester/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bideford Gym",
+   "address": "Clovelly Road, Bideford, EX39 3QU",
+   "lat": 51.00727,
+   "lng": -4.23917,
+   "address_source": "https://www.puregym.com/gyms/bideford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Biggleswade Gym",
+   "address": "London Road, BIGGLESWADE, SG18 8PS",
+   "lat": 52.07487,
+   "lng": -0.24447,
+   "address_source": "https://www.puregym.com/gyms/biggleswade/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Billericay Gym",
+   "address": "Billericay, Essex, CM12 0DX",
+   "lat": 51.6301,
+   "lng": 0.4144,
+   "address_source": "https://www.puregym.com/gyms/billericay/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Birmingham Arcadian Centre Gym",
+   "address": "80 Hurst Street, Birmingham, B5 4TD",
+   "lat": 52.47453,
+   "lng": -1.89661,
+   "address_source": "https://www.puregym.com/gyms/birmingham-arcadian-centre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Birmingham Beaufort Park Gym",
+   "address": "2 Coleshill Road, BIRMINGHAM, B36 8DT",
+   "lat": 52.4942,
+   "lng": -1.8175,
+   "address_source": "https://www.puregym.com/gyms/birmingham-beaufort-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Birmingham City Centre Gym",
+   "address": "Centre, BIRMINGHAM, B15 1DA",
+   "lat": 52.4743,
+   "lng": -1.9158,
+   "address_source": "https://www.puregym.com/gyms/birmingham-city-centre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Birmingham Longbridge Gym",
+   "address": "Longbridge, Birmingham, B31 2UQ",
+   "lat": 52.39394,
+   "lng": -1.98666,
+   "address_source": "https://www.puregym.com/gyms/birmingham-longbridge/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Birmingham Maypole Gym",
+   "address": "Birmingham, B14 5TN",
+   "lat": 52.40397,
+   "lng": -1.88458,
+   "address_source": "https://www.puregym.com/gyms/birmingham-maypole/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Birmingham Snow Hill Plaza Gym",
+   "address": "St. Chads Queensway, Birmingham, B4 6HY",
+   "lat": 52.48521,
+   "lng": -1.89739,
+   "address_source": "https://www.puregym.com/gyms/birmingham-snow-hill-plaza/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Birmingham West Gym",
+   "address": "Windmill Shopping Centre, Cape Hill, Birmingham, B66 3PR",
+   "lat": 52.4874,
+   "lng": -1.961,
+   "address_source": "https://www.puregym.com/gyms/birmingham-west/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bishop Auckland Gym",
+   "address": "BISHOP AUCKLAND, DL14 9AA",
+   "lat": 54.63716,
+   "lng": -1.6878,
+   "address_source": "https://www.puregym.com/gyms/bishop-auckland/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Blackburn Gym",
+   "address": "BLACKBURN, BB2 3QP",
+   "lat": 53.7399,
+   "lng": -2.48374,
+   "address_source": "https://www.puregym.com/gyms/blackburn/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Blackwood Gym",
+   "address": "Sirhowey Enterprise Way, BLACKWOOD, NP12 2FS",
+   "lat": 51.66204,
+   "lng": -3.19114,
+   "address_source": "https://www.puregym.com/gyms/blackwood/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bletchley Gym",
+   "address": "Bletchley, Milton Keynes, MK1 1BN",
+   "lat": 52.00326,
+   "lng": -0.72515,
+   "address_source": "https://www.puregym.com/gyms/bletchley/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Blyth Gym",
+   "address": "Blyth Valley Retail Park, Blyth, NE24 5TP",
+   "lat": 55.13218,
+   "lng": -1.53529,
+   "address_source": "https://www.puregym.com/gyms/blyth/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Borehamwood Gym",
+   "address": "Borehamwood, Hertfordshire, WD6 1EH",
+   "lat": 51.6559,
+   "lng": -0.2757,
+   "address_source": "https://www.puregym.com/gyms/borehamwood/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Boston Gym",
+   "address": "Alban Retail Park, LINCOLNSHIRE, PE21 7NN",
+   "lat": 52.97045,
+   "lng": -0.05748,
+   "address_source": "https://www.puregym.com/gyms/boston/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bournemouth Mallard Road Retail Park Gym",
+   "address": "Castle Lane West, BOURNEMOUTH, BH8 9PE",
+   "lat": 50.74858,
+   "lng": -1.84886,
+   "address_source": "https://www.puregym.com/gyms/bournemouth-mallard-road-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bournemouth the Triangle Gym",
+   "address": "The Triangle, BOURNEMOUTH, BH2 5RQ",
+   "lat": 50.7208,
+   "lng": -1.8841,
+   "address_source": "https://www.puregym.com/gyms/bournemouth/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bracknell Gym",
+   "address": "BRACKNELL, RG12 1LS",
+   "lat": 51.41529,
+   "lng": -0.75304,
+   "address_source": "https://www.puregym.com/gyms/bracknell/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bradford Idle Gym",
+   "address": "Bradford Road,, Bradford, BD10 8EG",
+   "lat": 53.8256,
+   "lng": -1.7333,
+   "address_source": "https://www.puregym.com/gyms/bradford-idle/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bradford Thornbury Gym",
+   "address": "Bradford, West Yorkshire, BD3 7AT",
+   "lat": 53.7999,
+   "lng": -1.7042,
+   "address_source": "https://www.puregym.com/gyms/bradford-thornbury/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Brentwood Gym",
+   "address": "Brentwood, CM14 4RR",
+   "lat": 51.62014,
+   "lng": 0.30094,
+   "address_source": "https://www.puregym.com/gyms/brentwood/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bridgend Gym",
+   "address": "Waterton Road, Bridgend, SOUTH WALES, CF31 3TN",
+   "lat": 51.49974,
+   "lng": -3.538,
+   "address_source": "https://www.puregym.com/gyms/bridgend/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bridgwater Gym",
+   "address": "The Clink Retail Park, BRIDGWATER, TA6 5AE",
+   "lat": 51.13133,
+   "lng": -2.99997,
+   "address_source": "https://www.puregym.com/gyms/bridgwater/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Brierley Hill Gym",
+   "address": "Brierley Hill, BRIERLEY HILL, DY5 1UA",
+   "lat": 52.48412,
+   "lng": -2.11888,
+   "address_source": "https://www.puregym.com/gyms/brierley-hill/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Brighton Central Gym",
+   "address": "North Road, BRIGHTON, BN1 1YR",
+   "lat": 50.8258,
+   "lng": -0.1416,
+   "address_source": "https://www.puregym.com/gyms/brighton-central/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Brighton London Road Gym",
+   "address": "BRIGHTON, BN1 4JB",
+   "lat": 50.83132,
+   "lng": -0.13645,
+   "address_source": "https://www.puregym.com/gyms/brighton-london-road/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bristol Abbey Wood Retail Park Gym",
+   "address": "Abbey Wood Retail Park, Bristol, BS34 7JW",
+   "lat": 51.50597,
+   "lng": -2.56169,
+   "address_source": "https://www.puregym.com/gyms/bristol-abbey-wood-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bristol Brislington Gym",
+   "address": "Brislington Retail Park, Bristol, BS4 5NG",
+   "lat": 51.42948,
+   "lng": -2.54347,
+   "address_source": "https://www.puregym.com/gyms/bristol-brislington/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bristol Eastgate Gym",
+   "address": "Eastville, Bristol, BS5 6XX",
+   "lat": 51.47311,
+   "lng": -2.56713,
+   "address_source": "https://www.puregym.com/gyms/bristol-eastgate/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bristol Harbourside Gym",
+   "address": "BRISTOL, BS1 5TY",
+   "lat": 51.4496,
+   "lng": -2.6012,
+   "address_source": "https://www.puregym.com/gyms/bristol-harbourside/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bristol Union Gate Gym",
+   "address": "Union Street, Bristol, BS1 2DU",
+   "lat": 51.4561,
+   "lng": -2.5908,
+   "address_source": "https://www.puregym.com/gyms/bristol-union-gate/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Broadstairs Westwood Gateway Retail Park Gym",
+   "address": "Westwood Road, KENT, CT10 2RQ",
+   "lat": 51.36203,
+   "lng": 1.39396,
+   "address_source": "https://www.puregym.com/gyms/broadstairs-westwood-gateway-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bromborough Gym",
+   "address": "Croft Business Park, WIRRAL, CH62 3PN",
+   "lat": 53.33992,
+   "lng": -2.97466,
+   "address_source": "https://www.puregym.com/gyms/bromborough/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bromsgrove Retail Park Gym",
+   "address": "Birmingham Road, Bromsgrove, B61 0DD",
+   "lat": 52.33882,
+   "lng": -2.05549,
+   "address_source": "https://www.puregym.com/gyms/bromsgrove-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Buckingham Gym",
+   "address": "Osier Way, Buckingham, MK18 1TB",
+   "lat": 51.98956,
+   "lng": -0.9912,
+   "address_source": "https://www.puregym.com/gyms/buckingham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Burgess Hill Gym",
+   "address": "BURGESS HILL, RH15 9RD",
+   "lat": 50.95642,
+   "lng": -0.13917,
+   "address_source": "https://www.puregym.com/gyms/burgess-hill/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Burnham Gym",
+   "address": "Slough, SL1 4JB",
+   "lat": 51.5239,
+   "lng": -0.6415,
+   "address_source": "https://www.puregym.com/gyms/burnham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bury Woodfields Retail Park Gym",
+   "address": "Bury, BL9 5BY",
+   "lat": 53.59729,
+   "lng": -2.29645,
+   "address_source": "https://www.puregym.com/gyms/bury-woodfields-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Byfleet Gym",
+   "address": "Royston Road, BYFLEET, KT14 7NP",
+   "lat": 51.34028,
+   "lng": -0.47745,
+   "address_source": "https://www.puregym.com/gyms/byfleet/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Caerphilly Gym",
+   "address": "Caerphilly, South Wales, CF83 3GX",
+   "lat": 51.59204,
+   "lng": -3.21741,
+   "address_source": "https://www.puregym.com/gyms/caerphilly/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Cambridge Grafton Centre Gym",
+   "address": "Grafton Centre, Cambridge, CB1 1PS",
+   "lat": 52.20697,
+   "lng": 0.13328,
+   "address_source": "https://www.puregym.com/gyms/cambridge-grafton-centre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Cambridge Leisure Park Gym",
+   "address": "Cambridge, CB1 7DY",
+   "lat": 52.1901,
+   "lng": 0.1378,
+   "address_source": "https://www.puregym.com/gyms/cambridge-leisure-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Cannock Orbital Retail Park Gym",
+   "address": "Voyager Drive, CANNOCK, WS11 8XP",
+   "lat": 52.67533,
+   "lng": -2.0194,
+   "address_source": "https://www.puregym.com/gyms/cannock-orbital-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Canterbury Sturry Road Gym",
+   "address": "Marshwood Close, Canterbury, CT1 1DX",
+   "lat": 51.29154,
+   "lng": 1.10025,
+   "address_source": "https://www.puregym.com/gyms/canterbury-sturry-road/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Canterbury Wincheap Gym",
+   "address": "Ten Perch Road, Canterbury, CT1 3TQ",
+   "lat": 51.2723,
+   "lng": 1.05962,
+   "address_source": "https://www.puregym.com/gyms/canterbury-wincheap/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Cardiff Bay Gym",
+   "address": "Cardiff Bay Retail Park, Ferry Road, Cardiff, CF11 0JR",
+   "lat": 51.45986,
+   "lng": -3.18796,
+   "address_source": "https://www.puregym.com/gyms/cardiff-bay/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Cardiff Central Gym",
+   "address": "Wood Street, CARDIFF, CF10 1LA",
+   "lat": 51.4766,
+   "lng": -3.1815,
+   "address_source": "https://www.puregym.com/gyms/cardiff-central/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Cardiff Gate Gym",
+   "address": "Cardiff Retail Park,, Cardiff, CF23 8NL",
+   "lat": 51.5362,
+   "lng": -3.1295,
+   "address_source": "https://www.puregym.com/gyms/cardiff-gate/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Cardiff Western Avenue Gym",
+   "address": "Excelsior Road, Cardiff, CF14 3AT",
+   "lat": 51.50006,
+   "lng": -3.20244,
+   "address_source": "https://www.puregym.com/gyms/cardiff-western-avenue/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Catterick Garrison Gym",
+   "address": "Catterick, CATTERICK, DL9 3BA",
+   "lat": 54.37612,
+   "lng": -1.72474,
+   "address_source": "https://www.puregym.com/gyms/catterick-garrison/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Chandler’s Ford Gym",
+   "address": "Chestnut Avenue, EASTLEIGH, SO53 3TF",
+   "lat": 50.96774,
+   "lng": -1.3869,
+   "address_source": "https://www.puregym.com/gyms/chandlers-ford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Chatham Gym",
+   "address": "Chatham Maritime, Chatham, ME4 4LL",
+   "lat": 51.4014,
+   "lng": 0.5324,
+   "address_source": "https://www.puregym.com/gyms/chatham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Chelmsford Meadows Gym",
+   "address": "High Bridge Road, CHELMSFORD, CM2 6JX",
+   "lat": 51.73265,
+   "lng": 0.47698,
+   "address_source": "https://www.puregym.com/gyms/chelmsford-meadows/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Cheshunt Brookfield Shopping Park Gym",
+   "address": "Cheshunt, WALTHAM CROSS, EN8 0QE",
+   "lat": 51.71675,
+   "lng": -0.03766,
+   "address_source": "https://www.puregym.com/gyms/cheshunt-brookfield-shopping-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Chester Gym",
+   "address": "Stendall Road, Chester, CH1 4LU",
+   "lat": 53.19748,
+   "lng": -2.91278,
+   "address_source": "https://www.puregym.com/gyms/chester/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Chippenham Gym",
+   "address": "5B Foundry Lane, CHIPPENHAM, SN15 1JG",
+   "lat": 51.46305,
+   "lng": -2.11634,
+   "address_source": "https://www.puregym.com/gyms/chippenham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Christchurch Gym",
+   "address": "Somerford Road, CHRISTCHURCH, BH23 3RT",
+   "lat": 50.74103,
+   "lng": -1.74263,
+   "address_source": "https://www.puregym.com/gyms/christchurch/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Cirencester Retail Park Gym",
+   "address": "Cirencester Retail Park, CIRENCESTER, GL7 1PT",
+   "lat": 51.70648,
+   "lng": -1.95933,
+   "address_source": "https://www.puregym.com/gyms/cirencester/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Clacton-on-Sea Gym",
+   "address": "Old Road, Clacton-on-Sea, CO15 1HX",
+   "lat": 51.79,
+   "lng": 1.14595,
+   "address_source": "https://www.puregym.com/gyms/clacton-on-sea/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Coalville Gym",
+   "address": "Belvoir Centre, COALVILLE, LE67 3XA",
+   "lat": 52.72383,
+   "lng": -1.37158,
+   "address_source": "https://www.puregym.com/gyms/coalville/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Colchester Retail Park Gym",
+   "address": "Colchester Retail Park, COLCHESTER, CO3 3GT",
+   "lat": 51.89259,
+   "lng": 0.89131,
+   "address_source": "https://www.puregym.com/gyms/colchester-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Coleraine Gym",
+   "address": "Coleraine, Northern Ireland, BT51 3GE",
+   "lat": 55.12118,
+   "lng": -6.67224,
+   "address_source": "https://www.puregym.com/gyms/coleraine/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Colne Gym",
+   "address": "Corporation Street, Colne, BB8 8LU",
+   "lat": 53.84906,
+   "lng": -2.19647,
+   "address_source": "https://www.puregym.com/gyms/colne/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Colwyn Bay Gym",
+   "address": "Sea View Road, COLWYN BAY, LL29 8DG",
+   "lat": 53.2954,
+   "lng": -3.7245,
+   "address_source": "https://www.puregym.com/gyms/colwyn-bay/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Consett Gym",
+   "address": "Front Street, CONSETT, DH8 5RE",
+   "lat": 54.84924,
+   "lng": -1.8349,
+   "address_source": "https://www.puregym.com/gyms/consett/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Corby Gym",
+   "address": "CORBY, NN17 1SW",
+   "lat": 52.48613,
+   "lng": -0.70195,
+   "address_source": "https://www.puregym.com/gyms/corby/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Coventry Arena Gym",
+   "address": "Arena Shopping Park, Coventry, CV6 6AS",
+   "lat": 52.44519,
+   "lng": -1.4955,
+   "address_source": "https://www.puregym.com/gyms/coventry-arena/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Coventry Central Six Gym",
+   "address": "Coventry, CV3 6TA",
+   "lat": 52.40258,
+   "lng": -1.52186,
+   "address_source": "https://www.puregym.com/gyms/coventry-central-six/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Coventry Skydome Gym",
+   "address": "Croft Road, COVENTRY, CV1 3AZ",
+   "lat": 52.4081,
+   "lng": -1.5184,
+   "address_source": "https://www.puregym.com/gyms/coventry-skydome/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Coventry Warwickshire Shopping Park Gym",
+   "address": "Coventry, Coventry, CV3 2SB",
+   "lat": 52.39668,
+   "lng": -1.4325,
+   "address_source": "https://www.puregym.com/gyms/coventry-warwickshire-shopping-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Craigavon Gym",
+   "address": "Central Way, CRAIGAVON, BT64 1AA",
+   "lat": 54.44909,
+   "lng": -6.39031,
+   "address_source": "https://www.puregym.com/gyms/craigavon/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Cramlington Gym",
+   "address": "CRAMLINGTON, NE23 6UL",
+   "lat": 55.08681,
+   "lng": -1.5947,
+   "address_source": "https://www.puregym.com/gyms/cramlington/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Crawley Leisure Park Gym",
+   "address": "Ifield Avenue, CRAWLEY, RH10 8LR",
+   "lat": 51.12037,
+   "lng": -0.1917,
+   "address_source": "https://www.puregym.com/gyms/crawley-leisure-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Crayford Gym",
+   "address": "Crayford Road, DARTFORD, DA1 4LD",
+   "lat": 51.45037,
+   "lng": 0.1799,
+   "address_source": "https://www.puregym.com/gyms/crayford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Crewe Grand Junction Retail Park Gym",
+   "address": "Grand Junction Retail Park, CREWE, CW1 2RP",
+   "lat": 53.09717,
+   "lng": -2.4338,
+   "address_source": "https://www.puregym.com/gyms/crewe-grand-junction-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Cumbernauld Gym",
+   "address": "Castlecary Road, CUMBERNAULD, G68 0DA",
+   "lat": 55.97431,
+   "lng": -3.96071,
+   "address_source": "https://www.puregym.com/gyms/cumbernauld/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Dagenham Gym",
+   "address": "Dagenham, London, RM9 6SJ",
+   "lat": 51.5307,
+   "lng": 0.14637,
+   "address_source": "https://www.puregym.com/gyms/dagenham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Dalton Park Gym",
+   "address": "Seaham, Seaham, SR7 9HU",
+   "lat": 54.81407,
+   "lng": -1.37705,
+   "address_source": "https://www.puregym.com/gyms/dalton-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Dartford Gym",
+   "address": "Dartford, DARTFORD, DA1 1DY",
+   "lat": 51.44761,
+   "lng": 0.21624,
+   "address_source": "https://www.puregym.com/gyms/dartford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Debden Loughton Gym",
+   "address": "Loughton, Loughton, IG10 3SP",
+   "lat": 51.64756,
+   "lng": 0.08273,
+   "address_source": "https://www.puregym.com/gyms/debden-loughton/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Derby Kingsway Retail Park Gym",
+   "address": "Kingsway Retail Park, Derby, DE22 3FA",
+   "lat": 52.92015,
+   "lng": -1.50386,
+   "address_source": "https://www.puregym.com/gyms/derby-kingsway-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Derby Meteor Centre Gym",
+   "address": "Meteor Retail Park, Derby, DE21 4SY",
+   "lat": 52.94239,
+   "lng": -1.46259,
+   "address_source": "https://www.puregym.com/gyms/derby-meteor-centre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Derby Wyvern Gym",
+   "address": "Derby, DERBY, DE21 6NZ",
+   "lat": 52.91824,
+   "lng": -1.43663,
+   "address_source": "https://www.puregym.com/gyms/derby-wyvern/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Dereham Gym",
+   "address": "Dereham, DEREHAM, NR19 1WB",
+   "lat": 52.67146,
+   "lng": 0.95353,
+   "address_source": "https://www.puregym.com/gyms/dereham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Derry Londonderry Gym",
+   "address": "Lesley Retail Park, Londonderry, BT48 7PW",
+   "lat": 55.0056,
+   "lng": -7.321,
+   "address_source": "https://www.puregym.com/gyms/derry-londonderry/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Dewsbury Gym",
+   "address": "Railway St, DEWSBURY, WF12 8EQ",
+   "lat": 53.69042,
+   "lng": -1.62478,
+   "address_source": "https://www.puregym.com/gyms/dewsbury/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Didcot Gym",
+   "address": "DIDCOT, OX11 8RG",
+   "lat": 51.60635,
+   "lng": -1.24005,
+   "address_source": "https://www.puregym.com/gyms/didcot/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Diss Gym",
+   "address": "Vinces Road, DISS, IP22 4HG",
+   "lat": 52.37113,
+   "lng": 1.12025,
+   "address_source": "https://www.puregym.com/gyms/diss/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Doncaster Gym",
+   "address": "York Road, DONCASTER, DN5 9TP",
+   "lat": 53.53139,
+   "lng": -1.14799,
+   "address_source": "https://www.puregym.com/gyms/doncaster/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Dover Gym",
+   "address": "DOVER, CT16 2LG",
+   "lat": 51.13237,
+   "lng": 1.30549,
+   "address_source": "https://www.puregym.com/gyms/dover/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Droitwich Spa Gym",
+   "address": "Units 41-42, Droitwich, WR9 8HE",
+   "lat": 52.26828,
+   "lng": -2.15071,
+   "address_source": "https://www.puregym.com/gyms/droitwich-spa/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Dudley Tipton Gym",
+   "address": "Dudley, TIPTON, DY4 7UL",
+   "lat": 52.5252,
+   "lng": -2.04896,
+   "address_source": "https://www.puregym.com/gyms/dudley-tipton/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Dumfries Gym",
+   "address": "DUMFRIES, DG2 0NU",
+   "lat": 55.07896,
+   "lng": -3.6205,
+   "address_source": "https://www.puregym.com/gyms/dumfries/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Dundee Gym",
+   "address": "DUNDEE, DD1 1NJ",
+   "lat": 56.4607,
+   "lng": -2.9783,
+   "address_source": "https://www.puregym.com/gyms/dundee/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Dunfermline Gym",
+   "address": "Gardener’s Street, Dunfermline, KY12 7AU",
+   "lat": 56.07403,
+   "lng": -3.45313,
+   "address_source": "https://www.puregym.com/gyms/dunfermline/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Dungannon Gym",
+   "address": "County Tyrone, NORTHERN IRELAND, BT71 4NA",
+   "lat": 54.51188,
+   "lng": -6.76329,
+   "address_source": "https://www.puregym.com/gyms/dungannon/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Durham Arnison Gym",
+   "address": "Abbey Road, DURHAM, DH1 5GE",
+   "lat": 54.80646,
+   "lng": -1.57901,
+   "address_source": "https://www.puregym.com/gyms/durham-arnison/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Durham City Retail Park Gym",
+   "address": "McIntyre Way,, DURHAM, DH1 2RP",
+   "lat": 54.7801,
+   "lng": -1.53642,
+   "address_source": "https://www.puregym.com/gyms/durham-city-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "East Grinstead Gym",
+   "address": "EAST GRINSTEAD, RH19 3DJ",
+   "lat": 51.12635,
+   "lng": -0.00911,
+   "address_source": "https://www.puregym.com/gyms/east-grinstead/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "East Kilbride Gym",
+   "address": "East Kilbride Shopping Centre, East Kilbride, G74 1LL",
+   "lat": 55.7594,
+   "lng": -4.1757,
+   "address_source": "https://www.puregym.com/gyms/east-kilbride/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Eastbourne Gym",
+   "address": "Marshall Rd, Eastbourne, BN23 6QU",
+   "lat": 50.79543,
+   "lng": 0.28343,
+   "address_source": "https://www.puregym.com/gyms/eastbourne/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Ebbw Vale Gym",
+   "address": "Blaenau Gwent, EBBW VALE, NP23 6DL",
+   "lat": 51.77756,
+   "lng": -3.2073,
+   "address_source": "https://www.puregym.com/gyms/ebbw-vale/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Edgbaston Gym",
+   "address": "Edgbaston, Birmingham, B5 7QX",
+   "lat": 52.45576,
+   "lng": -1.90623,
+   "address_source": "https://www.puregym.com/gyms/edgbaston/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Edinburgh Craigleith Retail Park Gym",
+   "address": "48 South Groathill Avenue, EDINBURGH, EH4 2LN",
+   "lat": 55.95959,
+   "lng": -3.24244,
+   "address_source": "https://www.puregym.com/gyms/edinburgh-craigleith-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Edinburgh Exchange Crescent Gym",
+   "address": "Edinburgh, EH3 8RA",
+   "lat": 55.9473,
+   "lng": -3.2088,
+   "address_source": "https://www.puregym.com/gyms/edinburgh-exchange-crescent/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Edinburgh Fort Kinnaird Gym",
+   "address": "Fort Kinnaird, Edinburgh, EH15 3RD",
+   "lat": 55.93538,
+   "lng": -3.10198,
+   "address_source": "https://www.puregym.com/gyms/edinburgh-fort-kinnaird/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Edinburgh Ocean Terminal Gym",
+   "address": "Ocean Terminal Shopping Centre, EDINBURGH, EH6 6JJ",
+   "lat": 55.9817,
+   "lng": -3.1762,
+   "address_source": "https://www.puregym.com/gyms/edinburgh-ocean-terminal/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Edinburgh Quartermile Gym",
+   "address": "15 Lauriston Place, EDINBURGH, EH3 9EN",
+   "lat": 55.9447,
+   "lng": -3.1955,
+   "address_source": "https://www.puregym.com/gyms/edinburgh-quartermile/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Edinburgh West Gym",
+   "address": "Edinburgh, EH11 3XP",
+   "lat": 55.9305,
+   "lng": -3.2558,
+   "address_source": "https://www.puregym.com/gyms/edinburgh-west/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Elgin Gym",
+   "address": "Elgin Retail Park, ELGIN, IV30 6RP",
+   "lat": 57.64052,
+   "lng": -3.31463,
+   "address_source": "https://www.puregym.com/gyms/elgin/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Ellesmere Port Gym",
+   "address": "Ellesmere Port, Ellesmere Port, CH65 9HD",
+   "lat": 53.26471,
+   "lng": -2.88907,
+   "address_source": "https://www.puregym.com/gyms/ellesmere-port/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Epsom Gym",
+   "address": "Epsom, KT19 8BJ",
+   "lat": 51.3333,
+   "lng": -0.2694,
+   "address_source": "https://www.puregym.com/gyms/epsom/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Erith Gym",
+   "address": "Unit 13, PIER ROAD, DA8 1RG",
+   "lat": 51.48015,
+   "lng": 0.18096,
+   "address_source": "https://www.puregym.com/gyms/erith/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Evesham Gym",
+   "address": "EVESHAM, WR11 1DJ",
+   "lat": 52.07771,
+   "lng": -1.93599,
+   "address_source": "https://www.puregym.com/gyms/evesham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Exeter Bishops Court Gym",
+   "address": "Bishops Court Retail Park, EXETER, EX2 7JH",
+   "lat": 50.71534,
+   "lng": -3.4701,
+   "address_source": "https://www.puregym.com/gyms/exeter-bishops-court/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Exeter Fore Street Gym",
+   "address": "Exeter, EX4 3AX",
+   "lat": 50.72226,
+   "lng": -3.53345,
+   "address_source": "https://www.puregym.com/gyms/exeter-fore-street/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Exmouth Gym",
+   "address": "Salterton Road, Exmouth, EX8 2NR",
+   "lat": 50.63078,
+   "lng": -3.37495,
+   "address_source": "https://www.puregym.com/gyms/exmouth/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Falkirk Gym",
+   "address": "FALKIRK, FK1 1LW",
+   "lat": 56.00397,
+   "lng": -3.77772,
+   "address_source": "https://www.puregym.com/gyms/falkirk/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Fareham Gym",
+   "address": "Broadcut Retail Park, FAREHAM, PO16 8SU",
+   "lat": 50.85823,
+   "lng": -1.17345,
+   "address_source": "https://www.puregym.com/gyms/fareham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Fleetwood Gym",
+   "address": "Anchorage Road, FLEETWOOD, FY7 6AE",
+   "lat": 53.91832,
+   "lng": -3.01157,
+   "address_source": "https://www.puregym.com/gyms/fleetwood/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Folkestone Gym",
+   "address": "Park Farm Industrial Estate, FOLKESTONE, CT19 5FF",
+   "lat": 51.09628,
+   "lng": 1.1658,
+   "address_source": "https://www.puregym.com/gyms/folkestone/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Frome Gym",
+   "address": "Wessex Fields, FROME, BA11 4RW",
+   "lat": 51.21742,
+   "lng": -2.33091,
+   "address_source": "https://www.puregym.com/gyms/frome/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Galashiels Gym",
+   "address": "2 Huddersfield St, GALASHIELS, TD1 3AP",
+   "lat": 55.61391,
+   "lng": -2.80261,
+   "address_source": "https://www.puregym.com/gyms/galashiels/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Gateshead Gym",
+   "address": "Jackson Street, GATESHEAD, NE8 1ED",
+   "lat": 54.9617,
+   "lng": -1.6018,
+   "address_source": "https://www.puregym.com/gyms/gateshead/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Gillingham Dorset Gym",
+   "address": "Gillingham, GILLINGHAM, SP8 4PY",
+   "lat": 51.03598,
+   "lng": -2.27284,
+   "address_source": "https://www.puregym.com/gyms/gillingham-dorset/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Giltbrook Gym",
+   "address": "AWSWORTH, NG16 2RP",
+   "lat": 53.0032,
+   "lng": -1.27934,
+   "address_source": "https://www.puregym.com/gyms/giltbrook/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Glasgow Bath Street Gym",
+   "address": "GLASGOW, G2 3ER",
+   "lat": 55.8644,
+   "lng": -4.2602,
+   "address_source": "https://www.puregym.com/gyms/glasgow-bath-street/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Glasgow Charing Cross Gym",
+   "address": "GLASGOW, G3 6JA",
+   "lat": 55.8683,
+   "lng": -4.2705,
+   "address_source": "https://www.puregym.com/gyms/glasgow-charing-cross/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Glasgow Clydebank Gym",
+   "address": "Shopping Centre, GLASGOW, G81 2UA",
+   "lat": 55.9058,
+   "lng": -4.4033,
+   "address_source": "https://www.puregym.com/gyms/glasgow-clydebank/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Glasgow Giffnock Gym",
+   "address": "Giffnock, GLASGOW, G46 6JB",
+   "lat": 55.80692,
+   "lng": -4.29334,
+   "address_source": "https://www.puregym.com/gyms/glasgow-giffnock/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Glasgow Milngavie Gym",
+   "address": "Milngavie, Glasgow, G62 6JN",
+   "lat": 55.93201,
+   "lng": -4.31685,
+   "address_source": "https://www.puregym.com/gyms/glasgow-milngavie/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Glasgow Robroyston Gym",
+   "address": "Robroyston Retail Park, Glasgow, G33 1AD",
+   "lat": 55.89098,
+   "lng": -4.18698,
+   "address_source": "https://www.puregym.com/gyms/glasgow-robroyston/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Glasgow Rutherglen Gym",
+   "address": "Rutherglen, GLASGOW, G73 1PP",
+   "lat": 55.83178,
+   "lng": -4.1999,
+   "address_source": "https://www.puregym.com/gyms/glasgow-rutherglen/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Glasgow Shawlands Gym",
+   "address": "Shawlands Shopping Centre, Glasgow, G41 3NN",
+   "lat": 55.8298,
+   "lng": -4.2822,
+   "address_source": "https://www.puregym.com/gyms/glasgow-shawlands/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Glasgow Silverburn Gym",
+   "address": "Barrhead Road, Glasgow, G53 6AG",
+   "lat": 55.82289,
+   "lng": -4.34205,
+   "address_source": "https://www.puregym.com/gyms/glasgow-silverburn/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Glastonbury Gym",
+   "address": "Glastonbury, Glastonbury, BA6 9XE",
+   "lat": 51.14356,
+   "lng": -2.7287,
+   "address_source": "https://www.puregym.com/gyms/glastonbury/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Glossop Gym",
+   "address": "Wren Nest Retail Park, GLOSSOP, SK13 8GN",
+   "lat": 53.44393,
+   "lng": -1.95686,
+   "address_source": "https://www.puregym.com/gyms/glossop/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Gloucester Quedgeley Gym",
+   "address": "Quedgeley, Gloucester, GL2 2SN",
+   "lat": 51.82017,
+   "lng": -2.27538,
+   "address_source": "https://www.puregym.com/gyms/gloucester-quedgeley/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Gloucester Retail Park Gym",
+   "address": "Eastern Avenue, Gloucester, GL4 3BY",
+   "lat": 51.86012,
+   "lng": -2.21476,
+   "address_source": "https://www.puregym.com/gyms/gloucester-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Grantham Discovery Retail Park Gym",
+   "address": "GRANTHAM, NG31 6HR",
+   "lat": 52.90658,
+   "lng": -0.63832,
+   "address_source": "https://www.puregym.com/gyms/grantham-discovery-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Gravesend Gym",
+   "address": "5-10 New Road, GRAVESEND, DA11 0AA",
+   "lat": 51.44244,
+   "lng": 0.36459,
+   "address_source": "https://www.puregym.com/gyms/gravesend/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Great Yarmouth Gym",
+   "address": "Pasteur Road, GREAT YARMOUTH, NR31 0DH",
+   "lat": 52.59924,
+   "lng": 1.71838,
+   "address_source": "https://www.puregym.com/gyms/great-yarmouth/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Guildford Gym",
+   "address": "Surrey, Guildford, GU1 4EH",
+   "lat": 51.23596,
+   "lng": -0.57655,
+   "address_source": "https://www.puregym.com/gyms/guildford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Guiseley Gym",
+   "address": "Leeds, LS20 9NE",
+   "lat": 53.86864,
+   "lng": -1.70313,
+   "address_source": "https://www.puregym.com/gyms/guiseley/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Haddington Gym",
+   "address": "Whittingehame Drive, HADDINGTON, EH41 4BD",
+   "lat": 55.95601,
+   "lng": -2.77211,
+   "address_source": "https://www.puregym.com/gyms/haddington/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Halifax Gym",
+   "address": "HALIFAX, HX1 1YA",
+   "lat": 53.7254,
+   "lng": -1.8604,
+   "address_source": "https://www.puregym.com/gyms/halifax/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Harlow Gym",
+   "address": "The Water Gardens, Harlow, CM20 1AJ",
+   "lat": 51.768,
+   "lng": 0.0943,
+   "address_source": "https://www.puregym.com/gyms/harlow/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Harold Wood Gym",
+   "address": "Romford, Romford, RM3 0BZ",
+   "lat": 51.59061,
+   "lng": 0.2173,
+   "address_source": "https://www.puregym.com/gyms/harold-wood/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Harrogate Gym",
+   "address": "Harrogate, HG1 1HS",
+   "lat": 53.9894,
+   "lng": -1.5386,
+   "address_source": "https://www.puregym.com/gyms/harrogate/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Hartlepool Gym",
+   "address": "Hartlepool, HARTLEPOOL, TS25 1UP",
+   "lat": 54.67698,
+   "lng": -1.20956,
+   "address_source": "https://www.puregym.com/gyms/hartlepool/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Harwich Gym",
+   "address": "Freshfields Road, HARWICH, CO12 4EN",
+   "lat": 51.94048,
+   "lng": 1.2579,
+   "address_source": "https://www.puregym.com/gyms/harwich/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Hastings Gym",
+   "address": "Hastings, Saint Leonards-on-sea, TN38 0YX",
+   "lat": 50.85168,
+   "lng": 0.53745,
+   "address_source": "https://www.puregym.com/gyms/hastings/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Hatfield Gym",
+   "address": "HATFIELD, AL10 0XR",
+   "lat": 51.76155,
+   "lng": -0.2407,
+   "address_source": "https://www.puregym.com/gyms/hatfield/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Havant Gym",
+   "address": "Park Way, Havant, PO9 1HH",
+   "lat": 50.85251,
+   "lng": -0.98578,
+   "address_source": "https://www.puregym.com/gyms/havant/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Haverhill Gym",
+   "address": "Haverhill Retail Park, HAVERHILL, CB9 8QJ",
+   "lat": 52.07759,
+   "lng": 0.44843,
+   "address_source": "https://www.puregym.com/gyms/haverhill/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Haywards Heath Gym",
+   "address": "Haywards Heath, RH16 4LQ",
+   "lat": 50.99618,
+   "lng": -0.10165,
+   "address_source": "https://www.puregym.com/gyms/haywards-heath/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Hazel Grove Gym",
+   "address": "Stockport, SK7 4BE",
+   "lat": 53.38298,
+   "lng": -2.12291,
+   "address_source": "https://www.puregym.com/gyms/hazel-grove/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Heanor Gym",
+   "address": "Heanor Retail Park, Heanor, DE75 7EX",
+   "lat": 53.01576,
+   "lng": -1.35721,
+   "address_source": "https://www.puregym.com/gyms/heanor/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Hednesford Cannock Gym",
+   "address": "CANNOCK, WS12 1BT",
+   "lat": 52.71,
+   "lng": -2.0006,
+   "address_source": "https://www.puregym.com/gyms/hednesford-cannock/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Hemel Hempstead Gym",
+   "address": "HEMEL HEMPSTEAD, HP1 1BA",
+   "lat": 51.74778,
+   "lng": -0.47153,
+   "address_source": "https://www.puregym.com/gyms/hemel-hempstead/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Hereford Gym",
+   "address": "Holmer Road, HEREFORD, HR4 9SB",
+   "lat": 52.06916,
+   "lng": -2.72122,
+   "address_source": "https://www.puregym.com/gyms/hereford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Hertford Gym",
+   "address": "Hertford, HERTFORD, SG14 1BN",
+   "lat": 51.79761,
+   "lng": -0.07723,
+   "address_source": "https://www.puregym.com/gyms/hertford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Hitchin Gym",
+   "address": "18 Brand Street, HITCHIN, SG5 1JE",
+   "lat": 51.94912,
+   "lng": -0.27906,
+   "address_source": "https://www.puregym.com/gyms/hitchin/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Horley Gym",
+   "address": "Consort Way East, HORLEY, RH6 7AU",
+   "lat": 51.1713,
+   "lng": -0.16132,
+   "address_source": "https://www.puregym.com/gyms/horley/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Hornchurch Gym",
+   "address": "Hornchurch, Hornchurch, RM11 3XT",
+   "lat": 51.56156,
+   "lng": 0.22208,
+   "address_source": "https://www.puregym.com/gyms/hornchurch/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Horsham Gym",
+   "address": "Broadbridge Heath, HORSHAM, RH12 3TQ",
+   "lat": 51.06743,
+   "lng": -0.35562,
+   "address_source": "https://www.puregym.com/gyms/horsham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Hull Anlaby Gym",
+   "address": "Anlaby, HU10 6RJ",
+   "lat": 53.74833,
+   "lng": -0.42538,
+   "address_source": "https://www.puregym.com/gyms/hull-anlaby/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Hull Clough Road Gym",
+   "address": "Hull, Hull, HU6 7PT",
+   "lat": 53.76852,
+   "lng": -0.34211,
+   "address_source": "https://www.puregym.com/gyms/hull-clough-road/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Hyde Gym",
+   "address": "Gee Cross, Hyde, SK14 5ET",
+   "lat": 53.4366,
+   "lng": -2.07966,
+   "address_source": "https://www.puregym.com/gyms/hyde/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Inverness Inshes Retail Park Gym",
+   "address": "Sir Walter Scott Drive, INVERNESS, IV2 3TW",
+   "lat": 57.46843,
+   "lng": -4.19137,
+   "address_source": "https://www.puregym.com/gyms/inverness-inshes-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Ipswich Buttermarket Gym",
+   "address": "Ipswich, IP1 1DT",
+   "lat": 52.0559,
+   "lng": 1.15326,
+   "address_source": "https://www.puregym.com/gyms/ipswich-buttermarket/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Ipswich Ravenswood Gym",
+   "address": "Ipswich, IP3 9QJ",
+   "lat": 52.03022,
+   "lng": 1.20076,
+   "address_source": "https://www.puregym.com/gyms/ipswich-ravenswood/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Jarrow Gym",
+   "address": "Units 30-40, JARROW, NE32 3LQ",
+   "lat": 54.98063,
+   "lng": -1.48871,
+   "address_source": "https://www.puregym.com/gyms/jarrow/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Keighley Gym",
+   "address": "Bradford Road, LEEDS, BD21 4AG",
+   "lat": 53.87497,
+   "lng": -1.89394,
+   "address_source": "https://www.puregym.com/gyms/keighley/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Kendal Gym",
+   "address": "KENDAL, LA9 6DU",
+   "lat": 54.3398,
+   "lng": -2.73437,
+   "address_source": "https://www.puregym.com/gyms/kendal/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Kettering Gym",
+   "address": "KETTERING, NN16 9TS",
+   "lat": 52.40239,
+   "lng": -0.73616,
+   "address_source": "https://www.puregym.com/gyms/kettering/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Kirkby Gym",
+   "address": "Irlam Drive, KIRKBY, L32 8US",
+   "lat": 53.48257,
+   "lng": -2.88612,
+   "address_source": "https://www.puregym.com/gyms/kirkby/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Kirkcaldy Gym",
+   "address": "Kirkcaldy, FIFE, KY2 5PQ",
+   "lat": 56.11078,
+   "lng": -3.16667,
+   "address_source": "https://www.puregym.com/gyms/kirkcaldy/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Knaresborough Gym",
+   "address": "Knaresborough, HG5 0SP",
+   "lat": 54.006,
+   "lng": -1.45113,
+   "address_source": "https://www.puregym.com/gyms/knaresborough/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Lanark Gym",
+   "address": "South Lanarkshire, Lanark, ML11 7LQ",
+   "lat": 55.67188,
+   "lng": -3.76956,
+   "address_source": "https://www.puregym.com/gyms/lanark/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Lancaster Gym",
+   "address": "Lancaster, Lancaster, LA1 1JF",
+   "lat": 54.04831,
+   "lng": -2.80142,
+   "address_source": "https://www.puregym.com/gyms/lancaster/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Leamington Spa Gym",
+   "address": "Queensway Trading Estate, LEAMINGTON SPA, CV31 3RW",
+   "lat": 52.27636,
+   "lng": -1.53618,
+   "address_source": "https://www.puregym.com/gyms/leamington-spa/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Leeds Bramley Gym",
+   "address": "Bramley, Leeds, LS13 4UD",
+   "lat": 53.8046,
+   "lng": -1.6238,
+   "address_source": "https://www.puregym.com/gyms/leeds-bramley/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Leeds City Centre North Gym",
+   "address": "LEEDS, LS2 8BT",
+   "lat": 53.802,
+   "lng": -1.54241,
+   "address_source": "https://www.puregym.com/gyms/leeds-city-centre-north/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Leeds City Centre South Gym",
+   "address": "Opposite Corn Exchange, LEEDS, LS1 2HD",
+   "lat": 53.79555,
+   "lng": -1.54006,
+   "address_source": "https://www.puregym.com/gyms/leeds-city-centre-south/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Leeds Hunslet Gym",
+   "address": "Tulip Street, LEEDS, LS10 2BB",
+   "lat": 53.7763,
+   "lng": -1.5346,
+   "address_source": "https://www.puregym.com/gyms/leeds-hunslet/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Leeds Kirkstall Bridge Gym",
+   "address": "Leeds, LS5 3BL",
+   "lat": 53.8168,
+   "lng": -1.6049,
+   "address_source": "https://www.puregym.com/gyms/leeds-kirkstall-bridge/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Leeds Meanwood Gym",
+   "address": "Stonegate Road, Leeds, LS7 2TT",
+   "lat": 53.82919,
+   "lng": -1.56371,
+   "address_source": "https://www.puregym.com/gyms/leeds-meanwood/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Leeds Regent Street Gym",
+   "address": "Mabgate Junction, Leeds, LS7 1AX",
+   "lat": 53.80386,
+   "lng": -1.53069,
+   "address_source": "https://www.puregym.com/gyms/leeds-regent-street/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Leeds Thorpe Park Gym",
+   "address": "The Springs, LEEDS, LS15 8GH",
+   "lat": 53.7995,
+   "lng": -1.4256,
+   "address_source": "https://www.puregym.com/gyms/leeds-thorpe-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Leek Gym",
+   "address": "Leek, LEEK, ST13 5SN",
+   "lat": 53.10489,
+   "lng": -2.02528,
+   "address_source": "https://www.puregym.com/gyms/leek/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Leicester St Georges Way Gym",
+   "address": "LEICESTER, LE1 1SH",
+   "lat": 52.6328,
+   "lng": -1.12534,
+   "address_source": "https://www.puregym.com/gyms/leicester-st-georges-way/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Leicester Thurmaston Gym",
+   "address": "Barkby Thorpe Lane, Leicester, LE4 8GP",
+   "lat": 52.68383,
+   "lng": -1.09079,
+   "address_source": "https://www.puregym.com/gyms/leicester-thurmaston/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Leicester Walnut Street Gym",
+   "address": "LEICESTER, LE2 7GR",
+   "lat": 52.6249,
+   "lng": -1.1401,
+   "address_source": "https://www.puregym.com/gyms/leicester-walnut-street/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Letchworth Gym",
+   "address": "Letchworth Garden City, LETCHWORTH, SG6 2HN",
+   "lat": 51.98054,
+   "lng": -0.20495,
+   "address_source": "https://www.puregym.com/gyms/letchworth/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Lichfield Gym",
+   "address": "Lichfield, WS13 6AY",
+   "lat": 52.69598,
+   "lng": -1.81698,
+   "address_source": "https://www.puregym.com/gyms/lichfield/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Lincoln Carlton Centre Gym",
+   "address": "LINCOLN, LN2 4UX",
+   "lat": 53.24216,
+   "lng": -0.50837,
+   "address_source": "https://www.puregym.com/gyms/lincoln-carlton-centre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Lincoln St Marks Centre Gym",
+   "address": "St Marks Centre, Lincoln, LN5 7EY",
+   "lat": 53.2248,
+   "lng": -0.5436,
+   "address_source": "https://www.puregym.com/gyms/lincoln-st-marks-centre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Linlithgow Gym",
+   "address": "Falkirk Road, Linlithgow, EH49 7AS",
+   "lat": 55.97511,
+   "lng": -3.62301,
+   "address_source": "https://www.puregym.com/gyms/linlithgow/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Lisburn Laganbank Gym",
+   "address": "Laganbank Road, Lisburn, BT27 4TQ",
+   "lat": 54.51008,
+   "lng": -6.041,
+   "address_source": "https://www.puregym.com/gyms/lisburn/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Liverpool Brunswick Gym",
+   "address": "Liverpool, L8 5SN",
+   "lat": 53.3819,
+   "lng": -2.97493,
+   "address_source": "https://www.puregym.com/gyms/liverpool-brunswick/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Liverpool Central Gym",
+   "address": "40 Ranelagh Street, Liverpool, L1 1QE",
+   "lat": 53.4049,
+   "lng": -2.9792,
+   "address_source": "https://www.puregym.com/gyms/liverpool-central/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Liverpool Edge Lane Gym",
+   "address": "Edge Lane, LIVERPOOL, L13 1EW",
+   "lat": 53.40781,
+   "lng": -2.92473,
+   "address_source": "https://www.puregym.com/gyms/liverpool-edge-lane/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Livingston Gym",
+   "address": "Almondvale Business Park, Livingston, EH54 6GA",
+   "lat": 55.8805,
+   "lng": -3.5258,
+   "address_source": "https://www.puregym.com/gyms/livingston/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Llanelli Gym",
+   "address": "Llanelli, CARMARTHENSHIRE, SA15 3PW",
+   "lat": 51.68471,
+   "lng": -4.15813,
+   "address_source": "https://www.puregym.com/gyms/llanelli/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Llantrisant Gym",
+   "address": "Talbot Green, Llantrisant, SOUTH WALES, CF72 8LW",
+   "lat": 51.53758,
+   "lng": -3.37998,
+   "address_source": "https://www.puregym.com/gyms/llantrisant/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Acton Gym",
+   "address": "Acton, LONDON, W3 9QU",
+   "lat": 51.5082,
+   "lng": -0.2779,
+   "address_source": "https://www.puregym.com/gyms/london-acton/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Aldgate Gym",
+   "address": "141 Houndsditch, London, EC3A 7DH",
+   "lat": 51.51467,
+   "lng": -0.07625,
+   "address_source": "https://www.puregym.com/gyms/london-aldgate/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Angel Gym",
+   "address": "Angel, London, N1 0QH",
+   "lat": 51.53598,
+   "lng": -0.10521,
+   "address_source": "https://www.puregym.com/gyms/london-angel/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Bayswater Gym",
+   "address": "6 Moscow Place, London, W2 4AP",
+   "lat": 51.513,
+   "lng": -0.1903,
+   "address_source": "https://www.puregym.com/gyms/london-bayswater/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Beckenham Gym",
+   "address": "BECKENHAM, BR3 3LD",
+   "lat": 51.40667,
+   "lng": -0.028,
+   "address_source": "https://www.puregym.com/gyms/london-beckenham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Beckton Gym",
+   "address": "Gallions Reach Shopping Park, London, E6 7ER",
+   "lat": 51.51055,
+   "lng": 0.0767,
+   "address_source": "https://www.puregym.com/gyms/london-beckton/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Bermondsey Gym",
+   "address": "100 Drummond Road,, LONDON, SE16 4DG",
+   "lat": 51.4942,
+   "lng": -0.0628,
+   "address_source": "https://www.puregym.com/gyms/london-bermondsey/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Bethnal Green Gym",
+   "address": "London, E2 0EL",
+   "lat": 51.5252,
+   "lng": -0.05545,
+   "address_source": "https://www.puregym.com/gyms/london-bethnal-green/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Borough Gym",
+   "address": "Long Lane, London, SE1 4NA",
+   "lat": 51.50073,
+   "lng": -0.09089,
+   "address_source": "https://www.puregym.com/gyms/london-borough/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Bow Wharf Gym",
+   "address": "Bow, London, E3 5SN",
+   "lat": 51.53222,
+   "lng": -0.04156,
+   "address_source": "https://www.puregym.com/gyms/london-bow-wharf/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Brentford Gym",
+   "address": "Great West Road, Brentford, TW8 9DN",
+   "lat": 51.48412,
+   "lng": -0.32179,
+   "address_source": "https://www.puregym.com/gyms/london-brentford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Bromley Gym",
+   "address": "Bromley, BR1 1TR",
+   "lat": 51.40248,
+   "lng": 0.01747,
+   "address_source": "https://www.puregym.com/gyms/london-bromley/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Camberwell New Road Gym",
+   "address": "Camberwell New Road, LONDON, SE5 0TF",
+   "lat": 51.47454,
+   "lng": -0.09412,
+   "address_source": "https://www.puregym.com/gyms/london-camberwell-new-road/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Camberwell Southampton Way Gym",
+   "address": "191-199 Southampton Way, LONDON, SE5 7EJ",
+   "lat": 51.47747,
+   "lng": -0.08096,
+   "address_source": "https://www.puregym.com/gyms/london-camberwell-southampton-way/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Camden High Street Gym",
+   "address": "Camden, London, NW1 0LT",
+   "lat": 51.53656,
+   "lng": -0.1403,
+   "address_source": "https://www.puregym.com/gyms/london-camden-high-street/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Canary Wharf Gym",
+   "address": "West India Quay, London, E14 4AN",
+   "lat": 51.5079,
+   "lng": -0.0229,
+   "address_source": "https://www.puregym.com/gyms/london-canary-wharf/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Catford Rushey Green Gym",
+   "address": "Catford, LONDON, SE6 4HW",
+   "lat": 51.44723,
+   "lng": -0.01877,
+   "address_source": "https://www.puregym.com/gyms/london-catford-rushey-green/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Charlton Gym",
+   "address": "Charlton, London, SE7 7SA",
+   "lat": 51.48876,
+   "lng": 0.02737,
+   "address_source": "https://www.puregym.com/gyms/london-charlton/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Chiswick Park Gym",
+   "address": "Chiswick, London, W4 5AG",
+   "lat": 51.49319,
+   "lng": -0.27007,
+   "address_source": "https://www.puregym.com/gyms/london-chiswick-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Clapham Gym",
+   "address": "London, SW4 7TB",
+   "lat": 51.46308,
+   "lng": -0.13408,
+   "address_source": "https://www.puregym.com/gyms/london-clapham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Colindale Gym",
+   "address": "Colindale, NW9 5HR",
+   "lat": 51.59652,
+   "lng": -0.25335,
+   "address_source": "https://www.puregym.com/gyms/london-colindale/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Colney Gym",
+   "address": "Colney Fields Shopping Park, St Albans, AL2 1AB",
+   "lat": 51.71614,
+   "lng": -0.28234,
+   "address_source": "https://www.puregym.com/gyms/london-colney/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Cricklewood Gym",
+   "address": "London, LONDON, NW2 6NX",
+   "lat": 51.55941,
+   "lng": -0.21883,
+   "address_source": "https://www.puregym.com/gyms/london-cricklewood/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Crouch End Gym",
+   "address": "London, N8 9BT",
+   "lat": 51.58187,
+   "lng": -0.1203,
+   "address_source": "https://www.puregym.com/gyms/london-crouch-end/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Croydon Gym",
+   "address": "Croydon, London, CR0 1TB",
+   "lat": 51.37363,
+   "lng": -0.10211,
+   "address_source": "https://www.puregym.com/gyms/london-croydon/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Dalston Gym",
+   "address": "London, E8 2FR",
+   "lat": 51.54746,
+   "lng": -0.0703,
+   "address_source": "https://www.puregym.com/gyms/london-dalston/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Ealing Broadway Gym",
+   "address": "Ealing, LONDON, W5 5JY",
+   "lat": 51.51403,
+   "lng": -0.30232,
+   "address_source": "https://www.puregym.com/gyms/london-ealing-broadway/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London East India Dock Gym",
+   "address": "Republic, LONDON, E14 2BE",
+   "lat": 51.51022,
+   "lng": -0.00485,
+   "address_source": "https://www.puregym.com/gyms/london-east-india-dock/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London East Sheen Gym",
+   "address": "London, SW14 8AW",
+   "lat": 51.4652,
+   "lng": -0.26246,
+   "address_source": "https://www.puregym.com/gyms/london-east-sheen/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Edgware Gym",
+   "address": "Edgware, London, HA8 7JG",
+   "lat": 51.61318,
+   "lng": -0.27697,
+   "address_source": "https://www.puregym.com/gyms/london-edgware/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Eltham Gym",
+   "address": "LONDON, SE9 1TW",
+   "lat": 51.45092,
+   "lng": 0.05646,
+   "address_source": "https://www.puregym.com/gyms/london-eltham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Enfield Gym",
+   "address": "Southbury Road, ENFIELD, EN1 1TW",
+   "lat": 51.6491,
+   "lng": -0.0562,
+   "address_source": "https://www.puregym.com/gyms/london-enfield/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Farringdon Gym",
+   "address": "LONDON, EC1R 5DL",
+   "lat": 51.522,
+   "lng": -0.11026,
+   "address_source": "https://www.puregym.com/gyms/london-farringdon/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Feltham Gym",
+   "address": "Feltham, Feltham, TW13 4AU",
+   "lat": 51.44596,
+   "lng": -0.41132,
+   "address_source": "https://www.puregym.com/gyms/london-feltham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Finchley Gym",
+   "address": "Finchley, London, N3 2TA",
+   "lat": 51.5948,
+   "lng": -0.1861,
+   "address_source": "https://www.puregym.com/gyms/london-finchley/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Finsbury Park Gym",
+   "address": "Islington, LONDON, N7 7JR",
+   "lat": 51.5619,
+   "lng": -0.1079,
+   "address_source": "https://www.puregym.com/gyms/london-finsbury-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Fulham Gym",
+   "address": "Fulham Place, London, SW6 1BE",
+   "lat": 51.48048,
+   "lng": -0.19767,
+   "address_source": "https://www.puregym.com/gyms/london-fulham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Greenwich Gym",
+   "address": "Greenwich, LONDON, SE10 8JL",
+   "lat": 51.4762,
+   "lng": -0.0184,
+   "address_source": "https://www.puregym.com/gyms/london-greenwich/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Greenwich Movement Gym",
+   "address": "London, SE10 9FY",
+   "lat": 51.47725,
+   "lng": -0.01668,
+   "address_source": "https://www.puregym.com/gyms/greenwich-movement/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Hammersmith Palais Gym",
+   "address": "London, W6 7NL",
+   "lat": 51.49403,
+   "lng": -0.22414,
+   "address_source": "https://www.puregym.com/gyms/london-hammersmith-palais/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Harrow Gym",
+   "address": "HARROW, HA1 1NA",
+   "lat": 51.58229,
+   "lng": -0.33252,
+   "address_source": "https://www.puregym.com/gyms/london-harrow/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Hayes Gym",
+   "address": "Springfield Road Retail Park, HAYES, UB4 0TU",
+   "lat": 51.51493,
+   "lng": -0.39762,
+   "address_source": "https://www.puregym.com/gyms/london-hayes/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Holborn Gym",
+   "address": "84 Theobalds Road, London, WC1X 8RW",
+   "lat": 51.5206,
+   "lng": -0.1181,
+   "address_source": "https://www.puregym.com/gyms/london-holborn/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Holloway Road Gym",
+   "address": "Mercers Road, LONDON, N19 4PJ",
+   "lat": 51.5596,
+   "lng": -0.1235,
+   "address_source": "https://www.puregym.com/gyms/london-holloway-road/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Hounslow Gym",
+   "address": "Hounslow, Hounslow, TW3 1NW",
+   "lat": 51.4702,
+   "lng": -0.35671,
+   "address_source": "https://www.puregym.com/gyms/london-hounslow/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Hoxton Gym",
+   "address": "Cremer Street, London, E2 8GX",
+   "lat": 51.53073,
+   "lng": -0.07477,
+   "address_source": "https://www.puregym.com/gyms/london-hoxton/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Ilford Gym",
+   "address": "Ilford, IG1 1RS",
+   "lat": 51.55916,
+   "lng": 0.07258,
+   "address_source": "https://www.puregym.com/gyms/london-ilford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Kensington High Street Gym",
+   "address": "LONDON, W8 7SA",
+   "lat": 51.50001,
+   "lng": -0.19647,
+   "address_source": "https://www.puregym.com/gyms/london-kensington-high-street/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Kentish Town Gym",
+   "address": "LONDON, NW5 2JU",
+   "lat": 51.54754,
+   "lng": -0.14171,
+   "address_source": "https://www.puregym.com/gyms/london-kentish-town/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Kidbrooke Village Gym",
+   "address": "303 Kidbrooke Park Road, London, SE3 9GN",
+   "lat": 51.4619,
+   "lng": 0.02637,
+   "address_source": "https://www.puregym.com/gyms/london-kidbrooke-village/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Kingston Gym",
+   "address": "Kingston upon Thames, KT1 2PD",
+   "lat": 51.40976,
+   "lng": -0.30106,
+   "address_source": "https://www.puregym.com/gyms/london-kingston/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Lambeth Gym",
+   "address": "Borough of Lambeth, LONDON, SW8 2JU",
+   "lat": 51.4758,
+   "lng": -0.1313,
+   "address_source": "https://www.puregym.com/gyms/london-lambeth/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Lewisham Gym",
+   "address": "Lewisham, London, SE13 5JX",
+   "lat": 51.46267,
+   "lng": -0.00952,
+   "address_source": "https://www.puregym.com/gyms/london-lewisham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Leytonstone Gym",
+   "address": "Leytonstone, LONDON, E11 3DA",
+   "lat": 51.56744,
+   "lng": 0.0109,
+   "address_source": "https://www.puregym.com/gyms/london-leytonstone/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Limehouse Gym",
+   "address": "Zenith Buildings, LONDON, E14 7LB",
+   "lat": 51.51233,
+   "lng": -0.03696,
+   "address_source": "https://www.puregym.com/gyms/london-limehouse/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Marylebone Gym",
+   "address": "London, NW1 6NA",
+   "lat": 51.5221,
+   "lng": -0.1612,
+   "address_source": "https://www.puregym.com/gyms/london-marylebone/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Mitcham Gym",
+   "address": "Mitcham, CR4 2PE",
+   "lat": 51.40525,
+   "lng": -0.16351,
+   "address_source": "https://www.puregym.com/gyms/london-mitcham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Monument Gym",
+   "address": "London, EC4N 7HR",
+   "lat": 51.51122,
+   "lng": -0.08662,
+   "address_source": "https://www.puregym.com/gyms/london-monument/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Moorgate Gym",
+   "address": "London, EC2M 5QB",
+   "lat": 51.5169,
+   "lng": -0.0881,
+   "address_source": "https://www.puregym.com/gyms/london-moorgate/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Muswell Hill Gym",
+   "address": "London, N10 3PJ",
+   "lat": 51.5905,
+   "lng": -0.1414,
+   "address_source": "https://www.puregym.com/gyms/london-muswell-hill/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London New Malden Gym",
+   "address": "NEW MALDEN, KT3 4AH",
+   "lat": 51.4001,
+   "lng": -0.25422,
+   "address_source": "https://www.puregym.com/gyms/london-new-malden/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London North Finchley Gym",
+   "address": "North Finchley, London, N12 0GA",
+   "lat": 51.6129,
+   "lng": -0.1767,
+   "address_source": "https://www.puregym.com/gyms/london-north-finchley/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Orpington Central Gym",
+   "address": "The Walnuts Shopping Centre, London, BR6 0TW",
+   "lat": 51.37679,
+   "lng": 0.1016,
+   "address_source": "https://www.puregym.com/gyms/london-orpington-central/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Oval Gym",
+   "address": "Units 4, 4A, 5 And 5A, LONDON, SW9 6DE",
+   "lat": 51.4804,
+   "lng": -0.11025,
+   "address_source": "https://www.puregym.com/gyms/london-oval/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Paddington Gym",
+   "address": "London, LONDON, W2 6EZ",
+   "lat": 51.51964,
+   "lng": -0.17994,
+   "address_source": "https://www.puregym.com/gyms/london-paddington/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Palmers Green Gym",
+   "address": "LONDON, N13 4JD",
+   "lat": 51.62082,
+   "lng": -0.10619,
+   "address_source": "https://www.puregym.com/gyms/london-palmers-green/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Park Royal Gym",
+   "address": "Western Ave, LONDON, W3 0PA",
+   "lat": 51.52533,
+   "lng": -0.28132,
+   "address_source": "https://www.puregym.com/gyms/london-park-royal/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Piccadilly Gym",
+   "address": "4-12 Regent Street, London, SW1Y 4PE",
+   "lat": 51.5085,
+   "lng": -0.1332,
+   "address_source": "https://www.puregym.com/gyms/london-piccadilly/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Pinner Gym",
+   "address": "Pinner, HA5 3HR",
+   "lat": 51.59464,
+   "lng": -0.38358,
+   "address_source": "https://www.puregym.com/gyms/london-pinner/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Putney Gym",
+   "address": "london, SW15 2SW",
+   "lat": 51.4602,
+   "lng": -0.2135,
+   "address_source": "https://www.puregym.com/gyms/london-putney/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Seven Sisters Gym",
+   "address": "Seven Sisters Road, LONDON, N15 5JT",
+   "lat": 51.58257,
+   "lng": -0.07296,
+   "address_source": "https://www.puregym.com/gyms/london-seven-sisters/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Shoreditch Gym",
+   "address": "8 Bacon Street, LONDON, E1 6LF",
+   "lat": 51.52364,
+   "lng": -0.07221,
+   "address_source": "https://www.puregym.com/gyms/london-shoreditch/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Sidcup Gym",
+   "address": "Sidcup, Kent, DA15 7AA",
+   "lat": 51.4356,
+   "lng": 0.10182,
+   "address_source": "https://www.puregym.com/gyms/london-sidcup/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Southgate Gym",
+   "address": "Southgate, London, N14 6AA",
+   "lat": 51.6331,
+   "lng": -0.1268,
+   "address_source": "https://www.puregym.com/gyms/london-southgate/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London St Pauls Gym",
+   "address": "St. Paul's, London, EC1A 7DH",
+   "lat": 51.51713,
+   "lng": -0.09849,
+   "address_source": "https://www.puregym.com/gyms/london-st-pauls/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Stratford Gym",
+   "address": "Stratford Centre, LONDON, E15 1XQ",
+   "lat": 51.54232,
+   "lng": 0.00078,
+   "address_source": "https://www.puregym.com/gyms/london-stratford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Streatham Gym",
+   "address": "Streatham, LONDON, SW16 1BW",
+   "lat": 51.43376,
+   "lng": -0.12851,
+   "address_source": "https://www.puregym.com/gyms/london-streatham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Swanley Gym",
+   "address": "Swanley, SWANLEY, BR8 7TQ",
+   "lat": 51.3965,
+   "lng": 0.17391,
+   "address_source": "https://www.puregym.com/gyms/london-swanley/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Swiss Cottage Gym",
+   "address": "South Hampstead, LONDON, NW3 6LB",
+   "lat": 51.54571,
+   "lng": -0.17866,
+   "address_source": "https://www.puregym.com/gyms/london-swiss-cottage/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Sydenham Gym",
+   "address": "London, SE26 4QD",
+   "lat": 51.4283,
+   "lng": -0.0568,
+   "address_source": "https://www.puregym.com/gyms/london-sydenham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Tottenham Court Road Gym",
+   "address": "145 Tottenham Court Road, London, W1T 7NE",
+   "lat": 51.52411,
+   "lng": -0.1372,
+   "address_source": "https://www.puregym.com/gyms/london-tottenham-court-road/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Tower Hill Gym",
+   "address": "Tower Hill, London, EC3N 2LB",
+   "lat": 51.51149,
+   "lng": -0.07609,
+   "address_source": "https://www.puregym.com/gyms/london-tower-hill/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Twickenham Gym",
+   "address": "Strawberry Hill, TWICKENHAM, TW1 4AW",
+   "lat": 51.44531,
+   "lng": -0.33032,
+   "address_source": "https://www.puregym.com/gyms/london-twickenham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Wandsworth Gym",
+   "address": "Wandsworth, LONDON, SW18 4LD",
+   "lat": 51.4569,
+   "lng": -0.1921,
+   "address_source": "https://www.puregym.com/gyms/london-wandsworth/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Waterloo Gym",
+   "address": "London, SE1 8TG",
+   "lat": 51.50429,
+   "lng": -0.10909,
+   "address_source": "https://www.puregym.com/gyms/london-waterloo/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Welling Gym",
+   "address": "WELLING, DA16 3PB",
+   "lat": 51.46273,
+   "lng": 0.10439,
+   "address_source": "https://www.puregym.com/gyms/london-welling/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London West Wickham Gym",
+   "address": "West Wickham, West Wickham, BR4 0LS",
+   "lat": 51.37641,
+   "lng": -0.01897,
+   "address_source": "https://www.puregym.com/gyms/london-west-wickham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Whitechapel Gym",
+   "address": "Whitechapel, London, E1 1JG",
+   "lat": 51.51744,
+   "lng": -0.06499,
+   "address_source": "https://www.puregym.com/gyms/london-whitechapel/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Wimbledon Gym",
+   "address": "17-27 The Broadway, London, SW19 1PS",
+   "lat": 51.42036,
+   "lng": -0.20553,
+   "address_source": "https://www.puregym.com/gyms/london-wimbledon/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Wood Green Gym",
+   "address": "Wood Green, London, N22 6HE",
+   "lat": 51.59447,
+   "lng": -0.10827,
+   "address_source": "https://www.puregym.com/gyms/london-wood-green/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "London Woolwich Gym",
+   "address": "Plumstead Road, LONDON, SE18 6FL",
+   "lat": 51.49139,
+   "lng": 0.07155,
+   "address_source": "https://www.puregym.com/gyms/london-woolwich/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Loughborough Gym",
+   "address": "Loughborough, LE11 5BG",
+   "lat": 52.77422,
+   "lng": -1.20705,
+   "address_source": "https://www.puregym.com/gyms/loughborough/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Luton Retail Park Gym",
+   "address": "Gypsy Lane, LUTON, LU1 3JN",
+   "lat": 51.87252,
+   "lng": -0.39867,
+   "address_source": "https://www.puregym.com/gyms/luton-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Luton and Dunstable Gym",
+   "address": "LUTON, LU4 0JB",
+   "lat": 51.89057,
+   "lng": -0.485,
+   "address_source": "https://www.puregym.com/gyms/luton-and-dunstable/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Macclesfield Silk Road Gym",
+   "address": "MACCLESFIELD, SK10 2SF",
+   "lat": 53.27205,
+   "lng": -2.11935,
+   "address_source": "https://www.puregym.com/gyms/macclesfield-silk-road/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Maidenhead Gym",
+   "address": "Stafferton Way, Maidenhead, SL6 1AY",
+   "lat": 51.51837,
+   "lng": -0.71772,
+   "address_source": "https://www.puregym.com/gyms/maidenhead/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Maidstone The Mall Gym",
+   "address": "King Street, MAIDSTONE, ME14 1DE",
+   "lat": 51.27331,
+   "lng": 0.52531,
+   "address_source": "https://www.puregym.com/gyms/maidstone-the-mall/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Maldon Blackwater Retail Park Gym",
+   "address": "The Causeway, Heybridge, MALDON, CM9 4DY",
+   "lat": 51.7365,
+   "lng": 0.68118,
+   "address_source": "https://www.puregym.com/gyms/maldon-blackwater-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Manchester Cheetham Hill Retail Park Gym",
+   "address": "Cheetham Hill Road, Manchester, M8 8BB",
+   "lat": 53.49839,
+   "lng": -2.23836,
+   "address_source": "https://www.puregym.com/gyms/manchester-cheetham-hill-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Manchester Debdale Gym",
+   "address": "Wall Way, MANCHESTER, M18 7WY",
+   "lat": 53.4597,
+   "lng": -2.1624,
+   "address_source": "https://www.puregym.com/gyms/manchester-debdale/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Manchester Eccles Gym",
+   "address": "Gilda Brook Road, Eccles, M50 1ZD",
+   "lat": 53.48248,
+   "lng": -2.32813,
+   "address_source": "https://www.puregym.com/gyms/manchester-eccles/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Manchester First Street Gym",
+   "address": "Manchester, M15 4RP",
+   "lat": 53.4731,
+   "lng": -2.24674,
+   "address_source": "https://www.puregym.com/gyms/manchester-first-street/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Manchester Market Street Gym",
+   "address": "Manchester, M1 1PD",
+   "lat": 53.48222,
+   "lng": -2.2406,
+   "address_source": "https://www.puregym.com/gyms/manchester-market-street/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Manchester Moston Gym",
+   "address": "Moston, MANCHESTER, M9 7GH",
+   "lat": 53.5273,
+   "lng": -2.1817,
+   "address_source": "https://www.puregym.com/gyms/manchester-moston/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Manchester Spinningfields Gym",
+   "address": "Spinningfields, MANCHESTER, M3 3HF",
+   "lat": 53.4798,
+   "lng": -2.2504,
+   "address_source": "https://www.puregym.com/gyms/manchester-spinningfields/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Manchester Stretford Gym",
+   "address": "Stretford, Manchester, M32 9BH",
+   "lat": 53.4452,
+   "lng": -2.3108,
+   "address_source": "https://www.puregym.com/gyms/manchester-stretford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Manchester Urban Exchange Gym",
+   "address": "Great Ancoats Street, MANCHESTER, M4 6DE",
+   "lat": 53.4817,
+   "lng": -2.2286,
+   "address_source": "https://www.puregym.com/gyms/manchester-urban-exchange/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Mansfield Gym",
+   "address": "Nottingham Road, Mansfield, NG18 1BW",
+   "lat": 53.13807,
+   "lng": -1.19313,
+   "address_source": "https://www.puregym.com/gyms/mansfield/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Market Harborough Gym",
+   "address": "Rockingham Road, MARKET HARBOROUGH, LE16 7QE",
+   "lat": 52.47929,
+   "lng": -0.90804,
+   "address_source": "https://www.puregym.com/gyms/market-harborough/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Merthyr Tydfil Gym",
+   "address": "Merthyr Tydfil, SOUTH WALES, CF48 4TQ",
+   "lat": 51.72749,
+   "lng": -3.36139,
+   "address_source": "https://www.puregym.com/gyms/merthyr-tydfil/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Milton Keynes Kingston Centre Gym",
+   "address": "Milton Keynes, Milton Keynes, MK10 0BA",
+   "lat": 52.03508,
+   "lng": -0.68878,
+   "address_source": "https://www.puregym.com/gyms/milton-keynes-kingston-centre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Milton Keynes Winterhill Gym",
+   "address": "Snowdon Drive, MILTON KEYNES, MK6 1BP",
+   "lat": 52.0254,
+   "lng": -0.7597,
+   "address_source": "https://www.puregym.com/gyms/milton-keynes-winterhill/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Motherwell Gym",
+   "address": "Brandon Parade Shopping Centre, Motherwell, ML1 1LX",
+   "lat": 55.78867,
+   "lng": -3.98981,
+   "address_source": "https://www.puregym.com/gyms/motherwell/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Neath Gym",
+   "address": "Neath, West Glamorgan, NEATH, SA10 7AY",
+   "lat": 51.66816,
+   "lng": -3.80752,
+   "address_source": "https://www.puregym.com/gyms/neath/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "New Barnet Gym",
+   "address": "NEW BARNET, EN4 8RW",
+   "lat": 51.6499,
+   "lng": -0.1742,
+   "address_source": "https://www.puregym.com/gyms/new-barnet/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Newbury Gym",
+   "address": "Greenham Road Retail Park, NEWBURY, RG14 7HZ",
+   "lat": 51.39708,
+   "lng": -1.31979,
+   "address_source": "https://www.puregym.com/gyms/newbury/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Newcastle Eldon Garden Gym",
+   "address": "Percy Street, Newcastle Upon Tyne, NE1 7RA",
+   "lat": 54.9757,
+   "lng": -1.6169,
+   "address_source": "https://www.puregym.com/gyms/newcastle-eldon-garden/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Newcastle Longbenton Gym",
+   "address": "Benton Lane, Newcastle, NE12 8BS",
+   "lat": 55.0198,
+   "lng": -1.581,
+   "address_source": "https://www.puregym.com/gyms/newcastle-longbenton/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Newcastle Westerhope Gym",
+   "address": "Westerhope, Newcastle upon Tyne, NE5 5HD",
+   "lat": 54.99902,
+   "lng": -1.68858,
+   "address_source": "https://www.puregym.com/gyms/newcastle-westerhope/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Newhaven Gym",
+   "address": "The Drove, Newhaven, BN9 0AG",
+   "lat": 50.80023,
+   "lng": 0.06229,
+   "address_source": "https://www.puregym.com/gyms/newhaven/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Newport Wales Gym",
+   "address": "John Frost Square, Newport, NP20 1EW",
+   "lat": 51.5849,
+   "lng": -2.9926,
+   "address_source": "https://www.puregym.com/gyms/newport-wales/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Newry Gym",
+   "address": "The Quays Shopping Centre, Newry, BT35 8QS",
+   "lat": 54.16746,
+   "lng": -6.3399,
+   "address_source": "https://www.puregym.com/gyms/newry/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Newtownabbey Gym",
+   "address": "Shore Road Retail Park, Newtownabbey, BT36 7BS",
+   "lat": 54.65135,
+   "lng": -5.91931,
+   "address_source": "https://www.puregym.com/gyms/newtownabbey/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Northallerton Gym",
+   "address": "NORTHALLERTON, DL6 2XG",
+   "lat": 54.34678,
+   "lng": -1.44246,
+   "address_source": "https://www.puregym.com/gyms/northallerton/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Northampton Central Gym",
+   "address": "NORTHAMPTON, NN1 1PS",
+   "lat": 52.2358,
+   "lng": -0.8994,
+   "address_source": "https://www.puregym.com/gyms/northampton-central/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Northampton Weston Favell Gym",
+   "address": "Wellingborough Road, NORTHAMPTON, NN3 8JZ",
+   "lat": 52.25748,
+   "lng": -0.83543,
+   "address_source": "https://www.puregym.com/gyms/northampton-weston-favell/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Northolt Gym",
+   "address": "Middlesex, UB5 6AG",
+   "lat": 51.54191,
+   "lng": -0.36783,
+   "address_source": "https://www.puregym.com/gyms/northolt/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Northwich Gym",
+   "address": "Northwich, CW9 5LG",
+   "lat": 53.26282,
+   "lng": -2.5023,
+   "address_source": "https://www.puregym.com/gyms/northwich/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Norwich Aylsham Road Gym",
+   "address": "NORWICH, NR3 2RT",
+   "lat": 52.64758,
+   "lng": 1.2836,
+   "address_source": "https://www.puregym.com/gyms/norwich-aylsham-road/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Norwich Castle Mall Gym",
+   "address": "NORWICH, NR1 3DD",
+   "lat": 52.62635,
+   "lng": 1.29689,
+   "address_source": "https://www.puregym.com/gyms/norwich-castle-mall/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Norwich Riverside Gym",
+   "address": "Riverside, NORWICH, NR1 1WX",
+   "lat": 52.6265,
+   "lng": 1.30489,
+   "address_source": "https://www.puregym.com/gyms/norwich-riverside/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Nottingham Arnold Gym",
+   "address": "Arnold, NOTTINGHAM, NG5 7EL",
+   "lat": 53.00167,
+   "lng": -1.12999,
+   "address_source": "https://www.puregym.com/gyms/nottingham-arnold/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Nottingham Basford Gym",
+   "address": "184 Nottingham Road, NOTTINGHAM, NG7 7BA",
+   "lat": 52.9768,
+   "lng": -1.1659,
+   "address_source": "https://www.puregym.com/gyms/nottingham-basford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Nottingham Beeston Gym",
+   "address": "Beeston, NOTTINGHAM, NG9 2JG",
+   "lat": 52.9264,
+   "lng": -1.2153,
+   "address_source": "https://www.puregym.com/gyms/nottingham-beeston/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Nottingham Castle Marina Gym",
+   "address": "Nottingham, NG7 1GX",
+   "lat": 52.94555,
+   "lng": -1.16113,
+   "address_source": "https://www.puregym.com/gyms/nottingham-castle-marina/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Nottingham Colwick Gym",
+   "address": "Netherfield, NOTTINGHAM, NG4 2JN",
+   "lat": 52.95857,
+   "lng": -1.07268,
+   "address_source": "https://www.puregym.com/gyms/nottingham-colwick/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Nottingham West Bridgford Gym",
+   "address": "Wilford Lane, NOTTINGHAM, NG2 7QY",
+   "lat": 52.92712,
+   "lng": -1.15319,
+   "address_source": "https://www.puregym.com/gyms/nottingham-west-bridgford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Nuneaton Gym",
+   "address": "Chapel Street, Nuneaton, CV11 5TZ",
+   "lat": 52.52185,
+   "lng": -1.46959,
+   "address_source": "https://www.puregym.com/gyms/nuneaton/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Oldham Gym",
+   "address": "Alexandra Retail Park, OLDHAM, OL4 1SA",
+   "lat": 53.5379,
+   "lng": -2.1089,
+   "address_source": "https://www.puregym.com/gyms/oldham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Ormskirk Gym",
+   "address": "Burscough Road, ORMSKIRK, L39 2AN",
+   "lat": 53.57301,
+   "lng": -2.8796,
+   "address_source": "https://www.puregym.com/gyms/ormskirk/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Oswestry Gym",
+   "address": "Salop Road, OSWESTRY, SY11 2RL",
+   "lat": 52.85574,
+   "lng": -3.04897,
+   "address_source": "https://www.puregym.com/gyms/oswestry/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Oxford Central Gym",
+   "address": "16 & 17 St Ebbe's Street, Oxford, OX1 1PT",
+   "lat": 51.7501,
+   "lng": -1.2595,
+   "address_source": "https://www.puregym.com/gyms/oxford-central/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Oxford Templars Shopping Park Gym",
+   "address": "Cowley, Oxford, OX4 3JP",
+   "lat": 51.7327,
+   "lng": -1.21834,
+   "address_source": "https://www.puregym.com/gyms/oxford-templars-shopping-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Paisley Gym",
+   "address": "Paisley Retail Park, Renfrew Road, Paisley, PA3 4BX",
+   "lat": 55.85108,
+   "lng": -4.42218,
+   "address_source": "https://www.puregym.com/gyms/paisley/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Peterborough Brotherhood Retail Park Gym",
+   "address": "Lincoln Road, PETERBOROUGH, PE4 6ZR",
+   "lat": 52.59899,
+   "lng": -0.26569,
+   "address_source": "https://www.puregym.com/gyms/peterborough-brotherhood-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Peterborough Serpentine Green Shopping Centre Gym",
+   "address": "Hampton, CAMBRIDGESHIRE, PE7 8BE",
+   "lat": 52.53989,
+   "lng": -0.26561,
+   "address_source": "https://www.puregym.com/gyms/peterborough-serpentine-green-shopping-centre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Plymouth Alexandra Road Gym",
+   "address": "Alexandra Road, Plymouth, PL4 7EF",
+   "lat": 50.3818,
+   "lng": -4.1295,
+   "address_source": "https://www.puregym.com/gyms/plymouth-alexandra-road/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Plymouth Derriford Gym",
+   "address": "Plymouth, PLYMOUTH, PL6 5GA",
+   "lat": 50.41486,
+   "lng": -4.12448,
+   "address_source": "https://www.puregym.com/gyms/plymouth-derriford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Plymouth Marsh Mills Gym",
+   "address": "Coypool Road, PLYMOUTH, PL7 4SS",
+   "lat": 50.39219,
+   "lng": -4.08053,
+   "address_source": "https://www.puregym.com/gyms/plymouth-marsh-mills/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Pontefract Gym",
+   "address": "Pontefract, WAKEFIEL, WF8 2LN",
+   "lat": 53.6949,
+   "lng": -1.29867,
+   "address_source": "https://www.puregym.com/gyms/pontefract/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Pontypridd Gym",
+   "address": "Pontypridd, Pontypridd, CF37 4DA",
+   "lat": 51.60167,
+   "lng": -3.33295,
+   "address_source": "https://www.puregym.com/gyms/pontypridd/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Poole Gym",
+   "address": "Yarrow Rd, POOLE, BH12 4NY",
+   "lat": 50.7466,
+   "lng": -1.9508,
+   "address_source": "https://www.puregym.com/gyms/poole/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Port Talbot Gym",
+   "address": "Port Talbot, SOUTH WALES, SA12 7BZ",
+   "lat": 51.6021,
+   "lng": -3.80877,
+   "address_source": "https://www.puregym.com/gyms/port-talbot/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Portishead Gym",
+   "address": "Portishead, BRISTOL, BS20 7BY",
+   "lat": 51.48371,
+   "lng": -2.7645,
+   "address_source": "https://www.puregym.com/gyms/portishead/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Portsmouth Commercial Road Gym",
+   "address": "PORTSMOUTH, PO1 1NB",
+   "lat": 50.79996,
+   "lng": -1.08839,
+   "address_source": "https://www.puregym.com/gyms/portsmouth-commercial-road/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Portsmouth North Harbour Gym",
+   "address": "Binnacle Way, PORTSMOUTH, PO6 4FG",
+   "lat": 50.84643,
+   "lng": -1.09435,
+   "address_source": "https://www.puregym.com/gyms/portsmouth-north-harbour/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Prescot Gym",
+   "address": "Prescot, Prescot, L34 5NQ",
+   "lat": 53.42677,
+   "lng": -2.80258,
+   "address_source": "https://www.puregym.com/gyms/prescot/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Preston Gym",
+   "address": "North Road Retail Park, Preston, PR1 1NQ",
+   "lat": 53.7678,
+   "lng": -2.7025,
+   "address_source": "https://www.puregym.com/gyms/preston/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Purley Gym",
+   "address": "Brighton Road, Purley, CR8 2PG",
+   "lat": 51.3447,
+   "lng": -0.1051,
+   "address_source": "https://www.puregym.com/gyms/purley/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Rayleigh Gym",
+   "address": "Pelican Retail Park, RAYLEIGH, SS6 7UP",
+   "lat": 51.5764,
+   "lng": 0.60216,
+   "address_source": "https://www.puregym.com/gyms/rayleigh/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Reading Basingstoke Road Gym",
+   "address": "Reading, RG2 0NT",
+   "lat": 51.433,
+   "lng": -0.9684,
+   "address_source": "https://www.puregym.com/gyms/reading-basingstoke-road/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Reading Calcot Gym",
+   "address": "Bath Road, Reading, RG31 7SA",
+   "lat": 51.44298,
+   "lng": -1.06369,
+   "address_source": "https://www.puregym.com/gyms/reading-calcot/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Reading Caversham Road Gym",
+   "address": "READING, RG1 8AD",
+   "lat": 51.4608,
+   "lng": -0.9761,
+   "address_source": "https://www.puregym.com/gyms/reading-caversham-road/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Reading Winnersh Gym",
+   "address": "Winnersh, Wokingham, RG41 5AS",
+   "lat": 51.42821,
+   "lng": -0.87874,
+   "address_source": "https://www.puregym.com/gyms/reading-winnersh/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Redditch Ringway Gym",
+   "address": "Washford Mills, Redditch, B98 8DU",
+   "lat": 52.30584,
+   "lng": -1.93471,
+   "address_source": "https://www.puregym.com/gyms/redditch-ringway/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Rhyl Gym",
+   "address": "Rhyl, RHYL, LL18 2TJ",
+   "lat": 53.30383,
+   "lng": -3.46962,
+   "address_source": "https://www.puregym.com/gyms/rhyl/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Rochdale Gym",
+   "address": "ROCHDALE, OL11 1RY",
+   "lat": 53.6025,
+   "lng": -2.1656,
+   "address_source": "https://www.puregym.com/gyms/rochdale/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Romford Gym",
+   "address": "The Brewery, Romford, RM1 1AU",
+   "lat": 51.57648,
+   "lng": 0.18051,
+   "address_source": "https://www.puregym.com/gyms/romford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Runcorn Gym",
+   "address": "Bridge Retail Park, RUNCORN, WA7 5AQ",
+   "lat": 53.3391,
+   "lng": -2.7316,
+   "address_source": "https://www.puregym.com/gyms/runcorn/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Rushden Gym",
+   "address": "RUSHDEN, NN10 6AR",
+   "lat": 52.29941,
+   "lng": -0.61949,
+   "address_source": "https://www.puregym.com/gyms/rushden/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Saffron Walden Gym",
+   "address": "Knight Retail Park , SAFFRON WALDEN, CB10 2UR",
+   "lat": 52.0126,
+   "lng": 0.2591,
+   "address_source": "https://www.puregym.com/gyms/saffron-walden/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Sale Gym",
+   "address": "SALE, M33 7ZZ",
+   "lat": 53.42382,
+   "lng": -2.32169,
+   "address_source": "https://www.puregym.com/gyms/sale/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Salford Central Gym",
+   "address": "Salford City Shopping Centre, Salford, M6 5JP",
+   "lat": 53.48944,
+   "lng": -2.28651,
+   "address_source": "https://www.puregym.com/gyms/salford-central/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Salford Quays Gym",
+   "address": "Manchester, M5 3GW",
+   "lat": 53.47377,
+   "lng": -2.28099,
+   "address_source": "https://www.puregym.com/gyms/salford-quays/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Salisbury Gym",
+   "address": "Southampton Road, SALISBURY, SP1 2LB",
+   "lat": 51.06262,
+   "lng": -1.77821,
+   "address_source": "https://www.puregym.com/gyms/salisbury/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Scarborough Gym",
+   "address": "Scarborough, SCARBOROUGH, YO12 4DH",
+   "lat": 54.25896,
+   "lng": -0.41623,
+   "address_source": "https://www.puregym.com/gyms/scarborough/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Scunthorpe Gym",
+   "address": "Doncaster Road, SCUNTHORPE, DN15 8JH",
+   "lat": 53.5875,
+   "lng": -0.69275,
+   "address_source": "https://www.puregym.com/gyms/scunthorpe/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Selby Gym",
+   "address": "Three Lakes Retail Park,, SELBY, YO8 8LY",
+   "lat": 53.7722,
+   "lng": -1.06473,
+   "address_source": "https://www.puregym.com/gyms/selby/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Sevenoaks Gym",
+   "address": "Otford Road Retail Park, SEVENOAKS, TN14 5EG",
+   "lat": 51.29238,
+   "lng": 0.19034,
+   "address_source": "https://www.puregym.com/gyms/sevenoaks/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Sheffield City Centre South Gym",
+   "address": "Sheaf Gardens, SHEFFIELD, S2 4BA",
+   "lat": 53.3742,
+   "lng": -1.4637,
+   "address_source": "https://www.puregym.com/gyms/sheffield-city-centre-south/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Sheffield Crystal Peaks Gym",
+   "address": "SHEFFIELD, S20 7JJ",
+   "lat": 53.34508,
+   "lng": -1.35293,
+   "address_source": "https://www.puregym.com/gyms/sheffield-crystal-peaks/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Sheffield Meadowhall Retail Park Gym",
+   "address": "Meadowhall Retail Park, SHEFFIELD, S9 2YZ",
+   "lat": 53.40591,
+   "lng": -1.41196,
+   "address_source": "https://www.puregym.com/gyms/sheffield-meadowhall-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Sheffield Millhouses Gym",
+   "address": "SHEFFIELD, S8 0LB",
+   "lat": 53.3468,
+   "lng": -1.4891,
+   "address_source": "https://www.puregym.com/gyms/sheffield-millhouses/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Shepton Mallet Gym",
+   "address": "Shepton Mallet, SOMERSET, BA4 5EG",
+   "lat": 51.18749,
+   "lng": -2.55066,
+   "address_source": "https://www.puregym.com/gyms/shepton-mallet/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Shrewsbury Meole Brace Gym",
+   "address": "Meole Brace Retail Park, SHREWSBURY, SY3 9NB",
+   "lat": 52.68953,
+   "lng": -2.75203,
+   "address_source": "https://www.puregym.com/gyms/shrewsbury-meole-brace/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Sittingbourne Gym",
+   "address": "The Wall,, SITTINGBOURNE, ME10 2XD",
+   "lat": 51.34491,
+   "lng": 0.73664,
+   "address_source": "https://www.puregym.com/gyms/sittingbourne/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Skipton Gym",
+   "address": "SKIPTON, BD23 1DX",
+   "lat": 53.96259,
+   "lng": -2.01476,
+   "address_source": "https://www.puregym.com/gyms/skipton/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Solihull Sears Retail Park Gym",
+   "address": "Sears Retail Park, SOLIHULL, B90 4QY",
+   "lat": 52.4029,
+   "lng": -1.81607,
+   "address_source": "https://www.puregym.com/gyms/solihull-sears-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "South Ruislip Gym",
+   "address": "RUISLIP, HA4 0AJ",
+   "lat": 51.5559,
+   "lng": -0.38886,
+   "address_source": "https://www.puregym.com/gyms/south-ruislip/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Southampton Bitterne Gym",
+   "address": "SOUTHAMPTON, SO18 5RT",
+   "lat": 50.91424,
+   "lng": -1.36001,
+   "address_source": "https://www.puregym.com/gyms/southampton-bitterne/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Southampton Central Gym",
+   "address": "Western Esplanade, SOUTHAMPTON, SO15 1QJ",
+   "lat": 50.9065,
+   "lng": -1.4129,
+   "address_source": "https://www.puregym.com/gyms/southampton-central/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Southampton Shirley Gym",
+   "address": "Winchester Road Shirley, Retail Park, Southampton, SO16 6TP",
+   "lat": 50.9297,
+   "lng": -1.4253,
+   "address_source": "https://www.puregym.com/gyms/southampton-shirley/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Southend Fossetts Park Gym",
+   "address": "Fossetts Way, SOUTHEND, SS2 4HF",
+   "lat": 51.55578,
+   "lng": 0.72758,
+   "address_source": "https://www.puregym.com/gyms/southend/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Southport Gym",
+   "address": "Meols Cop Retail Park, SOUTHPORT, PR9 7RG",
+   "lat": 53.63586,
+   "lng": -2.96879,
+   "address_source": "https://www.puregym.com/gyms/southport/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Spalding Gym",
+   "address": "Westlode Street, LINCOLNSHIRE, PE11 2AF",
+   "lat": 52.78893,
+   "lng": -0.14842,
+   "address_source": "https://www.puregym.com/gyms/spalding/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "St Albans Gym",
+   "address": "Abbey View Retail Park, ST ALBANS, AL1 2RJ",
+   "lat": 51.74183,
+   "lng": -0.34189,
+   "address_source": "https://www.puregym.com/gyms/st-albans/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "St Ives Cambridgeshire Gym",
+   "address": "St Ives, CAMBRIDGESHIRE, PE27 4NB",
+   "lat": 52.33052,
+   "lng": -0.0581,
+   "address_source": "https://www.puregym.com/gyms/st-ives-cambridgeshire/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "St Neots Gym",
+   "address": "ST NEOTS, PE19 1JG",
+   "lat": 52.22871,
+   "lng": -0.26604,
+   "address_source": "https://www.puregym.com/gyms/st-neots/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Stafford Gym",
+   "address": "Stafford, ST16 2SL",
+   "lat": 52.81546,
+   "lng": -2.12435,
+   "address_source": "https://www.puregym.com/gyms/stafford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Staines Gym",
+   "address": "Mustard Mill Road, Staines, TW18 4WB",
+   "lat": 51.4358,
+   "lng": -0.5114,
+   "address_source": "https://www.puregym.com/gyms/staines/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Stamford Gym",
+   "address": "Ryhall Road, STAMFORD, PE9 1TX",
+   "lat": 52.65697,
+   "lng": -0.46575,
+   "address_source": "https://www.puregym.com/gyms/stamford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Stevenage Gym",
+   "address": "STEVENAGE, SG1 1EA",
+   "lat": 51.90326,
+   "lng": -0.20123,
+   "address_source": "https://www.puregym.com/gyms/stevenage/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Stirling Gym",
+   "address": "STIRLING, FK8 2DT",
+   "lat": 56.11581,
+   "lng": -3.93439,
+   "address_source": "https://www.puregym.com/gyms/stirling/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Stockport North Gym",
+   "address": "Didsbury Road, STOCKPORT, SK4 2BD",
+   "lat": 53.40938,
+   "lng": -2.17664,
+   "address_source": "https://www.puregym.com/gyms/stockport-north/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Stockport South Gym",
+   "address": "Hempshaw Lane, STOCKPORT, SK1 4LG",
+   "lat": 53.4027,
+   "lng": -2.1496,
+   "address_source": "https://www.puregym.com/gyms/stockport-south/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Stockton-on-Tees Teesside Park Gym",
+   "address": "STOCKTON-ON-TEES, TS17 7BU",
+   "lat": 54.55973,
+   "lng": -1.27076,
+   "address_source": "https://www.puregym.com/gyms/stockton-on-tees-teesside-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Stoke Longton Gym",
+   "address": "Edensor Road, STOKE-ON-TRENT, ST3 2FA",
+   "lat": 52.98656,
+   "lng": -2.13654,
+   "address_source": "https://www.puregym.com/gyms/stoke-longton/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Stoke on Trent North Gym",
+   "address": "Stoke On Trent, STOKE-ON-TRENT, ST4 6JQ",
+   "lat": 53.0197,
+   "lng": -2.2064,
+   "address_source": "https://www.puregym.com/gyms/stoke-trent-north/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Stowmarket Gym",
+   "address": "STOWMARKET, IP14 1RA",
+   "lat": 52.18912,
+   "lng": 0.99674,
+   "address_source": "https://www.puregym.com/gyms/stowmarket/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Stratford-Upon-Avon Gym",
+   "address": "Birmingham Road, STRATFORD-UPON-AVON, CV37 0HZ",
+   "lat": 52.20137,
+   "lng": -1.71165,
+   "address_source": "https://www.puregym.com/gyms/stratford-upon-avon/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Sudbury Gym",
+   "address": "Newton Road, SUDBURY, CO10 2BG",
+   "lat": 52.04105,
+   "lng": 0.75263,
+   "address_source": "https://www.puregym.com/gyms/sudbury/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Sunderland Gym",
+   "address": "Sunderland Retail Park, Newcastle Road, SUNDERLAND, SR6 0BN",
+   "lat": 54.9151,
+   "lng": -1.3822,
+   "address_source": "https://www.puregym.com/gyms/sunderland/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Sutton Coldfield Gym",
+   "address": "Birmingham, B23 5SB",
+   "lat": 52.535,
+   "lng": -1.838,
+   "address_source": "https://www.puregym.com/gyms/sutton-coldfield/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Sutton Times Square Gym",
+   "address": "High Street, Surrey, SM1 1LF",
+   "lat": 51.36346,
+   "lng": -0.19275,
+   "address_source": "https://www.puregym.com/gyms/sutton-times-square/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Swansea Fforestfach Gym",
+   "address": "Pontardulais Road, Swansea, SA5 4BA",
+   "lat": 51.65007,
+   "lng": -3.98873,
+   "address_source": "https://www.puregym.com/gyms/swansea-fforestfach/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Swindon Mannington Retail Park Gym",
+   "address": "Mannington Retail Park, SWINDON, SN5 8WA",
+   "lat": 51.5535,
+   "lng": -1.8142,
+   "address_source": "https://www.puregym.com/gyms/swindon-mannington-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Swindon Stratton Gym",
+   "address": "Stratton St Margaret, SWINDON, SN2 7SE",
+   "lat": 51.59729,
+   "lng": -1.76736,
+   "address_source": "https://www.puregym.com/gyms/swindon-stratton/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Tamworth Gym",
+   "address": "Bitterscote Drive, TAMWORTH, B78 3HD",
+   "lat": 52.62876,
+   "lng": -1.70617,
+   "address_source": "https://www.puregym.com/gyms/tamworth/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Taunton Gym",
+   "address": "Taunton, SOMERSET, TA1 2LR",
+   "lat": 51.01968,
+   "lng": -3.06387,
+   "address_source": "https://www.puregym.com/gyms/taunton/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Telford Gym",
+   "address": "Central Square, Telford, TF3 4DR",
+   "lat": 52.67591,
+   "lng": -2.44475,
+   "address_source": "https://www.puregym.com/gyms/telford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Thamesmead Gym",
+   "address": "London, SE28 8RD",
+   "lat": 51.50602,
+   "lng": 0.10412,
+   "address_source": "https://www.puregym.com/gyms/thamesmead/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Thetford Gym",
+   "address": "London Road, THETFORD, IP24 3RZ",
+   "lat": 52.40684,
+   "lng": 0.72727,
+   "address_source": "https://www.puregym.com/gyms/thetford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Torquay Bridge Retail Park Gym",
+   "address": "Bridge Retail Park, TORQUAY, TQ2 7PY",
+   "lat": 50.48337,
+   "lng": -3.54812,
+   "address_source": "https://www.puregym.com/gyms/torquay-bridge-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Trowbridge Gym",
+   "address": "Bradley Road, Trowbridge, BA14 0AZ",
+   "lat": 51.30358,
+   "lng": -2.20987,
+   "address_source": "https://www.puregym.com/gyms/trowbridge/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Tunbridge Wells Gym",
+   "address": "Royal Victoria Place, Kent, TN1 2SW",
+   "lat": 51.1355,
+   "lng": 0.2676,
+   "address_source": "https://www.puregym.com/gyms/tunbridge-wells/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Tyldesley Gym",
+   "address": "Tyldesley, MANCHESTER, M29 8EW",
+   "lat": 53.51488,
+   "lng": -2.47134,
+   "address_source": "https://www.puregym.com/gyms/tyldesley/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Uttoxeter Gym",
+   "address": "Town Meadows Way, UTTOXETER, ST14 8AZ",
+   "lat": 52.89994,
+   "lng": -1.86092,
+   "address_source": "https://www.puregym.com/gyms/uttoxeter/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Uxbridge Gym",
+   "address": "Uxbridge, UXBRIDGE, UB8 1LA",
+   "lat": 51.54543,
+   "lng": -0.47664,
+   "address_source": "https://www.puregym.com/gyms/uxbridge/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Wakefield Gym",
+   "address": "Ings Road, Wakefield, WF2 9SA",
+   "lat": 53.68041,
+   "lng": -1.50654,
+   "address_source": "https://www.puregym.com/gyms/wakefield/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Walsall Crown Wharf Gym",
+   "address": "Wolverhampton St, Walsall, WS2 8LL",
+   "lat": 52.58783,
+   "lng": -1.98749,
+   "address_source": "https://www.puregym.com/gyms/walsall-crown-wharf/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Walton-on-Thames Gym",
+   "address": "The Heart, WALTON-ON-THAMES, KT12 1GH",
+   "lat": 51.3852,
+   "lng": -0.4204,
+   "address_source": "https://www.puregym.com/gyms/walton-on-thames/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Wantage Gym",
+   "address": "WANTAGE, OX12 9AJ",
+   "lat": 51.59044,
+   "lng": -1.4261,
+   "address_source": "https://www.puregym.com/gyms/wantage/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Warrington Central Gym",
+   "address": "Fennel Street, WARRINGTON, WA1 2PA",
+   "lat": 53.3901,
+   "lng": -2.5861,
+   "address_source": "https://www.puregym.com/gyms/warrington-central/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Warrington North Gym",
+   "address": "Winwick Quay, WARRINGTON, WA2 8RF",
+   "lat": 53.4143,
+   "lng": -2.5989,
+   "address_source": "https://www.puregym.com/gyms/warrington-north/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Washington Gym",
+   "address": "WASHINGTON, NE38 7RT",
+   "lat": 54.90115,
+   "lng": -1.5312,
+   "address_source": "https://www.puregym.com/gyms/washington/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Waterlooville Gym",
+   "address": "WATERLOOVILLE, PO7 7HS",
+   "lat": 50.87968,
+   "lng": -1.02947,
+   "address_source": "https://www.puregym.com/gyms/waterlooville/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Watford Waterfields Gym",
+   "address": "Waterfields Retail Park, WATFORD, WD17 2EU",
+   "lat": 51.65265,
+   "lng": -0.3898,
+   "address_source": "https://www.puregym.com/gyms/watford-waterfields/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "West Bromwich Gym",
+   "address": "Astle Outlet Park, WEST BROMWICH, B70 8NS",
+   "lat": 52.5204,
+   "lng": -1.9942,
+   "address_source": "https://www.puregym.com/gyms/west-bromwich/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "West Drayton Gym",
+   "address": "WEST DRAYTON, UB7 7XW",
+   "lat": 51.51534,
+   "lng": -0.47505,
+   "address_source": "https://www.puregym.com/gyms/west-drayton/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "West Thurrock Gym",
+   "address": "Grays, Essex, RM20 3LP",
+   "lat": 51.48442,
+   "lng": 0.2732,
+   "address_source": "https://www.puregym.com/gyms/west-thurrock/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Weston-super-Mare Gym",
+   "address": "Marchfields Way, Weston-super-Mare, BS23 3YY",
+   "lat": 51.33804,
+   "lng": -2.96185,
+   "address_source": "https://www.puregym.com/gyms/weston-super-mare/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Whitehaven Gym",
+   "address": "Whitehaven, WHITEHAVEN, CA28 7RQ",
+   "lat": 54.54434,
+   "lng": -3.58494,
+   "address_source": "https://www.puregym.com/gyms/whitehaven/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Wickford Gym",
+   "address": "WICKFORD, SS12 0RA",
+   "lat": 51.61386,
+   "lng": 0.52001,
+   "address_source": "https://www.puregym.com/gyms/wickford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Widnes Gym",
+   "address": "Earle Road, Widnes, WA8 0WR",
+   "lat": 53.36127,
+   "lng": -2.72244,
+   "address_source": "https://www.puregym.com/gyms/widnes/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Winchester Gym",
+   "address": "Winchester, Winchester, SO23 7RX",
+   "lat": 51.0703,
+   "lng": -1.29684,
+   "address_source": "https://www.puregym.com/gyms/winchester/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Wirral Bidston Moss Gym",
+   "address": "Junction One Retail Park, Bidston Moss, CH44 2HE",
+   "lat": 53.41099,
+   "lng": -3.07437,
+   "address_source": "https://www.puregym.com/gyms/wirral-bidston-moss/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Wisbech Gym",
+   "address": "Cromwell Road, Wisbech, PE14 0RG",
+   "lat": 52.65138,
+   "lng": 0.14281,
+   "address_source": "https://www.puregym.com/gyms/wisbech/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Witney Gym",
+   "address": "WITNEY, OX28 4JF",
+   "lat": 51.7789,
+   "lng": -1.49329,
+   "address_source": "https://www.puregym.com/gyms/witney/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Woking Gym",
+   "address": "Horsell Moor, Woking, GU21 4NR",
+   "lat": 51.3191,
+   "lng": -0.5715,
+   "address_source": "https://www.puregym.com/gyms/woking/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Wolverhampton Bentley Bridge Gym",
+   "address": "Bentley Bridge Way, WOLVERHAMPTON, WV11 1BP",
+   "lat": 52.596,
+   "lng": -2.0879,
+   "address_source": "https://www.puregym.com/gyms/wolverhampton-bentley-bridge/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Wolverhampton South Gym",
+   "address": "Wolverhampton, WOLVERHAMPTON, WV2 3NH",
+   "lat": 52.5738,
+   "lng": -2.1235,
+   "address_source": "https://www.puregym.com/gyms/wolverhampton-south/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Worcester Gym",
+   "address": "Unit 11, Worcester, WR1 2DA",
+   "lat": 52.19294,
+   "lng": -2.21758,
+   "address_source": "https://www.puregym.com/gyms/worcester/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Worksop Gym",
+   "address": "Ryton View, WORKSOP, S80 3GN",
+   "lat": 53.31024,
+   "lng": -1.14579,
+   "address_source": "https://www.puregym.com/gyms/worksop/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Wrexham Gym",
+   "address": "Wrexham, LL13 7SU",
+   "lat": 53.0472,
+   "lng": -3.0014,
+   "address_source": "https://www.puregym.com/gyms/wrexham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Yate Gym",
+   "address": "Link Road, South Gloucestershire, BS37 4FT",
+   "lat": 51.53939,
+   "lng": -2.40821,
+   "address_source": "https://www.puregym.com/gyms/yate/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Yeovil Houndstone Retail Park Gym",
+   "address": "Yeovil Houndstone Retail Park, YEOVIL, BA22 8YQ",
+   "lat": 50.94545,
+   "lng": -2.6718,
+   "address_source": "https://www.puregym.com/gyms/yeovil-houndstone-retail-park/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "York Gym",
+   "address": "YORK, YO30 4TU",
+   "lat": 53.9942,
+   "lng": -1.0951,
+   "address_source": "https://www.puregym.com/gyms/york/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  }
+ ]
+}

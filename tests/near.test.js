@@ -107,7 +107,11 @@ test('near: chains and operators are listed separately and count only at their l
   const jk = main.find((x) => x.e.id === 'jeremy-king-restaurants-london');
   assert.ok(jk && jk.site.name === 'The Park' && jk.km > 3, 'Jeremy King listed at The Park, Queensway, not at central London');
   const chains = near.chainsNear(seed.entries, CX[0], CX[1], { today: '2026-12-01' });
-  for (const id of ['atg-theatres-uk', 'soho-house-uk', 'courts-and-tribunals-of-england-and-wales-hmcts']) assert.ok(chains.some((x) => x.e.id === id), id);
+  assert.ok(chains.some((x) => x.e.id === 'soho-house-uk'), 'soho-house-uk listed separately (no site list)');
+  for (const id of ['atg-theatres-uk', 'puregym-uk-clubs', 'courts-and-tribunals-of-england-and-wales-hmcts']) {
+    assert.ok(!chains.some((x) => x.e.id === id), id + ' has London sites, so it is not in the separate list');
+    const m = main.find((x) => x.e.id === id); assert.ok(m && m.site && m.km < 3, id + ' listed at its nearest site');
+  }
   assert.ok(!chains.some((x) => x.e.id === 'jeremy-king-restaurants-london'), 'a chain with a nearby listed site is in the main list instead');
   const card = near.cardHtml(chains[0].e, chains[0].km, '../', { chain: true });
   assert.match(card, /Applies only at .*own sites/);

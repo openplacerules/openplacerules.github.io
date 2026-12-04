@@ -119,7 +119,15 @@ test('near tiles cover every located entry, and the tile index matches the files
   }
   assert.ok(located > 300);
   const lon = tileOf.get('51/-1');
-  for (const id of ['atg-theatres-uk', 'soho-house-uk', 'courts-and-tribunals-of-england-and-wales-hmcts']) { assert.ok(lon.operators.some((p) => p.id === id), id + ' in London operators'); assert.ok(!lon.places.some((p) => p.id === id), id + ' not a London place'); }
+  // Soho House has no site list (its terms forbid automated collection), so it stays an operator.
+  assert.ok(lon.operators.some((p) => p.id === 'soho-house-uk'), 'soho-house-uk in London operators'); assert.ok(!lon.places.some((p) => p.id === 'soho-house-uk'), 'soho-house-uk not a London place');
+  // Chains with official site lists are London places at a site, and not repeated as operators.
+  for (const id of ['atg-theatres-uk', 'puregym-uk-clubs', 'courts-and-tribunals-of-england-and-wales-hmcts']) {
+    const p = lon.places.find((x) => x.id === id);
+    assert.ok(p && p.match === 'site' && p.site && p.site.name, id + ' at a listed London site'); assert.ok(!lon.operators.some((x) => x.id === id), id + ' not an operator');
+  }
+  const rp = lon.places.find((x) => x.id.startsWith('central-london-royal-parks'));
+  assert.ok(rp && rp.match === 'site' && rp.site && rp.site.outline === true, 'Royal Parks sites are outlined');
   assert.ok(lon.places.some((p) => p.id === 'jeremy-king-restaurants-london' && p.match === 'site' && p.site.name === 'The Park'), 'listed site counts');
 });
 

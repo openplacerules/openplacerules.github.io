@@ -95,6 +95,8 @@ function render(){
   const v=act?e.rules[act]:strictest(e.rules);
   const own=PlaceRulesCore.isOwnSites(e),sites=PlaceRulesCore.sitesOf(e),op=e.status==='proposed'?.35:.9;
   // Chains and operators: a filled dot at each listed site; at the representative point only a hollow ring, so a chain never paints an area.
+  // A site with an outline (e.g. a named park) is matched by containment, so its outline is drawn too.
+  sites.forEach(s=>{if(s.geometry)L.geoJSON(s.geometry,{style:{color:color(v),weight:1.5,fillOpacity:.1},interactive:false}).addTo(layer);});
   const sm=sites.map(s=>L.circleMarker([s.lat,s.lng],{radius:7,color:'#fff',weight:1.5,fillColor:color(v),fillOpacity:op}).bindPopup(popup(e)+`<br><small>Site: ${esc(s.name)}</small>`).addTo(layer));
   if(sm.length){markers[e.id]=sm[0];return;} // listed sites replace the representative point
   const m=own?L.circleMarker([lat,lng],{radius:6,color:color(v),weight:2,fillColor:'#fff',fillOpacity:.6,dashArray:'2'}).bindPopup(popup(e))

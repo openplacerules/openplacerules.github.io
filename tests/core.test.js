@@ -87,7 +87,7 @@ test('chains: a chain point does not make central London prohibited; listed site
   const wa = core.check(E, { lat: 51.4995, lng: -0.1275, activity: 'recording', date: '2026-12-01' });
   assert.strictEqual(wa.answer, 'restricted');
   assert.ok(!wa.matches.some((m) => CHAINS.includes(m.id)), 'no chain in matches');
-  assert.ok(wa.chains_and_operators.some((m) => m.id === 'atg-theatres-uk') && wa.chains_and_operators.every((m) => m.applies_at === 'own_sites'), 'listed separately');
+  assert.ok(wa.chains_and_operators.some((m) => m.id === 'soho-house-uk') && wa.chains_and_operators.every((m) => m.applies_at === 'own_sites'), 'listed separately');
   // Charing Cross: no chain point matches or decides, for any activity.
   for (const activity of core.ACTIVITIES) {
     const r = core.check(E, { lat: 51.5074, lng: -0.1278, activity, date: '2026-12-01' });
@@ -124,4 +124,42 @@ test('status: proposed entries are listed but never decide', () => {
   const seed = require('../data/seed.json');
   for (const e of seed.entries) assert.ok(core.STATUSES.includes(e.status), 'known status for ' + e.id);
   assert.strictEqual(seed.entries.find((e) => e.id === 'yarra-city-council-pools-gyms-playgrounds-and-childcare').status, 'proposed');
+});
+
+test('reach: a single venue counts within 150 m unless its source defines a larger area', () => {
+  const E = require('../data/seed.json').entries;
+  assert.strictEqual(core.DEFAULT_REACH_M.venue, 150); assert.strictEqual(core.SITE_REACH_M, 150);
+  const v = { id: 'v', name: 'V', scope: 'venue', kind: 'venue', rules: { recording: 'prohibited' }, location: { lat: 10, lng: 10 }, verification: 'reported, unverified by owner' };
+  const at = (e, m) => core.check([e], { lat: 10 + m / 111195, lng: 10, activity: 'recording' }).answer;
+  assert.strictEqual(at(v, 140), 'prohibited'); assert.strictEqual(at(v, 200), 'unknown');
+  // reach_m alone (no reach_source) is ignored; both together extend the reach.
+  assert.strictEqual(at(Object.assign({}, v, { location: { lat: 10, lng: 10, reach_m: 500 } }), 400), 'unknown');
+  assert.strictEqual(at(Object.assign({}, v, { location: { lat: 10, lng: 10, reach_m: 500, reach_source: 'Section 2 defines the premises' } }), 400), 'prohibited');
+  for (const e of E) {
+    const L = e.location || {};
+    if (L.reach_m != null || L.reach_source != null) {
+      assert.ok(e.scope === 'venue' || e.scope === 'zones', e.id + ' reach override only on venues');
+      assert.ok(L.reach_m > 150 && typeof L.reach_source === 'string' && L.reach_source.length > 40, e.id + ' override names the part of its source');
+    }
+  }
+  // Naha's map point is in Okinawa (it had been geocoded to another airport named Naha).
+  const naha = E.find((e) => e.id === 'naha-airport-airspace-drones').location;
+  assert.ok(naha.lat > 26 && naha.lat < 26.4 && naha.lng > 127.5 && naha.lng < 127.8);
+  // Haneda terminal 1 (about 530 m from the airport point) is inside the airport premises the source names.
+  assert.strictEqual(core.check(E, { lat: 35.5494, lng: 139.7798, activity: 'drones', date: '2026-12-01' }).matches.find((m) => m.id === 'haneda-airport-airspace-drones').match, 'near_point');
+});
+
+test('Royal Parks: the parks the policy names are outlined sites, so the drone rule applies inside them', () => {
+  const E = require('../data/seed.json').entries;
+  const rp = E.find((e) => e.id.startsWith('central-london-royal-parks'));
+  assert.strictEqual(core.appliesAt(rp), 'own_sites');
+  const names = rp.sites.map((s) => s.name);
+  for (const n of ['Hyde Park', 'Kensington Gardens', "St James's Park", 'Victoria Tower Gardens', 'The Green Park', "The Regent's Park", 'Primrose Hill', 'Brompton Cemetery']) assert.ok(names.includes(n), n);
+  for (const n of ['Greenwich Park', 'Bushy Park', 'Richmond Park']) assert.ok(!names.includes(n), n + ' is not named in the cited policy');
+  for (const s of rp.sites) { assert.ok(s.geometry && /Polygon$/.test(s.geometry.type), s.name + ' outline'); assert.ok(core.geometryHit(s.geometry, s.lat, s.lng).hit, s.name + ' point inside its outline'); }
+  const at = (lat, lng) => core.check(E, { lat, lng, activity: 'drones', date: '2026-12-01' }).matches.find((m) => m.id === rp.id);
+  const serp = at(51.5045, -0.1650); // the Serpentine, Hyde Park, ~380 m from the park's point
+  assert.ok(serp && serp.match === 'site' && serp.site === 'Hyde Park');
+  assert.ok(!at(51.5131, -0.1589), 'Marble Arch (outside the park) is not inside a park outline');
+  assert.ok(!at(51.5074, -0.1278), 'Charing Cross is not in a park');
 });

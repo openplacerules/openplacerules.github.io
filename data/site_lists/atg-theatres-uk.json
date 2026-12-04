@@ -1,0 +1,304 @@
+{
+ "entry_id": "atg-theatres-uk",
+ "source_url": "https://www.atgtickets.com/venues/",
+ "retrieved": "2026-11-30",
+ "list_basis": "Venues listed on ATG Tickets' official venues page (UK), each with its own venue page.",
+ "method": "One request at a time with a pause of at least 2 seconds and a user agent naming openplacerules.org; the venues index and each venue page were fetched once and cached.",
+ "robots_terms": "robots.txt (checked 2026-11-30) allows all user agents on /venues/ and blocks only named AI-training crawlers; ATG's terms restrict robots used to obtain tickets (clause 2.9), not reading venue pages.",
+ "skipped_pages": [
+  {
+   "page": "https://www.atgtickets.com/venues/norman-bragg-studio-aylesbury/",
+   "reason": "No venue name, address or coordinates on the page (a studio inside another listed venue, a cinema, a learning programme or a page without venue data)."
+  },
+  {
+   "page": "https://www.atgtickets.com/venues/nova-cinema/",
+   "reason": "No venue name, address or coordinates on the page (a studio inside another listed venue, a cinema, a learning programme or a page without venue data)."
+  },
+  {
+   "page": "https://www.atgtickets.com/venues/studio-at-new-wimbledon-theatre/",
+   "reason": "No venue name, address or coordinates on the page (a studio inside another listed venue, a cinema, a learning programme or a page without venue data)."
+  },
+  {
+   "page": "https://www.atgtickets.com/venues/trafalgar-theatre/",
+   "reason": "No venue name, address or coordinates on the page (a studio inside another listed venue, a cinema, a learning programme or a page without venue data)."
+  },
+  {
+   "page": "https://www.atgtickets.com/venues/west-end-creative-learning/",
+   "reason": "No venue name, address or coordinates on the page (a studio inside another listed venue, a cinema, a learning programme or a page without venue data)."
+  }
+ ],
+ "sites": [
+  {
+   "name": "Ambassadors Theatre",
+   "address": "West St, London, WC2H 9ND",
+   "lat": 51.51311,
+   "lng": -0.12788,
+   "address_source": "https://www.atgtickets.com/venues/ambassadors-theatre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Apollo Victoria Theatre",
+   "address": "17 Wilton Road, London, SW1V 1LG",
+   "lat": 51.49588,
+   "lng": -0.14277,
+   "address_source": "https://www.atgtickets.com/venues/apollo-victoria-theatre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Aylesbury Waterside Theatre",
+   "address": "Exchange Street, Aylesbury, HP20 1UG",
+   "lat": 51.81486,
+   "lng": -0.80911,
+   "address_source": "https://www.atgtickets.com/venues/aylesbury-waterside-theatre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Bristol Hippodrome",
+   "address": "St Augustine’s Parade, Bristol, BS1 4UZ",
+   "lat": 51.45334,
+   "lng": -2.59826,
+   "address_source": "https://www.atgtickets.com/venues/bristol-hippodrome/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Edinburgh Playhouse",
+   "address": "18-22 Greenside Place, Edinburgh, EH1 3AA",
+   "lat": 55.95726,
+   "lng": -3.18529,
+   "address_source": "https://www.atgtickets.com/venues/edinburgh-playhouse/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Fortune Theatre",
+   "address": "29 Russell St, London, WC2B 5HH",
+   "lat": 51.51337,
+   "lng": -0.12066,
+   "address_source": "https://www.atgtickets.com/venues/fortune-theatre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Grand Opera House York",
+   "address": "Cumberland Street, York, YO1 9SW",
+   "lat": 53.95735,
+   "lng": -1.0819,
+   "address_source": "https://www.atgtickets.com/venues/grand-opera-house-york/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Harold Pinter Theatre",
+   "address": "Panton St, London, SW1Y 4DN",
+   "lat": 51.50947,
+   "lng": -0.13163,
+   "address_source": "https://www.atgtickets.com/venues/harold-pinter-theatre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "King's Theatre, Glasgow",
+   "address": "297 Bath St, Glasgow, G2 4JN",
+   "lat": 55.86505,
+   "lng": -4.26811,
+   "address_source": "https://www.atgtickets.com/venues/kings-theatre-glasgow/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Kit Kat Club at the Playhouse",
+   "address": "Northumberland Avenue, London, WC2N 5DE",
+   "lat": 51.50715,
+   "lng": -0.12358,
+   "address_source": "https://www.atgtickets.com/venues/kit-kat-club-at-the-playhouse/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Leas Cliff Hall, Folkestone",
+   "address": "The Leas, Folkestone, CT20 2DZ",
+   "lat": 51.0761,
+   "lng": 1.17341,
+   "address_source": "https://www.atgtickets.com/venues/leas-cliff-hall/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Liverpool Empire",
+   "address": "1 Lime St, Liverpool, L1 1JE",
+   "lat": 53.40896,
+   "lng": -2.97837,
+   "address_source": "https://www.atgtickets.com/venues/liverpool-empire/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Lyceum Theatre",
+   "address": "21 Wellington St, London, WC2E 7RQ",
+   "lat": 51.51167,
+   "lng": -0.12015,
+   "address_source": "https://www.atgtickets.com/venues/lyceum-theatre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Milton Keynes Theatre",
+   "address": "500 Marlborough Gate, Milton Keynes, MK9 3NZ",
+   "lat": 52.04421,
+   "lng": -0.74792,
+   "address_source": "https://www.atgtickets.com/venues/milton-keynes-theatre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "New Theatre Oxford",
+   "address": "24-26 George St, Oxford, OX1 2AG",
+   "lat": 51.75404,
+   "lng": -1.25995,
+   "address_source": "https://www.atgtickets.com/venues/new-theatre-oxford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "New Wimbledon Theatre",
+   "address": "93 The Broadway, Wimbledon, SW19 1QG",
+   "lat": 51.41923,
+   "lng": -0.20152,
+   "address_source": "https://www.atgtickets.com/venues/new-wimbledon-theatre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Opera House Manchester",
+   "address": "3 Quay St, Manchester, M3 3HP",
+   "lat": 53.47891,
+   "lng": -2.25049,
+   "address_source": "https://www.atgtickets.com/venues/opera-house-manchester/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Palace Theatre Manchester",
+   "address": "97 Oxford St, Manchester, M1 6FT",
+   "lat": 53.47501,
+   "lng": -2.24013,
+   "address_source": "https://www.atgtickets.com/venues/palace-theatre-manchester/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Phoenix Theatre",
+   "address": "Charing Cross Road, London, WC2H 0JP",
+   "lat": 51.5145,
+   "lng": -0.12953,
+   "address_source": "https://www.atgtickets.com/venues/phoenix-theatre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Piccadilly Theatre",
+   "address": "16 Denman Street, London, W1D 7DY",
+   "lat": 51.51099,
+   "lng": -0.13559,
+   "address_source": "https://www.atgtickets.com/venues/piccadilly-theatre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Princess Theatre, Torquay",
+   "address": "Torbay Road, Torquay, TQ2 5EZ",
+   "lat": 50.46137,
+   "lng": -3.53,
+   "address_source": "https://www.atgtickets.com/venues/princess-theatre-torquay/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Regent Theatre",
+   "address": "Piccadilly, Stoke-on-Trent, ST1 1AP",
+   "lat": 53.02468,
+   "lng": -2.17706,
+   "address_source": "https://www.atgtickets.com/venues/regent-theatre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Rhoda McGaw Theatre, Woking",
+   "address": "The Ambassadors, Peacocks Centre, Woking, GU216GQ",
+   "lat": 51.32014,
+   "lng": -0.56062,
+   "address_source": "https://www.atgtickets.com/venues/rhoda-mcgaw-theatre-woking/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Richmond Theatre",
+   "address": "The Green, Richmond, TW9 1QJ",
+   "lat": 51.4622,
+   "lng": -0.30395,
+   "address_source": "https://www.atgtickets.com/venues/richmond-theatre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Savoy Theatre",
+   "address": "Savoy Court, The Strand, London, WC2R 0ET",
+   "lat": 51.5102,
+   "lng": -0.12092,
+   "address_source": "https://www.atgtickets.com/venues/savoy-theatre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Stockton Globe",
+   "address": "153A High St, Stockton, TS18 1PL",
+   "lat": 54.56714,
+   "lng": -1.31343,
+   "address_source": "https://www.atgtickets.com/venues/stockton-globe/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Sunderland Empire",
+   "address": "High St West, Sunderland, SR1 3EX",
+   "lat": 54.90642,
+   "lng": -1.38891,
+   "address_source": "https://www.atgtickets.com/venues/sunderland-empire/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Swansea Building Society Arena",
+   "address": "Oystermouth Road, Bae Copr Bay, Swansea, SA1 3BX",
+   "lat": 51.61607,
+   "lng": -3.94143,
+   "address_source": "https://www.atgtickets.com/venues/swansea-arena/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "The Alexandra, Birmingham",
+   "address": "Suffolk Queensway, Birmingham, B5 4DS",
+   "lat": 52.47637,
+   "lng": -1.90066,
+   "address_source": "https://www.atgtickets.com/venues/the-alexandra-theatre-birmingham/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Theatre Royal Brighton",
+   "address": "New Road, Brighton, BN1 1SD",
+   "lat": 50.82338,
+   "lng": -0.13971,
+   "address_source": "https://www.atgtickets.com/venues/theatre-royal-brighton/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Theatre Royal Glasgow",
+   "address": "282 Hope St, Glasgow, G2 3QA",
+   "lat": 55.86638,
+   "lng": -4.2562,
+   "address_source": "https://www.atgtickets.com/venues/theatre-royal-glasgow/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Tom Stoppard Theatre",
+   "address": "104 St Martin's Lane, London, WC2N 4BG",
+   "lat": 51.51069,
+   "lng": -0.12731,
+   "address_source": "https://www.atgtickets.com/venues/tom-stoppard-theatre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Victoria Hall",
+   "address": "Bagnall Street, Stoke-on-Trent, ST1 3AD",
+   "lat": 53.02292,
+   "lng": -2.17521,
+   "address_source": "https://www.atgtickets.com/venues/victoria-hall/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "Woking Theatre",
+   "address": "Woking Theatres & Cinema, The Peacocks Centre, Woking, GU21 6GQ",
+   "lat": 51.32009,
+   "lng": -0.56058,
+   "address_source": "https://www.atgtickets.com/venues/woking-theatre/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  }
+ ]
+}

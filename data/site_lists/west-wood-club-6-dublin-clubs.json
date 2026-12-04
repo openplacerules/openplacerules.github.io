@@ -1,0 +1,58 @@
+{
+ "entry_id": "west-wood-club-6-dublin-clubs",
+ "source_url": "https://westwood.ie/health-clubs",
+ "retrieved": "2026-11-30",
+ "list_basis": "The six health clubs linked from West Wood Club's official site.",
+ "method": "One request at a time, at least 2 seconds apart, user agent naming openplacerules.org, cached.",
+ "robots_terms": "robots.txt carries only the content-signals preamble with no rules or signals, so nothing is restricted; no website terms of use were found on the site (privacy and cookie policies only).",
+ "sites": [
+  {
+   "name": "West Wood Club Aston Quay Health Club",
+   "address": "2 Aston Quay, Dublin 2, D02 K642",
+   "lat": 53.34634,
+   "lng": -6.26058,
+   "address_source": "https://westwood.ie/health-clubs/aston-quay-dublin-2",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "West Wood Club Leopardstown Health Club",
+   "address": "Leopardstown Race Course, Foxrock, D18 C9V6",
+   "lat": 53.26461,
+   "lng": -6.19655,
+   "address_source": "https://westwood.ie/health-clubs/leopardstown-dublin-18",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "West Wood Club Clontarf Health Club",
+   "address": "Clontarf Road, Dublin 3, D03 T6T3",
+   "lat": 53.3634,
+   "lng": -6.22864,
+   "address_source": "https://westwood.ie/health-clubs/clontarf-dublin-3",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "West Wood Club Sandymount Health Club",
+   "address": "1a St Johns Road, Sandymount, D04 H3K2",
+   "lat": 53.32564,
+   "lng": -6.20944,
+   "address_source": "https://westwood.ie/health-clubs/sandymount-dublin-4",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "West Wood Club Dún Laoghaire Health Club",
+   "address": "The Pavilion, Marine Road, Dún Laoghaire, A96 A443",
+   "lat": 53.2939,
+   "lng": -6.13353,
+   "address_source": "https://westwood.ie/health-clubs/dun-laoghaire",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "West Wood Club Westmanstown Health Club",
+   "address": "Westmanstown, Clonsilla, D15 T447",
+   "lat": 53.37941,
+   "lng": -6.44113,
+   "address_source": "https://westwood.ie/health-clubs/westmanstown-dublin-15",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  }
+ ]
+}

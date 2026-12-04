@@ -1,0 +1,194 @@
+{
+ "entry_id": "flyefit-22-gyms-in-dublin-cork-and-galway",
+ "source_url": "https://www.flyefit.ie/gyms/",
+ "retrieved": "2026-11-30",
+ "list_basis": "Gyms listed on FLYEfit's official gyms page (23 gym pages on the retrieval date, including FLYEHUB Swords beside FLYEfit Swords).",
+ "method": "One request at a time, at least 2 seconds apart, user agent naming openplacerules.org, cached.",
+ "robots_terms": "robots.txt allows all user agents (Disallow empty). The website terms and conditions contain no restriction on automated access.",
+ "sites": [
+  {
+   "name": "FLYEfit Baggot Street",
+   "address": "15-16 Lower Baggot Street, Dublin, D02 AV91",
+   "lat": 53.33792,
+   "lng": -6.25438,
+   "address_source": "https://www.flyefit.ie/gyms/baggot-street/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Blanchardstown",
+   "address": "Coolmine Business Park, Blanchardstown, Dublin 15",
+   "lat": 53.38405,
+   "lng": -6.40475,
+   "address_source": "https://www.flyefit.ie/gyms/blanchardstown/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit CHQ",
+   "address": "Vault D, Custom House Quay, Dublin, Dublin 1",
+   "lat": 53.34888,
+   "lng": -6.25317,
+   "address_source": "https://www.flyefit.ie/gyms/chq/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Cork City",
+   "address": "Stapletown House, Oliver Plunkett Street, Cork",
+   "lat": 51.89825,
+   "lng": -8.47127,
+   "address_source": "https://www.flyefit.ie/gyms/cork-city/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Crumlin",
+   "address": "Ashleaf Shopping Centre, Cromwellsfort Road, Crumlin, Dublin 12",
+   "lat": 53.31635,
+   "lng": -6.32114,
+   "address_source": "https://www.flyefit.ie/gyms/crumlin/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Drumcondra",
+   "address": "Whitehall Works, Upper Drumcondra Road, Drumcondra, Dublin 9",
+   "lat": 53.37178,
+   "lng": -6.2571,
+   "address_source": "https://www.flyefit.ie/gyms/drumcondra/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Dundrum",
+   "address": "Elm Lawn, Sandyford Village, Dundrum, Dublin 16",
+   "lat": 53.28889,
+   "lng": -6.24503,
+   "address_source": "https://www.flyefit.ie/gyms/dundrum/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Finglas",
+   "address": "Clearwater Shopping Centre, Finglas",
+   "lat": 53.38319,
+   "lng": -6.29664,
+   "address_source": "https://www.flyefit.ie/gyms/finglas/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Galway",
+   "address": "Unit 19-20 Wellpark Retail & Leisure, Galway, H91 X4AV",
+   "lat": 53.28131,
+   "lng": -9.03381,
+   "address_source": "https://www.flyefit.ie/gyms/galway/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Georges Street",
+   "address": "63 South Great George's Street, Dublin",
+   "lat": 53.34238,
+   "lng": -6.2696,
+   "address_source": "https://www.flyefit.ie/gyms/georges-street/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Inchicore",
+   "address": "Goldenbridge Industrial Estate, Tyrconnell Road, Dublin, D08 E6V6",
+   "lat": 53.33583,
+   "lng": -6.32841,
+   "address_source": "https://www.flyefit.ie/gyms/inchicore/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Jervis Street",
+   "address": "Unit 12C, 13, 14, Jervis Street Shopping Centre, 125 Abbey Street Upper, North City, Dublin, Dublin 1",
+   "lat": 53.34767,
+   "lng": -6.27085,
+   "address_source": "https://www.flyefit.ie/gyms/jervis-street/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Liffey Valley",
+   "address": "Fonthill Road, Dublin, D22 X3H4",
+   "lat": 53.35442,
+   "lng": -6.40514,
+   "address_source": "https://www.flyefit.ie/gyms/liffey-valley/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Macken Street",
+   "address": "32F Macken Street, Dublin, Dublin 2",
+   "lat": 53.34382,
+   "lng": -6.24372,
+   "address_source": "https://www.flyefit.ie/gyms/macken-street/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Northside",
+   "address": "Northside Shopping Centre, Oscar Traynor Road, Dublin, Dublin 17",
+   "lat": 53.39653,
+   "lng": -6.21766,
+   "address_source": "https://www.flyefit.ie/gyms/northside/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Portobello",
+   "address": "8-10 Harrington Street, Dublin, Dublin 8",
+   "lat": 53.33234,
+   "lng": -6.269,
+   "address_source": "https://www.flyefit.ie/gyms/portobello/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Ranelagh",
+   "address": "28-36 Ranelagh Road, Ranelagh, Dublin 6",
+   "lat": 53.32573,
+   "lng": -6.25766,
+   "address_source": "https://www.flyefit.ie/gyms/ranelagh/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Sallynoggin",
+   "address": "Pearse Street, Sallynoggin",
+   "lat": 53.27698,
+   "lng": -6.14202,
+   "address_source": "https://www.flyefit.ie/gyms/sallynoggin/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Sandyford",
+   "address": "Beacon South Quarter, Sandyford",
+   "lat": 53.27738,
+   "lng": -6.21841,
+   "address_source": "https://www.flyefit.ie/gyms/sandyford/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Stillorgan",
+   "address": "Level 1, Stillorgan Plaza, Kilmacud Road Lower, Stillorgan, A94 A0Y0",
+   "lat": 53.2881,
+   "lng": -6.20117,
+   "address_source": "https://www.flyefit.ie/gyms/stillorgan/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Swords",
+   "address": "South Quarter, Nevinstown Lane, Airside Retail Park, Swords",
+   "lat": 53.44508,
+   "lng": -6.22642,
+   "address_source": "https://www.flyefit.ie/gyms/swords/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEHUB Swords",
+   "address": "South Quarter, Nevinstown Lane, Airside Retail Park, Swords",
+   "lat": 53.44512,
+   "lng": -6.22552,
+   "address_source": "https://www.flyefit.ie/gyms/swordsflyehub/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  },
+  {
+   "name": "FLYEfit Tallaght",
+   "address": "Unit C1-C2, Crosswest, Tallaght",
+   "lat": 53.28794,
+   "lng": -6.37966,
+   "address_source": "https://www.flyefit.ie/gyms/tallaght/",
+   "coordinates_source": "Coordinates published on the official page (schema.org GeoCoordinates in the page's structured data)"
+  }
+ ]
+}
