@@ -123,9 +123,11 @@ Run it:
 
 ```bash
 # official image (also listed in the MCP Registry as org.openplacerules/mcp)
+# Uses the snapshot bundled in the image unless you pass -e PLACE_RULES_OFFLINE=0 (needs network).
 docker run -i --rm ghcr.io/openplacerules/mcp:0.3.0
+docker run -i --rm -e PLACE_RULES_OFFLINE=0 ghcr.io/openplacerules/mcp:0.3.0
 
-# from GitHub (no install step)
+# from GitHub (no install step; first run takes about 30 seconds, then npx caches it)
 npx -y github:openplacerules/openplacerules.github.io
 
 # or clone and run
@@ -148,9 +150,9 @@ Client config examples:
 { "mcpServers": { "openplacerules": { "command": "docker", "args": ["run", "-i", "--rm", "ghcr.io/openplacerules/mcp:0.3.0"] } } }
 ```
 
-An npm package (`npx -y @openplacerules/mcp`) is not published yet; use the image or the git/npx commands above.
+The Docker image uses its bundled snapshot unless you add `"-e", "PLACE_RULES_OFFLINE=0"` to the args (and the container has network). An npm package (`@openplacerules/mcp`) is not published yet; use the image or the git/npx commands above. Do not run `npx -y @openplacerules/mcp`: that package 404s on npm.
 
-Tools: `check_place_rules(lat, lng, activity)`, `search_place_rules(q, activity, value, country, limit)`, `get_place_rule(id)`, `validate_place_rules_file(document)`.
+Tools: `check_place_rules(lat, lng, activity)`, `search_place_rules(q, activity, value, country, limit)`, `get_place_rule(id)`, `validate_place_rules_file(document)`. Worked, tested snippets (static API and MCP) are in [`examples/try-it/`](examples/try-it/).
 
 ### Rebuild the seed
 ```bash

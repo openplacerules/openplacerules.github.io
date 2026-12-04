@@ -53,7 +53,8 @@ test('growth layer: one indexable, shareable page per entry, merged sitemap, bad
   const contribute = fs.readFileSync(path.join(out, 'contribute/index.html'), 'utf8');
   assert.ok(contribute.includes('github.com/openplacerules/openplacerules.github.io/discussions'));
   assert.ok(contribute.includes('https://x.com/openplacerules'), 'footers link to the X account');
-  assert.ok(contribute.includes('good+first+issue') && contribute.includes('claim.html'));
+  assert.ok(contribute.includes('good+first+issue') && contribute.includes('href="../verify/"'));
+  assert.ok(!contribute.includes('href="../claim.html"'), 'contribute sends venues to /verify/');
   assert.match(contribute, />Contribute</);
   assert.match(press, /href="..\/contribute\/"/); // nav on growth pages
   assert.ok(!/presale|pre-sale|deflationary|\btoken sale\b|airdrop|cryptocurrency|\btoken\b/i.test(contribute), 'no token talk on contribute');

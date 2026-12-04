@@ -401,8 +401,8 @@ write('new/index.html', page({ rel: 'new/index.html', depth: 1, title: 'Create y
 <div class="box"><b>Publish it</b> at <code id="where"></code>
 <ul><li><b>Any web host / cPanel / Netlify / Cloudflare Pages / GitHub Pages:</b> create a <code>.well-known</code> folder at the site root and upload the file (GitHub Pages also needs a <code>.nojekyll</code> file or an <code>include: [".well-known"]</code> line in <code>_config.yml</code>).</li>
 <li><b>WordPress (self-hosted):</b> upload via your host's file manager or SFTP into <code>public_html/.well-known/</code>. On WordPress.com you need a plan that allows file uploads by SFTP.</li>
-<li><b>Shopify, Squarespace, Wix:</b> these hosted builders generally don't let you place files under <code>/.well-known/</code>. Use the DNS method on the <a href="../claim.html">claim page</a> to prove the domain is yours and send us the file there, or host it on any domain you control.</li></ul>
-Then <a href="../claim.html">claim your place</a> so your file overrides anything reported about you.<br><b>Badge for your site:</b><pre id="badge"></pre></div>
+<li><b>Shopify, Squarespace, Wix:</b> these hosted builders generally don't let you place files under <code>/.well-known/</code>. Use the DNS method on the <a href="../verify/">verify page</a> to prove the domain is yours, or host the file on any domain you control.</li></ul>
+Then <a href="../verify/">verify your place</a> so your file overrides anything reported about you.<br><b>Badge for your site:</b><pre id="badge"></pre></div>
 ${scripts('../', ['new.js'])}` }));
 urls.push('/new/');
 
@@ -562,7 +562,7 @@ write('contribute/index.html', page({ rel: 'contribute/index.html', depth: 1,
 <li><b>Good first issues</b> — planned, self-contained tasks: <a href="${issuesFirst}">open good first issues</a>.</li>
 <li><b>Correct an entry</b> — each place page has “Report a correction”, which opens a <a href="${REPO}/issues/new?template=correction.md">Report a wrong rule</a> issue.</li>
 <li><b>Build an integration</b> (MCP, app or glasses SDK) and share it in <a href="${discussions}/categories/integrations">Discussions → Integrations</a>.</li>
-<li><b>Run a venue?</b> <a href="../claim.html">Claim your listing</a>: publish <code>/.well-known/place-rules.json</code> and prove you control the domain. The claim page walks through the accepted methods and opens the verification issue for you. More detail is in <a href="${REPO}/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>.</li>
+<li><b>Run a venue?</b> <a href="../verify/">Verify your listing</a>: if you're already listed, prove you control the official domain with a file or a DNS record. The verify page walks through the accepted methods. To publish a brand-new rules file, use the <a href="../new/">generator</a>. More detail is in <a href="${REPO}/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>.</li>
 </ul>
 <h2>Discussions</h2>
 <ul>
@@ -833,6 +833,13 @@ for p in nearest(13.7500, 100.4913):  # Bangkok
     body: `<h1>Developers</h1>
 <p>The registry is published as static JSON files, rebuilt with the site. There is no key, no sign-up and no query string: every endpoint is a plain <code>GET</code> on GitHub Pages, and browsers can call it from any site (<code>Access-Control-Allow-Origin: *</code>).</p>
 <p class="muted">Informational only, not legal advice or permission. Entries report what a public source says and are unverified by the owner unless marked <code>owner_verified</code>. An activity that is not listed is unspecified, never allowed. Local law and signs on site come first.</p>
+<h2 id="mcp">MCP server</h2>
+<p>AI agents can call the registry over stdio as <code>org.openplacerules/mcp</code>. There is no npm package yet. Run it from the public repo (the first run takes about 30 seconds; later runs are cached by npx):</p>
+<pre>npx -y github:openplacerules/openplacerules.github.io</pre>
+<p>Client config (Claude Desktop, Cursor, Windsurf and other clients that read <code>mcpServers</code>):</p>
+<pre>{ "mcpServers": { "openplacerules": { "command": "npx", "args": ["-y", "github:openplacerules/openplacerules.github.io"] } } }</pre>
+<p>Tools: <code>check_place_rules</code>, <code>search_place_rules</code>, <code>get_place_rule</code> and <code>validate_place_rules_file</code>. For a decision at a point (circles, polygons, chains and proposed rules handled), use <code>check_place_rules</code>.</p>
+<p>The same server ships as <code>docker run -i --rm ghcr.io/openplacerules/mcp:0.3.0</code>. The image uses its bundled snapshot unless you run it with <code>-e PLACE_RULES_OFFLINE=0</code> (and network) so it can fetch the live registry.</p>
 <h2>Endpoints (v1)</h2>
 <table><tr><th>GET</th><th>What</th></tr>
 <tr><td><a href="../api/v1/index.json"><code>/api/v1/index.json</code></a></td><td>Version, <code>generated_at</code>, counts, endpoint list, the tile scheme</td></tr>
@@ -865,7 +872,7 @@ for p in nearest(13.7500, 100.4913):  # Bangkok
 <li>Spec: CC-BY-4.0. Code: MIT. Every API file carries <code>licence</code>, <code>attribution</code> and <code>terms</code> fields.</li>
 <li>Please cache: the data changes at most a few times a day. Use <code>generated_at</code> to tell versions apart.</li></ul>
 <h2>More</h2>
-<p><a href="../validate/">Validate a place-rules.json</a> · <a href="../spec.html">Spec</a> · <a href="../spec/place-rules.schema.json">JSON Schema</a> · MCP server tools <code>check_place_rules</code> and <code>search_place_rules</code> · <a href="../llms.txt">llms.txt</a> · <a href="../badges/">Badges</a></p>` }));
+<p><a href="../validate/">Validate a place-rules.json</a> · <a href="../spec.html">Spec</a> · <a href="../spec/place-rules.schema.json">JSON Schema</a> · <a href="#mcp">MCP server</a> tools <code>check_place_rules</code>, <code>search_place_rules</code>, <code>get_place_rule</code> and <code>validate_place_rules_file</code> · <a href="../llms.txt">llms.txt</a> · <a href="../badges/">Badges</a></p>` }));
   urls.push('/developers/');
 }
 // Data stories: /stories/ and /stories/<slug>/ (lib/stories.js), rebuilt from the data at every build
@@ -981,7 +988,7 @@ ${items.length ? `<div style="overflow-x:auto"><table><thead><tr><th>Request</th
 <ul><li>No cookies, no local storage, no analytics, no third-party requests. Requests are sent without credentials or a referrer.</li>
 <li>A real heading, a labelled list of rules, visible keyboard focus, text contrast of at least 4.5:1 in both themes, and it wraps on small screens.</li>
 <li>Free to use, no account needed: copy a snippet and paste it. Code MIT, data ODbL-1.0. The widget is not an endorsement and not legal advice.</li></ul>
-<p class="muted">Is this your venue? <a href="../verify/">Verify it</a> so the widget shows “verified by owner”. Entry wrong or missing? <a href="../claim.html">Claim your place</a> or <a href="../contribute/">contribute a correction</a>. Prefer a simple image? Use the <a href="../badges/">badge</a>.</p>
+<p class="muted">Is this your venue? <a href="../verify/">Verify it</a> so the widget shows “verified by owner”. Entry wrong or missing? <a href="../contribute/">Contribute a correction</a>. Prefer a simple image? Use the <a href="../badges/">badge</a>.</p>
 ${copyJs}
 <script>(function(){var S=${JSON.stringify(SITE)},p=document.getElementById('w-place'),t=document.getElementById('w-theme'),d=document.getElementById('w-demo'),js=document.getElementById('w-js'),fr=document.getElementById('w-if');
 var q=/[?&]id=([a-z0-9-]+)/.exec(location.search);if(q&&p.querySelector('option[value="'+q[1]+'"]'))p.value=q[1];
@@ -1135,7 +1142,46 @@ Places publish https://<their-domain>/.well-known/place-rules.json. This site al
 - [Static JSON API v1](${SITE}/developers/): ${SITE}/api/v1/index.json, places.json, places/<id>.json, countries/<cc>.json, near/<floor(lat)>/<floor(lng)>.json; OpenAPI 3.1 at ${SITE}/api/v1/openapi.json; CORS enabled
 - [Place Rules Android sample app](https://github.com/openplacerules/android-sample): open-source Kotlin/Compose reference app using the near tiles plus 8 neighbours, offline cache, MIT, no tracking; releases at https://github.com/openplacerules/android-sample/releases
 - [validate-action](https://github.com/openplacerules/validate-action): GitHub Action that validates a place-rules.json (uses: openplacerules/validate-action@v1.1.0, which accepts the optional openplacerules verification property; @v1 still has the older schema; on [GitHub Marketplace](https://github.com/marketplace/actions/openplacerules-validate))
-- MCP server (stdio): check_place_rules, search_place_rules, get_place_rule, validate_place_rules_file
+- MCP server (stdio): check_place_rules, search_place_rules, get_place_rule, validate_place_rules_file. Run: npx -y github:openplacerules/openplacerules.github.io
+
+## Agents: try it
+
+Nearest sourced rules to a point, via the static JSON API (no key, CORS enabled; empty tiles are 404). This is a nearest-entries list, not a point-in-area decision. Worked examples, with outputs, are in the repository at examples/try-it/.
+
+\`\`\`
+# OpenPlaceRules try-it: nearest sourced place rules to a point (static JSON, no key).
+import json, math, urllib.request, urllib.error
+BASE = "https://openplacerules.org/api/v1"
+def get(u):
+    try:
+        with urllib.request.urlopen(u, timeout=20) as r: return json.load(r)
+    except urllib.error.HTTPError as e:
+        if e.code == 404: return None   # empty tiles are not published
+        raise
+def km(a, b, c, d):
+    r = math.pi / 180
+    x = math.sin((c-a)*r/2)**2 + math.cos(a*r)*math.cos(c*r)*math.sin((d-b)*r/2)**2
+    return 12742 * math.asin(math.sqrt(x))
+def nearest(lat, lng, activity, n=3):
+    y, x = math.floor(lat), math.floor(lng); seen = {}
+    for dy in (-1, 0, 1):
+        for dx in (-1, 0, 1):
+            t = get(f"{BASE}/near/{y+dy}/{(x+dx+180)%360-180}.json")
+            for p in (t or {}).get("places", []):
+                if p.get("lat") is not None and activity in (p.get("rules") or {}):
+                    seen[p["id"]] = p
+    return sorted(seen.values(), key=lambda p: km(lat, lng, p["lat"], p["lng"]))[:n]
+for p in nearest(41.90293, 12.4544, "recording"):
+    print(f"{km(41.90293,12.4544,p['lat'],p['lng']):5.2f} km  {p['name']}  recording={p['rules']['recording']}  status={p.get('status','in_force')}")
+\`\`\`
+
+For a decision at a point (circles, polygons, chains and proposed rules handled), use the MCP tool check_place_rules:
+
+\`\`\`
+npx -y github:openplacerules/openplacerules.github.io
+\`\`\`
+
+The first npx run takes about 30 seconds; later runs are cached. The Docker image ghcr.io/openplacerules/mcp:0.3.0 uses its bundled snapshot unless run with -e PLACE_RULES_OFFLINE=0. Unknown never means allowed. Informational, not legal advice.
 
 ## For places
 - [Validate a file](${SITE}/validate/): checks a place-rules.json in the browser against the JSON Schema

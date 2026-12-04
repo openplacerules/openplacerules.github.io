@@ -44,16 +44,23 @@ fs.writeFileSync(path.join(out, 'README.md'), `# @openplacerules/mcp
 MCP server (stdio, zero dependencies) for [OpenPlaceRules](https://openplacerules.org), the open registry of rules for
 camera glasses, recording, AI capture, robots and drones. Agents call it before they capture or move.
 
+This npm package is not published yet, so \`npx -y @openplacerules/mcp\` 404s. Until it is, run the server from the public repo (the first run takes about 30 seconds; later runs are cached by npx):
+
+\`\`\`bash
+npx -y github:openplacerules/openplacerules.github.io
+\`\`\`
+
 \`\`\`json
-{ "mcpServers": { "openplacerules": { "command": "npx", "args": ["-y", "@openplacerules/mcp"] } } }
+{ "mcpServers": { "openplacerules": { "command": "npx", "args": ["-y", "github:openplacerules/openplacerules.github.io"] } } }
 \`\`\`
 
 The same entry works in Claude Desktop (\`claude_desktop_config.json\`), Cursor (\`.cursor/mcp.json\`), Windsurf and other
 clients that read \`mcpServers\`. VS Code uses \`"servers"\` in \`.vscode/mcp.json\` with the same command and args.
-Claude Code: \`claude mcp add openplacerules -- npx -y @openplacerules/mcp\`.
+Claude Code: \`claude mcp add openplacerules -- npx -y github:openplacerules/openplacerules.github.io\`.
 
 No Node? The same server ships as a container:
 \`{ "command": "docker", "args": ["run", "-i", "--rm", "ghcr.io/openplacerules/mcp:${VERSION}"] }\`.
+The image uses its bundled snapshot unless you run it with \`-e PLACE_RULES_OFFLINE=0\` (and network) so it can fetch the live registry.
 
 Tools:
 - \`check_place_rules(lat, lng, activity, date?)\` returns allowed | restricted | prohibited | unknown, with sources. Unknown never means allowed.
@@ -61,14 +68,11 @@ Tools:
 - \`get_place_rule(id)\`
 - \`validate_place_rules_file(document)\` validates a \`/.well-known/place-rules.json\` file (spec place-rules/0.1).
 
-By default the server fetches the live registry at https://openplacerules.org/data/seed.json. A snapshot is also
+By default the server (when run from git/npx) fetches the live registry at https://openplacerules.org/data/seed.json. A snapshot is also
 bundled at build time (${seed.entries.length} entries, dataset ${seed.version}) and is used if the live fetch fails, or
 when you set \`PLACE_RULES_OFFLINE=1\`. Set \`PLACE_RULES_DATA=/path/to/dir\` to use your own data directory (containing seed.json).
 
 Each entry links to its public source and is "reported, unverified by owner" unless the place verified it. This is information, not legal advice.
-
-This package is not yet published to the npm registry. Until it is, run the server from the public repo with
-\`npx -y github:openplacerules/openplacerules.github.io\` or \`git clone\` and \`node mcp-server.js\`.
 
 Licences: code MIT; data ODbL-1.0 (see data/ATTRIBUTION.md; boundaries © OpenStreetMap contributors).
 `);

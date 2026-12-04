@@ -162,11 +162,14 @@ test('developer page and nav: live URLs, examples, licence and disclaimer', () =
     assert.ok(html.includes(s), s);
   for (const s of ['id="sample-apps"', 'href="https://github.com/openplacerules/android-sample"', 'href="https://github.com/openplacerules/android-sample/releases"', 'href="https://github.com/openplacerules/validate-action"', 'MIT licence', 'no tracking'])
     assert.ok(html.includes(s), s);
+  for (const s of ['id="mcp"', 'npx -y github:openplacerules/openplacerules.github.io', 'check_place_rules', 'search_place_rules', 'get_place_rule', 'validate_place_rules_file', 'PLACE_RULES_OFFLINE=0', '"mcpServers"'])
+    assert.ok(html.includes(s), s);
   const sm = fs.readFileSync(path.join(dir(), 'sitemap.xml'), 'utf8');
   for (const u of ['/developers/', '/validate/']) assert.ok(sm.includes(`<loc>${SITE}${u}</loc>`), u);
   const llms = fs.readFileSync(path.join(dir(), 'llms.txt'), 'utf8');
   assert.ok(llms.includes('https://github.com/openplacerules/android-sample') && llms.includes('https://github.com/openplacerules/validate-action'));
   assert.ok(llms.includes(`${SITE}/developers/`) && llms.includes(`${SITE}/api/v1/openapi.json`) && llms.includes(`${SITE}/validate/`));
+  assert.ok(llms.includes('## Agents: try it') && llms.includes('npx -y github:openplacerules/openplacerules.github.io') && llms.includes('examples/try-it/'));
   assert.ok(/href="\.\.\/developers\/">Developers<\/a>/.test(fs.readFileSync(path.join(dir(), 'press/index.html'), 'utf8')));
   assert.ok(fs.readFileSync(path.join(dir(), 'index.html'), 'utf8').includes('href="developers/"'));
 });
