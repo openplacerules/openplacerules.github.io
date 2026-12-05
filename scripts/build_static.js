@@ -58,7 +58,7 @@ const notice = (file, title, desc, body, abs = false) => { const b = abs ? '/' :
 <link rel="stylesheet" href="${b}style.css"></head><body>
 <header><h1><a href="${b || './'}" style="color:#fff;text-decoration:none">OpenPlaceRules</a></h1><span>${title}</span></header>
 <main style="max-width:760px;margin:24px auto;padding:0 16px">${body}</main>
-<footer class="site-foot"><a href="${b}terms.html">Terms of Use</a> · <a href="${b}privacy.html">Privacy</a> · <a href="${b}data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X</a> · Not legal advice</footer></body></html>`; };
+<footer class="site-foot"><a href="${b}terms.html">Terms of Use</a> · <a href="${b}privacy.html">Privacy</a> · <a href="${b}data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X (@openplacerules)</a> · <a href="https://bsky.app/profile/openplacerules.bsky.social" rel="me">Bluesky</a> · Not legal advice</footer></body></html>`; };
 fs.writeFileSync(path.join(out, 'submit.html'), notice('submit.html', 'Report a place', 'Report a published rule for camera glasses, recording, AI capture, robots or drones, with its source.',
   `<p>This is the static (read-only) edition of the registry. Reports are not accepted here yet.</p>
 <p>Until a public submission channel is opened, see the <a href="spec.html">spec</a>; every registry entry links to its public source.</p>`));

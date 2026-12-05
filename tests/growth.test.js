@@ -45,6 +45,7 @@ test('growth layer: one indexable, shareable page per entry, merged sitemap, bad
   const press = fs.readFileSync(path.join(out, 'press/index.html'), 'utf8');
   assert.ok(press.includes('hello@openplacerules.org') && press.includes('CC-BY-4.0') && press.includes('ODbL-1.0'));
   assert.ok(press.includes('https://x.com/openplacerules'), 'press page links to the X account');
+  assert.ok(press.includes('https://bsky.app/profile/openplacerules.bsky.social'), 'press page footer links to Bluesky');
   assert.ok(press.includes(`/api/stats.json`) && press.includes(String(seed.entries.length)));
   assert.ok(!/presale|pre-sale|deflationary|\btoken sale\b|airdrop|cryptocurrency|\btoken\b/i.test(press), 'no token talk on press');
   assert.ok(locs.includes('https://example.test/press/'));
@@ -53,6 +54,7 @@ test('growth layer: one indexable, shareable page per entry, merged sitemap, bad
   const contribute = fs.readFileSync(path.join(out, 'contribute/index.html'), 'utf8');
   assert.ok(contribute.includes('github.com/openplacerules/openplacerules.github.io/discussions'));
   assert.ok(contribute.includes('https://x.com/openplacerules'), 'footers link to the X account');
+  assert.ok(contribute.includes('https://bsky.app/profile/openplacerules.bsky.social'), 'footers link to Bluesky');
   assert.ok(contribute.includes('good+first+issue') && contribute.includes('href="../verify/"'));
   assert.ok(!contribute.includes('href="../claim.html"'), 'contribute sends venues to /verify/');
   assert.match(contribute, />Contribute</);

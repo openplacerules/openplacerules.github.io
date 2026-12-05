@@ -118,6 +118,8 @@ test('build: /badges/ explainer, footer link and sitemap entry', () => {
   assertValidBadge(fs.readFileSync(path.join(dir, 'badges/listed.svg'), 'utf8'), 'listed', 'sample listed');
   assertValidBadge(fs.readFileSync(path.join(dir, 'badges/owner-verified.svg'), 'utf8'), 'owner-verified', 'sample owner-verified');
   for (const f of ['press/index.html', 'places/index.html', 'p/rijksmuseum/index.html']) assert.ok(/href="(\.\.\/)+badges\/">Badges<\/a>/.test(fs.readFileSync(path.join(dir, f), 'utf8')), 'footer link on ' + f);
+  assert.ok(fs.readFileSync(path.join(dir, 'p/rijksmuseum/index.html'), 'utf8').includes('https://x.com/intent/post') && fs.readFileSync(path.join(dir, 'p/rijksmuseum/index.html'), 'utf8').includes('via=openplacerules'), 'place pages have a user-clicked Share on X link credited to @openplacerules');
+  assert.ok(fs.readFileSync(path.join(dir, 'p/rijksmuseum/index.html'), 'utf8').includes('https://bsky.app/profile/openplacerules.bsky.social'), 'place page footer links to Bluesky');
   assert.ok(fs.readFileSync(path.join(dir, 'index.html'), 'utf8').includes('href="badges/">Badges</a>'), 'home link');
   assert.ok(fs.readFileSync(path.join(dir, 'sitemap.xml'), 'utf8').includes(`<loc>${SITE}/badges/</loc>`), 'sitemap');
   assert.ok(fs.readFileSync(path.join(dir, 'llms.txt'), 'utf8').includes(`${SITE}/badges/`), 'llms.txt');
