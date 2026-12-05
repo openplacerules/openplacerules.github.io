@@ -1,0 +1,24 @@
+{
+  "$schema": "./node_modules/@mentra/miniapp-cli/schema/miniapp.schema.json",
+  "packageName": "org.openplacerules.placecheck",
+  "version": "0.1.0",
+  "name": "Place Rules Check",
+  "description": "Before the camera takes a photo, shows or speaks the published rule for where you are, with its source. Information only.",
+  "icon": "icon.png",
+  "type": "standard",
+  "minHostVersion": "1.42.0",
+  "entry": {
+    "background": "background/index.js",
+    "ui": "ui/index.html"
+  },
+  "permissions": [
+    { "type": "LOCATION", "description": "Look up the published rules for where you are. Your position is only used to read public rule files; nothing is stored or sent to a server of ours." },
+    { "type": "CAMERA", "description": "Take the photo you ask for, after showing the rule for this place." }
+  ],
+  "hardwareRequirements": [
+    { "type": "CAMERA", "level": "REQUIRED" },
+    { "type": "BUTTON", "level": "REQUIRED", "description": "A press starts the check and then the photo." },
+    { "type": "DISPLAY", "level": "OPTIONAL", "description": "Shows the rule on the lenses when the glasses have a screen." },
+    { "type": "SPEAKER", "level": "OPTIONAL", "description": "Speaks the rule on glasses without a screen." }
+  ]
+}
