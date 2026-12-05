@@ -1,0 +1,422 @@
+{
+ "Sistine Chapel": [
+  {
+   "lat": 41.90293,
+   "lng": 12.4544,
+   "activity": "camera_glasses",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 41.90293,
+   "lng": 12.4544,
+   "activity": "recording",
+   "answer": "prohibited",
+   "id": "sistine-chapel",
+   "source": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/consigli-utili.html"
+  },
+  {
+   "lat": 41.90293,
+   "lng": 12.4544,
+   "activity": "ai_capture",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 41.90293,
+   "lng": 12.4544,
+   "activity": "robots",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 41.90293,
+   "lng": 12.4544,
+   "activity": "drones",
+   "answer": "prohibited",
+   "id": "sistine-chapel",
+   "source": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/consigli-utili.html"
+  }
+ ],
+ "Suvarnabhumi Airport": [
+  {
+   "lat": 13.685833,
+   "lng": 100.748889,
+   "activity": "camera_glasses",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 13.685833,
+   "lng": 100.748889,
+   "activity": "recording",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 13.685833,
+   "lng": 100.748889,
+   "activity": "ai_capture",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 13.685833,
+   "lng": 100.748889,
+   "activity": "robots",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 13.685833,
+   "lng": 100.748889,
+   "activity": "drones",
+   "answer": "prohibited",
+   "id": "suvarnabhumi-airport-9-km-drone-zone",
+   "source": "https://www.thailand.go.th/issue-focus-detail/updated-guide-for-tourists-regarding-flying-a-drone-in-thailand"
+  }
+ ],
+ "Hyde Park (outlined listed site)": [
+  {
+   "lat": 51.5073,
+   "lng": -0.1657,
+   "activity": "camera_glasses",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 51.5073,
+   "lng": -0.1657,
+   "activity": "recording",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 51.5073,
+   "lng": -0.1657,
+   "activity": "ai_capture",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 51.5073,
+   "lng": -0.1657,
+   "activity": "robots",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 51.5073,
+   "lng": -0.1657,
+   "activity": "drones",
+   "answer": "restricted",
+   "id": "uk-aerodrome-flight-restriction-zones",
+   "source": "https://www.caa.co.uk/drones/open-category/moving-on-to-more-advanced-flying/airspace/aerodromes-heliports-and-spaceports/"
+  }
+ ],
+ "Aberystwyth Justice Centre (listed site)": [
+  {
+   "lat": 52.40907,
+   "lng": -4.08711,
+   "activity": "camera_glasses",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 52.40907,
+   "lng": -4.08711,
+   "activity": "recording",
+   "answer": "prohibited",
+   "id": "courts-and-tribunals-of-england-and-wales-hmcts",
+   "source": "https://www.gov.uk/entering-court-or-tribunal-building"
+  },
+  {
+   "lat": 52.40907,
+   "lng": -4.08711,
+   "activity": "ai_capture",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 52.40907,
+   "lng": -4.08711,
+   "activity": "robots",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 52.40907,
+   "lng": -4.08711,
+   "activity": "drones",
+   "answer": "restricted",
+   "id": "uk-aerodrome-flight-restriction-zones",
+   "source": "https://www.caa.co.uk/drones/open-category/moving-on-to-more-advanced-flying/airspace/aerodromes-heliports-and-spaceports/"
+  }
+ ],
+ "Tokyo Disneyland (listed site)": [
+  {
+   "lat": 35.63266,
+   "lng": 139.88142,
+   "activity": "camera_glasses",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 35.63266,
+   "lng": 139.88142,
+   "activity": "recording",
+   "answer": "restricted",
+   "id": "tokyo-disneyland-and-tokyo-disneysea",
+   "source": "https://www.tokyodisneyresort.jp/en/theme_park_terms_of_use.html"
+  },
+  {
+   "lat": 35.63266,
+   "lng": 139.88142,
+   "activity": "ai_capture",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 35.63266,
+   "lng": 139.88142,
+   "activity": "robots",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 35.63266,
+   "lng": 139.88142,
+   "activity": "drones",
+   "answer": "prohibited",
+   "id": "tokyo-disneyland-and-tokyo-disneysea",
+   "source": "https://www.tokyodisneyresort.jp/en/theme_park_terms_of_use.html"
+  }
+ ],
+ "Mid-Pacific (no entries)": [
+  {
+   "lat": 0,
+   "lng": -160,
+   "activity": "camera_glasses",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 0,
+   "lng": -160,
+   "activity": "recording",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 0,
+   "lng": -160,
+   "activity": "ai_capture",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 0,
+   "lng": -160,
+   "activity": "robots",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 0,
+   "lng": -160,
+   "activity": "drones",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  }
+ ],
+ "Antimeridian": [
+  {
+   "lat": -16.5,
+   "lng": 179.99,
+   "activity": "camera_glasses",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": -16.5,
+   "lng": 179.99,
+   "activity": "recording",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": -16.5,
+   "lng": 179.99,
+   "activity": "ai_capture",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": -16.5,
+   "lng": 179.99,
+   "activity": "robots",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": -16.5,
+   "lng": 179.99,
+   "activity": "drones",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  }
+ ],
+ "Near North Pole": [
+  {
+   "lat": 89.9,
+   "lng": 10,
+   "activity": "camera_glasses",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 89.9,
+   "lng": 10,
+   "activity": "recording",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 89.9,
+   "lng": 10,
+   "activity": "ai_capture",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 89.9,
+   "lng": 10,
+   "activity": "robots",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 89.9,
+   "lng": 10,
+   "activity": "drones",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  }
+ ],
+ "Culver City (proposed robots entry)": [
+  {
+   "lat": 34.02112,
+   "lng": -118.39647,
+   "activity": "camera_glasses",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 34.02112,
+   "lng": -118.39647,
+   "activity": "recording",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 34.02112,
+   "lng": -118.39647,
+   "activity": "ai_capture",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 34.02112,
+   "lng": -118.39647,
+   "activity": "robots",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": 34.02112,
+   "lng": -118.39647,
+   "activity": "drones",
+   "answer": "restricted",
+   "id": "united-states-recreational-drone-rules",
+   "source": "https://www.faa.gov/uas/recreational_flyers"
+  }
+ ],
+ "Yarra pools (proposed camera-glasses entry)": [
+  {
+   "lat": -37.80745,
+   "lng": 144.99072,
+   "activity": "camera_glasses",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": -37.80745,
+   "lng": 144.99072,
+   "activity": "recording",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": -37.80745,
+   "lng": 144.99072,
+   "activity": "ai_capture",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": -37.80745,
+   "lng": 144.99072,
+   "activity": "robots",
+   "answer": "unknown",
+   "id": null,
+   "source": null
+  },
+  {
+   "lat": -37.80745,
+   "lng": 144.99072,
+   "activity": "drones",
+   "answer": "restricted",
+   "id": "australia-flying-drones-near-airports",
+   "source": "https://www.casa.gov.au/drones/drone-rules/flying-near-airports"
+  }
+ ]
+}
