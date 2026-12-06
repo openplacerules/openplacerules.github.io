@@ -2,6 +2,17 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2026-12-06",
+      "id": "parliament-randwick-miami-g20",
+      "title": "Added: UK Parliament (camera wearables, from 7 Dec), Randwick City Council resolution (proposed), Miami G20 drone restriction (FAA TFR)",
+      "summary": "Three entries, each from its official page read on 6 Dec 2026. UK Parliament's visitor security page lists camera-enabled wearable technology such as smart glasses as a restricted item to hand in at screening (reasonable adjustments may be available); the 7 December start comes from Parliament's spokesperson as reported by the press, not from that page, so the entry shows as starts soon until then. Randwick City Council carried a resolution on 22 September 2026 to update its conditions of entry and policies to ban smart glasses at council-owned or managed open spaces and facilities including beaches, playgrounds, leisure and sport centres, surf clubs, sports fields and childcare centres; the minutes do not show the policy change itself, so it is listed as proposed, not in force. FAA NOTAM FDC 6/1301 bars UAS operations within 9 NM of the Virginia Key VOR/DME 326-degree radial at 5.9 NM (surface to 2,000 ft AGL) from 11 to 16 December 2026 (EST), with waiver exceptions; it is listed as starts soon with its dates. Data is informational, not legal advice.",
+      "links": [
+        "/p/uk-parliament-westminster-estate-visitor-security/",
+        "/p/randwick-city-council-sydney-smart-glasses-resolution/",
+        "/p/miami-g20-summit-drone-restriction-faa-tfr-fdc-6-1301/"
+      ]
+    },
+    {
       "date": "2026-12-04",
       "id": "royal-parks-sites-venue-reach-chain-lists",
       "title": "Royal Parks count at the named parks; venue reach is 150 m; official site lists for ATG, HMCTS, PureGym and Irish gyms",

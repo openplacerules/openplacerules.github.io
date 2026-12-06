@@ -1751,5 +1751,15 @@
   "lat": 51.43385,
   "lng": -0.21398,
   "osm_name": "Centre Court, Church Road, Wimbledon Village, London Borough of Merton, Greater London, England, SW19 5AG, United Kingdom"
+ },
+ "Palace of Westminster, London, United Kingdom": {
+  "lat": 51.49939,
+  "lng": -0.12448,
+  "osm_name": "Palace of Westminster, The Terrace, Westminster, Millbank, City of Westminster, Greater London, England, SW1A 0AA, United Kingdom"
+ },
+ "Randwick City Council, New South Wales, Australia": {
+  "lat": -33.94584,
+  "lng": 151.24319,
+  "osm_name": "Randwick City Council, Eastern Suburbs, Sydney, New South Wales, Australia"
  }
 }

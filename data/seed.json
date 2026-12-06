@@ -1,9 +1,9 @@
 {
  "dataset": "OpenPlaceRules seed",
  "version": "0.2.0",
- "generated": "2026-11-30T05:27:43+0000",
+ "generated": "2026-12-06T03:27:23+0000",
  "notice": "Every entry is reported from a public source and is UNVERIFIED BY THE OWNER of the place. Not legal advice. Coordinates for multi-site entries are a representative point only; admin boundaries are simplified OpenStreetMap polygons.",
- "count": 467,
+ "count": 470,
  "entries": [
   {
    "id": "u-s-district-court-for-the-district-of-maryland",
@@ -100487,6 +100487,123 @@
    },
    "verification": "reported, unverified by owner",
    "retrieved": "2026-11-30"
+  },
+  {
+   "id": "uk-parliament-westminster-estate-visitor-security",
+   "name": "UK Parliament, Westminster estate (visitor security)",
+   "kind": "legislature",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.49939,
+    "lng": -0.12448,
+    "precision": "landmark",
+    "geocode_query": "Palace of Westminster, London, United Kingdom",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "prohibited"
+   },
+   "zones": [],
+   "summary": "UK Parliament's visitor 'Security information' page lists camera-enabled wearable technology such as 'smart glasses', or anything with a camera that can be worn, under restricted items. A visitor who has one when going through security must hand it in and collect it on leaving, from the entrance where they were screened. For wearable technology used for accessibility or assistance, the page says reasonable adjustments may be available and asks visitors to contact the Security and Access hub in advance of their visit. Separately, Parliament's photography page allows personal, non-commercial photos only in Westminster Hall, St Stephen's Hall and the visitor area of New Palace Yard, and does not permit cameras or mobile phones in other parts of the tour routes or in the public galleries. Drones are not stated.",
+   "effective_or_reported_date": "2026-12-07",
+   "status": "starts_soon",
+   "effective_from": "2026-12-07",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text on the Security information page (read 2026-12-06), under 'Restricted items': \"If you have any of the following items when going through security, you will need to hand them in and collect them when you leave from the entrance at which you were screened: camera-enabled wearable technology such as 'smart glasses' or anything with a camera that can be worn\" and \"If you use wearable technology for accessibility or assistance purposes, reasonable adjustments may be available. Please contact the Security and Access hub (SecurityandAccessHub@parliament.uk) in advance of your visit.\" The page itself does not state a start date. The 7 December 2026 start is from a Parliament spokesperson's statement as quoted by BBC News and Reuters on 2 December 2026, so treat the date as reported, not official-page text; the entry shows as in force from that date.",
+   "source": {
+    "url": "https://www.parliament.uk/visiting/access/security/",
+    "publisher": "UK Parliament",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "randwick-city-council-sydney-smart-glasses-resolution",
+   "name": "Randwick City Council (Sydney): smart glasses resolution",
+   "kind": "local_government",
+   "scope": "multi_site",
+   "country": "AU",
+   "region": "New South Wales",
+   "location": {
+    "lat": -33.94584,
+    "lng": 151.24319,
+    "precision": "representative_point",
+    "geocode_query": "Randwick City Council, New South Wales, Australia",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "prohibited"
+   },
+   "zones": [],
+   "summary": "On 22 September 2026 Randwick City Council carried resolution 273/26 (Notice of Motion NM78/26, Cr Veitch, 'Ban on Smart Glasses'). It resolves that Council receive a report as soon as practicable; update Council's conditions of entry and other policies to ban the use of smart glasses at Council owned or managed open spaces and facilities, including but not limited to Council's beaches, playgrounds, leisure and sport centres, surf clubs, sports fields and childcare centres, subject to any necessary provisions for people with significant vision impairments or other disabilities; communicate the change to users and stakeholders, including installing signage as necessary; and advocate to the federal government on the Privacy Act and a temporary ban on smart glasses imports. The minutes record a decision to change policy. They do not show that the conditions of entry have been updated or that a ban is in force at any site. Drones are not stated.",
+   "effective_or_reported_date": "2026-09-22",
+   "status": "proposed",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (minutes of the Ordinary Council meeting of 22 September 2026, item NM78/26, resolution 273/26, read 2026-12-06; the minutes were confirmed at the 27 October 2026 meeting): \"update Council's conditions of entry and other policies to ban the use of smart glasses at Council owned or managed open spaces and facilities including but not limited to Council's beaches, playgrounds, leisure and sport centres, surf clubs, sports fields and childcare centres, subject to any necessary provisions for people with significant vision impairments or other disabilities\". Status proposed: the resolution is adopted, but the minutes do not show the policy change itself, so the registry does not treat the ban as in force at these sites. The source is Randwick City Council's own agenda and minutes site (randwick.infocouncil.biz); the council's main website did not load for the registry's fetcher.",
+   "source": {
+    "url": "https://randwick.infocouncil.biz/Open/2026/09/OC_22092026_MIN_4129_AT.PDF",
+    "publisher": "Randwick City Council (minutes of Ordinary Council, 22 September 2026)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06",
+   "applies_at": "own_sites",
+   "sites": []
+  },
+  {
+   "id": "miami-g20-summit-drone-restriction-faa-tfr-fdc-6-1301",
+   "name": "Miami G20 Summit drone restriction (FAA TFR FDC 6/1301)",
+   "kind": "airspace",
+   "scope": "radius",
+   "country": "US",
+   "region": "Florida",
+   "location": {
+    "lat": 25.829444,
+    "lng": -80.221667,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": 16668,
+    "coordinates_source": "FAA NOTAM FDC 6/1301 (254946N/0801318W)"
+   },
+   "geometry": {
+    "type": "circle",
+    "center": [
+     25.829444,
+     -80.221667
+    ],
+    "radius_m": 16668
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "FAA NOTAM FDC 6/1301 (Special Security Instructions, 14 CFR 99.7): no UAS operations are authorized within a 9 nautical mile radius (about 16.7 km) of 25 deg 49 min 46 sec N, 80 deg 13 min 18 sec W (the Virginia Key VOR/DME 326-degree radial at 5.9 NM), from the surface up to and including 2,000 ft AGL, from 11 December 2026 at 0500 UTC (0000 EST) to 17 December 2026 at 0459 UTC (16 December 2026 at 2359 EST). Exceptions need an approved Special Governmental Interest (SGI) airspace waiver, requested at waivers.faa.gov, for UAS operations in direct support of national defense, homeland security, law enforcement, firefighting, search and rescue or disaster response; in support of event operations; or commercial operations with a valid statement of work. The FAA's G20 Summit flight advisory names this area among the airspace restrictions for the 2026 G20 Summit in Miami, 12 to 16 December 2026.",
+   "effective_or_reported_date": "2026-12-05",
+   "status": "starts_soon",
+   "effective_from": "2026-12-11",
+   "expires": "2026-12-16",
+   "temporary": true,
+   "lifecycle_note": "Official text of NOTAM FDC 6/1301 (issued 2026-12-05 at 1505 UTC, read 2026-12-06 on tfr.faa.gov): \"No UAS operations are authorized in the areas covered by this NOTAM (except as described).\" Dates and times are those of the NOTAM, in UTC with local EST given. The registry holds one circle; other FAA restrictions for the same summit are separate entries or NOTAMs, for example FDC 6/1302 (2 NM around Doral, all aircraft, 12 to 15 December) and the VIP restrictions the FAA's flight advisory says will be issued (12 NM and 32 NM areas). Check tfr.faa.gov for changes before flying.",
+   "source": {
+    "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1301",
+    "publisher": "Federal Aviation Administration (TFR)",
+    "found_via": "https://www.faasafety.gov/files/notices/2026/Nov/G20_Flight_Advisory_Final.pdf",
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
   }
  ]
 }
