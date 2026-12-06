@@ -44,11 +44,20 @@ fs.writeFileSync(path.join(out, 'README.md'), `# @openplacerules/mcp
 MCP server (stdio, zero dependencies) for [OpenPlaceRules](https://openplacerules.org), the open registry of rules for
 camera glasses, recording, AI capture, robots and drones. Agents call it before they capture or move.
 
-This npm package is not published yet, so \`npx -y @openplacerules/mcp\` 404s. Until it is, run the server from the public repo (the first run takes about 30 seconds; later runs are cached by npx):
+This npm package is not published yet, so \`npx -y @openplacerules/mcp\` 404s. Until it is, run the server from the public repo. The first npx run clones the repo and can take from half a minute to several minutes depending on the network, so run it once in a terminal before you add it to a client (later starts take about 10 seconds):
 
 \`\`\`bash
 npx -y github:openplacerules/openplacerules.github.io
 \`\`\`
+
+A shallow clone is faster and more reliable (about 6 seconds; Node 20+):
+
+\`\`\`bash
+git clone --depth 1 https://github.com/openplacerules/openplacerules.github.io.git
+node openplacerules.github.io/mcp-server.js   # waits for a client on stdin
+\`\`\`
+
+Client config for the npx command (for the clone, use \`"command": "node", "args": ["/absolute/path/to/openplacerules.github.io/mcp-server.js"]\`):
 
 \`\`\`json
 { "mcpServers": { "openplacerules": { "command": "npx", "args": ["-y", "github:openplacerules/openplacerules.github.io"] } } }

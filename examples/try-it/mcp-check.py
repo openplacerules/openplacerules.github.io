@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # OpenPlaceRules try-it: decision at a point via the MCP server (stdio).
-# First run of npx takes about 30 seconds; later runs are cached.
+# The first npx run clones the repo and can take 30 s to several minutes; later runs are cached (about 10 s).
+# Faster: use ["node", "/path/to/openplacerules.github.io/mcp-server.js"] from a `git clone --depth 1`.
 import json, subprocess
 def check(lat, lng, activity):
     p = subprocess.Popen(["npx", "-y", "github:openplacerules/openplacerules.github.io"],

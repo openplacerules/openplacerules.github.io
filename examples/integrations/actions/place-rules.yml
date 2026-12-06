@@ -1,0 +1,17 @@
+name: Check place rules
+on:
+  push:
+    paths: ['.well-known/place-rules.json']
+  pull_request:
+    paths: ['.well-known/place-rules.json']
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - id: rules
+        uses: openplacerules/validate-action@v1.1.0
+        with:
+          path: .well-known/place-rules.json
+          fail-on-warnings: false
+      - run: echo "valid=${{ steps.rules.outputs.valid }} errors=${{ steps.rules.outputs.error-count }} warnings=${{ steps.rules.outputs.warning-count }}"

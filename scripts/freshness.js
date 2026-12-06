@@ -122,6 +122,11 @@ async function main() {
     lines.push('', `More than 30% of links failed (${Math.round(deadShare * 100)}%). That usually means a network problem on the runner, so issues were not changed.`);
     finish(lines); process.exitCode = 1; return;
   }
+  if (!DRY && !process.env.LIMIT) { // the site's freshness summary reads this (lib/freshness_summary.js); the workflow commits it
+    const rec = { about: 'Summary of the last weekly source-link check (scripts/freshness.js, .github/workflows/freshness.yml). Written by that script; the workflow commits it. The site shows it as it is.',
+      run_at: now.toISOString().replace(/\.\d+Z$/, 'Z'), run_url: RUN_URL || null, entries_checked: entries.length, source_urls_checked: urls.length, ok: tally.ok, blocked: tally.blocked, dead: tally.dead, entries_with_problems: problems.size };
+    fs.writeFileSync(path.join(__dirname, '..', 'data', 'freshness-last.json'), JSON.stringify(rec, null, 2) + '\n');
+  }
   if (DRY || !TOKEN) { lines.push('', DRY ? 'DRY_RUN: issues not changed.' : 'No GITHUB_TOKEN: issues not changed.'); finish(lines); return; }
 
   const label = await gh('GET', `/repos/${REPO}/labels/${F.LABEL}`).catch(() => null);

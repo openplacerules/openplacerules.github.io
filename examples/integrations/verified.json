@@ -1,0 +1,5 @@
+{
+  "date": "2026-12-06",
+  "versions": "Node 24.22.1, Python 3.13.5, Bun 1.4.4, langchain-core==1.9.1, llama-index-core==0.14.26",
+  "not_covered": "Not covered: the desktop apps themselves (the config is the standard mcpServers shape, run here through a plain stdio client), the Docker image, and the GitHub Action on a GitHub runner (its code was run locally at v1.1.0)."
+}

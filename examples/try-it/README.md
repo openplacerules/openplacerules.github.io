@@ -20,7 +20,7 @@ Output, re-run 5 Dec 2026 at 00:58 (Asia/Bangkok) against the live API (0.53 s):
 
 ## B. MCP server (`mcp-check.py`)
 
-Calls `check_place_rules` on the stdio server. Needs Node 20+ and `npx`. The first run takes about 30 seconds while npx fetches the repo; later runs are cached. The snippet starts a new server for each point.
+Calls `check_place_rules` on the stdio server. Needs Node 20+ and `npx`. The first run clones the repo through npx and can take from half a minute to several minutes depending on the network; later runs are cached (about 10 s each here). Faster: clone the repo with `git clone --depth 1` and change the command in `mcp-check.py` to `["node", "/path/to/openplacerules.github.io/mcp-server.js"]`. The snippet starts a new server for each point.
 
 ```bash
 python3 mcp-check.py

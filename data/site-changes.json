@@ -3,6 +3,18 @@
   "updates": [
     {
       "date": "2026-12-06",
+      "id": "builder-integrations-examples-freshness",
+      "title": "New Integrations and Examples pages, and visible data freshness",
+      "summary": "/integrations/ has copy-paste snippets for the MCP server (Claude Desktop, Cursor, Windsurf, Claude Code), curl, JavaScript and Python against the static API, the venue widget, the validate GitHub Action pinned to v1.1.0, and LangChain and LlamaIndex tool wrappers. Each snippet is a file in examples/integrations that was run against the live site by verify.sh. /examples/ answers six real questions (a drone at an airport, camera glasses on a date before and after a rule starts, a temporary FAA restriction, a proposed rule, an unknown place) from the registry's own entries. Every place page now shows when its source was last read and how long ago; every page footer shows when the data was updated; /developers/#freshness and /changes/ summarise how fresh the data is, and /data/freshness.json has the same numbers, all from the entries' own dates and the weekly source-link check (343 links on 30 Nov: 309 answered, 33 blocked or timed out, 1 dead). The MCP and dataset READMEs were audited: the npx first run is now described as 30 seconds to several minutes (a shallow clone starts in about 6 seconds), and the dataset README has a tested quick start.",
+      "links": [
+        "/integrations/",
+        "/examples/",
+        "/developers/#freshness",
+        "/data/freshness.json"
+      ]
+    },
+    {
+      "date": "2026-12-06",
       "id": "nye-ces-six-flags-venues-nsw",
       "title": "Added 35: New Year drone rules for London, Sydney and Times Square, UK and Australian drone codes, CES 2027 show rules, Six Flags parks, Venues NSW stadiums and VELTINS-Arena",
       "summary": "Thirty-five entries, each from its official page read on 6 Dec 2026. New Year's Eve: the UK's restriction-of-flying regulations for central London (SI 2026/1221: no aircraft, drones included, below 2,500 ft within 2.5 NM from 20:00 on 31 Dec to 02:00 on 1 Jan, UTC), the Mayor of London's fireworks terms (drones strictly prohibited), the Times Square Alliance's NYE FAQ (drones not permitted in viewing areas) and 15 Sydney New Year's Eve vantage points whose City of Sydney pages list 'No drones'. These are temporary and show as starting soon. National beginner rules: the UK CAA Drone and Model Aircraft Code and CASA's recreational drone safety rules. CES 2027 (6 to 9 Jan): the LVCC and Venetian Expo exhibitor manuals limit photographing exhibitors' products without permission and allow drones only with clearance. Venues: nine Six Flags parks (drones prohibited without written consent; no cameras on rides, with Magic Mountain naming glasses and Over Texas allowing strapped glasses-based cameras), Venues NSW's Allianz, Accor and CommBank stadiums (smart glasses barred in sensitive areas), and the VELTINS-Arena (camera glasses and drones prohibited). Data is informational, not legal advice.",

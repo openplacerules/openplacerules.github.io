@@ -65,6 +65,10 @@ const siteStats = require(path.join(root, 'lib/site_stats.js')); // every count 
 const venueBadge = require(path.join(root, 'lib/badge.js'));     // /badge/<id>.svg "Place rules: OpenPlaceRules" + listed | owner-verified
 const entries = seed.entries;
 const TODAY = new Date().toISOString().slice(0, 10);
+const builder = require(path.join(root, 'lib/builder_pages.js'));
+const freshSummary = require(path.join(root, 'lib/freshness_summary.js'));
+const FRESH = freshSummary.summarize(entries, { generated: seed.generated, today: TODAY,
+  lastRun: (() => { try { return JSON.parse(fs.readFileSync(path.join(root, 'data/freshness-last.json'), 'utf8')); } catch { return null; } })() });
 
 const ACTS = ['camera_glasses', 'recording', 'ai_capture', 'robots', 'drones'];
 const LABEL = { camera_glasses: 'Camera glasses', recording: 'Recording / photos', ai_capture: 'AI capture', robots: 'Robots', drones: 'Drones' };
@@ -142,7 +146,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
 <header><a class="brand" href="${up}"><img src="${up}favicon.svg" width="28" height="28" alt="">OpenPlaceRules</a><span style="opacity:.75;font-size:13px">robots.txt for the physical world</span>
 <nav style="margin-left:auto;display:flex;gap:12px;font-size:13px;flex-wrap:wrap"><a href="${up}near/">Near me</a><a href="${up}places/">All places</a><a href="${up}changes/">Changes</a><a href="${up}stories/">Stories</a><a href="${up}contribute/">Contribute</a><a href="${up}press/">Press</a><a href="${up}new/">Make your file</a><a href="${up}sign.html">Free door sign</a><a href="${up}spec.html">Spec</a><a href="${up}developers/">Developers</a></nav></header>
 <main>${body}</main>
-<footer><p class="disclaimer">${esc(core.DISCLAIMER.replace(/ Terms: \S+$/, ''))}</p><a href="${up}contribute/">Contribute</a> · <a href="${up}credits/">Credits</a> · <a href="${up}badges/">Badges</a> · <a href="${up}wanted/">Most wanted</a> · <a href="${up}developers/">Developers</a> · <a href="${up}validate/">Validate a file</a> · <a href="${up}terms.html">Terms of Use</a> · <a href="${up}privacy.html">Privacy</a> · <a href="${up}data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X (@openplacerules)</a> · <a href="https://bsky.app/profile/openplacerules.bsky.social" rel="me">Bluesky</a> · Data ODbL-1.0 · spec CC-BY-4.0 · code MIT</footer>
+<footer><p class="disclaimer">${esc(core.DISCLAIMER.replace(/ Terms: \S+$/, ''))}</p><p class="muted" id="data-updated">Data updated ${esc(FRESH.data_updated)} · ${FRESH.entries} entries · <a href="${up}developers/#freshness">how fresh is it?</a></p><a href="${up}contribute/">Contribute</a> · <a href="${up}credits/">Credits</a> · <a href="${up}badges/">Badges</a> · <a href="${up}wanted/">Most wanted</a> · <a href="${up}developers/">Developers</a> · <a href="${up}integrations/">Integrations</a> · <a href="${up}examples/">Examples</a> · <a href="${up}validate/">Validate a file</a> · <a href="${up}terms.html">Terms of Use</a> · <a href="${up}privacy.html">Privacy</a> · <a href="${up}data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X (@openplacerules)</a> · <a href="https://bsky.app/profile/openplacerules.bsky.social" rel="me">Bluesky</a> · Data ODbL-1.0 · spec CC-BY-4.0 · code MIT</footer>
 </body></html>`;
 }
 
@@ -238,7 +242,7 @@ ${proposedBox}<p style="font-size:18px">${esc(e.summary)}</p>${e.lifecycle_note 
 <div class="rules">${chips}</div>
 <p class="muted">${ownerLine(e, 2)} “Not stated” never means allowed: local law and on-site signs still apply.${life ? '<br>' + life : ''}</p>
 ${ownBox}${reachBox}${zones}
-<div class="box"><b>Source</b>: <a href="${esc(e.source && e.source.url)}" rel="nofollow noopener">${esc((e.source && e.source.publisher) || (e.source && e.source.url))}</a> (${esc((e.source && e.source.type) || 'source')}; retrieved ${esc(e.retrieved || '')})</div>
+<div class="box"><b>Source</b>: <a href="${esc(e.source && e.source.url)}" rel="nofollow noopener">${esc((e.source && e.source.publisher) || (e.source && e.source.url))}</a> (${esc((e.source && e.source.type) || 'source')}; source last read <time datetime="${esc(e.retrieved || '')}">${esc(e.retrieved || '')}</time>${e.retrieved ? ', ' + esc(freshSummary.ageWords(e.retrieved, TODAY)) : ''}). <span class="muted">Source links are checked weekly${FRESH.last_link_check ? ' (last run ' + esc(FRESH.last_link_check.date) + ')' : ''}; <a href="../../developers/#freshness">data freshness</a>.</span></div>
 <p class="muted"><a href="${esc(correctionHref(e, url))}">Report a correction</a> if this entry is wrong or out of date. It opens a prefilled GitHub issue. Work here? <a href="../../verify/?id=${encodeURIComponent(e.id)}">Verify this entry</a> instead (free, automatic, no account needed).</p>
 <div class="box"><b>Share this rule</b><br>${shareRow(url, pageCopy.shareText(e, TODAY))}
 ${checkUrl ? `<br><a class="btn" href="${checkUrl}">Check the exact spot</a>` : ''}${L.lat != null ? `<a class="btn" href="../../#${L.lat},${L.lng},14">See it on the map</a>` : ''}</div>
@@ -617,6 +621,7 @@ const filterJs = `<script>(function(){var btns=[].slice.call(document.querySelec
 write('changes/index.html', page({ rel: 'changes/index.html', depth: 1, title: 'Smart-glasses & drone ban tracker: new, expiring and expired rules · OpenPlaceRules',
   desc: 'Ban of the Week and a live, source-linked changelog of rules for camera glasses, recording, AI capture, robots and drones: new rules, temporary bans about to expire, and rules that ended.',
   body: `<h1>What changed</h1><p>New, expiring and ended rules, from the registry's own dates, plus dated site and data updates. Subscribe: <a href="../changes.xml">Atom/RSS feed</a>.</p>
+<div class="box" id="freshness-summary"><b>Data updated ${esc(FRESH.data_updated)}.</b> ${FRESH.entries} entries; sources last read between ${esc(FRESH.source_last_read.oldest)} and ${esc(FRESH.source_last_read.newest)}${FRESH.last_link_check ? `; the weekly source-link check last ran ${esc(FRESH.last_link_check.date)}` : ''}. <a href="../developers/#freshness">Details</a>.</div>
 ${botwBox}
 <div id="chg-filters" role="tablist" aria-label="Filter changes"><button type="button" data-filter="all">All</button><button type="button" data-filter="botw">Ban of the Week</button><button type="button" data-filter="camera_glasses">Smart glasses</button><button type="button" data-filter="drones">Drones</button><button type="button" data-filter="recording">Recording</button><button type="button" data-filter="expiring">Expiring</button><button type="button" data-filter="ban">All bans</button><button type="button" data-filter="site">Site updates</button></div>
 <div id="chg-list">${siteSect}${sect('Expiring in the next 60 days', expiring, (e) => 'expires ' + e.expires, 'expiring')}${sect('Coming into force', upcoming, (e) => 'from ' + e.effective_from, 'upcoming')}
@@ -825,7 +830,7 @@ for p in nearest(13.7500, 100.4913):  # Bangkok
 <p>The registry is published as static JSON files, rebuilt with the site. There is no key, no sign-up and no query string: every endpoint is a plain <code>GET</code> on GitHub Pages, and browsers can call it from any site (<code>Access-Control-Allow-Origin: *</code>).</p>
 <p class="muted">Informational only, not legal advice or permission. Entries report what a public source says and are unverified by the owner unless marked <code>owner_verified</code>. An activity that is not listed is unspecified, never allowed. Local law and signs on site come first.</p>
 <h2 id="mcp">MCP server</h2>
-<p>AI agents can call the registry over stdio as <code>org.openplacerules/mcp</code>. There is no npm package yet. Run it from the public repo (the first run takes about 30 seconds; later runs are cached by npx):</p>
+<p>AI agents can call the registry over stdio as <code>org.openplacerules/mcp</code>. There is no npm package yet. Run it from the public repo. The first npx run clones the repo and can take from half a minute to several minutes depending on the network, so run it once in a terminal before you add it to a client (later starts take about 10 seconds). A shallow clone is faster and more reliable: <code>git clone --depth 1 https://github.com/openplacerules/openplacerules.github.io.git</code>, then run <code>node openplacerules.github.io/mcp-server.js</code> (about 6 seconds in testing). Copy-paste configs for both, and tested snippets for the API, widget, GitHub Action and agent frameworks, are on <a href="../integrations/">Integrations</a>.</p>
 <pre>npx -y github:openplacerules/openplacerules.github.io</pre>
 <p>Client config (Claude Desktop, Cursor, Windsurf and other clients that read <code>mcpServers</code>):</p>
 <pre>{ "mcpServers": { "openplacerules": { "command": "npx", "args": ["-y", "github:openplacerules/openplacerules.github.io"] } } }</pre>
@@ -859,6 +864,7 @@ for p in nearest(13.7500, 100.4913):  # Bangkok
 <li><a href="${REPO}/tree/main/examples/kotlin"><b>Kotlin</b></a> (<code>examples/kotlin/OpenPlaceRules.kt</code>): <code>OpenPlaceRules.check(lat, lon, radiusMeters)</code>, <code>HttpURLConnection</code> + <code>org.json</code> (built into Android). Call it off the main thread.</li></ul>
 <p>Both return <code>PlaceRule</code> values with the name, the <code>camera_glasses</code>, <code>recording</code> and <code>ai_capture</code> statuses (<code>null</code> = unspecified, never allowed), the source URL, the distance in metres, and <code>appliesHere</code> (true when the point is inside the entry's area or reach, or at a listed site). Each folder has a short "before you start recording" example that only warns.</p>
 <h2 id="integrations">Integrations</h2>
+<p>Tested copy-paste snippets for MCP clients, curl, JavaScript, Python, the widget, the GitHub Action and LangChain/LlamaIndex tools: <a href="../integrations/">Integrations</a>. Real questions with real answers: <a href="../examples/">Examples</a>.</p>
 <p>Starting points for glasses, wearables and robot software. Each is small, has no key and no server of ours, and follows the same rules as the MCP tool: <code>unknown</code> means no published rule (never "allowed"), <code>proposed</code> entries never decide an answer, and every answer carries the source link and "informational, not legal advice".</p>
 <ul><li><a href="${REPO}/tree/main/examples/typescript"><b>TypeScript</b></a> (<code>examples/typescript/placeRules.ts</code>): one file, zero dependencies, <code>fetch</code> only. Browser, Bun and Node 18+. <code>checkPlaceRules({lat, lng, activity})</code>.</li>
 <li><a href="${REPO}/tree/main/examples/python"><b>Python</b></a> (<code>examples/python/place_rules.py</code>): one file, standard library only. <code>check_place_rules(lat, lng, activity)</code>.</li>
@@ -876,9 +882,24 @@ for p in nearest(13.7500, 100.4913):  # Bangkok
 <li>Spec: CC-BY-4.0. Code: MIT. Every API file carries <code>licence</code>, <code>attribution</code> and <code>terms</code> fields.</li>
 <li>Please cache: the data changes at most a few times a day. Use <code>generated_at</code> to tell versions apart.</li></ul>
 <h2>More</h2>
+${builder.freshnessHtml(FRESH, { up: '../' })}
+<p>Copy-paste snippets: <a href="../integrations/">Integrations</a> · real answers: <a href="../examples/">Examples</a></p>
 <p><a href="../validate/">Validate a place-rules.json</a> · <a href="../spec.html">Spec</a> · <a href="../spec/place-rules.schema.json">JSON Schema</a> · <a href="#mcp">MCP server</a> tools <code>check_place_rules</code>, <code>search_place_rules</code>, <code>get_place_rule</code> and <code>validate_place_rules_file</code> · <a href="../llms.txt">llms.txt</a> · <a href="../badges/">Badges</a></p>` }));
   urls.push('/developers/');
 }
+// Builder pages: /integrations/ (tested snippets), /examples/ (real answers), /data/freshness.json
+write('data/freshness.json', JSON.stringify({ about: 'Data freshness, computed from the registry\'s own dates and the weekly source-link check summary. Nothing is estimated. Informational, not legal advice.', ...FRESH }, null, 2) + '\n');
+write('integrations/index.html', page({ rel: 'integrations/index.html', depth: 1,
+  title: 'Integrations: MCP, API, widget, GitHub Action and agent tools · OpenPlaceRules',
+  desc: 'Tested copy-paste snippets: the MCP server for Claude Desktop and Cursor, curl, JavaScript and Python against the static API, the venue widget, the validate GitHub Action, and LangChain and LlamaIndex tools.',
+  jsonld: { '@context': 'https://schema.org', '@type': 'TechArticle', name: 'OpenPlaceRules integrations', url: SITE + '/integrations/', isPartOf: { '@type': 'WebSite', name: 'OpenPlaceRules', url: SITE + '/' } },
+  body: builder.integrationsHtml() }));
+write('examples/index.html', page({ rel: 'examples/index.html', depth: 1,
+  title: 'Examples: is a drone allowed here? can I wear camera glasses there? · OpenPlaceRules',
+  desc: 'Real questions answered from real registry entries: drones near an airport, camera glasses in a parliament, a temporary flight restriction, a proposed rule and an unknown place. Each answer links its public source.',
+  jsonld: { '@context': 'https://schema.org', '@type': 'TechArticle', name: 'OpenPlaceRules examples', url: SITE + '/examples/', isPartOf: { '@type': 'WebSite', name: 'OpenPlaceRules', url: SITE + '/' } },
+  body: builder.examplesHtml(entries, path.join(out, 'api/v1')) }));
+urls.push('/integrations/', '/examples/');
 // Data stories: /stories/ and /stories/<slug>/ (lib/stories.js), rebuilt from the data at every build
 {
   const st = require(path.join(root, 'lib/stories.js'));
@@ -1148,7 +1169,8 @@ Places publish https://<their-domain>/.well-known/place-rules.json. This site al
 - [validate-action](https://github.com/openplacerules/validate-action): GitHub Action that validates a place-rules.json (uses: openplacerules/validate-action@v1.1.0, which accepts the optional openplacerules verification property; @v1 still has the older schema; on [GitHub Marketplace](https://github.com/marketplace/actions/openplacerules-validate))
 - MCP server (stdio): check_place_rules, search_place_rules, get_place_rule, validate_place_rules_file. Run: npx -y github:openplacerules/openplacerules.github.io
 - [Mobile and glasses apps](${SITE}/developers/#mobile-glasses): single-file Swift (${REPO}/tree/main/examples/swift) and Kotlin (${REPO}/tree/main/examples/kotlin) helpers, OpenPlaceRules.check(lat, lon, radiusMeters), an advisory check before capturing, recording or streaming; the wearer stays in control
-- [Integrations](${SITE}/developers/#integrations): zero-dependency TypeScript (${REPO}/tree/main/examples/typescript) and Python (${REPO}/tree/main/examples/python) lookups; a Mentra miniapp (${REPO}/tree/main/examples/mentra) that shows or speaks the rule before the camera takes a photo; an Omi chat tool (${REPO}/tree/main/examples/omi/place-rules-check); a Brilliant Labs Frame/Halo example (${REPO}/tree/main/examples/brilliant-labs). Unknown means no published rule, never allowed; proposed entries never decide; informational, not legal advice
+- [Integrations](${SITE}/integrations/): tested copy-paste snippets for the MCP server (Claude Desktop, Cursor), curl/JavaScript/Python against the static API, the widget, the validate GitHub Action and LangChain/LlamaIndex tools; [Examples](${SITE}/examples/): real questions answered from real entries; [Data freshness](${SITE}/developers/#freshness)
+- [Developer integrations](${SITE}/developers/#integrations): zero-dependency TypeScript (${REPO}/tree/main/examples/typescript) and Python (${REPO}/tree/main/examples/python) lookups; a Mentra miniapp (${REPO}/tree/main/examples/mentra) that shows or speaks the rule before the camera takes a photo; an Omi chat tool (${REPO}/tree/main/examples/omi/place-rules-check); a Brilliant Labs Frame/Halo example (${REPO}/tree/main/examples/brilliant-labs). Unknown means no published rule, never allowed; proposed entries never decide; informational, not legal advice
 
 ## Agents: try it
 
@@ -1187,7 +1209,7 @@ For a decision at a point (circles, polygons, chains and proposed rules handled)
 npx -y github:openplacerules/openplacerules.github.io
 \`\`\`
 
-The first npx run takes about 30 seconds; later runs are cached. The Docker image ghcr.io/openplacerules/mcp:0.3.0 uses its bundled snapshot unless run with -e PLACE_RULES_OFFLINE=0. Unknown never means allowed. Informational, not legal advice.
+The first npx run clones the repo and can take from half a minute to several minutes (run it once in a terminal first; later starts take about 10 seconds). Faster: git clone --depth 1 https://github.com/openplacerules/openplacerules.github.io.git, then node openplacerules.github.io/mcp-server.js. The Docker image ghcr.io/openplacerules/mcp:0.3.0 uses its bundled snapshot unless run with -e PLACE_RULES_OFFLINE=0. Unknown never means allowed. Informational, not legal advice.
 
 ## For places
 - [Validate a file](${SITE}/validate/): checks a place-rules.json in the browser against the JSON Schema

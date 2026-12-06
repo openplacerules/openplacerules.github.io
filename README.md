@@ -127,11 +127,11 @@ Run it:
 docker run -i --rm ghcr.io/openplacerules/mcp:0.3.0
 docker run -i --rm -e PLACE_RULES_OFFLINE=0 ghcr.io/openplacerules/mcp:0.3.0
 
-# from GitHub (no install step; first run takes about 30 seconds, then npx caches it)
+# from GitHub (no install step; the first run clones the repo and can take 30 s to several minutes, so run it once to warm npx's cache; later starts take about 10 s)
 npx -y github:openplacerules/openplacerules.github.io
 
-# or clone and run
-git clone https://github.com/openplacerules/openplacerules.github.io.git
+# or clone and run (faster and more reliable: about 6 s with --depth 1)
+git clone --depth 1 https://github.com/openplacerules/openplacerules.github.io.git
 cd openplacerules.github.io
 node mcp-server.js
 ```

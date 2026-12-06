@@ -31,3 +31,37 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+      # The summary of this run (data/freshness-last.json) goes to the second job, which is the only one that can write to the repo.
+      - name: Keep the run summary
+        if: ${{ inputs.dry_run != true }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: freshness-last
+          path: data/freshness-last.json
+          if-no-files-found: ignore
+  # Records the summary in data/freshness-last.json so /developers/#freshness and /changes/ can show it. It runs no repo
+  # code: it only copies that one file. The daily pages rebuild (04:41 UTC) picks the commit up, because a push made
+  # with GITHUB_TOKEN does not start another workflow.
+  record:
+    needs: check
+    if: ${{ always() && inputs.dry_run != true && needs.check.result != 'cancelled' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: freshness-last
+          path: data
+      - name: Commit the run summary
+        run: |
+          git config user.name 'OpenPlaceRules'
+          git config user.email 'hello@openplacerules.org'
+          git add data/freshness-last.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Record the weekly freshness check summary'
+          git pull --rebase
+          git push
