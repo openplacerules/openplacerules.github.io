@@ -101,6 +101,8 @@ for e in SRC.E:
             print("NO GEOCODE", e["name"], e.get("geo"))
     if e.get("radius_m") and lat is not None:
         geom = {"type": "circle", "center": [lat, lng], "radius_m": e["radius_m"]}
+    if e.get("polygon"):
+        geom = {"type": "Polygon", "coordinates": e["polygon"], "source": e.get("coord_source")}
     if e.get("boundary"):
         b = boundary(e["boundary"], e.get("threshold", 0.05))
         if b:

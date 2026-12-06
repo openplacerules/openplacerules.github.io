@@ -1,9 +1,9 @@
 {
  "dataset": "OpenPlaceRules seed",
  "version": "0.2.0",
- "generated": "2026-12-06T13:53:03+0000",
+ "generated": "2026-12-06T13:57:08+0000",
  "notice": "Every entry is reported from a public source and is UNVERIFIED BY THE OWNER of the place. Not legal advice. Coordinates for multi-site entries are a representative point only; admin boundaries are simplified OpenStreetMap polygons.",
- "count": 528,
+ "count": 566,
  "entries": [
   {
    "id": "u-s-district-court-for-the-district-of-maryland",
@@ -116446,6 +116446,2608 @@
    "source": {
     "url": "https://boxoffice.middlesbrough.gov.uk/middlesbrough-theatre/your-visit-to-middlesbrough-theatre/faqs-about-middlesbrough-theatre/",
     "publisher": "Middlesbrough Council (Middlesbrough Box Office)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "miami-g20-summit-doral-faa-tfr-fdc-6-1302",
+   "name": "Miami G20 Summit Doral restriction (FAA TFR FDC 6/1302)",
+   "kind": "airspace",
+   "scope": "radius",
+   "country": "US",
+   "region": "Florida",
+   "location": {
+    "lat": 25.820833,
+    "lng": -80.344167,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": 3704,
+    "coordinates_source": "FAA NOTAM FDC 6/1302 (25 49 15N / 80 20 39W)"
+   },
+   "geometry": {
+    "type": "circle",
+    "center": [
+     25.820833,
+     -80.344167
+    ],
+    "radius_m": 3704
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "FAA NOTAM FDC 6/1302 (temporary flight restrictions for special security reasons) says no pilots may operate an aircraft, drones included, within 2 nautical miles (about 3.7 km) of the Dolphin VORTAC 016-degree radial at 1.3 NM (25 deg 49 min 15 sec N, 80 deg 20 min 39 sec W, near Doral, Miami), from the surface up to and including 7,000 ft AGL, daily from 0800 to 1700 EST (1300 to 2200 UTC) from 12 to 15 December 2026, except as the NOTAM describes. It is one of the FAA's airspace restrictions for the 2026 G20 Summit in Miami; the 9 NM UAS restriction FDC 6/1301 is a separate entry.",
+   "effective_or_reported_date": "2026-12-06",
+   "status": "starts_soon",
+   "effective_from": "2026-12-12",
+   "expires": "2026-12-15",
+   "temporary": true,
+   "lifecycle_note": "Official text (FAA TFR API, NOTAM 6/1302, read 2026-12-06): \"No pilots may operate an aircraft in the areas covered by this NOTAM (except as described).\" Effective \"0800 to 1700 EST Daily starting December 12 and ending December 15.\" Times are those of the NOTAM (UTC, with local time as given). Check tfr.faa.gov for changes before flying.",
+   "source": {
+    "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1302",
+    "publisher": "Federal Aviation Administration (TFR)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "miami-g20-pre-summit-drone-restriction-faa-tfr-fdc-6-0495",
+   "name": "Miami G20 pre-summit drone restriction, 6 to 9 December (FAA TFR FDC 6/0495)",
+   "kind": "airspace",
+   "scope": "radius",
+   "country": "US",
+   "region": "Florida",
+   "location": {
+    "lat": 25.829444,
+    "lng": -80.221667,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": 16668,
+    "coordinates_source": "FAA NOTAM FDC 6/0495 (25 49 46N / 80 13 18W)"
+   },
+   "geometry": {
+    "type": "circle",
+    "center": [
+     25.829444,
+     -80.221667
+    ],
+    "radius_m": 16668
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "FAA NOTAM FDC 6/0495 (temporary flight restrictions for special security reasons) says no UAS operations are authorized within 9 nautical miles (about 16.7 km) of the Virginia Key VOR/DME 326-degree radial at 5.9 NM (25 deg 49 min 46 sec N, 80 deg 13 min 18 sec W), from the surface up to and including 2,000 ft AGL, daily from 0800 to 1700 EST (1300 to 2200 UTC) from 6 to 9 December 2026, except as the NOTAM describes. The same circle is covered around the clock from 11 to 16 December by FDC 6/1301, a separate entry.",
+   "effective_or_reported_date": "2026-12-06",
+   "status": "in_force_temporary",
+   "effective_from": "2026-12-06",
+   "expires": "2026-12-09",
+   "temporary": true,
+   "lifecycle_note": "Official text (FAA TFR API, NOTAM 6/0495, read 2026-12-06): \"No UAS operations are authorized in the areas covered by this NOTAM (except as described).\" Effective \"0800 to 1700 EST Daily starting December 6 and ending December 9.\" Times are those of the NOTAM (UTC, with local time as given). Check tfr.faa.gov for changes before flying.",
+   "source": {
+    "url": "https://tfr.faa.gov/tfr3/?page=detail_6_0495",
+    "publisher": "Federal Aviation Administration (TFR)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "brunswick-georgia-faa-security-tfr-6-9873",
+   "name": "Brunswick, Georgia drone restriction (FAA TFR FDC 6/9873)",
+   "kind": "airspace",
+   "scope": "radius",
+   "country": "US",
+   "region": "Georgia",
+   "location": {
+    "lat": 31.238056,
+    "lng": -81.473611,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": 926,
+    "coordinates_source": "FAA NOTAM FDC 6/9873 (31 14 17N / 81 28 25W)"
+   },
+   "geometry": {
+    "type": "circle",
+    "center": [
+     31.238056,
+     -81.473611
+    ],
+    "radius_m": 926
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "FAA NOTAM FDC 6/9873 (temporary flight restrictions for special security reasons) says no UAS operations are authorized within 0.5 nautical miles (about 930 m) of the Brunswick VORTAC 357-degree radial at 11.3 NM (31 deg 14 min 17 sec N, 81 deg 28 min 25 sec W), from the surface up to and including 400 ft AGL, daily from 0700 to 1700 EST (1200 to 2200 UTC) from 30 November to 18 December 2026, except as the NOTAM describes. The NOTAM does not name the site being protected.",
+   "effective_or_reported_date": "2026-12-06",
+   "status": "in_force_temporary",
+   "effective_from": "2026-11-30",
+   "expires": "2026-12-18",
+   "temporary": true,
+   "lifecycle_note": "Official text (FAA TFR API, NOTAM 6/9873, read 2026-12-06): \"No UAS operations are authorized in the areas covered by this NOTAM (except as described).\" Times are those of the NOTAM (UTC, with local time as given). Check tfr.faa.gov for changes before flying.",
+   "source": {
+    "url": "https://tfr.faa.gov/tfr3/?page=detail_6_9873",
+    "publisher": "Federal Aviation Administration (TFR)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "carmel-indiana-faa-security-tfr-6-9800",
+   "name": "Carmel, Indiana drone restriction (FAA TFR FDC 6/9800)",
+   "kind": "airspace",
+   "scope": "radius",
+   "country": "US",
+   "region": "Indiana",
+   "location": {
+    "lat": 39.969167,
+    "lng": -86.13,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": 926,
+    "coordinates_source": "FAA NOTAM FDC 6/9800 (39 58 09N / 86 07 48W)"
+   },
+   "geometry": {
+    "type": "circle",
+    "center": [
+     39.969167,
+     -86.13
+    ],
+    "radius_m": 926
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "FAA NOTAM FDC 6/9800 (temporary flight restrictions for special security reasons) says no UAS operations are authorized within 0.5 nautical miles (about 930 m) of the Brickyard VORTAC 049-degree radial at 14.4 NM (39 deg 58 min 09 sec N, 86 deg 07 min 48 sec W, Carmel), from the surface up to and including 400 ft AGL, daily from 1530 to 2100 EST (2030 to 0200 UTC) from 26 November to 24 December 2026 local time, except as the NOTAM describes. The NOTAM does not name the site being protected.",
+   "effective_or_reported_date": "2026-12-06",
+   "status": "in_force_temporary",
+   "effective_from": "2026-11-26",
+   "expires": "2026-12-24",
+   "temporary": true,
+   "lifecycle_note": "Official text (FAA TFR API, NOTAM 6/9800, read 2026-12-06): \"No UAS operations are authorized in the areas covered by this NOTAM (except as described).\" Times are those of the NOTAM (UTC, with local time as given). Check tfr.faa.gov for changes before flying.",
+   "source": {
+    "url": "https://tfr.faa.gov/tfr3/?page=detail_6_9800",
+    "publisher": "Federal Aviation Administration (TFR)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "altcourse-prison-drone-zone-si-2023-1101",
+   "name": "Altcourse prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 53.46222,
+    "lng": -2.9358,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Altcourse)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -2.93806,
+       53.46722
+      ],
+      [
+       -2.93333,
+       53.46694
+      ],
+      [
+       -2.92694,
+       53.46417
+      ],
+      [
+       -2.92556,
+       53.45944
+      ],
+      [
+       -2.92972,
+       53.45694
+      ],
+      [
+       -2.94333,
+       53.45722
+      ],
+      [
+       -2.94472,
+       53.46111
+      ],
+      [
+       -2.94472,
+       53.46472
+      ],
+      [
+       -2.93806,
+       53.46722
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Altcourse)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Altcourse in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 500 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Altcourse; Column 2: \"Straight lines successively joining the following points - 532802N 0025617W - 532801N 0025560W - 532751N 0025537W - 532734N 0025532W - 532725N 0025547W - 532726N 0025636W - 532740N 0025641W - 532753N 0025641W - 532802N 0025617W\"; Column 3: 500 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "ashfield-prison-drone-zone-si-2023-1101",
+   "name": "Ashfield prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.48188,
+    "lng": -2.43873,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Ashfield)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -2.43972,
+       51.48639
+      ],
+      [
+       -2.43389,
+       51.48556
+      ],
+      [
+       -2.43222,
+       51.48361
+      ],
+      [
+       -2.43222,
+       51.48111
+      ],
+      [
+       -2.43389,
+       51.47861
+      ],
+      [
+       -2.43861,
+       51.47667
+      ],
+      [
+       -2.44556,
+       51.47806
+      ],
+      [
+       -2.44778,
+       51.48167
+      ],
+      [
+       -2.44472,
+       51.48528
+      ],
+      [
+       -2.43972,
+       51.48639
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Ashfield)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Ashfield in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 900 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Ashfield; Column 2: \"Straight lines successively joining the following points - 512911N 0022623W - 512908N 0022602W - 512901N 0022556W - 512852N 0022556W - 512843N 0022602W - 512836N 0022619W - 512841N 0022644W - 512854N 0022652W - 512907N 0022641W - 512911N 0022623W\"; Column 3: 900 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "askham-grange-prison-drone-zone-si-2023-1101",
+   "name": "Askham Grange prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 53.92599,
+    "lng": -1.1844,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Askham Grange)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.19,
+       53.93083
+      ],
+      [
+       -1.17806,
+       53.93111
+      ],
+      [
+       -1.17528,
+       53.92694
+      ],
+      [
+       -1.17944,
+       53.92222
+      ],
+      [
+       -1.18472,
+       53.92111
+      ],
+      [
+       -1.18972,
+       53.92222
+      ],
+      [
+       -1.19361,
+       53.9275
+      ],
+      [
+       -1.19,
+       53.93083
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Askham Grange)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Askham Grange in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 600 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Askham Grange; Column 2: \"Straight lines successively joining the following points - 535551N 0011124W - 535552N 0011041W - 535537N 0011031W - 535520N 0011046W - 535516N 0011105W - 535520N 0011123W - 535539N 0011137W - 535551N 0011124W\"; Column 3: 600 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "aylesbury-prison-drone-zone-si-2023-1101",
+   "name": "Aylesbury prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.82183,
+    "lng": -0.79964,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Aylesbury)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -0.80194,
+       51.82722
+      ],
+      [
+       -0.795,
+       51.82639
+      ],
+      [
+       -0.79,
+       51.82111
+      ],
+      [
+       -0.79222,
+       51.81778
+      ],
+      [
+       -0.80194,
+       51.81583
+      ],
+      [
+       -0.80833,
+       51.82056
+      ],
+      [
+       -0.80806,
+       51.82389
+      ],
+      [
+       -0.80194,
+       51.82722
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Aylesbury)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Aylesbury in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 800 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Aylesbury; Column 2: \"Straight lines successively joining the following points - 514938N 0004807W - 514935N 0004742W - 514916N 0004724W - 514904N 0004732W - 514857N 0004807W - 514914N 0004830W - 514926N 0004829W - 514938N 0004807W\"; Column 3: 800 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "bedford-prison-drone-zone-si-2023-1101",
+   "name": "Bedford prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 52.13964,
+    "lng": -0.47004,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Bedford)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -0.47,
+       52.14444
+      ],
+      [
+       -0.46556,
+       52.14333
+      ],
+      [
+       -0.46194,
+       52.13944
+      ],
+      [
+       -0.46611,
+       52.13444
+      ],
+      [
+       -0.47333,
+       52.13528
+      ],
+      [
+       -0.47778,
+       52.1375
+      ],
+      [
+       -0.47556,
+       52.14306
+      ],
+      [
+       -0.47,
+       52.14444
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Bedford)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Bedford in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 600 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Bedford; Column 2: \"Straight lines successively joining the following points - 520840N 0002812W - 520836N 0002756W - 520822N 0002743W - 520804N 0002758W - 520807N 0002824W - 520815N 0002840W - 520835N 0002832W - 520840N 0002812W\"; Column 3: 600 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "belmarsh-thameside-isis-prison-drone-zone-si-2023-1101",
+   "name": "Belmarsh/Thameside/Isis prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.49449,
+    "lng": 0.09361,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Belmarsh/Thameside/Isis)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       0.09917,
+       51.50333
+      ],
+      [
+       0.10667,
+       51.495
+      ],
+      [
+       0.09722,
+       51.49167
+      ],
+      [
+       0.09444,
+       51.48833
+      ],
+      [
+       0.08056,
+       51.49083
+      ],
+      [
+       0.08361,
+       51.49778
+      ],
+      [
+       0.09917,
+       51.50333
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Belmarsh/Thameside/Isis)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Belmarsh/Thameside/Isis in their Schedule. No unmanned aircraft may fly over these facilities, an area bounded by straight lines joining the Schedule's points, below 500 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Belmarsh/Thameside/Isis; Column 2: \"Straight lines successively joining the following points - 513012N 0000557E - 512942N 0000624E - 512930N 0000550E - 512918N 0000540E - 512927N 0000450E - 512952N 0000501E - 513012N 0000557E\"; Column 3: 500 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "berwyn-prison-drone-zone-si-2023-1101",
+   "name": "Berwyn prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "Wales",
+   "location": {
+    "lat": 53.03465,
+    "lng": -2.92736,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Berwyn)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -2.9275,
+       53.0425
+      ],
+      [
+       -2.91472,
+       53.03611
+      ],
+      [
+       -2.92694,
+       53.02694
+      ],
+      [
+       -2.94028,
+       53.03306
+      ],
+      [
+       -2.9275,
+       53.0425
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Berwyn)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Berwyn in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 600 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Berwyn; Column 2: \"Straight lines successively joining the following points - 530233N 0025539W - 530210N 0025453W - 530137N 0025537W - 530159N 0025625W - 530233N 0025539W\"; Column 3: 600 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "birmingham-prison-drone-zone-si-2023-1101",
+   "name": "Birmingham prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 52.49341,
+    "lng": -1.93619,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Birmingham)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.94056,
+       52.49833
+      ],
+      [
+       -1.93139,
+       52.49778
+      ],
+      [
+       -1.92972,
+       52.49556
+      ],
+      [
+       -1.92972,
+       52.49028
+      ],
+      [
+       -1.93278,
+       52.48833
+      ],
+      [
+       -1.9425,
+       52.48806
+      ],
+      [
+       -1.94667,
+       52.49556
+      ],
+      [
+       -1.94056,
+       52.49833
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Birmingham)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Birmingham in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 900 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Birmingham; Column 2: \"Straight lines successively joining the following points - 522954N 0015626W - 522952N 0015553W - 522944N 0015547W - 522925N 0015547W - 522918N 0015558W - 522917N 0015633W - 522944N 0015648W - 522954N 0015626W\"; Column 3: 900 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "bristol-prison-drone-zone-si-2023-1101",
+   "name": "Bristol prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.48125,
+    "lng": -2.59174,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Bristol)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -2.59444,
+       51.48583
+      ],
+      [
+       -2.58889,
+       51.48472
+      ],
+      [
+       -2.58472,
+       51.4825
+      ],
+      [
+       -2.58417,
+       51.48028
+      ],
+      [
+       -2.58667,
+       51.47694
+      ],
+      [
+       -2.59444,
+       51.47611
+      ],
+      [
+       -2.60056,
+       51.48
+      ],
+      [
+       -2.6,
+       51.48361
+      ],
+      [
+       -2.59444,
+       51.48583
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Bristol)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Bristol in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 700 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Bristol; Column 2: \"Straight lines successively joining the following points - 512909N 0023540W - 512905N 0023520W - 512857N 0023505W - 512849N 0023503W - 512837N 0023512W - 512834N 0023540W - 512848N 0023602W - 512901N 0023560W - 512909N 0023540W\"; Column 3: 700 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "brixton-prison-drone-zone-si-2023-1101",
+   "name": "Brixton prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.45167,
+    "lng": -0.12428,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Brixton)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -0.12722,
+       51.45611
+      ],
+      [
+       -0.11944,
+       51.455
+      ],
+      [
+       -0.1175,
+       51.4525
+      ],
+      [
+       -0.11861,
+       51.44889
+      ],
+      [
+       -0.1225,
+       51.44722
+      ],
+      [
+       -0.13194,
+       51.44806
+      ],
+      [
+       -0.13278,
+       51.45389
+      ],
+      [
+       -0.12722,
+       51.45611
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Brixton)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Brixton in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 600 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Brixton; Column 2: \"Straight lines successively joining the following points - 512722N 0000738W - 512718N 0000710W - 512709N 0000703W - 512656N 0000707W - 512650N 0000721W - 512653N 0000755W - 512714N 0000758W - 512722N 0000738W\"; Column 3: 600 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "bronzefield-prison-drone-zone-si-2023-1101",
+   "name": "Bronzefield prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.43222,
+    "lng": -0.48357,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Bronzefield)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -0.49306,
+       51.43611
+      ],
+      [
+       -0.47806,
+       51.43833
+      ],
+      [
+       -0.47556,
+       51.43167
+      ],
+      [
+       -0.47917,
+       51.42889
+      ],
+      [
+       -0.48528,
+       51.42806
+      ],
+      [
+       -0.49028,
+       51.43028
+      ],
+      [
+       -0.49306,
+       51.43611
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Bronzefield)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Bronzefield in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 500 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Bronzefield; Column 2: \"Straight lines successively joining the following points - 512610N 0002935W - 512618N 0002841W - 512554N 0002832W - 512544N 0002845W - 512541N 0002907W - 512549N 0002925W - 512610N 0002935W\"; Column 3: 500 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "buckley-hall-prison-drone-zone-si-2023-1101",
+   "name": "Buckley Hall prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 53.63482,
+    "lng": -2.1444,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Buckley Hall)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -2.15444,
+       53.64028
+      ],
+      [
+       -2.13972,
+       53.64056
+      ],
+      [
+       -2.13722,
+       53.63472
+      ],
+      [
+       -2.13778,
+       53.63167
+      ],
+      [
+       -2.14472,
+       53.62889
+      ],
+      [
+       -2.1525,
+       53.63278
+      ],
+      [
+       -2.15444,
+       53.64028
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Buckley Hall)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Buckley Hall in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 1000 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Buckley Hall; Column 2: \"Straight lines successively joining the following points - 533825N 0020916W - 533826N 0020823W - 533805N 0020814W - 533754N 0020816W - 533744N 0020841W - 533758N 0020909W - 533825N 0020916W\"; Column 3: 1000 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "bullingdon-prison-drone-zone-si-2023-1101",
+   "name": "Bullingdon prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.84857,
+    "lng": -1.09306,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Bullingdon)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.10083,
+       51.85361
+      ],
+      [
+       -1.08917,
+       51.85389
+      ],
+      [
+       -1.08472,
+       51.85083
+      ],
+      [
+       -1.08528,
+       51.84694
+      ],
+      [
+       -1.09056,
+       51.84361
+      ],
+      [
+       -1.09806,
+       51.84389
+      ],
+      [
+       -1.10278,
+       51.84722
+      ],
+      [
+       -1.10083,
+       51.85361
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Bullingdon)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Bullingdon in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 700 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Bullingdon; Column 2: \"Straight lines successively joining the following points - 515113N 0010603W - 515114N 0010521W - 515103N 0010505W - 515049N 0010507W - 515037N 0010526W - 515038N 0010553W - 515050N 0010610W - 515113N 0010603W\"; Column 3: 700 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "bure-prison-drone-zone-si-2023-1101",
+   "name": "Bure prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 52.76006,
+    "lng": 1.34556,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Bure)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1.34139,
+       52.76361
+      ],
+      [
+       1.34778,
+       52.76444
+      ],
+      [
+       1.35639,
+       52.76028
+      ],
+      [
+       1.34694,
+       52.75306
+      ],
+      [
+       1.33528,
+       52.75889
+      ],
+      [
+       1.34139,
+       52.76361
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Bure)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Bure in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 500 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Bure; Column 2: \"Straight lines successively joining the following points - 524549N 0012029E - 524552N 0012052E - 524537N 0012123E - 524511N 0012049E - 524532N 0012007E - 524549N 0012029E\"; Column 3: 500 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "cardiff-prison-drone-zone-si-2023-1101",
+   "name": "Cardiff prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "Wales",
+   "location": {
+    "lat": 51.48033,
+    "lng": -3.16865,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Cardiff)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -3.16722,
+       51.48611
+      ],
+      [
+       -3.15944,
+       51.48167
+      ],
+      [
+       -3.16444,
+       51.47611
+      ],
+      [
+       -3.16972,
+       51.47528
+      ],
+      [
+       -3.17528,
+       51.47889
+      ],
+      [
+       -3.17583,
+       51.48389
+      ],
+      [
+       -3.16722,
+       51.48611
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Cardiff)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Cardiff in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 500 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Cardiff; Column 2: \"Straight lines successively joining the following points - 512910N 0031002W - 512854N 0030934W - 512834N 0030952W - 512831N 0031011W - 512844N 0031031W - 512902N 0031033W - 512910N 0031002W\"; Column 3: 500 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "channings-wood-prison-drone-zone-si-2023-1101",
+   "name": "Channings Wood prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 50.51294,
+    "lng": -3.65302,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Channings Wood)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -3.655,
+       50.51944
+      ],
+      [
+       -3.645,
+       50.51889
+      ],
+      [
+       -3.64333,
+       50.515
+      ],
+      [
+       -3.64639,
+       50.50806
+      ],
+      [
+       -3.65556,
+       50.50611
+      ],
+      [
+       -3.66278,
+       50.50944
+      ],
+      [
+       -3.66306,
+       50.51361
+      ],
+      [
+       -3.655,
+       50.51944
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Channings Wood)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Channings Wood in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 700 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Channings Wood; Column 2: \"Straight lines successively joining the following points - 503110N 0033918W - 503108N 0033842W - 503054N 0033836W - 503029N 0033847W - 503022N 0033920W - 503034N 0033946W - 503049N 0033947W - 503110N 0033918W\"; Column 3: 700 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "chelmsford-prison-drone-zone-si-2023-1101",
+   "name": "Chelmsford prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.73486,
+    "lng": 0.48838,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Chelmsford)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       0.48278,
+       51.74194
+      ],
+      [
+       0.49583,
+       51.73778
+      ],
+      [
+       0.49667,
+       51.73306
+      ],
+      [
+       0.49333,
+       51.73083
+      ],
+      [
+       0.48583,
+       51.73111
+      ],
+      [
+       0.47583,
+       51.73444
+      ],
+      [
+       0.48278,
+       51.74194
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Chelmsford)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Chelmsford in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 600 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Chelmsford; Column 2: \"Straight lines successively joining the following points - 514431N 0002858E - 514416N 0002945E - 514359N 0002948E - 514351N 0002936E - 514352N 0002909E - 514404N 0002833E - 514431N 0002858E\"; Column 3: 600 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "coldingley-prison-drone-zone-si-2023-1101",
+   "name": "Coldingley prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.32261,
+    "lng": -0.643,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Coldingley)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -0.64694,
+       51.32722
+      ],
+      [
+       -0.63833,
+       51.32694
+      ],
+      [
+       -0.63222,
+       51.32139
+      ],
+      [
+       -0.64472,
+       51.31611
+      ],
+      [
+       -0.65278,
+       51.32139
+      ],
+      [
+       -0.64694,
+       51.32722
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Coldingley)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Coldingley in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 600 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Coldingley; Column 2: \"Straight lines successively joining the following points - 511938N 0003849W - 511937N 0003818W - 511917N 0003756W - 511858N 0003841W - 511917N 0003910W - 511938N 0003849W\"; Column 3: 600 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "dartmoor-prison-drone-zone-si-2023-1101",
+   "name": "Dartmoor prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 50.54995,
+    "lng": -3.99486,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Dartmoor)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -3.99611,
+       50.555
+      ],
+      [
+       -3.99028,
+       50.55333
+      ],
+      [
+       -3.98806,
+       50.54972
+      ],
+      [
+       -3.99,
+       50.54639
+      ],
+      [
+       -3.99917,
+       50.54306
+      ],
+      [
+       -4.00556,
+       50.55222
+      ],
+      [
+       -3.99611,
+       50.555
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Dartmoor)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Dartmoor in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 1900 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Dartmoor; Column 2: \"Straight lines successively joining the following points - 503318N 0035946W - 503312N 0035925W - 503259N 0035917W - 503247N 0035924W - 503235N 0035957W - 503308N 0040020W - 503318N 0035946W\"; Column 3: 1900 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "deerbolt-prison-drone-zone-si-2023-1101",
+   "name": "Deerbolt prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 54.542,
+    "lng": -1.9395,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Deerbolt)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.93333,
+       54.54861
+      ],
+      [
+       -1.92806,
+       54.53944
+      ],
+      [
+       -1.93583,
+       54.53722
+      ],
+      [
+       -1.95,
+       54.53917
+      ],
+      [
+       -1.95028,
+       54.54556
+      ],
+      [
+       -1.93333,
+       54.54861
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Deerbolt)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Deerbolt in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 1100 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Deerbolt; Column 2: \"Straight lines successively joining the following points - 543255N 0015600W - 543222N 0015541W - 543214N 0015609W - 543221N 0015700W - 543244N 0015701W - 543255N 0015600W\"; Column 3: 1100 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "doncaster-prison-drone-zone-si-2023-1101",
+   "name": "Doncaster prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 53.52459,
+    "lng": -1.14569,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Doncaster)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.14444,
+       53.53167
+      ],
+      [
+       -1.13528,
+       53.525
+      ],
+      [
+       -1.14528,
+       53.51778
+      ],
+      [
+       -1.15778,
+       53.52389
+      ],
+      [
+       -1.14444,
+       53.53167
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Doncaster)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Doncaster in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 500 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Doncaster; Column 2: \"Straight lines successively joining the following points - 533154N 0010840W - 533130N 0010807W - 533104N 0010843W - 533126N 0010928W - 533154N 0010840W\"; Column 3: 500 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "dovegate-prison-drone-zone-si-2023-1101",
+   "name": "Dovegate prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 52.8718,
+    "lng": -1.78199,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Dovegate)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.78556,
+       52.87611
+      ],
+      [
+       -1.7775,
+       52.87611
+      ],
+      [
+       -1.76889,
+       52.87083
+      ],
+      [
+       -1.78028,
+       52.86389
+      ],
+      [
+       -1.79,
+       52.87
+      ],
+      [
+       -1.78972,
+       52.87389
+      ],
+      [
+       -1.78556,
+       52.87611
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Dovegate)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Dovegate in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 700 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Dovegate; Column 2: \"Straight lines successively joining the following points - 525234N 0014708W - 525234N 0014639W - 525215N 0014608W - 525150N 0014649W - 525212N 0014724W - 525226N 0014723W - 525234N 0014708W\"; Column 3: 700 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "downview-high-down-prison-drone-zone-si-2023-1101",
+   "name": "Downview/High Down prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.3373,
+    "lng": -0.18952,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Downview/High Down)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -0.19194,
+       51.34333
+      ],
+      [
+       -0.18306,
+       51.34417
+      ],
+      [
+       -0.18056,
+       51.33861
+      ],
+      [
+       -0.18194,
+       51.33111
+      ],
+      [
+       -0.19361,
+       51.33
+      ],
+      [
+       -0.19833,
+       51.33306
+      ],
+      [
+       -0.19722,
+       51.34083
+      ],
+      [
+       -0.19194,
+       51.34333
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Downview/High Down)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Downview/High Down in their Schedule. No unmanned aircraft may fly over these facilities, an area bounded by straight lines joining the Schedule's points, below 900 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Downview/High Down; Column 2: \"Straight lines successively joining the following points - 512036N 0001131W - 512039N 0001059W - 512019N 0001050W - 511952N 0001055W - 511948N 0001137W - 511959N 0001154W - 512027N 0001150W - 512036N 0001131W\"; Column 3: 900 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "drake-hall-prison-drone-zone-si-2023-1101",
+   "name": "Drake Hall prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 52.87875,
+    "lng": -2.24273,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Drake Hall)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -2.24139,
+       52.88583
+      ],
+      [
+       -2.23111,
+       52.88028
+      ],
+      [
+       -2.23917,
+       52.87333
+      ],
+      [
+       -2.24583,
+       52.87306
+      ],
+      [
+       -2.25083,
+       52.87806
+      ],
+      [
+       -2.24806,
+       52.88194
+      ],
+      [
+       -2.24139,
+       52.88583
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Drake Hall)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Drake Hall in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 800 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Drake Hall; Column 2: \"Straight lines successively joining the following points - 525309N 0021429W - 525249N 0021352W - 525224N 0021421W - 525223N 0021445W - 525241N 0021503W - 525255N 0021453W - 525309N 0021429W\"; Column 3: 800 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "durham-prison-drone-zone-si-2023-1101",
+   "name": "Durham prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 54.77306,
+    "lng": -1.56759,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Durham)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.56722,
+       54.77806
+      ],
+      [
+       -1.56111,
+       54.77639
+      ],
+      [
+       -1.56028,
+       54.77056
+      ],
+      [
+       -1.56444,
+       54.76722
+      ],
+      [
+       -1.57472,
+       54.76917
+      ],
+      [
+       -1.57778,
+       54.77694
+      ],
+      [
+       -1.56722,
+       54.77806
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Durham)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Durham in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 600 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Durham; Column 2: \"Straight lines successively joining the following points - 544641N 0013402W - 544635N 0013340W - 544614N 0013337W - 544602N 0013352W - 544609N 0013429W - 544637N 0013440W - 544641N 0013402W\"; Column 3: 600 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "east-sutton-park-prison-drone-zone-si-2023-1101",
+   "name": "East Sutton Park prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.21605,
+    "lng": 0.61733,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (East Sutton Park)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       0.615,
+       51.21972
+      ],
+      [
+       0.62528,
+       51.22028
+      ],
+      [
+       0.62583,
+       51.21361
+      ],
+      [
+       0.61167,
+       51.20972
+      ],
+      [
+       0.60889,
+       51.21694
+      ],
+      [
+       0.615,
+       51.21972
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (East Sutton Park)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list East Sutton Park in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 800 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: East Sutton Park; Column 2: \"Straight lines successively joining the following points - 511311N 0003654E - 511313N 0003731E - 511249N 0003733E - 511235N 0003642E - 511301N 0003632E - 511311N 0003654E\"; Column 3: 800 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "eastwood-park-prison-drone-zone-si-2023-1101",
+   "name": "Eastwood Park prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.63542,
+    "lng": -2.46694,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Eastwood Park)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -2.47778,
+       51.63861
+      ],
+      [
+       -2.46667,
+       51.63972
+      ],
+      [
+       -2.46111,
+       51.63944
+      ],
+      [
+       -2.45639,
+       51.63417
+      ],
+      [
+       -2.465,
+       51.63083
+      ],
+      [
+       -2.47472,
+       51.62972
+      ],
+      [
+       -2.47778,
+       51.63861
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Eastwood Park)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Eastwood Park in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 600 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Eastwood Park; Column 2: \"Straight lines successively joining the following points - 513819N 0022840W - 513823N 0022760W - 513822N 0022740W - 513803N 0022723W - 513751N 0022754W - 513747N 0022829W - 513819N 0022840W\"; Column 3: 600 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "erlestoke-prison-drone-zone-si-2023-1101",
+   "name": "Erlestoke prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.28528,
+    "lng": -2.04366,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Erlestoke)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -2.04528,
+       51.29056
+      ],
+      [
+       -2.035,
+       51.29111
+      ],
+      [
+       -2.03472,
+       51.28417
+      ],
+      [
+       -2.03806,
+       51.27861
+      ],
+      [
+       -2.05222,
+       51.28056
+      ],
+      [
+       -2.05667,
+       51.28667
+      ],
+      [
+       -2.04528,
+       51.29056
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Erlestoke)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Erlestoke in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 800 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Erlestoke; Column 2: \"Straight lines successively joining the following points - 511726N 0020243W - 511728N 0020206W - 511703N 0020205W - 511643N 0020217W - 511650N 0020308W - 511712N 0020324W - 511726N 0020243W\"; Column 3: 800 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "exeter-prison-drone-zone-si-2023-1101",
+   "name": "Exeter prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 50.72922,
+    "lng": -3.5325,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Exeter)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -3.5325,
+       50.73333
+      ],
+      [
+       -3.52667,
+       50.7325
+      ],
+      [
+       -3.52333,
+       50.72556
+      ],
+      [
+       -3.53833,
+       50.72361
+      ],
+      [
+       -3.54167,
+       50.73111
+      ],
+      [
+       -3.5325,
+       50.73333
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Exeter)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Exeter in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 600 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Exeter; Column 2: \"Straight lines successively joining the following points - 504360N 0033157W - 504357N 0033136W - 504332N 0033124W - 504325N 0033218W - 504352N 0033230W - 504360N 0033157W\"; Column 3: 600 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "featherstone-brinsford-oakwood-prison-drone-zone-si-2023-1101",
+   "name": "Featherstone/Brinsford/Oakwood prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 52.64708,
+    "lng": -2.11106,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Featherstone/Brinsford/Oakwood)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -2.12167,
+       52.65472
+      ],
+      [
+       -2.10639,
+       52.65639
+      ],
+      [
+       -2.09861,
+       52.64694
+      ],
+      [
+       -2.1025,
+       52.63917
+      ],
+      [
+       -2.11611,
+       52.64056
+      ],
+      [
+       -2.12111,
+       52.64472
+      ],
+      [
+       -2.12167,
+       52.65472
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Featherstone/Brinsford/Oakwood)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Featherstone/Brinsford/Oakwood in their Schedule. No unmanned aircraft may fly over these facilities, an area bounded by straight lines joining the Schedule's points, below 800 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Featherstone/Brinsford/Oakwood; Column 2: \"Straight lines successively joining the following points - 523917N 0020718W - 523923N 0020623W - 523849N 0020555W - 523821N 0020609W - 523826N 0020658W - 523841N 0020716W - 523917N 0020718W\"; Column 3: 800 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "feltham-prison-drone-zone-si-2023-1101",
+   "name": "Feltham prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.4405,
+    "lng": -0.43678,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Feltham)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -0.4375,
+       51.44556
+      ],
+      [
+       -0.42556,
+       51.44444
+      ],
+      [
+       -0.42972,
+       51.43306
+      ],
+      [
+       -0.44639,
+       51.43528
+      ],
+      [
+       -0.44472,
+       51.44417
+      ],
+      [
+       -0.4375,
+       51.44556
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Feltham)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Feltham in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 500 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Feltham; Column 2: \"Straight lines successively joining the following points - 512644N 0002615W - 512640N 0002532W - 512559N 0002547W - 512607N 0002647W - 512639N 0002641W - 512644N 0002615W\"; Column 3: 500 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "five-wells-prison-drone-zone-si-2023-1101",
+   "name": "Five Wells prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 52.28524,
+    "lng": -0.69111,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Five Wells)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -0.69111,
+       52.29111
+      ],
+      [
+       -0.68361,
+       52.29083
+      ],
+      [
+       -0.68167,
+       52.28611
+      ],
+      [
+       -0.68389,
+       52.27944
+      ],
+      [
+       -0.69472,
+       52.27917
+      ],
+      [
+       -0.70139,
+       52.28278
+      ],
+      [
+       -0.70139,
+       52.28722
+      ],
+      [
+       -0.69111,
+       52.29111
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Five Wells)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Five Wells in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 700 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Five Wells; Column 2: \"Straight lines successively joining the following points - 521728N 0004128W - 521727N 0004101W - 521710N 0004054W - 521646N 0004102W - 521645N 0004141W - 521658N 0004205W - 521714N 0004205W - 521728N 0004128W\"; Column 3: 700 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "forest-bank-prison-drone-zone-si-2023-1101",
+   "name": "Forest Bank prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 53.51484,
+    "lng": -2.30045,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Forest Bank)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -2.30306,
+       53.52028
+      ],
+      [
+       -2.29222,
+       53.51722
+      ],
+      [
+       -2.29167,
+       53.51306
+      ],
+      [
+       -2.30222,
+       53.50806
+      ],
+      [
+       -2.31306,
+       53.51556
+      ],
+      [
+       -2.30306,
+       53.52028
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Forest Bank)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Forest Bank in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 600 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Forest Bank; Column 2: \"Straight lines successively joining the following points - 533113N 0021811W - 533102N 0021732W - 533047N 0021730W - 533029N 0021808W - 533056N 0021847W - 533113N 0021811W\"; Column 3: 600 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-06"
+  },
+  {
+   "id": "fosse-way-prison-drone-zone-si-2023-1101",
+   "name": "Fosse Way prison drone restriction zone (SI 2023/1101)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 52.58372,
+    "lng": -1.14572,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "SI 2023/1101 Schedule (Fosse Way)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.14972,
+       52.59194
+      ],
+      [
+       -1.13667,
+       52.59111
+      ],
+      [
+       -1.1375,
+       52.57861
+      ],
+      [
+       -1.14806,
+       52.5775
+      ],
+      [
+       -1.15667,
+       52.57944
+      ],
+      [
+       -1.14972,
+       52.59194
+      ]
+     ]
+    ],
+    "source": "SI 2023/1101 Schedule (Fosse Way)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Prisons and Young Offender Institutions) (England and Wales) Regulations 2023 (SI 2023/1101, in force 25 January 2024) list Fosse Way in their Schedule. No unmanned aircraft may fly over the facility, an area bounded by straight lines joining the Schedule's points, below 700 feet above mean sea level. The restriction does not apply to unmanned aircraft operated by or on behalf of the Ministry of Justice, HM Prison and Probation Service, or a police force or fire service of England and Wales responding to an emergency, or flying with the permission of the National Incident Management Unit, HM Prison and Probation Service, or whoever manages an overlapping Flight Restriction Zone or Restricted Area; where flying is already prohibited by other listed regulations, those apply instead. The map area is the Schedule's polygon. Recording and camera glasses are not stated.",
+   "effective_or_reported_date": "2023-10-16",
+   "status": "in_force",
+   "effective_from": "2024-01-25",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (SI 2023/1101, reg. 3(2) and Schedule, read 2026-12-06 on legislation.gov.uk): \"No unmanned flight shall fly over a facility to which these Regulations apply below the altitude specified in Column 3 of the Schedule.\" Schedule entry: Fosse Way; Column 2: \"Straight lines successively joining the following points - 523531N 0010859W - 523528N 0010812W - 523443N 0010815W - 523439N 0010853W - 523446N 0010924W - 523531N 0010859W\"; Column 3: 700 (feet above mean sea level).",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+    "publisher": "UK legislation (legislation.gov.uk), Ministry of Justice",
     "found_via": null,
     "type": "official"
    },
