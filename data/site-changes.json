@@ -4,7 +4,7 @@
     {
       "date": "2026-12-06",
       "id": "status-aware-place-titles",
-      "title": "Place page titles now follow the entry's status",
+      "title": "Place page titles now follow the entry status",
       "summary": "A /p/ page title, its Open Graph and Twitter titles, its description, its Share on X text and its share-card banner now state the entry's status when the rule is not in force: proposed entries lead with \"Proposed restriction\", rules that start on a known date lead with \"Restriction starts <date>\", and the same pattern is ready for expired, stale, under-review and unverifiable entries. In-force titles keep their previous shape. The templated line \"Source states smart glasses is not permitted\" (and the same line for robots and drones) now uses \"are\".",
       "links": [
         "/p/randwick-city-council-sydney-smart-glasses-resolution/",
