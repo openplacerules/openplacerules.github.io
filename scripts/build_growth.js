@@ -17,6 +17,7 @@ const fs = require('fs'), path = require('path');
 const root = path.join(__dirname, '..');
 const out = path.resolve(process.argv[2] || path.join(root, 'dist'));
 const SITE = (process.env.SITE_URL || 'https://openplacerules.org').replace(/\/$/, '');
+const pageCopy = require(path.join(root, 'lib/page_copy.js'));
 const REPO = (process.env.REPO_URL || 'https://github.com/openplacerules/openplacerules.github.io').replace(/\/$/, '');
 function correctionHref(e, pageUrl) {
   const title = 'Correction: ' + e.name + ' (' + e.id + ')';
@@ -87,20 +88,7 @@ function displayVal(value) {
   const base = String(value || '').trim().split(/\s/)[0].toLowerCase();
   return { allowed: 'source: permitted', restricted: 'source: restricted', prohibited: 'source: not permitted', unspecified: 'not stated' }[base] || String(value || '');
 }
-function sourceStates(key, value) {
-  const label = key === 'recording' ? 'photography' : (SHORT[key] || LABEL[key] || key);
-  const raw = String(value || '').trim();
-  if (!raw || raw === 'unspecified') return 'not stated';
-  const m = raw.match(/^(allowed|restricted|prohibited)\b(.*)$/i);
-  if (!m) return 'Source states: ' + raw;
-  const head = {
-    allowed: 'Source states ' + label + ' is permitted',
-    restricted: 'Source states ' + label + ' is restricted',
-    prohibited: 'Source states ' + label + ' is not permitted'
-  }[m[1].toLowerCase()];
-  const rest = m[2].trim();
-  return rest ? head + ' ' + rest : head;
-}
+function sourceStates(key, value) { return pageCopy.sourceStates(key, value); }
 const RANK = { unspecified: 0, allowed: 1, restricted: 2, prohibited: 3 };
 const headline = (e) => { // the most newsworthy rule on the entry, for titles
   const set = ACTS.filter((a) => e.rules && e.rules[a]);
@@ -222,10 +210,10 @@ for (const e of entries) {
   const acts = headline(e), top = acts[0];
   const verified = /^verified/.test(e.verification || '');
   const L = e.location || {};
-  const q = top ? `Can I ${VERB[top]} ${IN_KINDS.has(e.kind) ? 'in' : 'at'} ${e.name}?` : `${e.name}: place rules`;
-  const ans = top ? sourceStates(top, ruleOf(e, top)) : 'No rule recorded';
-  const title = `${q} ${ans[0].toUpperCase() + ans.slice(1)} · OpenPlaceRules`;
-  const desc = `${e.summary} Rules for ${acts.map((a) => SHORT[a]).join(', ') || 'devices'} at ${e.name}${e.region ? ', ' + e.region : ''}, ${cname(e.country)}. Source-linked, open data.`.slice(0, 300);
+  const q = pageCopy.question(e);
+  const ans = pageCopy.answer(e);
+  const title = pageCopy.pageTitle(e, TODAY);
+  const desc = pageCopy.pageDescription(e, TODAY);
   const chips = ACTS.map((a) => `<div class="rule ${ruleOf(e, a)}"><b>${LABEL[a]}</b><span>${esc(displayVal(ruleOf(e, a)))}</span></div>`).join('');
   const checkUrl = L.lat != null ? `../../check.html?lat=${L.lat}&lng=${L.lng}&a=${top || 'recording'}` : null;
   const embed = `<a href="${url}"><img src="${url}badge.svg" alt="${esc(e.name)} — ${esc(ans)} (OpenPlaceRules)"></a>`;
@@ -252,7 +240,7 @@ ${proposedBox}<p style="font-size:18px">${esc(e.summary)}</p>${e.lifecycle_note 
 ${ownBox}${reachBox}${zones}
 <div class="box"><b>Source</b>: <a href="${esc(e.source && e.source.url)}" rel="nofollow noopener">${esc((e.source && e.source.publisher) || (e.source && e.source.url))}</a> (${esc((e.source && e.source.type) || 'source')}; retrieved ${esc(e.retrieved || '')})</div>
 <p class="muted"><a href="${esc(correctionHref(e, url))}">Report a correction</a> if this entry is wrong or out of date. It opens a prefilled GitHub issue. Work here? <a href="../../verify/?id=${encodeURIComponent(e.id)}">Verify this entry</a> instead (free, automatic, no account needed).</p>
-<div class="box"><b>Share this rule</b><br>${shareRow(url, q + ' ' + ans + '.')}
+<div class="box"><b>Share this rule</b><br>${shareRow(url, pageCopy.shareText(e, TODAY))}
 ${checkUrl ? `<br><a class="btn" href="${checkUrl}">Check the exact spot</a>` : ''}${L.lat != null ? `<a class="btn" href="../../#${L.lat},${L.lng},14">See it on the map</a>` : ''}</div>
 <div class="box"><b>Is this your venue? Verify it.</b> Prove you control your domain with a small file or a DNS record, and this entry is marked verified by owner. Free, automatic, no account needed.
 <br><a class="btn" href="../../verify/?id=${encodeURIComponent(e.id)}">Verify this place</a><a class="btn alt" href="../../sign.html?id=${encodeURIComponent(e.id)}">Make a free door sign + rules file</a></div>
@@ -266,10 +254,13 @@ ${widgetBox(e)}`;
   write(`badge/${e.id}.svg`, venueBadge.venueBadgeSvg(venueBadge.badgeStatus(e), e.name, OV(e) && OV(e).verified_at));
   write(`p/${e.id}/badge.svg`, e.status === 'proposed' ? badgeSvg(top ? LABEL[top].split(' /')[0].toLowerCase() : 'place rules', 'proposed, not in force', '#92400e')
     : badgeSvg(top ? LABEL[top].split(' /')[0].toLowerCase() : 'place rules', top ? displayVal(ruleOf(e, top)) : 'none', COLOR[top ? ruleOf(e, top) : 'unspecified']));
+  const cardBanner = pageCopy.ogBanner(e, TODAY);
+  const cardPill = pageCopy.statusLead(e, TODAY) || (top ? displayVal(ruleOf(e, top)) : 'no rule');
+  const cardPillColor = pageCopy.statusLead(e, TODAY) ? '#92400e' : COLOR[top ? ruleOf(e, top) : 'unspecified'];
   write(`p/${e.id}/card.html`, `<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;width:1200px;height:630px;background:#111;color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:60px 70px;box-sizing:border-box;display:flex;flex-direction:column}
-.k{font-size:28px;color:#9cf}.q{font-size:${q.length > 70 ? 50 : 60}px;line-height:1.08;font-weight:800;margin:18px 0 26px}.a{display:inline-block;font-size:56px;font-weight:900;padding:10px 30px;border-radius:18px;text-transform:uppercase;align-self:flex-start}
-.s{font-size:26px;color:#ccc;margin-top:auto}</style></head><body><div class="k">OpenPlaceRules · ${esc(cname(e.country))}</div><div class="q">${esc(q)}</div>
-<div class="a" style="background:${COLOR[top ? ruleOf(e, top) : 'unspecified']}">${esc(top ? displayVal(ruleOf(e, top)) : 'no rule')}</div>
+.k{font-size:28px;color:#9cf}.q{font-size:${q.length > 70 ? 50 : 60}px;line-height:1.08;font-weight:800;margin:18px 0 26px}.a{display:inline-block;font-size:${pageCopy.statusLead(e, TODAY) ? 36 : 56}px;font-weight:900;padding:10px 30px;border-radius:18px;text-transform:uppercase;align-self:flex-start}
+.s{font-size:26px;color:#ccc;margin-top:auto}</style></head><body><div class="k">OpenPlaceRules · ${esc(cname(e.country))}${cardBanner.warn ? ' · ' + esc(cardBanner.text) : ''}</div><div class="q">${esc(q)}</div>
+<div class="a" style="background:${cardPillColor}">${esc(cardPill)}</div>
 <div class="s">${esc((e.source && e.source.publisher) || '')} · ${verified ? 'verified by owner' : 'source-linked, unverified by owner'} · openplacerules.org</div></body></html>`);
   write(`p/${e.id}/rules.json`, JSON.stringify(core.withNotice(Object.assign({ $schema: `${SITE}/spec/place-rules.schema.json`, registry_url: url }, e)), null, 2));
   urls.push(`/p/${e.id}/`);
