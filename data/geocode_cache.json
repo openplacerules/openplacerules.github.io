@@ -1981,5 +1981,25 @@
   "lat": 54.55487,
   "lng": -1.24065,
   "osm_name": "Middlesbrough Theatre, Mayberry Grove, Linthorpe, Middlesbrough, Tees Valley, England, TS5 5PU, United Kingdom"
+ },
+ "Millerntor-Stadion, Hamburg, Germany": {
+  "lat": 53.55456,
+  "lng": 9.96778,
+  "osm_name": "Millerntor-Stadion, Budapester Stra\u00dfe, St. Pauli, Hamburg-Mitte, Hamburg, 20359, Deutschland"
+ },
+ "Marvel Stadium, Docklands, Melbourne, Australia": {
+  "lat": -37.81653,
+  "lng": 144.94752,
+  "osm_name": "Marvel Stadium, 740, Bourke Street, Docklands, Melbourne, Victoria, 3008, Australia"
+ },
+ "University of Melbourne, Parkville, Australia": {
+  "lat": -37.79605,
+  "lng": 144.96102,
+  "osm_name": "Beaurepaire Centre (101), 66, Tin Alley, Parkville, Melbourne, Victoria, 3052, Australia"
+ },
+ "University of Queensland, St Lucia, Brisbane, Australia": {
+  "lat": -27.49814,
+  "lng": 153.01115,
+  "osm_name": "University of Queensland, Chancellors Place, St Lucia, Brisbane, Queensland, 4067, Australia"
  }
 }
