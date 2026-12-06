@@ -1,0 +1,1240 @@
+{
+ "about": "Parsed 2026-12-06 from https://www.sydneynewyearseve.com/vantage-points/<slug> (City of Sydney). Used by seed_source_phase15.py.",
+ "points": [
+  {
+   "slug": "barangaroo",
+   "name": "Barangaroo Reserve",
+   "managed": [
+    "Placemaking NSW"
+   ],
+   "loc": [
+    "Nawi Cove, Barangaroo"
+   ],
+   "hours": [
+    "11am – 12:01am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No drones",
+    "No camping",
+    "No pets",
+    "No busking",
+    "No re-entry",
+    "No sunshades",
+    "No portable chairs over 80cm tall",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "bennelong-lawn",
+   "name": "Royal Botanic Garden Sydney: Bennelong Lawn",
+   "managed": [
+    "Botanic Gardens of Sydney"
+   ],
+   "loc": [
+    "Bennelong Lawn, Royal Botanic Garden, Sydney"
+   ],
+   "hours": [
+    "9am – 12:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No drones",
+    "No camping",
+    "No sunshades",
+    "No busking",
+    "No pets",
+    "No re-entry",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "birchgrove-park",
+   "name": "Birchgrove Park",
+   "managed": [
+    "Inner West Council"
+   ],
+   "loc": [
+    "Grove Street, Birchgrove"
+   ],
+   "hours": [
+    "8am – 1:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No drones",
+    "No camping",
+    "No busking"
+   ]
+  },
+  {
+   "slug": "blues-point-reserve",
+   "name": "Blues Point",
+   "managed": [
+    "North Sydney Council"
+   ],
+   "loc": [
+    "Blues Point Road, McMahons Point"
+   ],
+   "hours": [
+    "3pm – 12:30am"
+   ],
+   "adm": [
+    "Tickets are required.",
+    "All tickets have been sold. Visit iWannaTicket."
+   ],
+   "restr": [
+    "No glass",
+    "No drones",
+    "No camping",
+    "No pets",
+    "No busking",
+    "No re-entry",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "botanic-garden-foundation-and-friends-nye-picnic",
+   "name": "Royal Botanic Garden Sydney: Foundation & Friends NYE Picnic",
+   "managed": [
+    "Botanic Gardens of Sydney"
+   ],
+   "loc": [
+    "Mare and Foal Lawn, Sydney"
+   ],
+   "hours": [
+    "5pm – 12:15am"
+   ],
+   "adm": [
+    "Tickets are required.",
+    "$255 Foundation & Friends members"
+   ],
+   "restr": [
+    "No drones",
+    "No camping",
+    "No sunshades",
+    "No pets",
+    "No busking",
+    "No re-entry",
+    "No glass"
+   ]
+  },
+  {
+   "slug": "bradleys-head",
+   "name": "Bradleys Head",
+   "managed": [
+    "NSW National Parks and Wildlife Service"
+   ],
+   "loc": [
+    "Sydney Harbour National Park, Mosman, Mosman"
+   ],
+   "hours": [
+    "4pm – 12:15am"
+   ],
+   "adm": [
+    "A free ticket is required.",
+    "Bookings are now closed. Visit NSW National Parks and Wildlife Service."
+   ],
+   "restr": [
+    "No drones",
+    "No pets",
+    "No glass",
+    "No camping",
+    "No sunshades",
+    "No BYO food",
+    "No portable chairs over 80cm tall"
+   ]
+  },
+  {
+   "slug": "cahill-expressway",
+   "name": "Cahill Expressway",
+   "managed": [
+    "Transport for NSW"
+   ],
+   "loc": [
+    "Circular Quay, Sydney"
+   ],
+   "hours": [
+    "6:30pm – 12:15am"
+   ],
+   "adm": [
+    "A free ticket is required.",
+    "Ballot allocations have been exhausted. Visit Transport for NSW."
+   ],
+   "restr": [
+    "No glass",
+    "No camping",
+    "No sunshades",
+    "No busking",
+    "No drones",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "campbells-cove",
+   "name": "Campbells Cove",
+   "managed": [
+    "Placemaking NSW"
+   ],
+   "loc": [
+    "Hickson Road, Sydney, The Rocks"
+   ],
+   "hours": [
+    "9am – 1am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No camping",
+    "No sunshades",
+    "No pets",
+    "No busking",
+    "No drones",
+    "No re-entry",
+    "No portable chairs over 80cm tall",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "clark-island",
+   "name": "Clark Island",
+   "managed": [
+    "NSW National Parks and Wildlife Service"
+   ],
+   "loc": [
+    "Clark Island, Sydney Harbour, Darling Point"
+   ],
+   "hours": [
+    "5:45pm – 1am"
+   ],
+   "adm": [
+    "Tickets are required.",
+    "All tickets have been sold. Visit NSW National Parks and Wildlife Service."
+   ],
+   "restr": [
+    "No drones",
+    "No camping",
+    "No pets",
+    "No busking",
+    "No sunshades"
+   ]
+  },
+  {
+   "slug": "cockatoo-island",
+   "name": "Cockatoo Island / Wareamah",
+   "managed": [
+    "The Harbour Trust"
+   ],
+   "loc": [
+    "Cockatoo Island , Sydney Harbour"
+   ],
+   "hours": null,
+   "adm": [
+    "Tickets are required.",
+    "All tickets have been sold. Visit Cockatoo Island."
+   ],
+   "restr": [
+    "No glass",
+    "No pets",
+    "No sunshades",
+    "No drones",
+    "No re-entry",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "cremorne-point",
+   "name": "Cremorne Point",
+   "managed": [
+    "North Sydney Council"
+   ],
+   "loc": [
+    "Cremorne Point, Cremorne"
+   ],
+   "hours": [
+    "1pm – 12:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No pets",
+    "No busking",
+    "No camping",
+    "No drones",
+    "No re-entry",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "darling-harbour",
+   "name": "Darling Harbour",
+   "managed": [
+    "Placemaking NSW"
+   ],
+   "loc": [
+    "Darling Harbour, Sydney"
+   ],
+   "hours": [
+    "10am – 4am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No camping",
+    "No pets",
+    "No busking",
+    "No drones",
+    "No sunshades",
+    "No re-entry",
+    "No portable chairs over 80cm tall",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "dawes-point-tar-ra-park-the-rocks",
+   "name": "Dawes Point (Tar-Ra) Park",
+   "managed": [
+    "Placemaking NSW"
+   ],
+   "loc": [
+    "Dawes Point Park, The Rocks, Dawes Point"
+   ],
+   "hours": [
+    "10am – 1am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No camping",
+    "No sunshades",
+    "No pets",
+    "No busking",
+    "No drones",
+    "No re-entry",
+    "No portable chairs over 80cm tall",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "dudley-page-reserve",
+   "name": "Dudley Page Reserve",
+   "managed": [
+    "Waverley Council"
+   ],
+   "loc": [
+    "Military Road, Dover Heights"
+   ],
+   "hours": [
+    "5:30pm – 12:30am"
+   ],
+   "adm": [
+    "Tickets are required.",
+    "Tickets available 1 October"
+   ],
+   "restr": [
+    "No glass",
+    "No drones",
+    "No camping",
+    "No pets",
+    "No re-entry",
+    "No sharp objects",
+    "No portable chairs over 80cm tall",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "duff-reserve",
+   "name": "Duff Reserve",
+   "managed": [
+    "Woollahra Council"
+   ],
+   "loc": [
+    "Wolseley Road, Point Piper"
+   ],
+   "hours": [
+    "midday – 12:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No drones",
+    "No busking",
+    "No glass",
+    "No camping",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "dumeresq-reserve",
+   "name": "Dumaresq Reserve",
+   "managed": [
+    "Woollahra Council"
+   ],
+   "loc": [
+    "Dumaresq Road, Rose Bay"
+   ],
+   "hours": [
+    "3pm – 12:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No busking",
+    "No drones",
+    "No camping",
+    "No pets",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "east-circular-quay",
+   "name": "Circular Quay east",
+   "managed": [
+    "Placemaking NSW"
+   ],
+   "loc": [
+    "Alfred Street, Sydney"
+   ],
+   "hours": [
+    "9am – 1am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No camping",
+    "No sunshades",
+    "No pets",
+    "No busking",
+    "No drones",
+    "No re-entry",
+    "No portable chairs over 80cm tall",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "elkington-park",
+   "name": "Elkington Park",
+   "managed": [
+    "Inner West Council"
+   ],
+   "loc": [
+    "Glassop Street, Balmain"
+   ],
+   "hours": [
+    "8am – 1:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No camping",
+    "No drones"
+   ]
+  },
+  {
+   "slug": "embarkation-park",
+   "name": "Embarkation Park",
+   "managed": [
+    "City of Sydney"
+   ],
+   "loc": [
+    "Victoria Street, Potts Point"
+   ],
+   "hours": [
+    "4pm – 1am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No drones",
+    "No camping",
+    "No pets",
+    "No busking",
+    "No re-entry",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "fleet-steps",
+   "name": "Royal Botanic Garden Sydney: Fleet Steps",
+   "managed": [
+    "Botanic Gardens of Sydney"
+   ],
+   "loc": [
+    "Fleet Steps South, Mrs Macquaries Point, Sydney"
+   ],
+   "hours": [
+    "10am – 12:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No drones",
+    "No camping",
+    "No sunshades",
+    "No busking",
+    "No pets",
+    "No re-entry",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "giba-park",
+   "name": "Giba Park",
+   "managed": [
+    "City of Sydney"
+   ],
+   "loc": [
+    "Point Street, Pyrmont"
+   ],
+   "hours": [
+    "4pm – 1am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No camping",
+    "No drones",
+    "No pets",
+    "No busking",
+    "No re-entry"
+   ]
+  },
+  {
+   "slug": "goat-island",
+   "name": "Goat Island",
+   "managed": [
+    "NSW National Parks and Wildlife Service"
+   ],
+   "loc": [
+    "Goat Island, Balmain East"
+   ],
+   "hours": [
+    "6:30pm – 12:15am"
+   ],
+   "adm": [
+    "Tickets are required.",
+    "All tickets have been sold. Visit NSW National Parks and Wildlife Service."
+   ],
+   "restr": [
+    "No drones",
+    "No camping",
+    "No pets",
+    "No busking",
+    "No sunshades"
+   ]
+  },
+  {
+   "slug": "hickson-rd-reserve",
+   "name": "Hickson Road Reserve",
+   "managed": [
+    "Placemaking NSW"
+   ],
+   "loc": [
+    "Hickson Road Reserve, The Rocks"
+   ],
+   "hours": [
+    "9am – 1am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No camping",
+    "No sunshades",
+    "No pets",
+    "No busking",
+    "No drones",
+    "No re-entry",
+    "No portable chairs over 80cm tall",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "illoura-reserve",
+   "name": "Illoura Reserve",
+   "managed": [
+    "Inner West Council"
+   ],
+   "loc": [
+    "Darling Street, Balmain East"
+   ],
+   "hours": [
+    "8am – 1:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No drones",
+    "No camping",
+    "No busking"
+   ]
+  },
+  {
+   "slug": "lavender-bay-parklands",
+   "name": "Lavender Bay Parklands",
+   "managed": [
+    "North Sydney Council"
+   ],
+   "loc": [
+    "Harbourview Crescent, Lavender Bay"
+   ],
+   "hours": [
+    "9am – 12:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No drones",
+    "No camping",
+    "No busking",
+    "No pets",
+    "No re-entry",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "lookes-avenue-reserve",
+   "name": "Lookes Avenue Reserve",
+   "managed": [
+    "Inner West Council"
+   ],
+   "loc": [
+    "Lookes Avenue, Balmain East"
+   ],
+   "hours": [
+    "8am – 1:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No drones",
+    "No camping",
+    "No busking"
+   ]
+  },
+  {
+   "slug": "lower-bradfield-park",
+   "name": "Lower Bradfield Park",
+   "managed": [
+    "North Sydney Council"
+   ],
+   "loc": [
+    "Lower Bradfield Park, Milsons Point"
+   ],
+   "hours": [
+    "2pm – 12:30am"
+   ],
+   "adm": [
+    "Tickets are required.",
+    "All tickets have been sold. Visit iWannaTicket."
+   ],
+   "restr": [
+    "No glass",
+    "No pets",
+    "No busking",
+    "No camping",
+    "No drones",
+    "No re-entry",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "luna-park",
+   "name": "Luna Park Sydney",
+   "managed": [
+    "Luna Park Sydney"
+   ],
+   "loc": [
+    "Luna Park Sydney, Milsons Point"
+   ],
+   "hours": [
+    "6pm – 2am"
+   ],
+   "adm": [
+    "Tickets are required.",
+    "Tickets: https://www.lunaparksydney.com/events/harbour-party"
+   ],
+   "restr": [
+    "No BYO food",
+    "No glass",
+    "No drones",
+    "No camping",
+    "No re-entry",
+    "No pets",
+    "No busking",
+    "No sunshades",
+    "No portable chairs"
+   ]
+  },
+  {
+   "slug": "mary-booth-reserve",
+   "name": "Mary Booth Reserve",
+   "managed": [
+    "North Sydney Council"
+   ],
+   "loc": [
+    "Fitzroy Street, Milsons Point"
+   ],
+   "hours": [
+    "9am – 12:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No pets",
+    "No busking",
+    "No camping",
+    "No drones",
+    "No re-entry",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "mckell-park",
+   "name": "McKell Park",
+   "managed": [
+    "Woollahra Council"
+   ],
+   "loc": [
+    "Darling Point Road, Darling Point"
+   ],
+   "hours": [
+    "midday – 12:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No busking",
+    "No drones",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "mort-bay-park",
+   "name": "Mort Bay Park",
+   "managed": [
+    "Inner West Council"
+   ],
+   "loc": [
+    "Cameron Street, Birchgrove"
+   ],
+   "hours": [
+    "8am – 1:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No drones",
+    "No camping",
+    "No busking"
+   ]
+  },
+  {
+   "slug": "mrs-macquaries-point",
+   "name": "Royal Botanic Garden Sydney: Mrs Macquaries Point",
+   "managed": [
+    "Botanic Gardens of Sydney"
+   ],
+   "loc": [
+    "Mrs Macquaries Road, Sydney"
+   ],
+   "hours": [
+    "10am – 12:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No camping",
+    "No sunshades",
+    "No pets",
+    "No busking",
+    "No drones",
+    "No re-entry",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "murray-rose-pool-and-blackburn-gardens",
+   "name": "Murray Rose Pool & Blackburn Gardens",
+   "managed": [
+    "Woollahra Council"
+   ],
+   "loc": [
+    "New South Head Road, Double Bay"
+   ],
+   "hours": [
+    "3pm – 12:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No busking",
+    "No drones",
+    "No camping",
+    "No pets",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "north-head",
+   "name": "North Head",
+   "managed": [
+    "NSW National Parks and Wildlife Service"
+   ],
+   "loc": [
+    "North Head, Manly"
+   ],
+   "hours": [
+    "5pm – 12:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No drones",
+    "No camping",
+    "No pets",
+    "No busking",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "north-sydney-olympic-pool",
+   "name": "North Sydney Olympic Pool",
+   "managed": [
+    "North Sydney Council"
+   ],
+   "loc": [
+    "North Sydney Olympic Pool, Milsons Point"
+   ],
+   "hours": [
+    "6pm – 12:30am"
+   ],
+   "adm": [
+    "Tickets are required.",
+    "All tickets have been sold. Visit iWannaTicket."
+   ],
+   "restr": [
+    "No BYO alcohol",
+    "No parking available, public transport is the best way to get around on New Year’s Eve, with thousands of additional services running."
+   ]
+  },
+  {
+   "slug": "observatory-hill",
+   "name": "Observatory Hill Park",
+   "managed": [
+    "City of Sydney"
+   ],
+   "loc": [
+    "Upper Fort Street, Millers Point"
+   ],
+   "hours": [
+    "2pm – 1am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No camping",
+    "No pets",
+    "No busking",
+    "No drones",
+    "No re-entry",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "pirrama-park",
+   "name": "Pirrama Park",
+   "managed": [
+    "City of Sydney"
+   ],
+   "loc": [
+    "Pirrama Road, Pyrmont"
+   ],
+   "hours": [
+    "10am – 1am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No camping",
+    "No pets",
+    "No busking",
+    "No drones"
+   ]
+  },
+  {
+   "slug": "rose-bay-foreshore",
+   "name": "Rose Bay Foreshore",
+   "managed": [
+    "Woollahra Council"
+   ],
+   "loc": [
+    "Calendonia Road, Rose Bay"
+   ],
+   "hours": [
+    "3pm – 12:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No busking",
+    "No drones",
+    "No camping",
+    "No pets",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "shark-island",
+   "name": "Shark Island",
+   "managed": [
+    "NSW National Parks and Wildlife Service"
+   ],
+   "loc": [
+    "Shark Island, Sydney Harbour, Point Piper"
+   ],
+   "hours": [
+    "6:30pm – 1am"
+   ],
+   "adm": [
+    "Tickets are required.",
+    "All tickets have been sold. Visit NSW National Parks and Wildlife Service."
+   ],
+   "restr": [
+    "No drones",
+    "No camping",
+    "No sunshades",
+    "No pets",
+    "No busking"
+   ]
+  },
+  {
+   "slug": "simmons-point",
+   "name": "Simmons Point",
+   "managed": [
+    "Inner West Council"
+   ],
+   "loc": [
+    "Simmons Street, Balmain East"
+   ],
+   "hours": [
+    "10am – 1:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No camping",
+    "No drones",
+    "No busking"
+   ]
+  },
+  {
+   "slug": "strickland-estate",
+   "name": "Strickland Estate",
+   "managed": [
+    "NSW National Parks and Wildlife Service"
+   ],
+   "loc": [
+    "Strickland Estate, Sydney Harbour National Park, Vaucluse"
+   ],
+   "hours": [
+    "5pm – 12:15am"
+   ],
+   "adm": [
+    "A free ticket is required.",
+    "Bookings are now closed. Visit NSW National Parks and Wildlife Service."
+   ],
+   "restr": [
+    "No drones",
+    "No glass",
+    "No pets",
+    "No camping",
+    "No busking",
+    "No sunshades",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "sydney-opera-house",
+   "name": "Sydney Opera House Forecourt",
+   "managed": [
+    "Sydney Opera House"
+   ],
+   "loc": [
+    "Bennelong Point, Sydney"
+   ],
+   "hours": [
+    "midday – 1am"
+   ],
+   "adm": [
+    "A free ticket is required.",
+    "This is a free vantage point that requires a ticket for entry. Find out more at Sydney Opera House."
+   ],
+   "restr": [
+    "No drones",
+    "No camping",
+    "No sunshades",
+    "No pets",
+    "No busking",
+    "No re-entry",
+    "No portable chairs",
+    "No glass or metal containers",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "taronga-zoo",
+   "name": "Taronga Zoo",
+   "managed": [
+    "Taronga Zoo"
+   ],
+   "loc": [
+    "Bradleys Head Road, Mosman"
+   ],
+   "hours": [
+    "6pm – 12:30am"
+   ],
+   "adm": [
+    "Tickets are required.",
+    "$125 - $1000 Various ticket options available from Thursday 10 September at 12pm."
+   ],
+   "restr": [
+    "No glass",
+    "No camping",
+    "No drones",
+    "No sunshades",
+    "No pets",
+    "No busking",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "tarpeian-lawn",
+   "name": "Royal Botanic Garden Sydney: Tarpeian Lawn",
+   "managed": [
+    "Botanic Gardens of Sydney"
+   ],
+   "loc": [
+    "Tarpeian Precinct, The Royal Botanic Garden, Sydney"
+   ],
+   "hours": [
+    "9:30am – 12:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No drones",
+    "No camping",
+    "No sunshades",
+    "No pets",
+    "No busking",
+    "No re-entry",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "thornton-park",
+   "name": "Thornton Park",
+   "managed": [
+    "Inner West Council"
+   ],
+   "loc": [
+    "Darling Street, Balmain East"
+   ],
+   "hours": [
+    "3:30pm – 1:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No drones",
+    "No camping",
+    "No busking"
+   ]
+  },
+  {
+   "slug": "upper-bradfield-park",
+   "name": "Upper Bradfield Park",
+   "managed": [
+    "North Sydney Council"
+   ],
+   "loc": [
+    "Upper Bradfield Park"
+   ],
+   "hours": [
+    "9am – 12:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No pets",
+    "No busking",
+    "No camping",
+    "No drones",
+    "No re-entry",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "west-circular-quay",
+   "name": "Circular Quay west",
+   "managed": [
+    "Placemaking NSW"
+   ],
+   "loc": [
+    "Alfred Street, Circular Quay, The Rocks"
+   ],
+   "hours": [
+    "9am – 1am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No camping",
+    "No sunshades",
+    "No pets",
+    "No busking",
+    "No drones",
+    "No re-entry",
+    "No portable chairs over 80cm tall",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "yarranabbe-park",
+   "name": "Yarranabbe Park",
+   "managed": [
+    "Woollahra Council"
+   ],
+   "loc": [
+    "New Beach Road, Darling Point"
+   ],
+   "hours": [
+    "3pm – 12:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No glass",
+    "No busking",
+    "No drones",
+    "No camping",
+    "No pets",
+    "No BYO alcohol"
+   ]
+  },
+  {
+   "slug": "yurulbin-park",
+   "name": "Yurulbin Park",
+   "managed": [
+    "Inner West Council"
+   ],
+   "loc": [
+    "Louisa Road, Birchgrove"
+   ],
+   "hours": [
+    "8am – 1:30am"
+   ],
+   "adm": [
+    "No ticket required.",
+    "You do not need to book or register to enter."
+   ],
+   "restr": [
+    "No camping",
+    "No drones",
+    "No busking"
+   ]
+  }
+ ]
+}

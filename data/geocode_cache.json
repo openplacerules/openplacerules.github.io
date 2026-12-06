@@ -1761,5 +1761,165 @@
   "lat": -33.94584,
   "lng": 151.24319,
   "osm_name": "Randwick City Council, Eastern Suburbs, Sydney, New South Wales, Australia"
+ },
+ "Victoria Embankment, London, United Kingdom": {
+  "lat": 51.51046,
+  "lng": -0.11569,
+  "osm_name": "Victoria Embankment, St Clement Danes, Westminster, Covent Garden, City of Westminster, Greater London, England, WC2R 2NS, United Kingdom"
+ },
+ "Times Square, Manhattan, New York, United States": {
+  "lat": 40.75701,
+  "lng": -73.98597,
+  "osm_name": "Times Square, Manhattan Community Board 5, Manhattan, New York County, New York, 10036, United States"
+ },
+ "East Circular Quay, Sydney, Australia": {
+  "lat": -33.85906,
+  "lng": 151.21296,
+  "osm_name": "East Circular Quay, Cahill Walk, Quay Quarter, Sydney, New South Wales, 2000, Australia"
+ },
+ "Circular Quay West, The Rocks, Sydney, Australia": {
+  "lat": -33.85863,
+  "lng": 151.2096,
+  "osm_name": "Circular Quay West, The Rocks, Sydney, New South Wales, 2000, Australia"
+ },
+ "Barangaroo Reserve, Sydney, Australia": {
+  "lat": -33.85849,
+  "lng": 151.20116,
+  "osm_name": "Barangaroo Reserve, Barangaroo, Sydney, New South Wales, Australia"
+ },
+ "Darling Harbour, Sydney, Australia": {
+  "lat": -33.86755,
+  "lng": 151.19956,
+  "osm_name": "Darling Harbour, Sydney, New South Wales, Australia"
+ },
+ "Observatory Hill, Millers Point, Sydney, Australia": {
+  "lat": -33.85976,
+  "lng": 151.20534,
+  "osm_name": "Observatory Hill Park, Millers Point, Sydney, New South Wales, Australia"
+ },
+ "Dawes Point Park, Dawes Point, Sydney, Australia": {
+  "lat": -33.85525,
+  "lng": 151.20919,
+  "osm_name": "Dawes Point Reserve, Dawes Point, Sydney, New South Wales, Australia"
+ },
+ "Bradleys Head, Mosman, Australia": {
+  "lat": -33.85152,
+  "lng": 151.24597,
+  "osm_name": "Bradleys Head / Booraghee, Mosman, Lower North Shore, Sydney, New South Wales, 2088, Australia"
+ },
+ "Taronga Zoo, Mosman, Australia": {
+  "lat": -33.84383,
+  "lng": 151.24137,
+  "osm_name": "Taronga Zoo, Rainforest Trail, Mosman, Lower North Shore, Sydney, New South Wales, 2088, Australia"
+ },
+ "Luna Park Sydney, Milsons Point, Australia": {
+  "lat": -33.84727,
+  "lng": 151.2098,
+  "osm_name": "Luna Park, 1, Olympic Drive, Milsons Point, Lower North Shore, Sydney, New South Wales, 2061, Australia"
+ },
+ "Cockatoo Island, Sydney, Australia": {
+  "lat": -33.8476,
+  "lng": 151.17216,
+  "osm_name": "Cockatoo Island, Cliff Top Walk, Sydney, New South Wales, Australia"
+ },
+ "North Head, Manly, Australia": {
+  "lat": -33.81309,
+  "lng": 151.29811,
+  "osm_name": "North Head, Northern Beaches, Sydney, New South Wales, 2095, Australia"
+ },
+ "Blues Point Reserve, McMahons Point, Australia": {
+  "lat": -33.84899,
+  "lng": 151.20403,
+  "osm_name": "Blues Point Reserve, McMahons Point, Lower North Shore, Sydney, New South Wales, Australia"
+ },
+ "Cremorne Point, Cremorne, Australia": {
+  "lat": -33.84733,
+  "lng": 151.23048,
+  "osm_name": "Cremorne Point, Milson Road, Cremorne Point, Lower North Shore, Sydney, New South Wales, 2090, Australia"
+ },
+ "Las Vegas Convention Center, Las Vegas, Nevada, United States": {
+  "lat": 36.13102,
+  "lng": -115.15018,
+  "osm_name": "Las Vegas Convention Center, 3150, Paradise Road, Las Vegas Convention Center, Las Vegas, Clark County, Nevada, 89109, United States"
+ },
+ "Venetian Expo, Las Vegas, Nevada, United States": {
+  "lat": 36.12191,
+  "lng": -115.16623,
+  "osm_name": "Venetian Expo, Sands Avenue, Chinatown, Paradise, Clark County, Nevada, 89109, United States"
+ },
+ "Veltins-Arena, Gelsenkirchen, Germany": {
+  "lat": 51.55459,
+  "lng": 7.0676,
+  "osm_name": "VELTINS-Arena, 1, Rudi-Assauer-Platz, Erle-Berger Feld, Erle, Gelsenkirchen-Ost, Gelsenkirchen, Nordrhein-Westfalen, 45891, Deutschland"
+ },
+ "Allianz Stadium, Moore Park, Sydney, Australia": {
+  "lat": -33.88916,
+  "lng": 151.22514,
+  "osm_name": "Allianz Stadium, Moore Park Road, Paddington, Sydney, New South Wales, 2021, Australia"
+ },
+ "Accor Stadium, Sydney Olympic Park, Australia": {
+  "lat": -33.84711,
+  "lng": 151.06338,
+  "osm_name": "Accor Stadium, 15, Edwin Flack Avenue, Sydney Olympic Park, Sydney, New South Wales, 2127, Australia"
+ },
+ "CommBank Stadium, Parramatta, Australia": {
+  "lat": -33.80867,
+  "lng": 151.00073,
+  "osm_name": "CommBank Stadium, O'Connell Street, Sydney, New South Wales, 2150, Australia"
+ },
+ "Six Flags Fiesta Texas, San Antonio, Texas, United States": {
+  "lat": 29.59979,
+  "lng": -98.60887,
+  "osm_name": "Six Flags Fiesta Texas, 17000, Interstate 10 West, San Antonio, Bexar County, Texas, 78257, United States"
+ },
+ "Six Flags Magic Mountain, Valencia, California, United States": {
+  "lat": 34.42506,
+  "lng": -118.59705,
+  "osm_name": "Six Flags Magic Mountain, 26101, Magic Mountain Parkway, Entrada South, Valencia, Los Angeles County, California, 91355, United States"
+ },
+ "Six Flags Great Adventure, Jackson, New Jersey, United States": {
+  "lat": 40.13436,
+  "lng": -74.44165,
+  "osm_name": "Six Flags Great Adventure, Presevation Lake Wildlife, Jackson Township, Ocean County, New Jersey, 08514, United States"
+ },
+ "Six Flags Great America, Gurnee, Illinois, United States": {
+  "lat": 42.36794,
+  "lng": -87.93372,
+  "osm_name": "Six Flags Great America, 1, Six Flags Parkway, Gurnee, Lake County, Illinois, 60031, United States"
+ },
+ "Six Flags New England, Agawam, Massachusetts, United States": {
+  "lat": 42.03909,
+  "lng": -72.61363,
+  "osm_name": "Six Flags New England, 1623, Main Street, Agawam, Hampden County, Massachusetts, 01001, United States"
+ },
+ "Six Flags Over Georgia, Austell, Georgia, United States": {
+  "lat": 33.76708,
+  "lng": -84.55107,
+  "osm_name": "Six Flags Over Georgia, 275, Riverside Parkway, Lodge West, Austell, Cobb County, Georgia, 30168, United States"
+ },
+ "Six Flags Discovery Kingdom, Vallejo, California, United States": {
+  "lat": 38.13858,
+  "lng": -122.23386,
+  "osm_name": "Six Flags Discovery Kingdom, 1001, Fairgrounds Drive, Vallejo, Solano County, California, 94589, United States"
+ },
+ "Six Flags Darien Lake, Darien Center, New York, United States": {
+  "lat": 42.93094,
+  "lng": -78.38041,
+  "osm_name": "Six Flags Darien Lake, 9993, Maple Trail, Town of Darien, Genesee County, New York, 14040, United States"
+ },
+ "Six Flags Over Texas, Arlington, Texas, United States": {
+  "lat": 32.75587,
+  "lng": -97.07171,
+  "osm_name": "Six Flags Over Texas, 2201, East Road to Six Flags Street, Arlington, Tarrant County, Texas, 76011, United States"
+ },
+ "Sydney Opera House, Sydney": {
+  "lat": -33.8572,
+  "lng": 151.21512,
+  "osm_name": "Sydney Opera House, 2, Macquarie Street, Quay Quarter, Sydney, New South Wales, 2000, Australia"
+ },
+ "Mrs Macquarie's Point": {
+  "lat": -33.85903,
+  "lng": 151.22216,
+  "osm_name": "Mrs Macquarie's Point / Yurong, Sydney, New South Wales, 2000, Australia"
  }
 }
