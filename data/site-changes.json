@@ -3,6 +3,16 @@
   "updates": [
     {
       "date": "2026-12-06",
+      "id": "uk-prison-drone-zones-si-2023-1101-3",
+      "title": "Added 32 more prison drone restriction zones in England and Wales, completing all 98 Schedule rows of SI 2023/1101",
+      "summary": "Thirty-two entries from SI 2023/1101 Schedule rows 67 to 98 (Parc to Wormwood Scrubs), read on legislation.gov.uk on 6 Dec 2026, each mapped with the Schedule's own polygon. With the earlier chunks, every prison and young offender institution listed in the Regulations now has its own entry. Unmanned aircraft may not fly over the listed areas below the stated altitude unless an exception in the Regulations applies. Data is informational, not legal advice.",
+      "links": [
+        "/p/parc-prison-drone-zone-si-2023-1101/",
+        "/p/wormwood-scrubs-prison-drone-zone-si-2023-1101/"
+      ]
+    },
+    {
+      "date": "2026-12-06",
       "id": "au-de-venues-councils-campuses-uk-prison-drone-zones-2",
       "title": "Added 38: Millerntor-Stadion smart-glasses ban, Marvel Stadium, University of Melbourne and UQ, Sutherland Shire (proposed) and Balranald councils, and 32 more prison drone zones in England and Wales",
       "summary": "Thirty-eight entries, each from its official page read on 6 Dec 2026. FC St. Pauli's Stadionordnung bars bringing smart glasses and similar body-worn camera or audio devices into the Millerntor-Stadion (smartphones and justified aids exempt). Marvel Stadium prohibits drones and professional recording equipment. The University of Melbourne requires staff and subject permission for recordings and bars wearables that give an unfair advantage in assessment; UQ requires Course Coordinator permission to record teaching. Sutherland Shire Council endorsed restrictions on smart glasses and unauthorised recording at its facilities on 12 Oct 2026, listed as proposed until the new conditions of entry are shown in force; Balranald Shire Council adopted a Smart Glasses and Recording Devices Policy in October 2026. UK: SI 2023/1101 Schedule rows 35 to 66 (Foston Hall to Peterborough), from the Schedule's coordinates. Data is informational, not legal advice.",
