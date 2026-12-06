@@ -29,3 +29,63 @@ test('MCP stdio server: initialize, list tools, call tools', async () => {
   assert.equal(by[6].result.isError, true);
   assert.equal(by[7].error.code, -32601);
 });
+
+test('MCP live fetch retries transient 5xx, then uses the seed', async () => {
+  const http = require('http');
+  let hits = 0;
+  const seed = { version: '0', entries: [] };
+  const server = await new Promise((resolve) => {
+    const s = http.createServer((req, res) => {
+      hits++;
+      if (hits < 3) { res.writeHead(503); return res.end('unavailable'); }
+      res.writeHead(200, { 'content-type': 'application/json' });
+      res.end(JSON.stringify(seed));
+    });
+    s.listen(0, '127.0.0.1', () => resolve(s));
+  });
+  const url = `http://127.0.0.1:${server.address().port}/seed.json`;
+  const env = { ...process.env, PLACE_RULES_SEED_URL: url, PLACE_RULES_RETRY_MS: '0,0' };
+  delete env.PLACE_RULES_DATA;
+  delete env.PLACE_RULES_OFFLINE;
+  const p = spawn(process.execPath, [path.join(__dirname, '..', 'mcp-server.js')], { env });
+  const lines = []; let buf = '', err = '';
+  p.stdout.on('data', (d) => { buf += d; let i; while ((i = buf.indexOf('\n')) >= 0) { lines.push(JSON.parse(buf.slice(0, i))); buf = buf.slice(i + 1); } });
+  p.stderr.on('data', (d) => { err += d; });
+  p.stdin.write(JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 't', version: '0' } } }) + '\n');
+  await new Promise((r, j) => {
+    const to = setTimeout(() => j(new Error('initialize timed out')), 5000);
+    const t = setInterval(() => { if (lines.length >= 1) { clearInterval(t); clearTimeout(to); r(); } }, 20);
+  });
+  p.kill();
+  server.close();
+  assert.equal(hits, 3, 'should try twice, then succeed');
+  assert.ok(!/using bundled data/.test(err), err);
+  assert.match(lines[0].result.instructions, new RegExp('Data: ' + url.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
+});
+
+test('MCP live fetch falls back to bundled data after 3 transient failures', async () => {
+  const http = require('http');
+  let hits = 0;
+  const server = await new Promise((resolve) => {
+    const s = http.createServer((req, res) => { hits++; res.writeHead(503); res.end('unavailable'); });
+    s.listen(0, '127.0.0.1', () => resolve(s));
+  });
+  const url = `http://127.0.0.1:${server.address().port}/seed.json`;
+  const env = { ...process.env, PLACE_RULES_SEED_URL: url, PLACE_RULES_RETRY_MS: '0,0' };
+  delete env.PLACE_RULES_DATA;
+  delete env.PLACE_RULES_OFFLINE;
+  const p = spawn(process.execPath, [path.join(__dirname, '..', 'mcp-server.js')], { env });
+  const lines = []; let buf = '', err = '';
+  p.stdout.on('data', (d) => { buf += d; let i; while ((i = buf.indexOf('\n')) >= 0) { lines.push(JSON.parse(buf.slice(0, i))); buf = buf.slice(i + 1); } });
+  p.stderr.on('data', (d) => { err += d; });
+  p.stdin.write(JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 't', version: '0' } } }) + '\n');
+  await new Promise((r, j) => {
+    const to = setTimeout(() => j(new Error('initialize timed out')), 5000);
+    const t = setInterval(() => { if (lines.length >= 1) { clearInterval(t); clearTimeout(to); r(); } }, 20);
+  });
+  p.kill();
+  server.close();
+  assert.equal(hits, 3);
+  assert.match(err, /live seed unavailable \(HTTP 503 /);
+  assert.match(lines[0].result.instructions, /Data: bundled-fallback \(HTTP 503 /);
+});

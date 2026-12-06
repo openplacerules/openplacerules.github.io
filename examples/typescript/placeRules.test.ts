@@ -53,5 +53,54 @@ if (fs.existsSync(ref)) {
   }
 } else console.log("skip parity (examples/test/answers.json not found)");
 
-if (failed) { console.log(`${failed} FAILED`); process.exit(1); }
-console.log("ALL CHECKS PASSED");
+
+// Retry tests: a fake fetch, no network, delays forced to 0.
+{
+  const { checkPlaceRules, retryDelaysMs } = await import("./placeRules.ts");
+  const prev = retryDelaysMs.splice(0, retryDelaysMs.length, 0, 0);
+  const emptyTile = { status: 200, ok: true, json: async () => ({ places: [] }) };
+  const oneTile = "/near/0/0.json";
+  await t("retries HTTP 503 twice, then succeeds", async () => {
+    let n = 0;
+    const fetch = (async (url: string) => {
+      if (!String(url).endsWith(oneTile)) return { status: 404, ok: false } as Response;
+      n++;
+      if (n < 3) return { status: 503, ok: false, json: async () => ({}) } as Response;
+      return emptyTile as Response;
+    }) as typeof globalThis.fetch;
+    const r = await checkPlaceRules({ lat: 0.1, lng: 0.1, activity: "drones", fetch, cache: new Map(), baseUrl: "https://example.test/api/v1" });
+    assert.equal(r.answer, "unknown");
+    assert.equal(n, 3);
+  });
+  await t("404 is empty (null) without retry", async () => {
+    let n = 0;
+    const fetch = (async () => { n++; return { status: 404, ok: false } as Response; }) as typeof globalThis.fetch;
+    const r = await checkPlaceRules({ lat: 1, lng: 1, activity: "drones", fetch, cache: new Map(), baseUrl: "https://example.test/api/v1" });
+    assert.equal(r.answer, "unknown");
+    assert.equal(n, 9); // 9 neighbour tiles, each 404 once
+  });
+  await t("HTTP 400 is not retried", async () => {
+    let n = 0;
+    const fetch = (async (url: string) => {
+      if (!String(url).endsWith(oneTile)) return { status: 404, ok: false } as Response;
+      n++;
+      return { status: 400, ok: false } as Response;
+    }) as typeof globalThis.fetch;
+    await assert.rejects(() => checkPlaceRules({ lat: 0.2, lng: 0.2, activity: "drones", fetch, cache: new Map(), baseUrl: "https://example.test/api/v1" }), /HTTP 400/);
+    assert.equal(n, 1);
+  });
+  await t("network error is retried then raised", async () => {
+    let n = 0;
+    const fetch = (async (url: string) => {
+      if (!String(url).endsWith(oneTile)) return { status: 404, ok: false } as Response;
+      n++;
+      throw new Error("fetch failed");
+    }) as typeof globalThis.fetch;
+    await assert.rejects(() => checkPlaceRules({ lat: 0.3, lng: 0.3, activity: "drones", fetch, cache: new Map(), baseUrl: "https://example.test/api/v1" }), /fetch failed/);
+    assert.equal(n, 3);
+  });
+  retryDelaysMs.splice(0, retryDelaysMs.length, ...prev);
+}
+
+if (failed) { console.log(`${failed} FAILED`); process.exit(1); } else { console.log("ALL CHECKS PASSED"); }
+

@@ -5,8 +5,10 @@
 // Data: fetches the live registry (https://openplacerules.org/data/seed.json) by default.
 // Set PLACE_RULES_DATA to a directory containing seed.json to use local data instead.
 // Set PLACE_RULES_OFFLINE=1 to skip the network and use the bundled seed (used by tests).
-// Set PLACE_RULES_SEED_URL to fetch a different snapshot. If the live fetch fails, the
-// bundled data/seed.json shipped with this repo (or the npm package) is used as a fallback.
+// Set PLACE_RULES_SEED_URL to fetch a different snapshot. Transient 5xx and network errors
+// are retried 3 times (0.5s then 1.5s; override with PLACE_RULES_RETRY_MS=0,0 in tests).
+// If the live fetch still fails, the bundled data/seed.json shipped with this repo (or the
+// npm package) is used as a fallback.
 const http = require('http');
 const https = require('https');
 const readline = require('readline');
@@ -49,6 +51,27 @@ function fetchSeed(url, redirects = 0) {
   });
 }
 
+const RETRY_MS = (process.env.PLACE_RULES_RETRY_MS || '500,1500').split(',').map(Number).filter((n) => Number.isFinite(n));
+function sleep(ms) { return new Promise((r) => setTimeout(r, ms)); }
+function isTransientFetch(err) {
+  const m = String((err && err.message) || err);
+  if (/^HTTP 5\d\d\b/.test(m) || /timeout fetching/.test(m)) return true;
+  if (/^HTTP \d+/.test(m) || /too many redirects|seed is missing entries/.test(m)) return false;
+  return true; // network / truncated body
+}
+async function fetchSeedRetry(url) {
+  const delays = [0].concat(RETRY_MS);
+  let last;
+  for (let i = 0; i < delays.length; i++) {
+    if (delays[i]) await sleep(delays[i]);
+    try { return await fetchSeed(url); } catch (e) {
+      last = e;
+      if (!isTransientFetch(e) || i === delays.length - 1) throw e;
+    }
+  }
+  throw last;
+}
+
 function useLocal(reason) {
   db = reg.load();
   if (process.env.PLACE_RULES_DATA) dataSource = 'local:' + process.env.PLACE_RULES_DATA;
@@ -59,7 +82,7 @@ function resolveDb() {
   if (process.env.PLACE_RULES_DATA) { useLocal(); return Promise.resolve(); }
   if (process.env.PLACE_RULES_OFFLINE === '1') { useLocal(); return Promise.resolve(); }
   const url = process.env.PLACE_RULES_SEED_URL || LIVE_SEED_URL;
-  return fetchSeed(url).then((seed) => {
+  return fetchSeedRetry(url).then((seed) => {
     db = { version: seed.version, entries: seed.entries, superseded: [] };
     dataSource = url;
   }).catch((e) => {

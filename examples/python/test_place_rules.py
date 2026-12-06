@@ -55,3 +55,90 @@ class LiveTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+
+class RetryTests(unittest.TestCase):
+    """Transient 5xx and network errors are retried 3 times (0.5s, then 1.5s)."""
+
+    def setUp(self):
+        import place_rules
+        place_rules._cache.clear()
+
+    def _patch(self, urlopen):
+        from unittest import mock
+        import place_rules
+        ctx = mock.patch("urllib.request.urlopen", urlopen)
+        sleep = mock.patch("time.sleep")
+        return ctx, sleep
+
+    def test_retries_503_then_succeeds(self):
+        import io
+        import urllib.error
+        import place_rules
+        from unittest import mock
+
+        n = {"i": 0}
+
+        def urlopen(req, timeout=None):
+            n["i"] += 1
+            if n["i"] < 3:
+                raise urllib.error.HTTPError("http://example/x", 503, "Unavailable", {}, None)
+            class R:
+                def __enter__(self):
+                    return io.BytesIO(b'{"ok": 1}')
+                def __exit__(self, *a):
+                    return False
+            return R()
+
+        with mock.patch("urllib.request.urlopen", urlopen), mock.patch("time.sleep") as sl:
+            self.assertEqual(place_rules._get("http://example/x"), {"ok": 1})
+        self.assertEqual(n["i"], 3)
+        self.assertEqual([c.args[0] for c in sl.call_args_list], [0.5, 1.5])
+
+    def test_404_is_none_without_retry(self):
+        import urllib.error
+        import place_rules
+        from unittest import mock
+        n = {"i": 0}
+
+        def urlopen(req, timeout=None):
+            n["i"] += 1
+            raise urllib.error.HTTPError("http://example/missing", 404, "Not Found", {}, None)
+
+        with mock.patch("urllib.request.urlopen", urlopen), mock.patch("time.sleep") as sl:
+            self.assertIsNone(place_rules._get("http://example/missing"))
+        self.assertEqual(n["i"], 1)
+        sl.assert_not_called()
+
+    def test_400_raises_without_retry(self):
+        import urllib.error
+        import place_rules
+        from unittest import mock
+        n = {"i": 0}
+
+        def urlopen(req, timeout=None):
+            n["i"] += 1
+            raise urllib.error.HTTPError("http://example/bad", 400, "Bad Request", {}, None)
+
+        with mock.patch("urllib.request.urlopen", urlopen), mock.patch("time.sleep") as sl:
+            with self.assertRaises(urllib.error.HTTPError) as cm:
+                place_rules._get("http://example/bad")
+        self.assertEqual(cm.exception.code, 400)
+        self.assertEqual(n["i"], 1)
+        sl.assert_not_called()
+
+    def test_network_error_exhausted(self):
+        import urllib.error
+        import place_rules
+        from unittest import mock
+        n = {"i": 0}
+
+        def urlopen(req, timeout=None):
+            n["i"] += 1
+            raise urllib.error.URLError("timed out")
+
+        with mock.patch("urllib.request.urlopen", urlopen), mock.patch("time.sleep") as sl:
+            with self.assertRaises(urllib.error.URLError):
+                place_rules._get("http://example/x")
+        self.assertEqual(n["i"], 3)
+        self.assertEqual([c.args[0] for c in sl.call_args_list], [0.5, 1.5])

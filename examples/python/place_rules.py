@@ -1,6 +1,6 @@
 """place_rules.py: single-file, standard-library-only lookup for the OpenPlaceRules static JSON API (v1).
 
-Copy this file into your project (Python 3.8+). No key, no sign-up, no dependencies.
+Copy this file into your project (Python 3.8+). No key, no sign-up, no dependencies. This file is the source; keep examples/omi/place-rules-check/place_rules.py and examples/brilliant-labs/place_rules.py identical to it.
 
     from place_rules import check_place_rules
     r = check_place_rules(41.90293, 12.4544, "recording")
@@ -22,6 +22,7 @@ Advisory only. Information only, not legal advice or permission. Law and signs o
 Code: MIT (The OpenPlaceRules contributors). Data: ODbL-1.0, credit "OpenPlaceRules" and keep source links.
 """
 import datetime
+import time
 import json
 import math
 import re
@@ -40,16 +41,37 @@ _DEFAULT_REACH_M = {"venue": 150, "zones": 150, "jurisdiction": 40000}
 _cache = {}
 
 
+# Transient 5xx and network errors: 3 tries, waiting 0.5s then 1.5s.
+_RETRY_DELAYS = (0.5, 1.5)
+_TRANSIENT_HTTP = {500, 502, 503, 504}
+
+
 def _get(url, timeout=20):
-    """GET JSON. Returns None for 404 (empty tiles are not published)."""
+    """GET JSON. Returns None for 404 (empty tiles are not published).
+
+    Transient 5xx (500, 502, 503, 504) and network errors are retried up to 3 times,
+    waiting 0.5s then 1.5s. Other HTTP errors are raised immediately.
+    """
     req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "OpenPlaceRules-python-example"})
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            return json.load(r)
-    except urllib.error.HTTPError as e:
-        if e.code == 404:
-            return None
-        raise
+    delays = (0,) + _RETRY_DELAYS
+    last = None
+    for i, wait in enumerate(delays):
+        if wait:
+            time.sleep(wait)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return None
+            last = e
+            if e.code not in _TRANSIENT_HTTP or i == len(delays) - 1:
+                raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
+            last = e
+            if i == len(delays) - 1:
+                raise
+    raise last
 
 
 def _cached(key, url):

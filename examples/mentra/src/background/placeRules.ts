@@ -1,5 +1,5 @@
 // placeRules.ts: single-file, zero-dependency lookup for the OpenPlaceRules static JSON API (v1).
-// Works in browsers, Bun and Node 18+ (uses the global fetch). Copy this file into your project. No key, no sign-up.
+// Works in browsers, Bun and Node 18+ (uses the global fetch). Copy this file into your project. No key, no sign-up. This file is the source; keep examples/mentra/src/background/placeRules.ts identical to it.
 //
 //   import { checkPlaceRules } from "./placeRules";
 //   const r = await checkPlaceRules({ lat: 41.90293, lng: 12.4544, activity: "recording" });
@@ -162,11 +162,28 @@ function tileKeys(lat: number, lng: number): string[] {
   return keys;
 }
 
+/** Delays in ms after a failed attempt (3 tries: immediate, then 0.5s, then 1.5s). Tests may set this to [0, 0]. */
+export const retryDelaysMs: number[] = [500, 1500];
+
 async function getJson(f: typeof fetch, url: string): Promise<Json | null> {
-  const res = await f(url, { headers: { Accept: "application/json" } });
-  if (res.status === 404) return null; // empty tiles are not published
-  if (!res.ok) throw new Error(`OpenPlaceRules: HTTP ${res.status} for ${url}`);
-  return res.json();
+  const delays = [0, ...retryDelaysMs];
+  let last: unknown;
+  for (let i = 0; i < delays.length; i++) {
+    if (delays[i]) await new Promise((r) => setTimeout(r, delays[i]));
+    try {
+      const res = await f(url, { headers: { Accept: "application/json" } });
+      if (res.status === 404) return null; // empty tiles are not published
+      if (res.ok) return res.json() as Promise<Json>;
+      last = new Error(`OpenPlaceRules: HTTP ${res.status} for ${url}`);
+      if (res.status < 500 || res.status > 599) throw last;
+    } catch (e) {
+      last = e;
+      const http = e instanceof Error ? /^OpenPlaceRules: HTTP (\d+)/.exec(e.message) : null;
+      if (http && (+http[1] < 500 || +http[1] > 599)) throw e;
+      if (i === delays.length - 1) throw e;
+    }
+  }
+  throw last;
 }
 async function cached(cache: Map<string, unknown>, key: string, load: () => Promise<Json>): Promise<Json> {
   if (!cache.has(key)) cache.set(key, load());
