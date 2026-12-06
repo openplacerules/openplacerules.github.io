@@ -3,6 +3,18 @@
   "updates": [
     {
       "date": "2026-12-06",
+      "id": "us-state-drone-laws-parks-campuses-uk-venues",
+      "title": "Added 23: US state drone laws and state parks, the FAA stadium drone restriction, US and UK campus rules, and UK smart-glasses venues",
+      "summary": "Twenty-three entries, each from its official page read on 6 Dec 2026. US law: FAA FDC NOTAM 4/3621 (no drones within 3 NM and 3,000 ft of 30,000-seat stadiums during MLB, NFL, NCAA Division One football and major races, from an hour before to an hour after), and state statutes in Florida (s. 330.41: critical infrastructure and K-12 schools), Arizona (A.R.S. 13-3729: ticketed events, critical facilities, schools), Delaware (11 Del. C. 1334: events over 1,500 people, critical infrastructure) and Nevada (NRS 493.109: critical facilities, 5 miles of airports). These are listed without map areas because they apply only at the places they name. State parks: Oregon (closed to drones except listed sites or by permit), Maine (prohibited without a permit), Vermont (commissioner approval) and New York (permit for aircraft and model aircraft). Campuses: Oklahoma, Tulane, Incarnate Word and East Tennessee State drone policies; University of Chicago Graham School (smart glasses and recording prohibited in classrooms); LSE, St Andrews, Glasgow and Hartpury smart-glasses recording rules; Aberdeen permit to fly. Venues: @sohoplace (smart glasses not permitted), Middlesbrough Theatre, Assembly Festival and Knot Springs. Data is informational, not legal advice.",
+      "links": [
+        "/p/united-states-sporting-events-drone-restriction-faa-fdc-4-3621/",
+        "/p/london-school-of-economics-teaching-rooms/",
+        "/p/sohoplace-theatre-london/",
+        "/p/university-of-chicago-graham-school-classrooms/"
+      ]
+    },
+    {
+      "date": "2026-12-06",
       "id": "builder-integrations-examples-freshness",
       "title": "New Integrations and Examples pages, and visible data freshness",
       "summary": "/integrations/ has copy-paste snippets for the MCP server (Claude Desktop, Cursor, Windsurf, Claude Code), curl, JavaScript and Python against the static API, the venue widget, the validate GitHub Action pinned to v1.1.0, and LangChain and LlamaIndex tool wrappers. Each snippet is a file in examples/integrations that was run against the live site by verify.sh. /examples/ answers six real questions (a drone at an airport, camera glasses on a date before and after a rule starts, a temporary FAA restriction, a proposed rule, an unknown place) from the registry's own entries. Every place page now shows when its source was last read and how long ago; every page footer shows when the data was updated; /developers/#freshness and /changes/ summarise how fresh the data is, and /data/freshness.json has the same numbers, all from the entries' own dates and the weekly source-link check (343 links on 30 Nov: 309 answered, 33 blocked or timed out, 1 dead). The MCP and dataset READMEs were audited: the npx first run is now described as 30 seconds to several minutes (a shallow clone starts in about 6 seconds), and the dataset README has a tested quick start.",

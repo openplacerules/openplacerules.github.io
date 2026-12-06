@@ -1921,5 +1921,65 @@
   "lat": -33.85903,
   "lng": 151.22216,
   "osm_name": "Mrs Macquarie's Point / Yurong, Sydney, New South Wales, 2000, Australia"
+ },
+ "University of Oklahoma, Norman, Oklahoma, United States": {
+  "lat": 35.19599,
+  "lng": -97.44571,
+  "osm_name": "University of Oklahoma, 660, Parrington Oval, Norman, Cleveland County, Oklahoma, 73019, United States"
+ },
+ "Tulane University, New Orleans, Louisiana, United States": {
+  "lat": 29.94122,
+  "lng": -90.1201,
+  "osm_name": "Tulane University, 6823, Saint Charles Avenue, Black Pearl, Greenville, New Orleans, Orleans Parish, Louisiana, 70118, United States"
+ },
+ "University of the Incarnate Word, San Antonio, Texas, United States": {
+  "lat": 29.44451,
+  "lng": -98.49455,
+  "osm_name": "University of the Incarnate Word Dual Education Center, North Main Avenue, Tobin Hill, Midtown, San Antonio, Bexar County, Texas, 78212, United States"
+ },
+ "East Tennessee State University, Johnson City, Tennessee, United States": {
+  "lat": 36.30242,
+  "lng": -82.36928,
+  "osm_name": "East Tennessee State University, 1276, Gilbreath Drive, Buckstone Hills, Johnson City, Washington County, East Tennessee, Tennessee, 37614, United States"
+ },
+ "London School of Economics, Houghton Street, London, United Kingdom": {
+  "lat": 51.51461,
+  "lng": -0.11645,
+  "osm_name": "London School of Economics and Political Science, Houghton Street, St Clement Danes, Covent Garden, City of Westminster, Greater London, England, WC2A 2AE, United Kingdom"
+ },
+ "University of St Andrews, St Andrews, United Kingdom": {
+  "lat": 56.33986,
+  "lng": -2.81178,
+  "osm_name": "University of St Andrews, North Street, Town Centre, St Andrews, Fife, Alba / Scotland, KY16 9AJ, United Kingdom"
+ },
+ "University of Glasgow, Glasgow, United Kingdom": {
+  "lat": 55.87166,
+  "lng": -4.2884,
+  "osm_name": "University of Glasgow, University Avenue, Hillhead, West End, Glasgow, Glasgow City, Alba / Scotland, G12 8QQ, United Kingdom"
+ },
+ "University of Aberdeen, Aberdeen, United Kingdom": {
+  "lat": 57.16455,
+  "lng": -2.10184,
+  "osm_name": "University of Aberdeen, Orchard Walk, Old Aberdeen, Aberdeen City, Alba / Scotland, AB24 3DU, United Kingdom"
+ },
+ "Knot Springs, Portland, Oregon, United States": {
+  "lat": 45.52333,
+  "lng": -122.663,
+  "osm_name": "Knot Springs, 33, Northeast 3rd Avenue, Kerns, Portland, Multnomah County, Oregon, 97232, United States"
+ },
+ "Hartpury College": {
+  "lat": 51.91051,
+  "lng": -2.30794,
+  "osm_name": "Hartpury College, Danford Villas, Hartpury, Gloucester, Gloucestershire, England, GL19 3BE, United Kingdom"
+ },
+ "Soho Place, London": {
+  "lat": 51.51597,
+  "lng": -0.1308,
+  "osm_name": "Soho Place, East Marylebone, Covent Garden, City of Westminster, Greater London, England, United Kingdom"
+ },
+ "Middlesbrough Theatre": {
+  "lat": 54.55487,
+  "lng": -1.24065,
+  "osm_name": "Middlesbrough Theatre, Mayberry Grove, Linthorpe, Middlesbrough, Tees Valley, England, TS5 5PU, United Kingdom"
  }
 }
