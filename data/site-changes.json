@@ -3,6 +3,20 @@
   "updates": [
     {
       "date": "2026-12-07",
+      "id": "expansion-batch-2-wageningen-hogmanay-aiff",
+      "title": "Added 15 entries: Wageningen cultural sector camera-glasses ban and nine of its venues, the Edinburgh Hogmanay Street Party, Atlantic International Film Festival, blu Potsdam, Radar Aarhus and the Forsyth County courthouse device order",
+      "summary": "Fifteen entries, each from its official page or order read on 7 Dec 2026. Fifteen Wageningen cultural organisations keep all camera glasses with a filming function out of their locations and events from 1 Nov 2026 (exception: people with severe visual impairment); the registry adds the joint ban and nine venues (Junushoff, Heerenstraat Theater, Stadsmuseum de Casteelse Poort, Grote Kerk, Movie W, Loburg, Belmonte Arboretum, Beeldengalerij Het Depot, De bblthk). Edinburgh's Hogmanay Street Party on 31 Dec 2026 has a strict no-drone policy. The Atlantic International Film Festival prohibits smart glasses and other recording-capable wearables at its events; Potsdam's blu pool expressly bans bringing in glasses with an integrated camera; Aarhus music venue Radar bans smart glasses; and Forsyth County (NC) courthouses prohibit devices capable of recording or transmitting sound or images, with listed exceptions (revised order of 16 Nov 2026). Data is informational, not legal advice.",
+      "links": [
+        "/p/wageningen-cultural-sector-camera-glasses-ban/",
+        "/p/edinburghs-hogmanay-street-party-2026/",
+        "/p/atlantic-international-film-festival-recording-device-policy/",
+        "/p/blu-sport-und-freizeitbad-potsdam/",
+        "/p/radar-music-venue-aarhus/",
+        "/p/forsyth-county-courthouses-north-carolina-electronic-devices/"
+      ]
+    },
+    {
+      "date": "2026-12-07",
       "id": "expansion-batch-1-courts-ao2027-vegas-arenas",
       "title": "Added 22 entries: courthouse smart-glasses rules (San Diego Superior Court, Fourth Circuit, D. Colo., Lehigh County), Australian Open 2027, Disneyland Paris, Las Vegas arenas, Equinox, BG Klinikum Hamburg and five FAA drone restrictions",
       "summary": "Twenty-two entries, each from its official page, order or NOTAM read on 7 Dec 2026. Courts: San Diego Superior Court General Order 010126-03A (no pictures or video with camera-enabled devices including eyewear, in force until 31 Dec 2026), the Fourth Circuit's ban on visitors possessing smart glasses, D. Colo. Local Rule 83.1 and Lehigh County's Administrative Order 2026-J-0075. Venues: Australian Open 2027 ticket conditions (drones banned, match video for personal use and under one minute, 11 to 31 Jan 2027), Rod Laver Arena, Disneyland Paris, Michelob ULTRA Arena, Dolby Live and T-Mobile Arena in Las Vegas, Doone Kennedy Hobart Aquatic Centre. Organisations: Equinox (recording with smart glasses strictly prohibited), Anytime Fitness South Africa, BG Klinikum Hamburg, Armageddon Expo, DEF CON, and Parkes Shire Council's proposed review. Airspace: FAA TFRs 6/1430 (Tampa), 6/1219 (Kapolei) and the three US-Mexico border UAS prohibitions 6/1205 to 6/1207. Data is informational, not legal advice.",

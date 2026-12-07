@@ -2071,5 +2071,80 @@
   "lat": 48.87232,
   "lng": 2.77571,
   "osm_name": "Parc Disneyland, Boulevard du Grand Foss\u00e9, Les Fosses, Chessy, Torcy, Seine-et-Marne, \u00cele-de-France, France m\u00e9tropolitaine, 77777, France"
+ },
+ "Victoria Embankment, London": {
+  "lat": 51.51057,
+  "lng": -0.11549,
+  "osm_name": "Victoria Embankment, St Clement Danes, Covent Garden, City of Westminster, Greater London, England, WC2R 2NS, United Kingdom"
+ },
+ "Princes Street, Edinburgh": {
+  "lat": 55.95331,
+  "lng": -3.18939,
+  "osm_name": "Princes Street, Greenside, Broughton, New Town/Broughton, City of Edinburgh, Alba / Scotland, EH2 2EQ, United Kingdom"
+ },
+ "Wageningen, Netherlands": {
+  "lat": 51.9663,
+  "lng": 5.66628,
+  "osm_name": "Wageningen, Gelderland, Nederland"
+ },
+ "Junushoff, Wageningen": {
+  "lat": 51.96613,
+  "lng": 5.66062,
+  "osm_name": "Junushoff, Binnenstad, Centrum, Wageningen, Gelderland, Nederland, 6701 BC, Nederland"
+ },
+ "Heerenstraat Theater, Wageningen": {
+  "lat": 51.96681,
+  "lng": 5.66516,
+  "osm_name": "Heerenstraat Theater, Molenstraat, Wageningen Centrum, Centrum, Wageningen, Gelderland, Nederland, 6701 BZ, Nederland"
+ },
+ "Casteelse Poort, Wageningen": {
+  "lat": 51.96479,
+  "lng": 5.66568,
+  "osm_name": "De Casteelse Poort, 1A, Bowlespark, Binnenstad, Centrum, Wageningen, Gelderland, Nederland, 6701 DN, Nederland"
+ },
+ "Grote Kerk, Wageningen": {
+  "lat": 51.96488,
+  "lng": 5.66275,
+  "osm_name": "Grote Kerk, Markt, Wageningen Centrum, Centrum, Wageningen, Gelderland, Nederland, 6701 CX, Nederland"
+ },
+ "Movie W, Wageningen": {
+  "lat": 51.96633,
+  "lng": 5.67258,
+  "osm_name": "Movie W, 3A, Wilhelminaweg, Veluvia, Wageningen, Gelderland, Nederland, 6703 CC, Nederland"
+ },
+ "Loburg, Wageningen": {
+  "lat": 51.96676,
+  "lng": 5.665,
+  "osm_name": "Loburg, 6, Molenstraat, Wageningen Centrum, Centrum, Wageningen, Gelderland, Nederland, 6701 DM, Nederland"
+ },
+ "Belmonte Arboretum, Wageningen": {
+  "lat": 51.9663,
+  "lng": 5.68991,
+  "osm_name": "Arboretum Belmonte, Wageningen, Gelderland, Nederland"
+ },
+ "bblthk, Wageningen": {
+  "lat": 51.96756,
+  "lng": 5.6658,
+  "osm_name": "bblthk, 2, Stationsstraat, Wageningen Centrum, Centrum, Wageningen, Gelderland, Nederland, 6701 AM, Nederland"
+ },
+ "blu Sport- und Freizeitbad, Potsdam": {
+  "lat": 52.38995,
+  "lng": 13.06344,
+  "osm_name": "blu Sport- und Freizeitbad, 1, Brauhausberg, Hauptbahnhof und Brauhausberg Nord, Potsdam, Brandenburg, 14473, Deutschland"
+ },
+ "Forsyth County Hall of Justice, Winston-Salem": {
+  "lat": 36.09657,
+  "lng": -80.24429,
+  "osm_name": "Forsyth County Hall of Justice, 200, North Main Street, Winston-Salem, Forsyth County, North Carolina, 27101, United States"
+ },
+ "Radar, Aarhus": {
+  "lat": 56.15314,
+  "lng": 10.19409,
+  "osm_name": "Radar, Karen Wegeners Gade, Frederiksbjerg, Aarhus, Aarhus Kommune, Region Midtjylland, 8000, Danmark"
+ },
+ "Het Depot, Wageningen": {
+  "lat": 51.96843,
+  "lng": 5.67548,
+  "osm_name": "Het Depot, 4, Arboretumlaan, Veluvia, Wageningen, Gelderland, Nederland, 6703 BD, Nederland"
  }
 }
