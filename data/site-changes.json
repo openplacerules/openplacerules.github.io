@@ -3,6 +3,31 @@
   "updates": [
     {
       "date": "2026-12-07",
+      "id": "expansion-batch-5-parliaments-and-courts",
+      "title": "Added 17 entries: visitor rules of the Bundestag, Assemblee nationale, European Parliament, Tweede Kamer, Spanish, Swedish, Austrian, Irish, Scottish, Swiss and Canadian parliaments, and of the CJEU, ECHR, ICC, ICJ and the UK and US Supreme Courts",
+      "summary": "Seventeen entries, each from the institution's own visitor rules read on 7 Dec 2026. The Assemblee nationale requires visitors attending debates to leave connected objects (glasses, watch), phones and cameras in a mandatory cloakroom. The Bundestag's house rules require recording devices to be handed in at the cloakroom before sittings. The Tweede Kamer, Congreso de los Diputados, Scottish Parliament, the European Parliament's Hemicycle gallery and the Swiss Parliament's galleries bar photography or recording, and the Irish Oireachtas bars phone photography inside Leinster House. The Riksdag and the Austrian Parliament allow recording only under stated conditions. The ICC bars audio recording, filming and photography in its building and electronic devices in the courtroom gallery; the ICJ, the CJEU, the ECHR and the US and UK Supreme Courts bar photography or recording in the courtroom, and the US Supreme Court also bars drones on its grounds. Data is informational, not legal advice.",
+      "links": [
+        "/p/assemblee-nationale-public-attending-debates/",
+        "/p/international-criminal-court-visitors/",
+        "/p/tweede-kamer-house-rules/",
+        "/p/german-bundestag-house-rules/",
+        "/p/european-parliament-hemicycle-visitors/",
+        "/p/congreso-de-los-diputados-public-galleries/",
+        "/p/sveriges-riksdag-photography-rules/",
+        "/p/austrian-parliament-internal-rules/",
+        "/p/oireachtas-leinster-house-phone-photography-rules/",
+        "/p/scottish-parliament-visitor-behaviour-policy/",
+        "/p/swiss-parliament-bundeshaus-visitors/",
+        "/p/parliament-of-canada-public-galleries/",
+        "/p/court-of-justice-of-the-european-union-visitors/",
+        "/p/european-court-of-human-rights-public-hearings/",
+        "/p/international-court-of-justice-attending-a-hearing/",
+        "/p/supreme-court-of-the-united-kingdom-visitors/",
+        "/p/supreme-court-of-the-united-states-visitors/"
+      ]
+    },
+    {
+      "date": "2026-12-07",
       "id": "expansion-batch-4-jan-feb-2027-events",
       "title": "Added 14 entries for January and February 2027: five more CES venues, SoFi Stadium (Super Bowl LXI), Allegiant Stadium (CFP National Championship), Sundance 2027, Dakar 2027, WEF Davos airspace, Messe Berlin and more",
       "summary": "Fourteen entries, each from its official page read on 7 Dec 2026. CES 2027 now also covers ARIA, Mandalay Bay Media Days (drones not permitted anywhere on the property), the Venetian Exhibit Suites, the Fontainebleau (a strict no-filming policy without prior approval) and the Wynn/Encore hospitality suites. SoFi Stadium, where Super Bowl LXI is on 14 Feb 2027, and Allegiant Stadium, which hosts the 25 Jan 2027 College Football Playoff National Championship, both prohibit drones, professional cameras and selfie sticks. The Sundance Film Festival's 2027 theatre rules prohibit cameras and other recording equipment during screenings, the Dakar 2027 service-team regulations forbid drones throughout the rally, and the Swiss Armed Forces say drone and model-aircraft restrictions around the WEF in Davos start on 15 Jan 2027. Messe Berlin, Allianz Stadium Twickenham, Hard Rock Stadium and Daytona International Speedway complete the batch. The FAA's Super Bowl LXI drone TFR is not yet published on tfr.faa.gov, so it is not included. Data is informational, not legal advice.",

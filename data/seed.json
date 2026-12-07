@@ -1,9 +1,9 @@
 {
  "dataset": "OpenPlaceRules seed",
  "version": "0.2.0",
- "generated": "2026-12-07T13:16:05+0000",
+ "generated": "2026-12-07T13:19:16+0000",
  "notice": "Every entry is reported from a public source and is UNVERIFIED BY THE OWNER of the place. Not legal advice. Coordinates for multi-site entries are a representative point only; admin boundaries are simplified OpenStreetMap polygons.",
- "count": 699,
+ "count": 716,
  "entries": [
   {
    "id": "u-s-district-court-for-the-district-of-maryland",
@@ -126111,6 +126111,620 @@
    "retrieved": "2026-12-07",
    "applies_at": "own_sites",
    "sites": []
+  },
+  {
+   "id": "german-bundestag-house-rules",
+   "name": "German Bundestag (visitors at sittings and in the buildings)",
+   "kind": "legislature",
+   "scope": "venue",
+   "country": "DE",
+   "region": "Berlin",
+   "location": {
+    "lat": 52.51865,
+    "lng": 13.3761,
+    "precision": "landmark",
+    "geocode_query": "Reichstag building, Berlin",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The Bundestag's House Rules (Hausordnung des Deutschen Bundestages, 24 February 2025) say, in section 5, that visitors to sittings must hand in at the cloakrooms, before entering, coats, umbrellas, cases and bags as well as devices for recording, transmitting or playing back image and sound, binoculars and similar items (exceptions may be allowed on days without sittings). Section 6 says such devices may be used only with the Bundestag President's consent and under the media-reporting rules; image and sound recordings of public sittings may be made only from the designated places; recordings for commercial purposes, in particular advertising, are prohibited; recordings for private purposes are permitted as long as parliamentary operations and the personal rights of people in the building are not affected, in meeting rooms only outside sitting times. Smart glasses are not named.",
+   "effective_or_reported_date": "2025-02-24",
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (BTHausO 2025, sections 5(1) and 6, read 2026-12-07 on gesetze-im-internet.de): visitors must hand in \"Geräte zur Aufzeichnung, Übermittlung, Übertragung oder Wiedergabe von Bild und Ton\" at the cloakrooms; § 6(3): private recordings are permitted \"in Sitzungssälen und -räumen nur während sitzungsfreier Zeiten\".",
+   "source": {
+    "url": "https://www.gesetze-im-internet.de/bthauso_2025/__5.html",
+    "publisher": "Deutscher Bundestag (Hausordnung, via Bundesministerium der Justiz)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "id": "assemblee-nationale-public-attending-debates",
+   "name": "Assemblée nationale (public attending debates)",
+   "kind": "legislature",
+   "scope": "venue",
+   "country": "FR",
+   "region": "Paris",
+   "location": {
+    "lat": 48.8616,
+    "lng": 2.31791,
+    "precision": "landmark",
+    "geocode_query": "Palais Bourbon, Paris",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "prohibited",
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The Assemblée nationale's page 'Quelles sont les obligations à respecter ?' for the public attending debates says a mandatory, free cloakroom is provided for personal effects: handbags, small backpacks, satchels, coats, connected objects (glasses, watch, etc.), mobile phones, cameras, computers and tablets. Dangerous objects and luggage are not allowed. The public in the chamber must stay silent and show no sign of approval or disapproval. The page says nothing more specific about recording by visitors in the galleries.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Assemblée nationale, Assister aux débats, obligations, read 2026-12-07): \"Un vestiaire, obligatoire et gratuit, pour les effets personnels : sac à main, petit sac à dos, sacoche, manteau, objets connectés (lunettes, montre, etc.), téléphone portable, appareil photo, ordinateur et tablette informatique\". The rule covers people attending sittings in the chamber.",
+   "source": {
+    "url": "https://www.assemblee-nationale.fr/dyn/assister-aux-debats/obligations",
+    "publisher": "Assemblée nationale",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "id": "european-parliament-hemicycle-visitors",
+   "name": "European Parliament (Hemicycle visitors' gallery, Brussels and Strasbourg)",
+   "kind": "legislature",
+   "scope": "venue",
+   "country": "BE",
+   "region": "Brussels",
+   "location": {
+    "lat": 50.8388,
+    "lng": 4.37477,
+    "precision": "landmark",
+    "geocode_query": "European Parliament, Brussels",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The European Parliament's visiting pages (last update June 2025) say photography and filming are permitted inside the visitor area, but are prohibited in the security area and in the Hemicycle gallery during plenary sessions, as well as in restaurants and bars. The Brussels Hemicycle page and the Strasbourg plenary-session page carry the same wording. Recording by media representatives is separately governed by the Parliament's Rules Governing Recordings, which prohibit recording in restaurants and bars and where security equipment is installed. Smart glasses are not named.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (European Parliament, Visiting, The European Parliament Hemicycle, Security, read 2026-12-07): \"Photography and filming are permitted inside the visitor area, but are prohibited in the security area and in the Hemicycle gallery during plenary sessions as well as in restaurants and bars.\"",
+   "source": {
+    "url": "https://visiting.europarl.europa.eu/en/visitor-offer/brussels/hemicycle",
+    "publisher": "European Parliament",
+    "found_via": "https://visiting.europarl.europa.eu/en/visitor-offer/strasbourg/hemicycle-during-plenary-session",
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "id": "tweede-kamer-house-rules",
+   "name": "Tweede Kamer (public gallery and house rules, The Hague)",
+   "kind": "legislature",
+   "scope": "venue",
+   "country": "NL",
+   "region": "South Holland",
+   "location": {
+    "lat": 52.08288,
+    "lng": 4.32642,
+    "precision": "landmark",
+    "geocode_query": "Tweede Kamer, The Hague",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Tweede Kamer's House Rules (Huisregels) say that in the meeting rooms visitors to the public gallery store their luggage in lockers, may not wear sunglasses, head coverings (except religious headwear), political symbols or demonstration clothing, and must switch mobile phones off or to silent. Taking photos or making recordings from the public gallery is not permitted, and neither is photographing or recording the work surfaces of the furniture in the meeting rooms. It is also not permitted to record security measures such as the scanner lane at the visitor entrance, or in the restaurant (Statenlokaal). The Tweede Kamer records its debates, and visitors in the gallery may appear in the footage. Smart glasses are not named.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Tweede Kamer, Huisregels, Regels in de vergaderzalen, read 2026-12-07): \"Het is niet toegestaan om foto's te nemen of opnamen te maken vanaf de publieke tribune.\"",
+   "source": {
+    "url": "https://www.tweedekamer.nl/huisregels",
+    "publisher": "Tweede Kamer der Staten-Generaal",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "id": "congreso-de-los-diputados-public-galleries",
+   "name": "Congreso de los Diputados (public galleries, Madrid)",
+   "kind": "legislature",
+   "scope": "venue",
+   "country": "ES",
+   "region": "Madrid",
+   "location": {
+    "lat": 40.41644,
+    "lng": -3.69703,
+    "precision": "landmark",
+    "geocode_query": "Congreso de los Diputados, Madrid",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Congreso de los Diputados' page on access to the public galleries (Acceso a las tribunas de público), in its instructions for groups attending plenary sessions, says that once they are in the parliamentary building they must refrain from taking photographs or making recordings (\"se abstendrán de tomar fotografías o de realizar grabaciones\"). Smart glasses are not named. The line is published in the group-attendance instructions; the page does not set out a separate rule for individual visitors.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Congreso de los Diputados, Acceso a las tribunas de público, read 2026-12-07): \"UNA VEZ SE ENCUENTREN EN SEDE PARLAMENTARIA SE ABSTENDRÁN DE TOMAR FOTOGRAFÍAS O DE REALIZAR GRABACIONES\".",
+   "source": {
+    "url": "https://www.congreso.es/es/cem/tribunas",
+    "publisher": "Congreso de los Diputados",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "id": "sveriges-riksdag-photography-rules",
+   "name": "Sveriges riksdag (photography rules in the Riksdag's premises)",
+   "kind": "legislature",
+   "scope": "venue",
+   "country": "SE",
+   "region": "Stockholm",
+   "location": {
+    "lat": 59.32742,
+    "lng": 18.06738,
+    "precision": "landmark",
+    "geocode_query": "Riksdag, Stockholm",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The Riksdag's regulation on photography in its premises (RFS 2006:5, as amended to 2021) defines photography as still images and also recording or transmitting moving images. In the plenary chamber photography may take place from specially designated places, otherwise only by agreement with the Speaker; flash is not allowed; notes and documents on members' desks may not be photographed; equipment may not be placed outside the photo windows or railings of the public gallery, press gallery and balconies. Photography is not allowed through the glass doors of the chamber office corridor, nor in the café, restaurants and children's activity rooms, and photography for feature films, advertising and other non-news production is not allowed. The Speaker may allow other cases or add limits for security reasons. Committee rooms are covered by other rules. Smart glasses are not named.",
+   "effective_or_reported_date": "2021-06-04",
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Riksdagsförvaltningen, Föreskrift om fotografering m.m. i riksdagens lokaler, RFS 2006:5, amended to RFS 2021:1, read 2026-12-07), 4 §: \"Fotografering får ske från särskilt anvisade platser.\" and 13 §: \"I kaféet, restaurangerna och barnverksamhetens lokaler får fotografering inte ske.\"",
+   "source": {
+    "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/foreskrifter-i-riksdagsforvaltningens-forfattningssamling/foreskrift-om-fotografering-m-m-i-riksdagens_gud45f294/",
+    "publisher": "Sveriges riksdag (Riksdagsförvaltningen)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "id": "oireachtas-leinster-house-phone-photography-rules",
+   "name": "Houses of the Oireachtas, Leinster House (mobile phones and photography)",
+   "kind": "legislature",
+   "scope": "venue",
+   "country": "IE",
+   "region": "Dublin",
+   "location": {
+    "lat": 53.34019,
+    "lng": -6.25427,
+    "precision": "landmark",
+    "geocode_query": "Leinster House, Dublin",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Dail Procedure Guide's Parliamentary Decorum page says the use of mobile phones for taking photographs within the buildings of Leinster House is strictly prohibited, and that photographing Members on Leinster Lawn and in the Kildare Street courtyard is prohibited unless the Members approve in advance. Use of mobile phones is strictly prohibited in the Dail and Seanad Chambers, in committee rooms when a committee is sitting and in the Library Reading Room, and elsewhere persons other than Members may use them only in silent mode in listed areas. Electronic devices may only be used in silent mode and, where possible, switched off in the Chamber. Smart glasses are not named.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Houses of the Oireachtas, Procedure Guide, Parliamentary Decorum, read 2026-12-07): \"The use of mobile phones for the taking of photographs within the buildings of Leinster House is strictly prohibited.\"",
+   "source": {
+    "url": "https://www.oireachtas.ie/en/procedure-guide-dail/rules-and-decorum/parliamentary-decorum/",
+    "publisher": "Houses of the Oireachtas",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "id": "scottish-parliament-visitor-behaviour-policy",
+   "name": "Scottish Parliament, Holyrood (visitor behaviour policy)",
+   "kind": "legislature",
+   "scope": "venue",
+   "country": "GB",
+   "region": "Scotland",
+   "location": {
+    "lat": 55.95247,
+    "lng": -3.17566,
+    "precision": "landmark",
+    "geocode_query": "Scottish Parliament, Holyrood, Edinburgh",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Scottish Parliament's visitor behaviour policy (last updated October 2025) says that, for visits to see parliamentary business, visitors must switch all electronic devices off and secure them as instructed by parliamentary staff, and must not take photos, videos or recordings during meetings. Prior permission is needed to paint, sketch or draw. Visitors who breach the policy can be removed and excluded from the public galleries for a period. Smart glasses are not named.",
+   "effective_or_reported_date": "2025-10-01",
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Scottish Parliament, Plan your visit, Visitor behaviour policy, last updated October 2025, read 2026-12-07): \"switch all electronic devices off, and secure them as instructed by parliamentary staff\" and \"do not take photos, videos or recordings during meetings\". The date is the page's own 'last updated' month.",
+   "source": {
+    "url": "https://www.parliament.scot/visit/plan-your-visit?tab=Visitor+behaviour+policy",
+    "publisher": "Scottish Parliament",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "id": "swiss-parliament-bundeshaus-visitors",
+   "name": "Swiss Parliament, Bundeshaus Bern (visitors and galleries)",
+   "kind": "legislature",
+   "scope": "venue",
+   "country": "CH",
+   "region": "Bern",
+   "location": {
+    "lat": 46.9462,
+    "lng": 7.44254,
+    "precision": "landmark",
+    "geocode_query": "Bundeshaus, Bern",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The Swiss Parliament's visitor information says that in the Bundeshaus photography is allowed without flash but filming is not, and that from the galleries (Tribunen) of the National Council and Council of States neither photographing nor filming is allowed. Mobile phones must be set to silent. Only a small handbag (maximum 21 x 15 cm) is allowed on the galleries, and lockers are available at the visitor entrance. Smart glasses are not named.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Parlament.ch, Wichtige Informationen für Besuche während der Sessionen, read 2026-12-07): \"Im Gebäude darf fotografiert (ohne Blitz) werden, filmen ist nicht erlaubt. Von den Tribünen aus ist Fotografieren und Filmen nicht erlaubt.\"",
+   "source": {
+    "url": "https://www.parlament.ch/de/services/besuch-im-bundeshaus/wichtige-informationen-besuche-waehrend-sessionen",
+    "publisher": "Das Schweizer Parlament",
+    "found_via": "https://www.parlament.ch/centers/documents/de/Regeln%20f%c3%bcr%20den%20Zutritt_DE.pdf",
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "id": "parliament-of-canada-public-galleries",
+   "name": "Parliament of Canada (public galleries of the House of Commons and Senate)",
+   "kind": "legislature",
+   "scope": "venue",
+   "country": "CA",
+   "region": "Ontario",
+   "location": {
+    "lat": 45.42284,
+    "lng": -75.70306,
+    "precision": "landmark",
+    "geocode_query": "Parliament Hill, Ottawa",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "Visit Canada's Parliament says that some items are not permitted in the public galleries, including cameras, recording devices, binoculars, umbrellas, overcoats, bags and parcels, and points to the Parliamentary Protective Service for the full list of restricted items. Visitors must pass security screening, may bring one bag smaller than 35.5 x 30.5 x 19 cm, and may not read, write or speak during debates. For the House of Commons at West Block the visit page adds that photography and videos are permitted for personal use only, and that flash photography, large filming equipment and professional-grade cameras are prohibited. Smart glasses are not named.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Visit Canada's Parliament, Attend Debates and Committees, Visitor Guidelines, read 2026-12-07): \"Some items are not permitted in the public galleries, including cameras, recording devices, binoculars, umbrellas, overcoats, bags and parcels.\"",
+   "source": {
+    "url": "http://visit.parl.ca/en/visit/debatesandcommittees",
+    "publisher": "Library of Parliament (Visit Canada's Parliament)",
+    "found_via": "https://visit.parl.ca/en/hoc",
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "id": "court-of-justice-of-the-european-union-visitors",
+   "name": "Court of Justice of the European Union, Luxembourg (visitors' rules)",
+   "kind": "court",
+   "scope": "venue",
+   "country": "LU",
+   "region": "Luxembourg",
+   "location": {
+    "lat": 49.6209,
+    "lng": 6.14117,
+    "precision": "landmark",
+    "geocode_query": "Court of Justice of the European Union, Kirchberg, Luxembourg",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Court of Justice of the European Union's security rules and rules of conduct for visitors say that in courtrooms visitors must be seated before a public hearing starts, remain silent during oral arguments, and not eat or drink; that photography and recording of the proceedings are prohibited; and that mobile phones must be switched off to avoid interference with the interpretation equipment. All bags are checked on arrival and visitors wear identification badges and may only enter the areas in their visit programme. Smart glasses are not named.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (CURIA, Security rules and rules of conduct, Courtroom etiquette, read 2026-12-07): \"Photography and recording of the proceedings are prohibited.\"",
+   "source": {
+    "url": "https://curia.europa.eu/site/jcms/qua2_6314/en/security-rules-and-rules-of-conduct",
+    "publisher": "Court of Justice of the European Union",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "id": "european-court-of-human-rights-public-hearings",
+   "name": "European Court of Human Rights, Strasbourg (public hearings)",
+   "kind": "court",
+   "scope": "venue",
+   "country": "FR",
+   "region": "Grand Est",
+   "location": {
+    "lat": 48.59728,
+    "lng": 7.77464,
+    "precision": "landmark",
+    "geocode_query": "European Court of Human Rights, Strasbourg",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "The European Court of Human Rights' Rules of security and conduct at the public hearing say that no telephones or laptop computers may be used during the hearing and that photography or recording of the hearing is prohibited. Entry to the courtroom after the start of oral submissions is not permitted, persons in the courtroom must remain seated and silent, no food or drink may be brought in, and the building has no cloakroom or left-luggage facilities. The President may order the removal of anyone disturbing the proceedings. Smart glasses are not named.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (ECHR, Rules of security and conduct at the public hearing, read 2026-12-07): \"No telephones or laptop computers may be used during the hearing; photography or recording of the hearing is prohibited.\"",
+   "source": {
+    "url": "https://www.echr.coe.int/documents/d/echr/Hearing_Rules_security_conduct_ENG",
+    "publisher": "European Court of Human Rights (Council of Europe)",
+    "found_via": "https://www.echr.coe.int/visitors",
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "id": "international-criminal-court-visitors",
+   "name": "International Criminal Court, The Hague (visitors and courtroom gallery)",
+   "kind": "court",
+   "scope": "venue",
+   "country": "NL",
+   "region": "South Holland",
+   "location": {
+    "lat": 52.10544,
+    "lng": 4.31798,
+    "precision": "landmark",
+    "geocode_query": "International Criminal Court, The Hague",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "The International Criminal Court's Rules of Decorum for visitors say that audio recording, filming or photographing is prohibited within the Court's building, and that coats, bags and all types of electronic devices are not allowed in the Courtroom Gallery and must be stored in lockers. Visitors must dress appropriately, wear their visitor badge visibly, and follow directions given by the Chamber for the gallery. People under 16 are not allowed in the gallery while Court is in session without prior written authorisation of the relevant Chamber. Smart glasses are not named.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (ICC, Rules of Decorum, read 2026-12-07): \"Audio recording, filming, or photographing is prohibited within the Court's building.\" and \"Coats, bags and all type of electronic devices are not allowed in the Courtroom Gallery.\"",
+   "source": {
+    "url": "https://www.icc-cpi.int/visit/rules-of-decorum",
+    "publisher": "International Criminal Court",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "id": "international-court-of-justice-attending-a-hearing",
+   "name": "International Court of Justice, Peace Palace (attending a hearing)",
+   "kind": "court",
+   "scope": "venue",
+   "country": "NL",
+   "region": "South Holland",
+   "location": {
+    "lat": 52.08639,
+    "lng": 4.29563,
+    "precision": "landmark",
+    "geocode_query": "Peace Palace, The Hague",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "The International Court of Justice's page on attending a hearing says photography is strictly prohibited, and that large bags, backpacks and electronic equipment are not permitted. Entry to the Peace Palace is allowed only to attend the hearing, not for a tour, and visitors must leave immediately after the sitting. Security staff may refuse access without giving reasons. Smart glasses are not named.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (ICJ, Attending a hearing/sitting, read 2026-12-07): \"Photography is strictly prohibited.\" and \"Large bags, backpacks and electronic equipment are not permitted.\"",
+   "source": {
+    "url": "https://www.icj-cij.org/attending-a-hearing",
+    "publisher": "International Court of Justice",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "id": "supreme-court-of-the-united-kingdom-visitors",
+   "name": "Supreme Court of the United Kingdom (visitors and courtrooms)",
+   "kind": "court",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.50041,
+    "lng": -0.12813,
+    "precision": "landmark",
+    "geocode_query": "Supreme Court of the United Kingdom, Parliament Square, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The UK Supreme Court's Plan your visit page says visitors may take photos in the public areas and in the exhibition area, but may not take any photos or recordings in the courtroom while a hearing is taking place; security officers may ask visitors to delete photos before leaving. Visitors may text or use text-based communication from a courtroom, with devices on silent. Laptops are not permitted and mobile devices may not be used to make or receive calls. The Court says it is exempt from the statutory broadcasting and photography prohibitions that apply elsewhere in England and Wales, and live-broadcasts its hearings. Smart glasses are not named.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (UK Supreme Court, Plan your visit, read 2026-12-07): \"you are not permitted to take any photos or recordings in the courtroom while a hearing is taking place.\"",
+   "source": {
+    "url": "https://supremecourt.uk/visit-the-court/plan-your-visit",
+    "publisher": "The Supreme Court of the United Kingdom",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "id": "supreme-court-of-the-united-states-visitors",
+   "name": "Supreme Court of the United States (courtroom and grounds)",
+   "kind": "court",
+   "scope": "venue",
+   "country": "US",
+   "region": "District of Columbia",
+   "location": {
+    "lat": 38.89059,
+    "lng": -77.00444,
+    "precision": "landmark",
+    "geocode_query": "Supreme Court of the United States, Washington, D.C.",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "prohibited",
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Supreme Court's Prohibited Items page says electronic devices of any kind (laptops, cameras, video recorders, cell phones, tablets, smart watches, etc.) are strictly prohibited in the Courtroom while Court is in session, along with food and drink, bags, hats, overcoats and sunglasses. Its visitor guidelines say visitors may take non-flash photographs and videos for personal use in the public portions of the ground and first floors, that photography and audio/video recording is not permitted inside the Courtroom at any time, and that the use of drones or other unmanned aerial devices is prohibited on the grounds of the Supreme Court Building. Smart glasses are not named; electronic devices of any kind are covered.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Supreme Court of the United States, Visitor Guidelines and Prohibited Items, read 2026-12-07): \"Photography and audio/video recording is not permitted inside the Courtroom at any time.\" and \"The use of drones or other unmanned aerial devices is prohibited on the grounds of the Supreme Court Building.\"",
+   "source": {
+    "url": "https://www.supremecourt.gov/visiting/visitorguidelines.aspx",
+    "publisher": "Supreme Court of the United States",
+    "found_via": "https://www.supremecourt.gov/visiting/prohibited-items.aspx",
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "id": "austrian-parliament-internal-rules",
+   "name": "Austrian Parliament, Vienna (Internal Rules for the Parliament Buildings)",
+   "kind": "legislature",
+   "scope": "venue",
+   "country": "AT",
+   "region": "Vienna",
+   "location": {
+    "lat": 48.20809,
+    "lng": 16.35846,
+    "precision": "landmark",
+    "geocode_query": "Austrian Parliament Building, Vienna",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The Austrian Parliament's Internal Rules for the Parliament Buildings (Hausordnung) say the President of the National Council authorises sound and image recordings during sittings, or issues guidelines instead. The guidelines allow such recordings at National Council and Federal Assembly sittings if the dignity of the bodies is preserved, parliamentary business is not disturbed, calm and order on the balcony and gallery are kept, legal requirements (copyright, personality rights, data protection) are met and the contents of personal documents and screens are not recorded legibly; the presiding President can restrict or prohibit recordings at any time. In the generally accessible rooms of the buildings recordings are allowed under similar conditions. Telephone calls during sittings are permitted only as needed for parliamentary business. Smart glasses are not named.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Parlament Österreich, Richtlinien betreffend Ton- und Bildaufnahmen im Rahmen von Sitzungen, read 2026-12-07): \"Der vorsitzführende Präsident bzw. die vorsitzführende Präsidentin kann Ton- und Bildaufnahmen jederzeit einschränken oder untersagen.\" The Internal Rules (sections 21 and 23) are on the linked page.",
+   "source": {
+    "url": "https://www.parlament.gv.at/en/explore/making-laws/legal-bases/internal-rules-for-the-parliament-buildings/index.html",
+    "publisher": "Parlament Österreich",
+    "found_via": "https://www.parlament.gv.at/verstehen/nationalrat/rechtsgrundlagen/richtlinien-ton-bild-sitzungen/index.html",
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-07"
   }
  ]
 }

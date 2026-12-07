@@ -2266,5 +2266,91 @@
   "lat": 46.7962,
   "lng": 9.82369,
   "osm_name": "Davos, Pr\u00e4ttigau/Davos, Graub\u00fcnden/Grischun/Grigioni, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Reichstag building, Berlin": {
+  "lat": 52.51865,
+  "lng": 13.3761,
+  "osm_name": "Reichstagsgeb\u00e4ude, 1, Platz der Republik, Tiergarten, Mitte, Berlin, 11011, Deutschland"
+ },
+ "Palais Bourbon, Paris": {
+  "lat": 48.8616,
+  "lng": 2.31791,
+  "osm_name": "Palais Bourbon, Boulevard Saint-Germain, Quartier des Invalides, Paris 7e Arrondissement, Paris, \u00cele-de-France, France m\u00e9tropolitaine, 75007, France"
+ },
+ "European Parliament, Brussels": {
+  "lat": 50.8388,
+  "lng": 4.37477,
+  "osm_name": "Parlement europ\u00e9en - Europees Parlement, Rue Wiertz - Wiertzstraat, Espace L\u00e9opold - Leopoldruimte, Bruxelles - Brussel, Ixelles - Elsene, Brussel-Hoofdstad - Bruxelles-Capitale, R\u00e9gion de Bruxelles-Capitale - Brussels Hoofdstedelijk Gewest, 1047, Belgi\u00eb / Belgique / Belgien"
+ },
+ "Tweede Kamer, The Hague": {
+  "lat": 52.08288,
+  "lng": 4.32642,
+  "osm_name": "Tweede Kamer der Staten-Generaal, 67, Bezuidenhoutseweg, Museumkwartier, Haagse Hout, Den Haag, Zuid-Holland, Nederland, 2594 AC, Nederland"
+ },
+ "Congreso de los Diputados, Madrid": {
+  "lat": 40.41644,
+  "lng": -3.69703,
+  "osm_name": "Congreso de los Diputados, 1, Plaza de las Cortes, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madrid, 28014, Espa\u00f1a"
+ },
+ "Riksdag, Stockholm": {
+  "lat": 59.32742,
+  "lng": 18.06738,
+  "osm_name": "Sveriges riksdag, Bankkajen, Gamla stan, S\u00f6dermalms stadsdelsomr\u00e5de, Stockholm, Stockholms kommun, Stockholms l\u00e4n, 111 28, Sverige"
+ },
+ "Parlament, Dr.-Karl-Renner-Ring 3, Vienna": null,
+ "Leinster House, Dublin": {
+  "lat": 53.34019,
+  "lng": -6.25427,
+  "osm_name": "Leinster House, Kildare Street, Mansion House B Ward 1986, Dublin, County Dublin, Leinster, D02 XR20, \u00c9ire / Ireland"
+ },
+ "Scottish Parliament, Holyrood, Edinburgh": {
+  "lat": 55.95247,
+  "lng": -3.17566,
+  "osm_name": "Scottish Parliament, Canongate, Holyrood, Canongate, Old Town, City of Edinburgh, Alba / Scotland, EH8 8DD, United Kingdom"
+ },
+ "Bundeshaus, Bern": {
+  "lat": 46.9462,
+  "lng": 7.44254,
+  "osm_name": "Eidgen\u00f6ssisches Departement f\u00fcr ausw\u00e4rtige Angelegenheiten, 3, Bundesgasse, Rotes Quartier, Stadtteil I, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3003, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Parliament Hill, Ottawa": {
+  "lat": 45.42284,
+  "lng": -75.70306,
+  "osm_name": "Parliament Hill, Centretown, Somerset, Ottawa, Eastern Ontario, Ontario, K1A 0A6, Canada"
+ },
+ "Court of Justice of the European Union, Kirchberg, Luxembourg": {
+  "lat": 49.6209,
+  "lng": 6.14117,
+  "osm_name": "Court of Justice of the European Union, Avenue John F. Kennedy, Quartier Europ\u00e9en Sud, Kirchberg, Luxembourg, Canton Luxembourg, 1873, L\u00ebtzebuerg"
+ },
+ "European Court of Human Rights, Strasbourg": {
+  "lat": 48.59728,
+  "lng": 7.77464,
+  "osm_name": "Cour Europ\u00e9enne des Droits de l'Homme, All\u00e9e Ren\u00e9 Cassin, Wacken, Robertsau, Strasbourg, Bas-Rhin, Grand Est, France m\u00e9tropolitaine, 67000, France"
+ },
+ "International Criminal Court, The Hague": {
+  "lat": 52.10544,
+  "lng": 4.31798,
+  "osm_name": "Cour P\u00e9nale Internationale / International Criminal Court, 10, Oude Waalsdorperweg, Duinzigt, Haagse Hout, Den Haag, Zuid-Holland, Nederland, 2597 AK, Nederland"
+ },
+ "Peace Palace, The Hague": {
+  "lat": 52.08639,
+  "lng": 4.29563,
+  "osm_name": "Vredespaleis, Carnegielaan, Zeeheldenkwartier, Centrum, Den Haag, Zuid-Holland, Nederland, 2517 KH, Nederland"
+ },
+ "Supreme Court of the United Kingdom, Parliament Square, London": {
+  "lat": 51.50041,
+  "lng": -0.12813,
+  "osm_name": "Supreme Court, Parliament Square, Westminster, Millbank, City of Westminster, Greater London, England, SW1P 3BD, United Kingdom"
+ },
+ "Supreme Court of the United States, Washington, D.C.": {
+  "lat": 38.89059,
+  "lng": -77.00444,
+  "osm_name": "Supreme Court of the United States, 1, 1st Street Northeast, Ward 6, Washington, District of Columbia, 20543, United States"
+ },
+ "Austrian Parliament Building, Vienna": {
+  "lat": 48.20809,
+  "lng": 16.35846,
+  "osm_name": "Parlament, 3, Dr.-Karl-Renner-Ring, Regierungsviertel, Katastralgemeinde Innere Stadt, Innere Stadt, Wien, 1010, \u00d6sterreich"
  }
 }
