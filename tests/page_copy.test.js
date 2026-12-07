@@ -164,3 +164,26 @@ test('on the start date, a starts_soon entry is published as in force in the pag
   assert.strictEqual(miami.place.status, 'starts_soon');
   fs.rmSync(out, { recursive: true, force: true });
 });
+
+test('after the end date, a temporary entry is published as expired in the page and API', () => {
+  const id = 'punjab-province-pakistan';
+  const buildOn = (day) => {
+    const out = fs.mkdtempSync(path.join(os.tmpdir(), 'pr-copy-exp-'));
+    const env = Object.assign({}, process.env, { SITE_URL: 'https://example.test', TODAY: day });
+    execFileSync('node', [path.join(root, 'scripts/build_growth.js'), out], { env });
+    return out;
+  };
+  let out = buildOn('2026-12-19');
+  const html = fs.readFileSync(path.join(out, 'p', id, 'index.html'), 'utf8');
+  assert.ok(html.includes('Restriction ended 2026-12-18'), 'ended title');
+  assert.ok(html.includes('Status: expired'), 'status line');
+  assert.strictEqual(JSON.parse(fs.readFileSync(path.join(out, 'api/v1/places', id + '.json'), 'utf8')).place.status, 'expired');
+  assert.strictEqual(JSON.parse(fs.readFileSync(path.join(out, 'p', id, 'rules.json'), 'utf8')).status, 'expired');
+  fs.rmSync(out, { recursive: true, force: true });
+  out = buildOn('2026-12-18');
+  const html18 = fs.readFileSync(path.join(out, 'p', id, 'index.html'), 'utf8');
+  assert.ok(!html18.includes('Restriction ended'), 'still in force on the last day');
+  assert.ok(html18.includes('Status: in force temporary'), 'status line on last day');
+  assert.strictEqual(JSON.parse(fs.readFileSync(path.join(out, 'api/v1/places', id + '.json'), 'utf8')).place.status, 'in_force_temporary');
+  fs.rmSync(out, { recursive: true, force: true });
+});

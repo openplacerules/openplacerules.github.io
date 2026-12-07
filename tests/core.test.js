@@ -126,7 +126,7 @@ test('status: proposed entries are listed but never decide', () => {
   assert.strictEqual(seed.entries.find((e) => e.id === 'yarra-city-council-pools-gyms-playgrounds-and-childcare').status, 'proposed');
 });
 
-test('publishedStatus flips starts_soon to in_force on the start date, not before', () => {
+test('publishedStatus flips starts_soon on the start date and expires after the end date', () => {
   const soon = mk({ status: 'starts_soon', effective_from: '2026-12-07' });
   assert.strictEqual(core.publishedStatus(soon, '2026-12-06'), 'starts_soon');
   assert.strictEqual(core.publishedStatus(soon, '2026-12-07'), 'in_force');
@@ -137,6 +137,10 @@ test('publishedStatus flips starts_soon to in_force on the start date, not befor
   assert.strictEqual(core.publishedStatus(temp, '2026-12-11'), 'in_force_temporary');
   assert.strictEqual(core.publishedStatus(mk({ status: 'proposed', effective_from: '2026-12-01' }), '2026-12-07'), 'proposed');
   assert.strictEqual(core.publishedStatus(mk({ status: 'in_force' }), '2026-12-07'), 'in_force');
+  const punjab = mk({ status: 'in_force_temporary', temporary: true, effective_from: '2026-10-20', expires: '2026-12-18' });
+  assert.strictEqual(core.publishedStatus(punjab, '2026-12-18'), 'in_force_temporary', 'still in force on the last day');
+  assert.strictEqual(core.publishedStatus(punjab, '2026-12-19'), 'expired');
+  assert.strictEqual(core.publishedStatus(mk({ status: 'proposed', expires: '2026-12-01' }), '2026-12-19'), 'proposed');
   const flipped = core.withPublishedStatus(soon, '2026-12-07');
   assert.strictEqual(flipped.status, 'in_force');
   assert.notStrictEqual(flipped, soon);

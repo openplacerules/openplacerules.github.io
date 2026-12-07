@@ -1401,9 +1401,10 @@
           "in_force_temporary",
           "starts_soon",
           "proposed",
+          "expired",
           null
         ],
-        "description": "Entry status. in_force; in_force_temporary (in force for a limited time); starts_soon (adopted, not yet in force); proposed (added in API 1.2.0: the official record shows the rule under consideration, not adopted; it never decides a lookup). Clients should treat any value other than in_force and in_force_temporary as not in force."
+        "description": "Entry status. in_force; in_force_temporary (in force for a limited time); starts_soon (adopted, not yet in force); proposed (added in API 1.2.0: the official record shows the rule under consideration, not adopted; it never decides a lookup); expired (the expires date has passed; written at build time). Clients should treat any value other than in_force and in_force_temporary as not in force."
       },
       "AppliesAt": {
         "enum": [
