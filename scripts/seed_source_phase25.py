@@ -100,17 +100,23 @@ add(
     geo="Congreso de los Diputados, Madrid",
     rules={"recording": "prohibited"},
     summary=(
-        "The Congreso de los Diputados' page on access to the public galleries (Acceso a las tribunas de p\u00fablico), in its instructions for "
-        "groups attending plenary sessions, says that once they are in the parliamentary building they must refrain from taking photographs or "
-        "making recordings (\"se abstendr\u00e1n de tomar fotograf\u00edas o de realizar grabaciones\"). Smart glasses are not named. The line is "
-        "published in the group-attendance instructions; the page does not set out a separate rule for individual visitors."
+        "The Congreso de los Diputados' Reglamento (Art. 98.4) provides that nobody may make graphic or sound recordings "
+        "(\"grabaciones gráficas o sonoras\") inside the Chamber's premises without the corresponding credential, and that "
+        "recordings of sittings of parliamentary bodies also need the authorisation of the body's President. The Chamber's "
+        "page on access to the public galleries (Acceso a las tribunas de público), in its instructions for groups attending "
+        "plenary sessions, likewise says that once they are in the parliamentary building they must refrain from taking "
+        "photographs or making recordings (\"se abstendrán de tomar fotografías o de realizar grabaciones\"). Smart glasses are not named."
     ),
     status="in_force",
-    lifecycle_note=("Official text (Congreso de los Diputados, Acceso a las tribunas de p\u00fablico, read 2026-12-07): \"UNA VEZ SE ENCUENTREN EN SEDE "
-                    "PARLAMENTARIA SE ABSTENDR\u00c1N DE TOMAR FOTOGRAF\u00cdAS O DE REALIZAR GRABACIONES\"."),
-    source="https://www.congreso.es/es/cem/tribunas",
+    lifecycle_note=("Official text (Reglamento del Congreso, Art. 98.4, read 2026-12-07 on congreso.es/es/cem/tit4 and in the official PDF "
+                    "at congreso.es/webpublica/ficherosportal/reglam_congreso.pdf): \"Nadie podrá, sin la correspondiente credencial, realizar "
+                    "grabaciones gráficas o sonoras dentro de las dependencias de la Cámara.\" Official text (Acceso a las tribunas de público, "
+                    "read 2026-12-07): \"UNA VEZ SE ENCUENTREN EN SEDE PARLAMENTARIA SE ABSTENDRÁN DE TOMAR FOTOGRAFÍAS O DE REALIZAR GRABACIONES\"."),
+    source="https://www.congreso.es/es/cem/tit4",
     publisher="Congreso de los Diputados",
+    via="https://www.congreso.es/es/cem/tribunas",
 )
+
 add(
     name="Sveriges riksdag (photography rules in the Riksdag's premises)",
     id="sveriges-riksdag-photography-rules",

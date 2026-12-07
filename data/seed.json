@@ -1,9 +1,9 @@
 {
  "dataset": "OpenPlaceRules seed",
  "version": "0.2.0",
- "generated": "2026-12-07T13:39:14+0000",
+ "generated": "2026-12-07T13:56:59+0000",
  "notice": "Every entry is reported from a public source and is UNVERIFIED BY THE OWNER of the place. Not legal advice. Coordinates for multi-site entries are a representative point only; admin boundaries are simplified OpenStreetMap polygons.",
- "count": 716,
+ "count": 715,
  "entries": [
   {
    "id": "u-s-district-court-for-the-district-of-maryland",
@@ -124068,43 +124068,6 @@
    "retrieved": "2026-12-07"
   },
   {
-   "id": "disneyland-paris-theme-parks-rules",
-   "name": "Disneyland Paris (Disneyland Park and Disney Adventure World)",
-   "kind": "theme_park",
-   "scope": "venue",
-   "country": "FR",
-   "region": "Île-de-France",
-   "location": {
-    "lat": 48.87232,
-    "lng": 2.77571,
-    "precision": "landmark",
-    "geocode_query": "Disneyland Park, Chessy",
-    "radius_m": null,
-    "coordinates_source": null
-   },
-   "geometry": null,
-   "rules": {
-    "drones": "prohibited",
-    "recording": "restricted"
-   },
-   "zones": [],
-   "summary": "Disneyland Paris's official Theme Parks Rules (the French version is authoritative) say the following may not be brought into the Parks: telescopic poles, tripods, monopods or any extension accessories for electronic devices, including mobile phones, cameras and video equipment, if they exceed 20 cm when fully extended; any equipment or material that may disturb the visitor experience, pose a danger, or be used for photography or filming (commercial, journalistic or promotional purposes); and any recreational devices such as drones and remote control toys. Prohibited items must be disposed of before entry and cannot be recovered. Taking pictures with flashes or filming with lights in the attractions and shows is forbidden. Any picture, video, sound recording or photo taken by a visitor in the Parks may be used only for personal purposes; commercial use needs express prior written authorisation from Euro Disney Associés S.A.S. Smart glasses are not stated.",
-   "effective_or_reported_date": null,
-   "status": "in_force",
-   "effective_from": null,
-   "expires": null,
-   "temporary": false,
-   "lifecycle_note": "Official text (Theme Parks Rules, section 1.1, read 2026-12-07 on disneylandparis.com): \"Any recreational devices such as drones and remote control toys.\" and section 4.2: \"Any picture, video, sound recording or photo taken by a visitor in either of the Parks may be used only for personal purposes.\"",
-   "source": {
-    "url": "https://www.disneylandparis.com/en-gb/legal/theme-parks-rules/",
-    "publisher": "Disneyland Paris (Euro Disney Associés S.A.S.)",
-    "found_via": null,
-    "type": "official"
-   },
-   "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
-  },
-  {
    "id": "michelob-ultra-arena-mandalay-bay-las-vegas",
    "name": "Michelob ULTRA Arena, Mandalay Bay, Las Vegas",
    "kind": "venue",
@@ -126278,17 +126241,17 @@
     "recording": "prohibited"
    },
    "zones": [],
-   "summary": "The Congreso de los Diputados' page on access to the public galleries (Acceso a las tribunas de público), in its instructions for groups attending plenary sessions, says that once they are in the parliamentary building they must refrain from taking photographs or making recordings (\"se abstendrán de tomar fotografías o de realizar grabaciones\"). Smart glasses are not named. The line is published in the group-attendance instructions; the page does not set out a separate rule for individual visitors.",
+   "summary": "The Congreso de los Diputados' Reglamento (Art. 98.4) provides that nobody may make graphic or sound recordings (\"grabaciones gráficas o sonoras\") inside the Chamber's premises without the corresponding credential, and that recordings of sittings of parliamentary bodies also need the authorisation of the body's President. The Chamber's page on access to the public galleries (Acceso a las tribunas de público), in its instructions for groups attending plenary sessions, likewise says that once they are in the parliamentary building they must refrain from taking photographs or making recordings (\"se abstendrán de tomar fotografías o de realizar grabaciones\"). Smart glasses are not named.",
    "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": "Official text (Congreso de los Diputados, Acceso a las tribunas de público, read 2026-12-07): \"UNA VEZ SE ENCUENTREN EN SEDE PARLAMENTARIA SE ABSTENDRÁN DE TOMAR FOTOGRAFÍAS O DE REALIZAR GRABACIONES\".",
+   "lifecycle_note": "Official text (Reglamento del Congreso, Art. 98.4, read 2026-12-07 on congreso.es/es/cem/tit4 and in the official PDF at congreso.es/webpublica/ficherosportal/reglam_congreso.pdf): \"Nadie podrá, sin la correspondiente credencial, realizar grabaciones gráficas o sonoras dentro de las dependencias de la Cámara.\" Official text (Acceso a las tribunas de público, read 2026-12-07): \"UNA VEZ SE ENCUENTREN EN SEDE PARLAMENTARIA SE ABSTENDRÁN DE TOMAR FOTOGRAFÍAS O DE REALIZAR GRABACIONES\".",
    "source": {
-    "url": "https://www.congreso.es/es/cem/tribunas",
+    "url": "https://www.congreso.es/es/cem/tit4",
     "publisher": "Congreso de los Diputados",
-    "found_via": null,
+    "found_via": "https://www.congreso.es/es/cem/tribunas",
     "type": "official"
    },
    "verification": "reported, unverified by owner",

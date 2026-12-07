@@ -180,37 +180,43 @@ add(
 )
 
 # ---------------- Theme park ----------------
-add(
-    name="Disneyland Paris (Disneyland Park and Disney Adventure World)",
-    id="disneyland-paris-theme-parks-rules",
-    kind="theme_park", scope="venue", country="FR", region="Île-de-France",
-    geo="Disneyland Park, Chessy",
-    rules={"drones": "prohibited", "recording": "restricted"},
-    summary=(
-        "Disneyland Paris's official Theme Parks Rules (the French version is authoritative) say the following may not be brought into "
-        "the Parks: telescopic poles, tripods, monopods or any extension accessories for electronic devices, including mobile phones, "
-        "cameras and video equipment, if they exceed 20 cm when fully extended; any equipment or material that may disturb the visitor "
-        "experience, pose a danger, or be used for photography or filming (commercial, journalistic or promotional purposes); and any "
-        "recreational devices such as drones and remote control toys. Prohibited items must be disposed of before entry and cannot be "
-        "recovered. Taking pictures with flashes or filming with lights in the attractions and shows is forbidden. Any picture, video, "
-        "sound recording or photo taken by a visitor in the Parks may be used only for personal purposes; commercial use needs express "
-        "prior written authorisation from Euro Disney Associ\u00e9s S.A.S. Smart glasses are not stated."
-    ),
-    status="in_force",
-    lifecycle_note=(
-        "Official text (Theme Parks Rules, section 1.1, read 2026-12-07 on disneylandparis.com): \"Any recreational devices such as "
-        "drones and remote control toys.\" and section 4.2: \"Any picture, video, sound recording or photo taken by a visitor in either "
-        "of the Parks may be used only for personal purposes.\""
-    ),
-    source="https://www.disneylandparis.com/en-gb/legal/theme-parks-rules/",
-    publisher="Disneyland Paris (Euro Disney Associ\u00e9s S.A.S.)",
-)
+# Unpublished 2026-12-07: the official Theme Parks Rules page at
+# https://www.disneylandparis.com/en-gb/legal/theme-parks-rules/ (and the French
+# reglement-interieur page) redirects to a waiting room; no official disneylandparis.com
+# page or PDF of the park rules could be read. Secondary sources were not used, and
+# with no verifiable official text left the entry was removed from data/seed.json.
+# add(
+#     name="Disneyland Paris (Disneyland Park and Disney Adventure World)",
+#     id="disneyland-paris-theme-parks-rules",
+#     kind="theme_park", scope="venue", country="FR", region="Île-de-France",
+#     geo="Disneyland Park, Chessy",
+#     rules={"drones": "prohibited", "recording": "restricted"},
+#     summary=(
+#         "Disneyland Paris's official Theme Parks Rules (the French version is authoritative) say the following may not be brought into "
+#         "the Parks: telescopic poles, tripods, monopods or any extension accessories for electronic devices, including mobile phones, "
+#         "cameras and video equipment, if they exceed 20 cm when fully extended; any equipment or material that may disturb the visitor "
+#         "experience, pose a danger, or be used for photography or filming (commercial, journalistic or promotional purposes); and any "
+#         "recreational devices such as drones and remote control toys. Prohibited items must be disposed of before entry and cannot be "
+#         "recovered. Taking pictures with flashes or filming with lights in the attractions and shows is forbidden. Any picture, video, "
+#         "sound recording or photo taken by a visitor in the Parks may be used only for personal purposes; commercial use needs express "
+#         "prior written authorisation from Euro Disney Associ\u00e9s S.A.S. Smart glasses are not stated."
+#     ),
+#     status="in_force",
+#     lifecycle_note=(
+#         "Official text (Theme Parks Rules, section 1.1, read 2026-12-07 on disneylandparis.com): \"Any recreational devices such as "
+#         "drones and remote control toys.\" and section 4.2: \"Any picture, video, sound recording or photo taken by a visitor in either "
+#         "of the Parks may be used only for personal purposes.\""
+#     ),
+#     source="https://www.disneylandparis.com/en-gb/legal/theme-parks-rules/",
+#     publisher="Disneyland Paris (Euro Disney Associ\u00e9s S.A.S.)",
+# )
+#
+# # ---------------- Las Vegas arenas (CES week venues) ----------------
+# LV_MGM = ("No bags or backpacks are permitted except small personal items. Prohibited items include cameras with interchangeable/"
+#           "detachable lens or external flash (no professional photography); audio/visual recording devices (the list names GoPro, "
+#           "Google Glass and Spectacles); selfie sticks, tripods and monopods; laptops, tablets and two-way radios; and drones without "
+#           "prior written consent from Arena Management.")
 
-# ---------------- Las Vegas arenas (CES week venues) ----------------
-LV_MGM = ("No bags or backpacks are permitted except small personal items. Prohibited items include cameras with interchangeable/"
-          "detachable lens or external flash (no professional photography); audio/visual recording devices (the list names GoPro, "
-          "Google Glass and Spectacles); selfie sticks, tripods and monopods; laptops, tablets and two-way radios; and drones without "
-          "prior written consent from Arena Management.")
 add(
     name="Michelob ULTRA Arena, Mandalay Bay, Las Vegas",
     id="michelob-ultra-arena-mandalay-bay-las-vegas",
