@@ -23,6 +23,8 @@ const EXPECT = {
   'ces-2027-at-the-venetian-exhibit-suites-show-rules': ['2027-01-06', '2027-01-09'],
   'ces-2027-at-the-fontainebleau-las-vegas-show-rules': ['2027-01-06', '2027-01-08'],
   'ces-2027-at-wynn-and-encore-hospitality-suites': ['2027-01-06', '2027-01-09'],
+  'times-square-new-years-eve-viewing-areas-dec-2026': ['2026-12-31', '2027-01-01'],
+  'nrf-2027-retails-big-show-javits-rules': ['2027-01-10', '2027-01-12'],
   'sundance-film-festival-2027-boulder-theatre-rules': ['2027-01-21', '2027-01-31'],
   'dakar-rally-2027-service-team-regulations': ['2027-01-09', '2027-01-23'],
   'wef-2027-davos-airspace-restrictions': ['2027-01-15', null],                              // no end date is published

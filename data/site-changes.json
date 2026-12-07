@@ -2,6 +2,24 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2026-12-08",
+      "id": "expansion-batch-6-councils-events-uk-heritage",
+      "title": "Added 13 entries: Waverley, Bayside, Frankston, Glen Eira and Wyndham leisure rules; Sydney Cricket Ground; Times Square at New Year and NRF 2027; Hampton Court, Kensington Palace, National Trust, Kew and Cadw",
+      "summary": "Thirteen entries, each from the body's own page or minutes read on 7 Dec 2026. Waverley Council (NSW) resolved on 17 Nov 2026 to prohibit the use of smart glasses in Council facilities, beaches and parks, with an enforcement policy still to be written. Bayside Council (NSW) and Frankston City Council (Victoria) resolved to review or investigate restrictions; both are listed as proposed. Glen Eira Leisure and WynActive (Wyndham) name smart glasses in their conditions of entry. The Sydney Cricket Ground bars smart glasses in and around sensitive areas such as change rooms and toilets. For the turn of the year, Times Square's New Year's Eve FAQ lists drones among items not permitted in the viewing areas, and NRF's Big Show (10 to 12 Jan 2027, Javits Center) bars photographing, videotaping or transmitting the event without written approval; both lapse after the event. In the UK, Historic Royal Palaces' Hampton Court and Kensington pages, the National Trust's photography and filming page, Kew's visitor rules and Cadw's drone policy add to the English Heritage entries. Data is informational, not legal advice.",
+      "links": [
+        "/p/waverley-council-smart-glasses-resolution/",
+        "/p/bayside-council-nsw-smart-glasses-review/",
+        "/p/frankston-city-council-smart-glasses-review/",
+        "/p/glen-eira-leisure-centre-rules/",
+        "/p/wynactive-wyndham-conditions-of-entry/",
+        "/p/sydney-cricket-ground-conditions-of-entry/",
+        "/p/times-square-new-years-eve-viewing-areas-dec-2026/",
+        "/p/hampton-court-palace-photography-and-drones/",
+        "/p/cadw-scheduled-monuments-drone-policy/",
+        "/recent/"
+      ]
+    },
+    {
       "date": "2026-12-07",
       "id": "audit-followup-disney-sundance-congreso",
       "title": "Unpublished the Disneyland Paris entry; clarified the Congreso recording rule",

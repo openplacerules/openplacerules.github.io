@@ -2352,5 +2352,65 @@
   "lat": 48.20809,
   "lng": 16.35846,
   "osm_name": "Parlament, 3, Dr.-Karl-Renner-Ring, Regierungsviertel, Katastralgemeinde Innere Stadt, Innere Stadt, Wien, 1010, \u00d6sterreich"
+ },
+ "Waverley Council, Bondi Junction, New South Wales, Australia": {
+  "lat": -33.89331,
+  "lng": 151.25658,
+  "osm_name": "Waverley Council Chambers, Paul Street, Bondi Junction, Eastern Suburbs, Sydney, New South Wales, 2022, Australia"
+ },
+ "Bayside Council, Rockdale, New South Wales, Australia": null,
+ "Frankston City Council, Frankston, Victoria, Australia": null,
+ "Glen Eira Sports and Aquatic Centre, Caulfield South, Victoria, Australia": null,
+ "AquaPulse, Werribee, Victoria, Australia": null,
+ "Sydney Cricket Ground, Moore Park, New South Wales, Australia": {
+  "lat": -33.89142,
+  "lng": 151.22475,
+  "osm_name": "Sydney Cricket Ground, Driver Avenue, Moore Park, Sydney, New South Wales, 2021, Australia"
+ },
+ "Times Square, New York, New York": {
+  "lat": 40.75701,
+  "lng": -73.98597,
+  "osm_name": "Times Square, Manhattan Community Board 5, Manhattan, New York County, New York, 10036, United States"
+ },
+ "Jacob K. Javits Convention Center, New York, New York": {
+  "lat": 40.75836,
+  "lng": -74.00221,
+  "osm_name": "Jacob K. Javits Convention Center, 429, 11th Avenue, Hudson Yards, Manhattan Community Board 4, Manhattan, New York County, New York, 10001, United States"
+ },
+ "Hampton Court Palace, East Molesey, Surrey, United Kingdom": null,
+ "Kensington Palace, London, United Kingdom": {
+  "lat": 51.50509,
+  "lng": -0.18763,
+  "osm_name": "Kensington Palace, Palace Avenue, South Kensington, Royal Borough of Kensington and Chelsea, Greater London, England, W8 4PX, United Kingdom"
+ },
+ "Royal Botanic Gardens, Kew, Richmond, London, United Kingdom": {
+  "lat": 51.48329,
+  "lng": -0.29309,
+  "osm_name": "The Orangery, Kew Green, Kew, London Borough of Richmond upon Thames, Greater London, England, TW9 3AB, United Kingdom"
+ },
+ "Rockdale, New South Wales, Australia": {
+  "lat": -33.95426,
+  "lng": 151.14037,
+  "osm_name": "Rockdale, St George, Sydney, New South Wales, 2216, Australia"
+ },
+ "Frankston, Victoria, Australia": {
+  "lat": -38.14571,
+  "lng": 145.12637,
+  "osm_name": "Frankston, Victoria, 3199, Australia"
+ },
+ "Glen Eira Sports and Aquatic Centre": {
+  "lat": -37.91584,
+  "lng": 145.06086,
+  "osm_name": "Glen Eira Sports and Aquatic Centre, 200, East Boundary Road, Bentleigh East, Melbourne, Victoria, 3165, Australia"
+ },
+ "Werribee Outdoor Pool": {
+  "lat": -37.90609,
+  "lng": 144.65186,
+  "osm_name": "Werribee Outdoor Pool, Werribee River Trail, Werribee, Melbourne, Victoria, 3030, Australia"
+ },
+ "Hampton Court Palace": {
+  "lat": 51.40368,
+  "lng": -0.3377,
+  "osm_name": "Hampton Court Palace, The Broad Walk, Hampton Wick, London Borough of Richmond upon Thames, Greater London, England, KT8 9AP, United Kingdom"
  }
 }
