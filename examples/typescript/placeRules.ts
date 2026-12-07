@@ -17,6 +17,15 @@
 //     they are returned in `ignored` so you can show them as context;
 //   - "unknown" means no in-force entry covers the point. It is not "not listed, so allowed". Never treat it as allowed.
 //
+// Every "unknown" says why, in r.reason (machine-readable; null when the answer is allowed/restricted/prohibited):
+//   "tile_not_listed"  the index (near/index.json) loaded and does not list the point's 1°x1° tile: the registry has nothing
+//                      there. r.index has the index version and generatedAt. Not retryable.
+//   "lookup_error"     a file needed for the answer could not be read after retries (network, 5xx, bad JSON, or a tile the
+//                      index lists answering 404). r.retryable is true, r.error says what failed.
+//   "no_matching_rule" the tile loaded and no in-force rule covers the point (proposed or ended entries are in `ignored`).
+// The client reads near/index.json first and requests only tiles it lists. If the index cannot be read it requests no tile
+// at all and returns unknown with "lookup_error". Network errors no longer throw: they come back as that result.
+//
 // Advisory only. Information only, not legal advice or permission. Law and signs on site come first.
 // Code: MIT (The OpenPlaceRules contributors). Data: ODbL-1.0, credit "OpenPlaceRules" and keep source links.
 
@@ -42,10 +51,23 @@ export interface RuleMatch {
   site?: string;
 }
 
+/** Why an answer is "unknown". Never null when the answer is "unknown"; always null otherwise. */
+export type UnknownReason = "tile_not_listed" | "lookup_error" | "no_matching_rule";
+
 export interface PlaceRulesAnswer {
   query: { lat: number; lng: number; activity: Activity; date: string };
   /** "unknown" = no in-force entry covers this point. It does NOT mean allowed. */
   answer: Value | "unknown";
+  /** Why the answer is unknown (null for allowed / restricted / prohibited). */
+  reason: UnknownReason | null;
+  /** True for "lookup_error": the same call may succeed later. */
+  retryable: boolean;
+  /** The point's own 1°x1° tile key, "floor(lat)/floor(lng)". */
+  tile: string;
+  /** Version and generation time of near/index.json as read; null when the index could not be read. */
+  index: { version: string | null; generatedAt: string | null } | null;
+  /** What failed, for "lookup_error"; otherwise null. */
+  error: string | null;
   decidedBy: "owner_verified" | "reported" | null;
   /** The entry that decided the answer, or null. */
   decidingEntry: RuleMatch | null;
@@ -173,7 +195,7 @@ async function getJson(f: typeof fetch, url: string): Promise<Json | null> {
     try {
       const res = await f(url, { headers: { Accept: "application/json" } });
       if (res.status === 404) return null; // empty tiles are not published
-      if (res.ok) return res.json() as Promise<Json>;
+      if (res.ok) return await (res.json() as Promise<Json>); // a body that is not JSON is retried like a network error
       last = new Error(`OpenPlaceRules: HTTP ${res.status} for ${url}`);
       if (res.status < 500 || res.status > 599) throw last;
     } catch (e) {
@@ -185,14 +207,40 @@ async function getJson(f: typeof fetch, url: string): Promise<Json | null> {
   }
   throw last;
 }
-async function cached(cache: Map<string, unknown>, key: string, load: () => Promise<Json>): Promise<Json> {
-  if (!cache.has(key)) cache.set(key, load());
-  return cache.get(key) as Promise<Json>;
+
+/** A file the answer depends on could not be read (after retries). Never turned into "allowed". */
+class LookupFailed extends Error {}
+
+/** Cached GET of a file that must exist. 404, network, 5xx and parse failures throw LookupFailed and are not cached. */
+async function load(cache: Map<string, unknown>, key: string, f: typeof fetch, url: string, what: string): Promise<Json> {
+  if (!cache.has(key)) {
+    cache.set(key, (async () => {
+      let body: Json | null;
+      try { body = await getJson(f, url); } catch (e) { throw new LookupFailed(`${what}: ${e instanceof Error ? e.message : String(e)}`); }
+      if (body == null) throw new LookupFailed(`${what}: HTTP 404`);
+      return body;
+    })());
+  }
+  try { return await (cache.get(key) as Promise<Json>); } catch (e) { cache.delete(key); throw e; }
 }
 
 const defaultCache = new Map<string, unknown>();
 
-/** "Can I <activity> here?" for a point, with the official source link. Throws on bad input or network errors. */
+const UNKNOWN_TEXT: Record<UnknownReason, string> = {
+  no_matching_rule: "No in-force rule in this registry covers this point. Unknown does not mean allowed; local law and on-site signs still apply.",
+  tile_not_listed: "The registry lists nothing in this 1 degree tile (the index does not list it). Unknown does not mean allowed; local law and on-site signs still apply.",
+  lookup_error: "The registry could not be read, so nothing is known about this point. Retry later. Unknown does not mean allowed; local law and on-site signs still apply.",
+};
+
+function unknownAnswer(query: PlaceRulesAnswer["query"], tile: string, index: PlaceRulesAnswer["index"], reason: UnknownReason, error: string | null): PlaceRulesAnswer {
+  return {
+    query, answer: "unknown", reason, retryable: reason === "lookup_error", tile, index, error,
+    decidedBy: null, decidingEntry: null, source: null, explanation: UNKNOWN_TEXT[reason], confidence: "none",
+    matches: [], ignored: [], disclaimer: DISCLAIMER, terms: TERMS_URL,
+  };
+}
+
+/** "Can I <activity> here?" for a point, with the official source link. Throws only on bad input; a failed lookup comes back as an unknown answer with reason "lookup_error". */
 export async function checkPlaceRules(opts: Options): Promise<PlaceRulesAnswer> {
   const lat = Number(opts.lat), lng = Number(opts.lng);
   const activity: Activity = opts.activity ?? "recording";
@@ -203,18 +251,35 @@ export async function checkPlaceRules(opts: Options): Promise<PlaceRulesAnswer> 
   const cache = opts.cache ?? defaultCache;
   const today = opts.date ?? new Date().toISOString().slice(0, 10);
 
-  // 1. Candidate ids from the tile around the point and its 8 neighbours. Chains and operators are candidates
-  //    only where the tile says a listed site matched (match === "site"), never from a representative point.
-  const tiles = await Promise.all(tileKeys(lat, lng).map((k) => cached(cache, `${base}/near/${k}`, () => getJson(f, `${base}/near/${k}.json`))));
-  const ids = new Set<string>();
-  for (const t of tiles) for (const p of (t && t.places) || []) {
-    if (!p.rules || !p.rules[activity]) continue;
-    if (p.applies_at === "own_sites" && p.match !== "site") continue;
-    ids.add(p.id);
-  }
+  const query = { lat, lng, activity, date: today };
+  const own = `${Math.min(89, Math.floor(lat))}/${((((Math.floor(lng) + 180) % 360) + 360) % 360) - 180}`;
+  let index: PlaceRulesAnswer["index"] = null;
+  let listed: Set<string>;
+  let places: Json[];
+  try {
+    // 0. The index first: only tiles it lists are ever requested. If it cannot be read, nothing else is requested.
+    const idx = await load(cache, `${base}/near/index`, f, `${base}/near/index.json`, "near/index.json");
+    if (!Array.isArray(idx.tiles)) { cache.delete(`${base}/near/index`); throw new LookupFailed("near/index.json: no tiles list"); }
+    index = { version: idx.version ?? null, generatedAt: idx.generated_at ?? null };
+    listed = new Set<string>(idx.tiles);
 
-  // 2. Full record of each candidate (geometry, listed sites, reach, source) and the point test.
-  const places = await Promise.all([...ids].map((id) => cached(cache, `${base}/places/${id}`, () => getJson(f, `${base}/places/${encodeURIComponent(id)}.json`))));
+    // 1. Candidate ids from the listed tiles around the point and its 8 neighbours. Chains and operators are candidates
+    //    only where the tile says a listed site matched (match === "site"), never from a representative point.
+    const keys = tileKeys(lat, lng).filter((k) => listed.has(k));
+    const tiles = await Promise.all(keys.map((k) => load(cache, `${base}/near/${k}`, f, `${base}/near/${k}.json`, `near/${k}.json (listed in the index)`)));
+    const ids = new Set<string>();
+    for (const t of tiles) for (const p of (t && t.places) || []) {
+      if (!p.rules || !p.rules[activity]) continue;
+      if (p.applies_at === "own_sites" && p.match !== "site") continue;
+      ids.add(p.id);
+    }
+
+    // 2. Full record of each candidate (geometry, listed sites, reach, source) and the point test.
+    places = await Promise.all([...ids].map((id) => load(cache, `${base}/places/${id}`, f, `${base}/places/${encodeURIComponent(id)}.json`, `places/${id}.json`)));
+  } catch (e) {
+    if (e instanceof LookupFailed) return unknownAnswer(query, own, index, "lookup_error", e.message);
+    throw e;
+  }
   const found: { e: Json; m: RuleMatch }[] = [];
   for (const file of places) {
     const e = file && file.place;
@@ -259,14 +324,19 @@ export async function checkPlaceRules(opts: Options): Promise<PlaceRulesAnswer> 
     : top.m.match === "site" ? "medium-low (near a listed site of a chain or operator)"
     : "medium (inside a mapped boundary; reported, unverified by owner)";
 
+  const reason: UnknownReason | null = top ? null : listed.has(own) ? "no_matching_rule" : "tile_not_listed";
   return {
-    query: { lat, lng, activity, date: today },
+    query,
     answer: top ? top.m.value : "unknown",
+    reason,
+    retryable: false,
+    tile: own,
+    index,
+    error: null,
     decidedBy: top ? (owner.length ? "owner_verified" : "reported") : null,
     decidingEntry: top ? top.m : null,
     source: top ? top.m.source : null,
-    explanation: top ? `${top.m.name}: ${top.m.summary ?? top.m.value}`
-      : "No in-force rule in this registry covers this point. Unknown does not mean allowed; local law and on-site signs still apply.",
+    explanation: top ? `${top.m.name}: ${top.m.summary ?? top.m.value}` : UNKNOWN_TEXT[reason as UnknownReason],
     confidence,
     matches: live.slice().sort(byStrength).map((x) => x.m),
     ignored: found.filter((x) => !live.includes(x)).sort(byStrength).map((x) => x.m),
@@ -278,6 +348,7 @@ export async function checkPlaceRules(opts: Options): Promise<PlaceRulesAnswer> 
 /** One line for a heads-up, speech or a small display. Always carries the source (when known) and the disclaimer. */
 export function describe(r: PlaceRulesAnswer): string {
   const what = r.query.activity.replace("_", " ");
+  if (r.answer === "unknown" && r.reason === "lookup_error") return `Could not check ${what} rules here (lookup failed, retry later; unknown, not the same as allowed). Informational, not legal advice.`;
   if (r.answer === "unknown") return `No published ${what} rule found here (unknown, not the same as allowed). Informational, not legal advice.`;
   return `${r.decidingEntry?.name}, ${what}: ${r.answer}. Source: ${r.source}. Informational, not legal advice.`;
 }

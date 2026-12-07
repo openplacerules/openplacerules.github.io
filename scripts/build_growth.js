@@ -752,8 +752,12 @@ curl -s ${B}/places/${exId}.json
 # Everything in one jurisdiction (lower-case code)
 curl -s ${B}/countries/th.json
 
-# The 1x1 degree tile around Amsterdam (lat 52.37, lng 4.89 -> 52/4)
-curl -s ${B}/near/52/4.json
+# Which tiles exist: read this first, request only tiles it lists (tiles with nothing in them are 404)
+curl -s ${B}/near/index.json | head -c 300
+
+# The 1x1 degree tile around Amsterdam (lat 52.37, lng 4.89 -> 52/4). Only if the index lists "52/4";
+# a 404 for a listed tile is an error, not "nothing here".
+curl -sf ${B}/near/52/4.json
 
 # CORS: GitHub Pages sends Access-Control-Allow-Origin: *
 curl -sI ${B}/places.json | grep -i -E '^(access-control-allow-origin|content-type):'`;
@@ -766,16 +770,26 @@ function km(a, b, c, d) {
   return 12742 * Math.asin(Math.sqrt(x));
 }
 
+// Any failure throws: a missing file must never read as "nothing here".
+async function getJson(url) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(\`\${url}: HTTP \${r.status}\`);
+  return r.json();
+}
+
 async function nearest(lat, lng, n = 5) {
+  // 1. The index lists every published tile. If it cannot be read, stop: request no tile.
+  const listed = new Set((await getJson(\`\${BASE}/near/index.json\`)).tiles);
   const y = Math.floor(lat), x = Math.floor(lng), urls = [];
   for (const dy of [-1, 0, 1]) for (const dx of [-1, 0, 1]) {
     if (y + dy < -90 || y + dy > 89) continue;
-    urls.push(\`\${BASE}/near/\${y + dy}/\${wrap(x + dx)}.json\`);
+    const key = \`\${y + dy}/\${wrap(x + dx)}\`;
+    if (listed.has(key)) urls.push(\`\${BASE}/near/\${key}.json\`); // not listed = published nowhere = nothing there
   }
-  // Empty tiles are not published, so a 404 just means "nothing there".
-  const tiles = await Promise.all(urls.map((u) => fetch(u).then((r) => (r.ok ? r.json() : null))));
+  // 2. A listed tile that fails to load is an error, not "nothing there".
+  const tiles = await Promise.all(urls.map(getJson));
   const byId = new Map();
-  for (const t of tiles) if (t) for (const p of t.places) if (p.lat != null) byId.set(p.id, p);
+  for (const t of tiles) for (const p of t.places) if (p.lat != null) byId.set(p.id, p);
   return [...byId.values()]
     .map((p) => ({ ...p, km: km(lat, lng, p.lat, p.lng) }))
     .sort((a, b) => a.km - b.km)
@@ -786,18 +800,13 @@ nearest(52.3600, 4.8852).then((list) => {
   for (const p of list) console.log(p.km.toFixed(1) + ' km', p.name, JSON.stringify(p.rules));
 });`;
   const py = `# Python 3, standard library only.
-import json, math, urllib.error, urllib.request
+import json, math, urllib.request
 
 BASE = "${B}"
 
-def get(url):
-    try:
-        with urllib.request.urlopen(url, timeout=20) as r:
-            return json.load(r)
-    except urllib.error.HTTPError as e:
-        if e.code == 404:  # empty tiles are not published
-            return None
-        raise
+def get(url):  # raises on any failure, 404 included: a missing file must never read as "nothing here"
+    with urllib.request.urlopen(url, timeout=20) as r:
+        return json.load(r)
 
 def km(a, b, c, d):
     r = math.pi / 180
@@ -805,14 +814,17 @@ def km(a, b, c, d):
     return 12742 * math.asin(math.sqrt(x))
 
 def nearest(lat, lng, n=5):
+    listed = set(get(f"{BASE}/near/index.json")["tiles"])  # read first; if this fails, stop (no tile is requested)
     y, x = math.floor(lat), math.floor(lng)
     seen = {}
     for dy in (-1, 0, 1):
         for dx in (-1, 0, 1):
             if not -90 <= y + dy <= 89:
                 continue
-            tile = get(f"{BASE}/near/{y + dy}/{(x + dx + 180) % 360 - 180}.json")
-            for p in (tile or {}).get("places", []):
+            key = f"{y + dy}/{(x + dx + 180) % 360 - 180}"
+            if key not in listed:  # not listed = published nowhere = nothing there; do not request it
+                continue
+            for p in get(f"{BASE}/near/{key}.json")["places"]:  # a listed tile that fails is an error, not "nothing"
                 if p["lat"] is not None:
                     seen[p["id"]] = p
     return sorted(seen.values(), key=lambda p: km(lat, lng, p["lat"], p["lng"]))[:n]
@@ -849,12 +861,29 @@ for p in nearest(13.7500, 100.4913):  # Bangkok
 <h2 id="tiles">Near tiles</h2>
 <ul><li>A tile is keyed by <code>lat = floor(latitude)</code> and <code>lng = floor(longitude)</code>, and covers <code>[lat, lat+1) × [lng, lng+1)</code>. For example, Bangkok (13.75, 100.49) is <a href="../api/v1/near/13/100.json"><code>/near/13/100.json</code></a> and Sydney (−33.87, 151.21) is <code>/near/-34/151.json</code>.</li>
 <li>An entry is listed in the tile that holds its map point (<code>"match": "point"</code>) and in every tile its circle or polygon touches (<code>"match": "area"</code>). An area match means "may apply here": fetch the place file and test its geometry for an exact answer.</li>
-<li>For the nearest places, read the tile and its 8 neighbours (lng wraps at ±180). Each tile lists the neighbours that exist. Empty tiles are not published and return 404. <a href="../api/v1/near/index.json"><code>near/index.json</code></a> is a small list of every published tile key (<code>"13/100"</code>, ...) plus <code>url_template</code>, <code>tile_size</code>, <code>count</code> and <code>generated_at</code>, so an app can skip tiles that do not exist.</li>
+<li>For the nearest places, read the tile and its 8 neighbours (lng wraps at ±180). Each tile lists the neighbours that exist. Empty tiles are not published and return 404. <a href="../api/v1/near/index.json"><code>near/index.json</code></a> is a small list of every published tile key (<code>"13/100"</code>, ...) plus <code>version</code>, <code>url_template</code>, <code>tile_size</code>, <code>count</code> and <code>generated_at</code>. <b>Read it first and request only tiles it lists</b>: a tile it does not list has nothing in it, and a 404 for a tile it does list is an error, never "nothing here" (see <a href="#unknown">When the answer is unknown</a>).</li>
 <li>Entries with no point and no area (exam boards, nationwide rules) are in no tile; get them from <code>/countries/{cc}.json</code>.</li>
 <li>Chains and operators (<code>"applies_at": "own_sites"</code>) are in a tile's <code>places</code> only where one of their listed sites lies (<code>"match": "site"</code>, with the site's <code>lat</code>/<code>lng</code> and a <code>site</code> object). If they have no listed sites, their representative point puts them in the tile's separate <code>operators</code> list. Show those as “Chains and operators with rules here” and never use them to decide what applies across an area. A tile can now have <code>"count": 0</code> when it holds only operators.</li></ul>
 <h2 id="chains-and-operators">Chains, operators and the <code>applies_at</code> field (API 1.2.0)</h2>
 <p>Some entries cover many sites but carry one representative point: a theatre group, a members' club, a gym chain, a court or school system, exam rooms. Their rules apply only at their own sites, not across the city around that point. Every place record now has <code>applies_at</code>: <code>"area"</code> (a venue point, a mapped circle or polygon, or an area-wide law) or <code>"own_sites"</code>, and <code>sites</code>: the sites an official page names, each <code>{name, address, lat, lng, address_source, outline}</code>. Coordinates are the ones the official page publishes where it gives them, otherwise an OpenStreetMap geocode of the printed address; the place file's <code>sites[].coordinates_source</code> says which, and its <code>site_list</code> gives the list page and retrieval date. A site with <code>"outline": true</code> (e.g. a named park) is matched by containment in its mapped outline (<code>sites[].geometry</code> in the place file, © OpenStreetMap contributors); other sites count within ${core.SITE_REACH_M} m of their point. Chains without listed sites never match a point. Right now ${entries.filter(core.isOwnSites).length} entries are <code>own_sites</code> and ${entries.filter((e) => core.isOwnSites(e) && core.sitesOf(e).length).length} of them list sites. <code>GET /api/check</code> and the MCP tool count them only at a listed site (<code>"match": "site"</code>) and list the rest under <code>chains_and_operators</code>, which never decides the answer. All fields are additions: existing fields keep their meaning.</p>
 <h2 id="reach">Reach of a single venue (API 1.3.0)</h2><p>An entry for one venue that has a map point but no mapped circle or polygon counts for nearby lookups within <b>${core.DEFAULT_REACH_M.venue} m</b> of its point (it was 1 km before 30 Nov 2026). An entry reaches further only when its own source defines a larger area: then <code>location.reach_m</code> gives the reach and <code>location.reach_source</code> quotes the part of the source that defines the area and says how the reach was kept inside it (${entries.filter((e) => e.location && e.location.reach_m && e.location.reach_source).length} entries today, airports whose source names the airport premises or a flight restriction zone). Mapped circles and polygons are unchanged.</p>
+<h2 id="unknown">When the answer is unknown (API 1.4.0)</h2>
+<p><code>unknown</code> never means allowed. Since API 1.4.0 every client that answers a point question says <b>why</b> it is unknown, in a machine-readable <code>reason</code> (<code>null</code> when the answer is <code>allowed</code>, <code>restricted</code> or <code>prohibited</code>). The fields are additive; existing fields are unchanged.</p>
+<table><tr><th><code>reason</code></th><th>Meaning</th><th><code>retryable</code></th></tr>
+<tr><td><code>tile_not_listed</code></td><td><code>near/index.json</code> loaded and does not list the point's tile, so the registry has nothing there. The result carries the index <code>version</code> and <code>generated_at</code>.</td><td>false</td></tr>
+<tr><td><code>lookup_error</code></td><td>A file the answer needs could not be read after 3 tries (network error, 5xx, unparseable JSON, a tile the index lists answering 404, or the index itself unreadable). <code>error</code> says what failed.</td><td>true</td></tr>
+<tr><td><code>no_matching_rule</code></td><td>The tile loaded and no in-force rule covers the point. Proposed, not-yet-in-force and ended entries are in <code>ignored</code> and never decide.</td><td>false</td></tr></table>
+<ul><li><b>No blind fetches.</b> Clients read <code>near/index.json</code> first and request only the tiles it lists. If the index cannot be read they request no tile at all and return <code>unknown</code> with <code>lookup_error</code>. A missing file is never read as "nothing here".</li>
+<li><b>Fixture test, the same in every client.</b> Same coordinate, same HTTP 404 tile response, only the index changes: the index lists the tile, so the 404 is a <code>lookup_error</code>; the index does not list it, so <code>tile_not_listed</code> (with the index version, and no tile requested); the index is unreadable, so <code>lookup_error</code> and no tile request. Python, TypeScript, Kotlin and Swift share <a href="${REPO}/blob/main/examples/test/unknown_reason_fixtures.json"><code>examples/test/unknown_reason_fixtures.json</code></a>.</li>
+<li><b>The MCP tool</b> <code>check_place_rules</code> and the hosted <code>/api/check</code> hold the whole registry, so they return <code>no_matching_rule</code> (and <code>lookup_error</code> when the MCP server could only read its bundled snapshot; the next call retries the live registry). They have no tile index and never return <code>tile_not_listed</code>.</li></ul>
+<p>Result shape (Python names; TypeScript uses camelCase; Kotlin and Swift return a <code>LookupResult</code> from <code>lookup()</code>):</p>
+<pre>{ "answer": "unknown",
+  "reason": "tile_not_listed",          // or "lookup_error" or "no_matching_rule"; null when the answer is not unknown
+  "retryable": false,                    // true only for lookup_error
+  "tile": "51/-1",                       // the point's own tile
+  "index": { "version": "v1", "generated_at": "2026-12-07T01:02:03.000Z" },   // null if the index could not be read
+  "error": null,                         // what failed, for lookup_error
+  "explanation": "...", "matches": [], "ignored": [], "source": null, "disclaimer": "..." }</pre>
 <h2 id="status">Status values</h2><p><code>status</code> is one of <code>in_force</code>, <code>in_force_temporary</code>, <code>starts_soon</code> (adopted, not yet in force), <code>proposed</code> (new in API 1.2.0: the official record shows the rule under consideration, not adopted; ${entries.filter((e) => e.status === 'proposed').length} entries today) or <code>expired</code> (the <code>expires</code> date has passed; written at build time). Only in-force entries decide a lookup. Treat any other value as not in force.</p>
 <h2>curl</h2><pre data-example="curl">${esc(curl)}</pre>
 <h2>JavaScript (fetch)</h2><p class="muted">Works in browsers and Node 18+.</p><pre data-example="js">${esc(js)}</pre>
@@ -863,7 +892,7 @@ for p in nearest(13.7500, 100.4913):  # Bangkok
 <p>Smart-glasses and camera apps can check the registry just before the wearer starts capturing, recording or streaming, and show an advisory heads-up with the source link. The check never blocks anything: the wearer stays in control. Two single-file helpers, no key and no server of ours, read the near tiles and the place files and apply the same point rules as the MCP tool (circles, polygons, listed sites of chains, only in-force entries):</p>
 <ul><li><a href="${REPO}/tree/main/examples/swift"><b>Swift</b></a> (<code>examples/swift/OpenPlaceRules.swift</code>): <code>try await OpenPlaceRules.check(lat:lon:radiusMeters:)</code>, <code>URLSession</code> + <code>Codable</code>, iOS 15+. Copy the file into your Xcode project.</li>
 <li><a href="${REPO}/tree/main/examples/kotlin"><b>Kotlin</b></a> (<code>examples/kotlin/OpenPlaceRules.kt</code>): <code>OpenPlaceRules.check(lat, lon, radiusMeters)</code>, <code>HttpURLConnection</code> + <code>org.json</code> (built into Android). Call it off the main thread.</li></ul>
-<p>Both return <code>PlaceRule</code> values with the name, the <code>camera_glasses</code>, <code>recording</code> and <code>ai_capture</code> statuses (<code>null</code> = unspecified, never allowed), the source URL, the distance in metres, and <code>appliesHere</code> (true when the point is inside the entry's area or reach, or at a listed site). Each folder has a short "before you start recording" example that only warns.</p>
+<p><code>check()</code> returns the list (an empty list is not "allowed"; it throws when the registry could not be read); <code>lookup()</code> returns a <code>LookupResult</code> with the list, <code>unknown</code> and the <code>reason</code> (see <a href="#unknown">When the answer is unknown</a>). Both return <code>PlaceRule</code> values with the name, the <code>camera_glasses</code>, <code>recording</code> and <code>ai_capture</code> statuses (<code>null</code> = unspecified, never allowed), the source URL, the distance in metres, and <code>appliesHere</code> (true when the point is inside the entry's area or reach, or at a listed site). Each folder has a short "before you start recording" example that only warns.</p>
 <h2 id="integrations">Integrations</h2>
 <p>Tested copy-paste snippets for MCP clients, curl, JavaScript, Python, the widget, the GitHub Action and LangChain/LlamaIndex tools: <a href="../integrations/">Integrations</a>. Real questions with real answers: <a href="../examples/">Examples</a>.</p>
 <p>Starting points for glasses, wearables and robot software. Each is small, has no key and no server of ours, and follows the same rules as the MCP tool: <code>unknown</code> means no published rule (never "allowed"), <code>proposed</code> entries never decide an answer, and every answer carries the source link and "informational, not legal advice".</p>
@@ -1175,28 +1204,26 @@ Places publish https://<their-domain>/.well-known/place-rules.json. This site al
 
 ## Agents: try it
 
-Nearest sourced rules to a point, via the static JSON API (no key, CORS enabled; empty tiles are 404). This is a nearest-entries list, not a point-in-area decision. Worked examples, with outputs, are in the repository at examples/try-it/.
+Nearest sourced rules to a point, via the static JSON API (no key, CORS enabled; tiles with nothing in them are 404 and are absent from near/index.json, so read the index first). This is a nearest-entries list, not a point-in-area decision. Worked examples, with outputs, are in the repository at examples/try-it/.
 
 \`\`\`
 # OpenPlaceRules try-it: nearest sourced place rules to a point (static JSON, no key).
-import json, math, urllib.request, urllib.error
+import json, math, urllib.request
 BASE = "https://openplacerules.org/api/v1"
-def get(u):
-    try:
-        with urllib.request.urlopen(u, timeout=20) as r: return json.load(r)
-    except urllib.error.HTTPError as e:
-        if e.code == 404: return None   # empty tiles are not published
-        raise
+def get(u):  # any failure raises, 404 included: a missing file must never read as "nothing here"
+    with urllib.request.urlopen(u, timeout=20) as r: return json.load(r)
 def km(a, b, c, d):
     r = math.pi / 180
     x = math.sin((c-a)*r/2)**2 + math.cos(a*r)*math.cos(c*r)*math.sin((d-b)*r/2)**2
     return 12742 * math.asin(math.sqrt(x))
 def nearest(lat, lng, activity, n=3):
+    listed = set(get(f"{BASE}/near/index.json")["tiles"])  # read first; if this fails, no tile is requested
     y, x = math.floor(lat), math.floor(lng); seen = {}
     for dy in (-1, 0, 1):
         for dx in (-1, 0, 1):
-            t = get(f"{BASE}/near/{y+dy}/{(x+dx+180)%360-180}.json")
-            for p in (t or {}).get("places", []):
+            key = f"{y+dy}/{(x+dx+180)%360-180}"
+            if key not in listed: continue   # not listed = nothing there, do not request it
+            for p in get(f"{BASE}/near/{key}.json")["places"]:   # a listed tile that fails is an error, not "nothing"
                 if p.get("lat") is not None and activity in (p.get("rules") or {}):
                     seen[p["id"]] = p
     return sorted(seen.values(), key=lambda p: km(lat, lng, p["lat"], p["lng"]))[:n]

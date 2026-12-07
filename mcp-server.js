@@ -20,6 +20,10 @@ const UA = 'OpenPlaceRules-mcp/0.3 (+https://openplacerules.org)';
 
 let db = null;
 let dataSource = 'pending';
+// Set when the live registry could not be read and the bundled snapshot is used instead: an unknown answer is then
+// reported as reason "lookup_error" (retryable), because the live registry might cover the point.
+let degraded = null; // { error }
+let lastRefresh = 0;
 
 function fetchSeed(url, redirects = 0) {
   return new Promise((resolve, reject) => {
@@ -74,8 +78,22 @@ async function fetchSeedRetry(url) {
 
 function useLocal(reason) {
   db = reg.load();
+  degraded = reason && !process.env.PLACE_RULES_DATA ? { error: 'live registry unreadable: ' + reason } : null;
   if (process.env.PLACE_RULES_DATA) dataSource = 'local:' + process.env.PLACE_RULES_DATA;
   else dataSource = reason ? 'bundled-fallback (' + reason + ')' : 'bundled';
+}
+
+// A lookup_error is retryable for real: while on the bundled fallback, a check_place_rules call tries the live
+// registry again (at most every PLACE_RULES_REFRESH_MS, default 30 s; the same 3 tries as at start).
+async function refreshIfDegraded() {
+  if (!degraded || Date.now() - lastRefresh < Number(process.env.PLACE_RULES_REFRESH_MS || 30000)) return;
+  lastRefresh = Date.now();
+  const url = process.env.PLACE_RULES_SEED_URL || LIVE_SEED_URL;
+  try {
+    const seed = await fetchSeedRetry(url);
+    db = { version: seed.version, generated: seed.generated, entries: seed.entries, superseded: [] };
+    dataSource = url; degraded = null;
+  } catch (e) { degraded = { error: 'live registry unreadable: ' + e.message }; }
 }
 
 function resolveDb() {
@@ -83,7 +101,7 @@ function resolveDb() {
   if (process.env.PLACE_RULES_OFFLINE === '1') { useLocal(); return Promise.resolve(); }
   const url = process.env.PLACE_RULES_SEED_URL || LIVE_SEED_URL;
   return fetchSeedRetry(url).then((seed) => {
-    db = { version: seed.version, entries: seed.entries, superseded: [] };
+    db = { version: seed.version, generated: seed.generated, entries: seed.entries, superseded: [] };
     dataSource = url;
   }).catch((e) => {
     useLocal(e.message);
@@ -95,7 +113,7 @@ const ready = resolveDb();
 
 const TOOLS = [
   { name: 'check_place_rules',
-    description: 'Answer "can I record / wear camera glasses / use AI capture / run a robot / fly a drone here?" for a lat/lng. Returns allowed | restricted | prohibited | unknown with sources. Owner-verified rules override reported ones. Chains and operators (rules that apply only at their own sites) count only at their listed sites; the others nearby are returned in chains_and_operators and never decide the answer. Proposed rules are listed but never decide. Unknown does NOT mean allowed. Reported entries are unverified by the place owner.',
+    description: 'Answer "can I record / wear camera glasses / use AI capture / run a robot / fly a drone here?" for a lat/lng. Returns allowed | restricted | prohibited | unknown with sources. Every unknown carries a machine-readable `reason` (never treat unknown as allowed): no_matching_rule (the registry was read and no in-force rule covers the point) or lookup_error (the live registry could not be read and only the bundled snapshot answered; `retryable` is true, call again later). The static-API clients also return tile_not_listed; this server holds the whole registry, so it does not. `index` says which registry snapshot answered. Owner-verified rules override reported ones. Chains and operators (rules that apply only at their own sites) count only at their listed sites; the others nearby are returned in chains_and_operators and never decide the answer. Proposed rules are listed but never decide. Unknown does NOT mean allowed. Reported entries are unverified by the place owner.',
     inputSchema: { type: 'object', required: ['lat', 'lng'], properties: {
       lat: { type: 'number' }, lng: { type: 'number' },
       activity: { type: 'string', enum: reg.ACTIVITIES, default: 'recording' },
@@ -122,7 +140,15 @@ function text(obj, isError = false) { return { content: [{ type: 'text', text: J
 function slim(e) { const { geometry, ...rest } = e; return { ...rest, geometry: geometry ? { type: geometry.type, ...(geometry.type === 'circle' ? geometry : { source: geometry.source }) } : null }; }
 
 function callTool(name, a = {}) {
-  if (name === 'check_place_rules') return reg.check(db, a);
+  if (name === 'check_place_rules') {
+    const r = reg.check(db, a);
+    r.index.source = dataSource;
+    if (degraded && r.answer === 'unknown') {
+      r.reason = 'lookup_error'; r.retryable = true; r.error = degraded.error;
+      r.explanation = 'The live registry could not be read and the bundled snapshot has no rule for this point, so nothing is known. Retry later. Unknown does not mean allowed; local law and on-site signs still apply.';
+    } else r.error = null;
+    return r;
+  }
   if (name === 'search_place_rules') { const r = reg.search(db, { limit: 20, ...a }); return { count: r.length, entries: r.map(slim) }; }
   if (name === 'get_place_rule') { const e = reg.get(db, a.id); return e ? slim(e) : { error: 'not found' }; }
   if (name === 'validate_place_rules_file') return validate(a.document);
@@ -138,12 +164,14 @@ function handle(line) {
     case 'initialize':
       return result(id, { protocolVersion: params.protocolVersion || '2025-06-18', capabilities: { tools: {} },
         serverInfo: { name: 'openplacerules', title: 'OpenPlaceRules', version: require('./package.json').version },
-        instructions: 'Call check_place_rules before recording, using camera glasses or AI capture, or operating robots/drones at a location. Relay the source and whether the rule is owner-verified or only reported, and pass on the disclaimer: information only, not legal advice; unknown does not mean allowed. Data: ' + dataSource + '. Terms: ' + reg.TERMS_URL });
+        instructions: 'Call check_place_rules before recording, using camera glasses or AI capture, or operating robots/drones at a location. Relay the source and whether the rule is owner-verified or only reported, and pass on the disclaimer: information only, not legal advice; unknown does not mean allowed, and every unknown has a `reason` (no_matching_rule, lookup_error: retry later). Data: ' + dataSource + '. Terms: ' + reg.TERMS_URL });
     case 'ping': return result(id, {});
     case 'tools/list': return result(id, { tools: TOOLS });
     case 'tools/call':
-      try { return result(id, text(callTool(params.name, params.arguments))); }
-      catch (e) { return result(id, text({ error: e.message }, true)); }
+      return (params.name === 'check_place_rules' ? refreshIfDegraded() : Promise.resolve()).then(() => {
+        try { return result(id, text(callTool(params.name, params.arguments))); }
+        catch (e) { return result(id, text({ error: e.message }, true)); }
+      });
     default: return error(id, -32601, 'method not found: ' + method);
   }
 }

@@ -46,6 +46,23 @@ class Tests(unittest.TestCase):
         self.assertIn("NO RULE FOUND", text)
         self.assertIn("not the same as allowed", text)
 
+    def test_failed_lookup_is_not_shown_as_no_rule(self):
+        from unittest import mock
+        import urllib.error
+        import place_rules
+        place_rules._cache.clear()
+        with mock.patch("urllib.request.urlopen", side_effect=urllib.error.URLError("offline")), mock.patch("time.sleep"):
+            r = run(pc.heads_up(None, 0, -160, "drones"))
+        place_rules._cache.clear()
+        self.assertEqual((r["answer"], r["reason"]), ("unknown", "lookup_error"))
+        lines = pc.heads_up_lines(r)
+        text = " ".join(lines)
+        self.assertIn("LOOKUP FAILED", text)
+        self.assertNotIn("NO RULE FOUND", text)
+        self.assertIn("allowed", text)
+        self.assertLessEqual(len(lines), pc.MAX_LINES)
+        self.assertTrue(all(len(l) <= pc.LINE_CHARS for l in lines), lines)
+
     def test_lua_escaping(self):
         self.assertIn('say \\"hi\\"', pc.lua_for(['say "hi"']))
         self.assertTrue(pc.ascii_text("Café Zürich").isascii())

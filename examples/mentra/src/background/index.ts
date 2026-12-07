@@ -19,11 +19,13 @@ const SHOW_MS = 6000;
 const SPEAK = true;
 
 const RANK: Record<string, number> = {unknown: 0, allowed: 1, restricted: 2, prohibited: 3};
+/** A failed lookup outranks "allowed" and plain unknown (it must never be hidden behind them), but not a real restriction. */
+const rankOf = (r: PlaceRulesAnswer) => (r.reason === "lookup_error" ? 1.5 : RANK[r.answer]);
 
 /** The strictest answer across the activities; ties keep the first. */
 async function checkCapture(lat: number, lng: number): Promise<PlaceRulesAnswer> {
   const all = await Promise.all(ACTIVITIES.map((activity) => checkPlaceRules({lat, lng, activity})));
-  return all.reduce((best, r) => (RANK[r.answer] > RANK[best.answer] ? r : best));
+  return all.reduce((best, r) => (rankOf(r) > rankOf(best) ? r : best));
 }
 
 function hostOf(url: string | null): string {
@@ -35,7 +37,9 @@ function toHeads(r: PlaceRulesAnswer): Heads {
   const what = r.query.activity.replace("_", " ");
   const name = r.decidingEntry ? r.decidingEntry.name : null;
   const line =
-    r.answer === "unknown"
+    r.reason === "lookup_error"
+      ? "Could not check the rules here. Try again. That does not mean it is allowed."
+      : r.answer === "unknown"
       ? "No published rule found here. That does not mean it is allowed."
       : `${name}: ${what} ${r.answer}. Source: ${hostOf(r.source)}.`;
   return {line, answer: r.answer, activity: r.query.activity, name, source: r.source, disclaimer: DISCLAIMER, at: Date.now()};

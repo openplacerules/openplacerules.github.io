@@ -55,3 +55,18 @@ class Tests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+
+class OfflineTests(unittest.TestCase):
+    def test_failed_lookup_is_not_reported_as_no_rule(self):
+        from unittest import mock
+        import urllib.error
+        import place_rules
+        place_rules._cache.clear()
+        with mock.patch("urllib.request.urlopen", side_effect=urllib.error.URLError("offline")), mock.patch("time.sleep"):
+            text = call(activity="drones", latitude=0, longitude=-160).json()["result"]
+        self.assertIn("could not be checked", text)
+        self.assertIn("not the same as allowed", text)
+        self.assertNotIn("no published rule", text)
+        self.assertNotIn("ALLOWED", text)
+        place_rules._cache.clear()

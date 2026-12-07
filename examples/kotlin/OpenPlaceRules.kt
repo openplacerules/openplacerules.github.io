@@ -16,7 +16,18 @@
 // `radiusMeters` widens the search: entries whose map point (or listed site) is within that distance
 // are returned too, with `appliesHere == false`, as "nearby" context.
 //
-// Blocking network calls: run check() off the main thread (e.g. Dispatchers.IO).
+// Blocking network calls: run check() / lookup() off the main thread (e.g. Dispatchers.IO).
+//
+// Unknown never means allowed, and it says why. lookup() returns a LookupResult: `unknown` is true when no entry
+// applies at the point, and then `reason` is one of
+//   "tile_not_listed"   the index (near/index.json) loaded and does not list the point's tile; indexVersion and
+//                       indexGeneratedAt say which index. Not retryable.
+//   "lookup_error"      a file needed could not be read after 3 tries (network, 5xx, bad JSON, or a listed tile that
+//                       answers 404); retryable = true, `error` says what failed.
+//   "no_matching_rule"  the tile loaded and no in-force entry applies at the point.
+// The index is read first and only tiles it lists are requested; if it cannot be read, no tile is requested at all.
+// check() keeps returning the list of rules (an empty list is NOT "allowed": use lookup() to see why) and throws
+// OpenPlaceRulesException on a lookup_error.
 //
 // Advisory only. Information only, not legal advice or permission. An activity that is not listed is
 // unspecified and never means allowed. Local law and signs on site come first. The wearer stays in control.
@@ -25,6 +36,7 @@
 package org.openplacerules
 
 import org.json.JSONArray
+import org.json.JSONException
 import org.json.JSONObject
 import java.io.IOException
 import java.net.HttpURLConnection
@@ -70,7 +82,29 @@ data class PlaceRule(
     val pageUrl: String?,
 )
 
-class OpenPlaceRulesException(message: String) : IOException(message)
+class OpenPlaceRulesException(message: String, val httpStatus: Int = 0) : IOException(message)
+
+/**
+ * Result of [OpenPlaceRules.lookup]. When [unknown] is true, [reason] says why; it is never "allowed".
+ */
+data class LookupResult(
+    /** Entries that apply at the point, plus nearby context (see [PlaceRule.appliesHere]). Empty when the lookup failed. */
+    val rules: List<PlaceRule>,
+    /** True when no in-force entry applies at the point. Not the same as allowed. */
+    val unknown: Boolean,
+    /** null when an entry applies; else "tile_not_listed", "lookup_error" or "no_matching_rule". */
+    val reason: String?,
+    /** True for "lookup_error": the same call may succeed later. */
+    val retryable: Boolean,
+    /** The point's own 1°×1° tile key, "floor(lat)/floor(lon)". */
+    val tile: String,
+    /** Version and generation time of near/index.json as read; null when the index could not be read. */
+    val indexVersion: String?,
+    val indexGeneratedAt: String?,
+    /** What failed, for "lookup_error". */
+    val error: String?,
+    val disclaimer: String = OpenPlaceRules.DISCLAIMER,
+)
 
 /**
  * Client with an in-memory cache of tiles and place files.
@@ -81,57 +115,91 @@ object OpenPlaceRules {
     var baseUrl: String = "https://openplacerules.org/api/v1"
     var timeoutMs: Int = 15_000
 
+    /** Waits in ms after a failed try: 3 tries, then 0.5 s, then 1.5 s. Transient 5xx, network errors and bad JSON are retried. */
+    @JvmField var retryDelaysMs: LongArray = longArrayOf(500, 1500)
+
     const val DISCLAIMER = "Information only, not legal advice or permission. Reported entries come from public sources and are unverified by the place owner; unknown does not mean allowed. Law and on-site rules prevail. Terms: https://openplacerules.org/terms.html"
 
     private val tiles = HashMap<String, List<TileRecord>>()
     private val places = HashMap<String, JSONObject>()
+    private val indexes = HashMap<String, TileIndex>()
 
-    fun clearCache() = synchronized(this) { tiles.clear(); places.clear() }
+    fun clearCache() = synchronized(this) { tiles.clear(); places.clear(); indexes.clear() }
 
     /**
      * Place rules near a point, most relevant first. Blocking network call.
      * Returns entries that apply at the point (appliesHere = true), plus entries whose map point or
      * listed site is within radiusMeters of it (appliesHere = false).
+     * An empty list is not "allowed": call [lookup] to see why nothing applies.
+     * @throws OpenPlaceRulesException when the registry could not be read (a lookup_error).
      */
     @JvmStatic
     @JvmOverloads
     fun check(lat: Double, lon: Double, radiusMeters: Double = 150.0): List<PlaceRule> {
+        val r = lookup(lat, lon, radiusMeters)
+        if (r.reason == "lookup_error") throw OpenPlaceRulesException(r.error ?: "lookup failed")
+        return r.rules
+    }
+
+    /**
+     * Like [check], but never throws on a failed lookup and always says why nothing applies: see [LookupResult].
+     * Reads near/index.json first and requests only the tiles it lists.
+     */
+    @JvmStatic
+    @JvmOverloads
+    fun lookup(lat: Double, lon: Double, radiusMeters: Double = 150.0): LookupResult {
         require(lat.isFinite() && lon.isFinite() && abs(lat) <= 90 && abs(lon) <= 180) { "invalid coordinate" }
         val radius = if (radiusMeters.isFinite()) max(0.0, radiusMeters) else 0.0
-
-        // 1. Tile records from the tiles covering the point ± radius (at least the tile and its 8 neighbours).
-        val records = ArrayList<TileRecord>()
-        for (key in tileKeys(lat, lon, radius)) records += tile(key)
-
-        // 2. Distance from the query point to each record's map point (or listed site point).
-        val best = LinkedHashMap<String, Pair<TileRecord, Double>>()
-        for (r in records) {
-            if (r.appliesAt == "own_sites" && r.match != "site") continue
-            val pLat = r.lat ?: continue
-            val pLon = r.lng ?: continue
-            val d = haversine(lat, lon, pLat, pLon)
-            val prev = best[r.id]
-            if (prev != null && prev.second <= d) continue
-            best[r.id] = r to d
-        }
-
-        // 3. Full record of each candidate (geometry, listed sites, reach, source link). Few per lookup.
-        val today = today()
+        val own = "${min(89, floor(lat).toInt())}/${Math.floorMod(floor(lon).toInt() + 180, 360) - 180}"
+        var index: TileIndex? = null
         val out = ArrayList<PlaceRule>()
-        for ((c, _) in best.values.sortedBy { it.second }) {
-            val p = place(c.id) ?: continue
-            evaluate(p, lat, lon, radius, today)?.let { out += it }
+        try {
+            // 0. The index first: only tiles it lists are ever requested. If it cannot be read, nothing else is.
+            val idx = readIndex()
+            index = idx
+
+            // 1. Tile records from the listed tiles covering the point ± radius (at least the tile and its 8 neighbours).
+            val records = ArrayList<TileRecord>()
+            for (key in tileKeys(lat, lon, radius)) if (key in idx.tiles) records += tile(key)
+
+            // 2. Distance from the query point to each record's map point (or listed site point).
+            val best = LinkedHashMap<String, Pair<TileRecord, Double>>()
+            for (r in records) {
+                if (r.appliesAt == "own_sites" && r.match != "site") continue
+                val pLat = r.lat ?: continue
+                val pLon = r.lng ?: continue
+                val d = haversine(lat, lon, pLat, pLon)
+                val prev = best[r.id]
+                if (prev != null && prev.second <= d) continue
+                best[r.id] = r to d
+            }
+
+            // 3. Full record of each candidate (geometry, listed sites, reach, source link). Few per lookup.
+            val today = today()
+            for ((c, _) in best.values.sortedBy { it.second }) {
+                val p = place(c.id)
+                evaluate(p, lat, lon, radius, today)?.let { out += it }
+            }
+        } catch (e: LookupFailed) {
+            return LookupResult(emptyList(), true, "lookup_error", true, own, index?.version, index?.generatedAt, e.message)
         }
-        // Entries that apply here first, then by distance, then by name.
         // Entries that apply here first; among them, those with a camera-glasses / recording / AI-capture
         // rule before drone- or robot-only entries; then by distance.
-        return out.sortedWith(compareByDescending<PlaceRule> { it.appliesHere }
+        val sorted = out.sortedWith(compareByDescending<PlaceRule> { it.appliesHere }
             .thenByDescending { glassesRelevant(it) }.thenBy { it.distanceMeters }.thenBy { it.name })
+        val applies = sorted.any { it.appliesHere }
+        val reason = if (applies) null else if (own in index.tiles) "no_matching_rule" else "tile_not_listed"
+        return LookupResult(sorted, !applies, reason, false, own, index.version, index.generatedAt, null)
     }
 
     // ---- Fetching ----
 
-    private fun get(url: String): String? {
+    /** A file the answer depends on could not be read (after retries). Never turned into "allowed". */
+    private class LookupFailed(message: String) : Exception(message)
+
+    private class TileIndex(val version: String?, val generatedAt: String?, val tiles: Set<String>)
+
+    private fun getOnce(url: String): String? {
         val conn = java.net.URI(url).toURL().openConnection() as HttpURLConnection
         try {
             conn.connectTimeout = timeoutMs
@@ -140,36 +208,74 @@ object OpenPlaceRules {
             conn.setRequestProperty("Accept", "application/json")
             val code = conn.responseCode
             if (code == 404) return null // empty tiles are not published
-            if (code !in 200..299) throw OpenPlaceRulesException("HTTP $code for $url")
+            if (code !in 200..299) throw OpenPlaceRulesException("HTTP $code for $url", code)
             return conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
         } finally {
             conn.disconnect()
         }
     }
 
+    /** GET + parse. null for 404. Retries transient 5xx, network errors and unparseable bodies; other HTTP errors throw at once. */
+    private fun getJson(url: String): JSONObject? {
+        val delays = listOf(0L) + retryDelaysMs.toList()
+        var last: Exception? = null
+        for ((i, wait) in delays.withIndex()) {
+            if (wait > 0) Thread.sleep(wait)
+            try {
+                val body = getOnce(url) ?: return null
+                return JSONObject(body)
+            } catch (e: OpenPlaceRulesException) {
+                if (e.httpStatus !in listOf(500, 502, 503, 504)) throw e
+                last = e
+            } catch (e: IOException) {
+                last = e
+            } catch (e: JSONException) {
+                last = e
+            }
+            if (i == delays.size - 1) break
+        }
+        throw last!!
+    }
+
+    /** A file that must exist: 404, network, 5xx and parse failures become LookupFailed. */
+    private fun load(url: String, what: String): JSONObject =
+        try { getJson(url) ?: throw LookupFailed("$what: HTTP 404") }
+        catch (e: LookupFailed) { throw e }
+        catch (e: Exception) { throw LookupFailed("$what: ${e.message}") }
+
     private class TileRecord(val id: String, val lat: Double?, val lng: Double?, val match: String?, val appliesAt: String?)
+
+    /** near/index.json: {"version", "generated_at", "tiles": ["lat/lng", ...]}. */
+    private fun readIndex(): TileIndex {
+        synchronized(this) { indexes[baseUrl]?.let { return it } }
+        val o = load("$baseUrl/near/index.json", "near/index.json")
+        val arr = o.optJSONArray("tiles") ?: throw LookupFailed("near/index.json: no tiles list")
+        val set = HashSet<String>()
+        for (i in 0 until arr.length()) set += arr.optString(i)
+        val idx = TileIndex(o.optStringOrNull("version"), o.optStringOrNull("generated_at"), set)
+        synchronized(this) { indexes[baseUrl] = idx }
+        return idx
+    }
 
     private fun tile(key: String): List<TileRecord> {
         synchronized(this) { tiles[key]?.let { return it } }
-        val body = get("$baseUrl/near/$key.json")
+        val o = load("$baseUrl/near/$key.json", "near/$key.json (listed in the index)")
         val list = ArrayList<TileRecord>()
-        if (body != null) {
-            // The tile's separate "operators" list (chains without listed sites) is never used to decide.
-            val arr = JSONObject(body).optJSONArray("places") ?: JSONArray()
-            for (i in 0 until arr.length()) {
-                val o = arr.getJSONObject(i)
-                list += TileRecord(o.getString("id"), o.optDoubleOrNull("lat"), o.optDoubleOrNull("lng"),
-                    o.optStringOrNull("match"), o.optStringOrNull("applies_at"))
-            }
+        // The tile's separate "operators" list (chains without listed sites) is never used to decide.
+        val arr = o.optJSONArray("places") ?: JSONArray()
+        for (i in 0 until arr.length()) {
+            val p = arr.getJSONObject(i)
+            list += TileRecord(p.getString("id"), p.optDoubleOrNull("lat"), p.optDoubleOrNull("lng"),
+                p.optStringOrNull("match"), p.optStringOrNull("applies_at"))
         }
         synchronized(this) { tiles[key] = list }
         return list
     }
 
-    private fun place(id: String): JSONObject? {
+    private fun place(id: String): JSONObject {
         synchronized(this) { places[id]?.let { return it } }
-        val body = get("$baseUrl/places/${URLEncoder.encode(id, "UTF-8")}.json") ?: return null
-        val p = JSONObject(body).getJSONObject("place")
+        val o = load("$baseUrl/places/${URLEncoder.encode(id, "UTF-8")}.json", "places/$id.json")
+        val p = o.optJSONObject("place") ?: throw LookupFailed("places/$id.json: no place")
         synchronized(this) { places[id] = p }
         return p
     }

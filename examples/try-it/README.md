@@ -4,7 +4,7 @@ Two small Python 3 scripts, standard library only, for a first look at the regis
 
 ## A. Static JSON API (`static-api.py`)
 
-No install and no key. Reads the public 1° near tiles at `https://openplacerules.org/api/v1/near/{floor(lat)}/{floor(lng)}.json` (empty tiles are 404) and prints the nearest entries that have a rule for the activity. This is a *nearest-entries* list, not a point-in-area decision. For a decision at a point (circles, polygons, chains and proposed rules handled), use the MCP tool `check_place_rules` below.
+No install and no key. Reads the public 1° near tiles at `https://openplacerules.org/api/v1/near/{floor(lat)}/{floor(lng)}.json` (it reads `near/index.json` first and requests only the tiles it lists; tiles with nothing in them are 404 and not listed, and a failed request is an error, never "nothing here") and prints the nearest entries that have a rule for the activity. This is a *nearest-entries* list, not a point-in-area decision. For a decision at a point (circles, polygons, chains and proposed rules handled), use the MCP tool `check_place_rules` below.
 
 ```bash
 python3 static-api.py

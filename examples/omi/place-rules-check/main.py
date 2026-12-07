@@ -52,6 +52,8 @@ def manifest() -> Dict[str, Any]:
 def _line(r: Dict[str, Any]) -> str:
     what = LABEL[r["query"]["activity"]]
     if r["answer"] == "unknown":
+        if r.get("reason") == "lookup_error":  # the registry could not be read: say so, never "no rule"
+            return f"- {what}: could not be checked right now (lookup failed, try again; unknown, which is not the same as allowed)."
         return f"- {what}: no published rule found here (unknown, which is not the same as allowed)."
     e = r["deciding_entry"]
     summary = (e.get("summary") or "").strip()

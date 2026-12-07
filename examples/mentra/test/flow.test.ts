@@ -22,6 +22,17 @@ async function run(lat: number, lng: number, presses: number) {
   return log;
 }
 
+test("failed lookup: says it could not check (not \"no published rule\"), never allowed, and the wearer still decides", async () => {
+  const real = globalThis.fetch;
+  globalThis.fetch = (async () => { throw new Error("offline"); }) as unknown as typeof fetch; // runs first: nothing is cached yet
+  try {
+    const log = await run(1.5, 1.5, 1);
+    expect(log.some((l) => l.startsWith("show:") && l.includes("Could not check") && l.includes("does not mean it is allowed"))).toBe(true);
+    expect(log.some((l) => l.includes("No published rule"))).toBe(false);
+    expect(log).toContain("photo");
+  } finally { globalThis.fetch = real; }
+}, 30000);
+
 test("prohibited place: shows rule and source, speaks it, takes the photo only after a second press", async () => {
   const one = await run(41.90293, 12.4544, 1);
   expect(one.some((l) => l.startsWith("show:") && l.includes("prohibited") && l.includes("museivaticani.va") && l.includes("not legal advice"))).toBe(true);

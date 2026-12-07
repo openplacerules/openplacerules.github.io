@@ -14,6 +14,17 @@
 // `radiusMeters` widens the search: entries whose map point (or listed site) is within that distance
 // are returned too, with `appliesHere == false`, as "nearby" context.
 //
+// Unknown never means allowed, and it says why. lookup() returns a LookupResult: `unknown` is true when no entry
+// applies at the point, and then `reason` is one of
+//   "tile_not_listed"   the index (near/index.json) loaded and does not list the point's tile; indexVersion and
+//                       indexGeneratedAt say which index. Not retryable.
+//   "lookup_error"      a file needed could not be read after 3 tries (network, 5xx, bad JSON, or a listed tile that
+//                       answers 404); retryable is true, `error` says what failed.
+//   "no_matching_rule"  the tile loaded and no in-force entry applies at the point.
+// The index is read first and only tiles it lists are requested; if it cannot be read, no tile is requested at all.
+// check() keeps returning the list of rules (an empty list is NOT "allowed": use lookup() to see why) and throws
+// OpenPlaceRulesError.lookupFailed on a lookup_error.
+//
 // Advisory only. Information only, not legal advice or permission. An activity that is not listed is
 // unspecified and never means allowed. Local law and signs on site come first. The wearer stays in control.
 // Code: MIT (The OpenPlaceRules contributors). Data: ODbL-1.0, credit "OpenPlaceRules" and keep source links.
@@ -53,6 +64,28 @@ public struct PlaceRule: Sendable, Equatable {
 public enum OpenPlaceRulesError: Error, Sendable {
     case invalidCoordinate
     case httpStatus(Int, URL)
+    /// The registry could not be read after retries (what failed is in the message). Returned by `check`; `lookup` reports it as reason "lookup_error".
+    case lookupFailed(String)
+}
+
+/// Result of `OpenPlaceRules.lookup`. When `unknown` is true, `reason` says why; it is never "allowed".
+public struct LookupResult: Sendable, Equatable {
+    /// Entries that apply at the point, plus nearby context (see `PlaceRule.appliesHere`). Empty when the lookup failed.
+    public let rules: [PlaceRule]
+    /// True when no in-force entry applies at the point. Not the same as allowed.
+    public let unknown: Bool
+    /// nil when an entry applies; else "tile_not_listed", "lookup_error" or "no_matching_rule".
+    public let reason: String?
+    /// True for "lookup_error": the same call may succeed later.
+    public let retryable: Bool
+    /// The point's own 1°×1° tile key, "floor(lat)/floor(lon)".
+    public let tile: String
+    /// Version and generation time of near/index.json as read; nil when the index could not be read.
+    public let indexVersion: String?
+    public let indexGeneratedAt: String?
+    /// What failed, for "lookup_error".
+    public let error: String?
+    public let disclaimer: String = OpenPlaceRules.disclaimer
 }
 
 public enum OpenPlaceRules {
@@ -67,6 +100,11 @@ public enum OpenPlaceRules {
         try await shared.check(lat: lat, lon: lon, radiusMeters: radiusMeters)
     }
 
+    /// Like `check`, but never throws on a failed lookup and always says why nothing applies: see `LookupResult`.
+    public static func lookup(lat: Double, lon: Double, radiusMeters: Double = 150) async throws -> LookupResult {
+        try await shared.lookup(lat: lat, lon: lon, radiusMeters: radiusMeters)
+    }
+
     /// A client with its own in-memory cache (tiles and place files) and URLSession.
     public static let shared = Client()
 
@@ -76,45 +114,67 @@ public enum OpenPlaceRules {
         private let lock = NSLock()
         private var tiles: [String: [TileRecord]] = [:]
         private var places: [String: PlaceDetail] = [:]
+        private var index: TileIndex?
+        private let retryDelays: [TimeInterval]
 
-        public init(baseURL: URL = OpenPlaceRules.baseURL, session: URLSession = .shared) {
+        /// `retryDelays`: seconds to wait after a failed try (3 tries: now, then 0.5 s, then 1.5 s). Transient 5xx, network errors and bad JSON are retried.
+        public init(baseURL: URL = OpenPlaceRules.baseURL, session: URLSession = .shared, retryDelays: [TimeInterval] = [0.5, 1.5]) {
             self.base = baseURL
             self.session = session
+            self.retryDelays = retryDelays
         }
 
         /// Drops cached tiles and place files (the site asks clients to cache; data changes at most a few times a day).
         public func clearCache() {
             lock.lock(); defer { lock.unlock() }
-            tiles.removeAll(); places.removeAll()
+            tiles.removeAll(); places.removeAll(); index = nil
         }
 
+        /// Place rules near a point. An empty list is not "allowed": call `lookup` to see why nothing applies.
+        /// Throws `OpenPlaceRulesError.lookupFailed` when the registry could not be read.
         public func check(lat: Double, lon: Double, radiusMeters: Double = 150) async throws -> [PlaceRule] {
+            let r = try await lookup(lat: lat, lon: lon, radiusMeters: radiusMeters)
+            if r.reason == "lookup_error" { throw OpenPlaceRulesError.lookupFailed(r.error ?? "lookup failed") }
+            return r.rules
+        }
+
+        /// Reads near/index.json first and requests only the tiles it lists. Never throws on a failed lookup (it returns reason "lookup_error").
+        public func lookup(lat: Double, lon: Double, radiusMeters: Double = 150) async throws -> LookupResult {
             guard lat.isFinite, lon.isFinite, abs(lat) <= 90, abs(lon) <= 180 else { throw OpenPlaceRulesError.invalidCoordinate }
             let radius = max(0, radiusMeters.isFinite ? radiusMeters : 0)
-
-            // 1. Tile records from the tiles covering the point ± radius (at least the tile and its 8 neighbours).
-            var records: [TileRecord] = []
-            for key in Self.tileKeys(lat: lat, lon: lon, radiusMeters: radius) {
-                records += try await tile(key)
-            }
-
-            // 2. Distance from the query point to each record's map point (or listed site point).
-            var best: [String: (record: TileRecord, distance: Double)] = [:]
-            for r in records where r.appliesAt != "own_sites" || r.match == "site" {
-                guard let plat = r.lat, let plon = r.lng else { continue }
-                let d = Self.haversine(lat, lon, plat, plon)
-                if let prev = best[r.id], prev.distance <= d { continue }
-                best[r.id] = (r, d)
-            }
-
-            // 3. Full record of each candidate (geometry, listed sites, reach, source link). There are few:
-            //    median 1, at most about 30 ids in the 3x3 tiles around any published tile.
-            let candidates = best.values.sorted { $0.distance < $1.distance }
-
+            let own = "\(min(89, Int(floor(lat))))/\(Self.wrapLng(Int(floor(lon))))"
+            var idx: TileIndex?
             var out: [PlaceRule] = []
-            for c in candidates {
-                guard let p = try await place(c.record.id) else { continue }
-                if let rule = Self.evaluate(p, lat: lat, lon: lon, radius: radius, today: Self.today()) { out.append(rule) }
+            do {
+                // 0. The index first: only tiles it lists are ever requested. If it cannot be read, nothing else is.
+                let i = try await readIndex()
+                idx = i
+
+                // 1. Tile records from the listed tiles covering the point ± radius (at least the tile and its 8 neighbours).
+                var records: [TileRecord] = []
+                for key in Self.tileKeys(lat: lat, lon: lon, radiusMeters: radius) where i.tiles.contains(key) {
+                    records += try await tile(key)
+                }
+
+                // 2. Distance from the query point to each record's map point (or listed site point).
+                var best: [String: (record: TileRecord, distance: Double)] = [:]
+                for r in records where r.appliesAt != "own_sites" || r.match == "site" {
+                    guard let plat = r.lat, let plon = r.lng else { continue }
+                    let d = Self.haversine(lat, lon, plat, plon)
+                    if let prev = best[r.id], prev.distance <= d { continue }
+                    best[r.id] = (r, d)
+                }
+
+                // 3. Full record of each candidate (geometry, listed sites, reach, source link). There are few:
+                //    median 1, at most about 30 ids in the 3x3 tiles around any published tile.
+                let candidates = best.values.sorted { $0.distance < $1.distance }
+                for c in candidates {
+                    let p = try await place(c.record.id)
+                    if let rule = Self.evaluate(p, lat: lat, lon: lon, radius: radius, today: Self.today()) { out.append(rule) }
+                }
+            } catch let e as LookupFailed {
+                return LookupResult(rules: [], unknown: true, reason: "lookup_error", retryable: true, tile: own,
+                                    indexVersion: idx?.version, indexGeneratedAt: idx?.generatedAt, error: e.message)
             }
             // Entries that apply here first; among them, those with a camera-glasses / recording / AI-capture
             // rule before drone- or robot-only entries; then by distance.
@@ -125,12 +185,27 @@ public enum OpenPlaceRules {
                 if a.distanceMeters != b.distanceMeters { return a.distanceMeters < b.distanceMeters }
                 return a.name < b.name
             }
-            return out
+            let applies = out.contains { $0.appliesHere }
+            let reason: String? = applies ? nil : (idx!.tiles.contains(own) ? "no_matching_rule" : "tile_not_listed")
+            return LookupResult(rules: out, unknown: !applies, reason: reason, retryable: false, tile: own,
+                                indexVersion: idx!.version, indexGeneratedAt: idx!.generatedAt, error: nil)
         }
 
         // MARK: - Fetching
 
-        private func get(_ url: URL) async throws -> Data? {
+        /// A file the answer depends on could not be read (after retries). Never turned into "allowed".
+        private struct LookupFailed: Error { let message: String }
+
+        private struct TileIndex { let version: String?; let generatedAt: String?; let tiles: Set<String> }
+
+        private struct IndexFile: Decodable {
+            let version: String?
+            let generatedAt: String?
+            let tiles: [String]?
+            enum CodingKeys: String, CodingKey { case version, generatedAt = "generated_at", tiles }
+        }
+
+        private func getOnce(_ url: URL) async throws -> Data? {
             var req = URLRequest(url: url)
             req.setValue("OpenPlaceRules-swift-example", forHTTPHeaderField: "User-Agent")
             let (data, response) = try await session.data(for: req)
@@ -140,24 +215,63 @@ public enum OpenPlaceRules {
             return data
         }
 
+        /// GET + decode. nil for 404. Retries transient 5xx, network errors and undecodable bodies; other HTTP errors throw at once.
+        private func getDecoded<T: Decodable>(_ type: T.Type, _ url: URL) async throws -> T? {
+            let delays = [0] + retryDelays
+            var last: Error = OpenPlaceRulesError.httpStatus(0, url)
+            for (i, wait) in delays.enumerated() {
+                if wait > 0 { try? await Task.sleep(nanoseconds: UInt64(wait * 1_000_000_000)) }
+                do {
+                    guard let data = try await getOnce(url) else { return nil }
+                    return try JSONDecoder().decode(T.self, from: data)
+                } catch OpenPlaceRulesError.httpStatus(let code, let u) {
+                    if ![500, 502, 503, 504].contains(code) { throw OpenPlaceRulesError.httpStatus(code, u) }
+                    last = OpenPlaceRulesError.httpStatus(code, u)
+                } catch {
+                    last = error
+                }
+                if i == delays.count - 1 { break }
+            }
+            throw last
+        }
+
+        /// A file that must exist: 404, network, 5xx and decode failures become LookupFailed.
+        private func load<T: Decodable>(_ type: T.Type, _ url: URL, _ what: String) async throws -> T {
+            do {
+                guard let v = try await getDecoded(type, url) else { throw LookupFailed(message: "\(what): HTTP 404") }
+                return v
+            } catch let e as LookupFailed {
+                throw e
+            } catch OpenPlaceRulesError.httpStatus(let code, _) {
+                throw LookupFailed(message: "\(what): HTTP \(code)")
+            } catch {
+                throw LookupFailed(message: "\(what): \(error.localizedDescription)")
+            }
+        }
+
+        private func readIndex() async throws -> TileIndex {
+            if let cached = locked({ index }) { return cached }
+            let f = try await load(IndexFile.self, base.appendingPathComponent("near/index.json"), "near/index.json")
+            guard let list = f.tiles else { throw LookupFailed(message: "near/index.json: no tiles list") }
+            let idx = TileIndex(version: f.version, generatedAt: f.generatedAt, tiles: Set(list))
+            locked { index = idx }
+            return idx
+        }
+
         private func tile(_ key: String) async throws -> [TileRecord] {
             if let cached = locked({ tiles[key] }) { return cached }
             let parts = key.split(separator: "/")
             let url = base.appendingPathComponent("near/\(parts[0])/\(parts[1]).json")
-            var records: [TileRecord] = []
-            if let data = try await get(url) {
-                records = try JSONDecoder().decode(Tile.self, from: data).places ?? []
-                // The tile's separate "operators" list (chains without listed sites) is never used to decide.
-            }
+            // The tile's separate "operators" list (chains without listed sites) is never used to decide.
+            let records = try await load(Tile.self, url, "near/\(key).json (listed in the index)").places ?? []
             locked { tiles[key] = records }
             return records
         }
 
-        private func place(_ id: String) async throws -> PlaceDetail? {
+        private func place(_ id: String) async throws -> PlaceDetail {
             if let cached = locked({ places[id] }) { return cached }
             let safe = id.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? id
-            guard let data = try await get(base.appendingPathComponent("places/\(safe).json")) else { return nil }
-            let p = try JSONDecoder().decode(PlaceFile.self, from: data).place
+            let p = try await load(PlaceFile.self, base.appendingPathComponent("places/\(safe).json"), "places/\(id).json").place
             locked { places[id] = p }
             return p
         }

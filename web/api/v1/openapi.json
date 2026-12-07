@@ -3,9 +3,9 @@
   "jsonSchemaDialect": "https://json-schema.org/draft/2020-12/schema",
   "info": {
     "title": "OpenPlaceRules static API",
-    "version": "1.3.0",
+    "version": "1.4.0",
     "summary": "Read-only JSON files describing what public sources say about camera glasses, recording, AI capture, robots and drones at places.",
-    "description": "Every endpoint is a static file generated when the site is built, served by GitHub Pages over HTTPS with `Access-Control-Allow-Origin: *`. There is no query string, no authentication and no rate limit beyond the host's. Data is informational, not legal advice or permission: an omitted activity is unspecified and never means allowed, and local law and on-site signs prevail. Data licence ODbL-1.0; please credit \"OpenPlaceRules\" and keep the per-entry source links. See https://openplacerules.org/developers/.",
+    "description": "Every endpoint is a static file generated when the site is built, served by GitHub Pages over HTTPS with `Access-Control-Allow-Origin: *`. There is no query string, no authentication and no rate limit beyond the host's. Data is informational, not legal advice or permission: an omitted activity is unspecified and never means allowed, and local law and on-site signs prevail. Data licence ODbL-1.0; please credit \"OpenPlaceRules\" and keep the per-entry source links. See https://openplacerules.org/developers/. Reading the API safely (added in 1.4.0): read /near/index.json first and request only the tiles it lists. A tile the index lists that answers 404 is an error, not \"nothing here\"; if the index itself cannot be read, request no tile and report the answer as unknown with reason lookup_error. Every unknown result a client returns carries a machine-readable reason (see the UnknownReason schema).",
     "termsOfService": "https://openplacerules.org/terms.html",
     "contact": {
       "name": "OpenPlaceRules",
@@ -218,10 +218,10 @@
             }
           },
           "404": {
-            "description": "No such file (unknown id or code, or an empty tile)."
+            "description": "No such file. A tile is published only when something is in it, and /near/index.json lists every published tile: a 404 for a tile the index does not list means the registry has nothing in that tile (reason tile_not_listed); a 404 for a tile the index does list is an error (reason lookup_error), never \"nothing here\". Do not request tiles the index does not list."
           }
         },
-        "description": "lat = floor(latitude) in -90..89, lng = floor(longitude) in -180..179. For nearest-place lookups read this tile and its neighbours (listed in the response). Empty tiles are not published and return 404."
+        "description": "lat = floor(latitude) in -90..89, lng = floor(longitude) in -180..179. For nearest-place lookups read this tile and its neighbours (listed in the response). Empty tiles are not published and return 404; read /near/index.json first and request only tiles it lists, and treat a 404 for a listed tile as an error (lookup_error), not as nothing here."
       },
       "parameters": [
         {
@@ -1455,6 +1455,15 @@
             "description": "Added in API 1.3.0. True when the site has a mapped outline (an OpenStreetMap polygon, in places/{id}.json under sites[].geometry) and is matched by containment. Otherwise the site counts within 150 m of lat/lng."
           }
         }
+      },
+      "UnknownReason": {
+        "type": "string",
+        "enum": [
+          "tile_not_listed",
+          "lookup_error",
+          "no_matching_rule"
+        ],
+        "description": "Added in API 1.4.0. Why a client's answer is unknown (the field is `reason`; null when the answer is allowed, restricted or prohibited). `tile_not_listed`: /near/index.json loaded and does not list the point's 1x1 degree tile, so the registry has nothing there (the result also carries the index `version` and `generated_at`; not retryable). `lookup_error`: a file the answer needs could not be read after retries (network error, 5xx, unparseable JSON, a tile the index lists answering 404, or the index itself unreadable, in which case no tile is requested); `retryable` is true. `no_matching_rule`: the tile loaded and no in-force rule covers the point (proposed, not-yet-in-force and ended entries never decide). Unknown never means allowed."
       }
     },
     "headers": {

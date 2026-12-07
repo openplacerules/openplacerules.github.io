@@ -40,6 +40,6 @@ r = await heads_up(ble, lat, lng, "recording")   # r["answer"], r["source"], r["
 | --- | --- |
 | `place_check.py` | The example: arguments, heads-up lines, Lua for Frame and Halo, optional `--dry-run`. |
 | `place_rules.py` | A copy of [`../python/place_rules.py`](../python/place_rules.py), standard library only. Keep the two identical. |
-| `test_place_check.py` | `python3 test_place_check.py`: live-data tests with a fake Bluetooth object (Sistine Chapel prohibited, Suvarnabhumi drones prohibited, 0,-160 unknown, lines fit the display). |
+| `test_place_check.py` | `python3 test_place_check.py`: live-data tests with a fake Bluetooth object (Sistine Chapel prohibited, Suvarnabhumi drones prohibited, 0,-160 unknown, lines fit the display; a failed lookup shows "LOOKUP FAILED", not "NO RULE FOUND"). |
 
 Not tested on a Frame or Halo (no hardware here): the tests cover the lookup, the text layout and the Lua string, not the Bluetooth link. Code MIT, data ODbL-1.0 (credit "OpenPlaceRules", keep source links).

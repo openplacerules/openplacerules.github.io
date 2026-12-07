@@ -184,3 +184,15 @@ test('Royal Parks: the parks the policy names are outlined sites, so the drone r
   assert.ok(!at(51.5131, -0.1589), 'Marble Arch (outside the park) is not inside a park outline');
   assert.ok(!at(51.5074, -0.1278), 'Charing Cross is not in a park');
 });
+
+test('every unknown carries a reason; decided answers carry none', () => {
+  const venue = { id: 'v', name: 'V', kind: 'venue', scope: 'venue', rules: { recording: 'prohibited' }, status: 'in_force', location: { lat: 10, lng: 10 }, summary: 's', source: { url: 'https://example.test/' } };
+  const hit = core.check([venue], { lat: 10, lng: 10, activity: 'recording' });
+  assert.strictEqual(hit.answer, 'prohibited'); assert.strictEqual(hit.reason, null); assert.strictEqual(hit.retryable, false);
+  const far = core.check([venue], { lat: 40, lng: 40, activity: 'recording' });
+  assert.strictEqual(far.answer, 'unknown'); assert.strictEqual(far.reason, 'no_matching_rule'); assert.strictEqual(far.retryable, false);
+  // A proposed rule covers the point but never decides: still unknown, still a reason.
+  const proposed = core.check([{ ...venue, status: 'proposed' }], { lat: 10, lng: 10, activity: 'recording' });
+  assert.strictEqual(proposed.answer, 'unknown'); assert.strictEqual(proposed.reason, 'no_matching_rule');
+  assert.match(far.explanation, /does not mean allowed/i);
+});

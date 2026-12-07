@@ -36,3 +36,11 @@ OK   swift: Sistine Chapel recording=prohibited, source=https://www.museivatican
 OK   kotlin: Sistine Chapel recording=prohibited, source=https://www.museivaticani.va/content/museivaticani/en/organizza-visita/consigli-utili.html
 ALL CHECKS PASSED
 ```
+
+## Unknown carries a reason (`unknown_reason.sh`)
+
+`unknown_reason_fixtures.json` is the shared fixture for the "every unknown says why" test in the Python (`../python/test_unknown_reason.py`), TypeScript (`../typescript/unknownReason.test.ts`), Kotlin and Swift clients: the same coordinate and the same HTTP 404 tile response in every case, only the near index changes. The index lists the tile → `lookup_error` (the 404 is an error, retryable); the index does not list it → `tile_not_listed` with the index version and no tile request; the index is unreadable (503, 404, not JSON, no `tiles` list) → `lookup_error` and no tile request; the tile loads empty → `no_matching_rule`.
+
+```bash
+ORGJSON=/path/to/json.jar bash examples/test/unknown_reason.sh   # Kotlin + Swift, offline (local server / URLProtocol)
+```

@@ -46,7 +46,9 @@ def wrap(text, width=LINE_CHARS):
 def heads_up_lines(r):
     """Short lines for the lenses: the answer, the place, the source host, and the disclaimer."""
     what = r["query"]["activity"].replace("_", " ")
-    if r["answer"] == "unknown":
+    if r["answer"] == "unknown" and r.get("reason") == "lookup_error":
+        body = [f"{what}:", "LOOKUP FAILED", "retry later (not", "the same as", "allowed)"]
+    elif r["answer"] == "unknown":
         body = [f"{what}:", "NO RULE FOUND", "(not the same", "as allowed)"]
     else:
         host = re.sub(r"^www\.", "", re.sub(r"^https?://", "", r["source"] or "").split("/")[0])

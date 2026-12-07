@@ -18,10 +18,20 @@ own lookup (lib/core.js, the code behind the MCP tool check_place_rules):
     returned in "ignored" so you can show them as context;
   - "unknown" means no in-force entry covers the point. It is not "not listed, so allowed". Never treat it as allowed.
 
+Every "unknown" says why, in r["reason"] (machine-readable; None when the answer is allowed/restricted/prohibited):
+  "tile_not_listed"  the index (near/index.json) loaded and does not list the point's 1x1 degree tile: the registry has
+                     nothing there. r["index"] has the index version and generated_at. Not retryable.
+  "lookup_error"     a file needed for the answer could not be read after retries (network, 5xx, bad JSON, or a tile
+                     the index lists answering 404). r["retryable"] is True, r["error"] says what failed.
+  "no_matching_rule" the tile loaded and no in-force rule covers the point (proposed or ended entries are in "ignored").
+The client reads near/index.json first and requests only tiles it lists. If the index cannot be read it requests no
+tile at all and returns unknown with "lookup_error". Network errors no longer raise: they come back as that result.
+
 Advisory only. Information only, not legal advice or permission. Law and signs on site come first.
 Code: MIT (The OpenPlaceRules contributors). Data: ODbL-1.0, credit "OpenPlaceRules" and keep source links.
 """
 import datetime
+import http.client
 import time
 import json
 import math
@@ -49,7 +59,7 @@ _TRANSIENT_HTTP = {500, 502, 503, 504}
 def _get(url, timeout=20):
     """GET JSON. Returns None for 404 (empty tiles are not published).
 
-    Transient 5xx (500, 502, 503, 504) and network errors are retried up to 3 times,
+    Transient 5xx (500, 502, 503, 504), network errors and unparseable bodies are retried up to 3 times,
     waiting 0.5s then 1.5s. Other HTTP errors are raised immediately.
     """
     req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "OpenPlaceRules-python-example"})
@@ -67,17 +77,39 @@ def _get(url, timeout=20):
             last = e
             if e.code not in _TRANSIENT_HTTP or i == len(delays) - 1:
                 raise
-        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError, ValueError, http.client.HTTPException) as e:
             last = e
             if i == len(delays) - 1:
                 raise
     raise last
 
 
-def _cached(key, url):
-    if key not in _cache:
-        _cache[key] = _get(url)
-    return _cache[key]
+class _LookupFailed(Exception):
+    """A file the answer depends on could not be read (after retries). Never turned into "allowed"."""
+
+
+def _load(key, url, what):
+    """Cached GET of a file that must exist. 404, network, 5xx and parse failures raise _LookupFailed and are not cached."""
+    if key in _cache:
+        return _cache[key]
+    try:
+        body = _get(url)
+    except (urllib.error.URLError, OSError, ValueError, http.client.HTTPException) as e:
+        raise _LookupFailed(f"{what}: {e}")
+    if body is None:
+        raise _LookupFailed(f"{what}: HTTP 404")
+    _cache[key] = body
+    return body
+
+
+def _read_index(base):
+    """near/index.json: {"version", "generated_at", "tiles": ["lat/lng", ...]}. Raises _LookupFailed if unusable."""
+    key = f"{base}/near/index"
+    idx = _load(key, f"{base}/near/index.json", "near/index.json")
+    if not isinstance(idx, dict) or not isinstance(idx.get("tiles"), list):
+        _cache.pop(key, None)
+        raise _LookupFailed("near/index.json: no tiles list")
+    return idx
 
 
 def _haversine(lat1, lng1, lat2, lng2):
@@ -172,6 +204,10 @@ def _tile_keys(lat, lng):
     return [(y + dy, (x + dx + 180) % 360 - 180) for dy in (-1, 0, 1) for dx in (-1, 0, 1) if -90 <= y + dy <= 89]
 
 
+def _own_tile(lat, lng):
+    return f"{min(89, math.floor(lat))}/{(math.floor(lng) + 180) % 360 - 180}"
+
+
 def check_place_rules(lat, lng, activity="recording", base_url=BASE_URL, date=None):
     """'Can I <activity> here?' for a point, with the official source link. Raises ValueError on bad input."""
     lat, lng = float(lat), float(lng)
@@ -182,51 +218,64 @@ def check_place_rules(lat, lng, activity="recording", base_url=BASE_URL, date=No
     base = base_url.rstrip("/")
     today = date or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
 
-    # 1. Candidate ids from the tile around the point and its 8 neighbours. Chains and operators are candidates only
-    #    where the tile says a listed site matched (match == "site"), never from a representative point.
-    ids = []
-    for ty, tx in _tile_keys(lat, lng):
-        tile = _cached(f"{base}/near/{ty}/{tx}", f"{base}/near/{ty}/{tx}.json")
-        for p in (tile or {}).get("places", []):
-            if activity not in (p.get("rules") or {}):
-                continue
-            if p.get("applies_at") == "own_sites" and p.get("match") != "site":
-                continue
-            if p["id"] not in ids:
-                ids.append(p["id"])
+    query = {"lat": lat, "lng": lng, "activity": activity, "date": today}
+    own = _own_tile(lat, lng)
+    index = None
+    try:
+        # 0. The index first: only tiles it lists are ever requested. If it cannot be read, nothing else is requested.
+        idx = _read_index(base)
+        index = {"version": idx.get("version"), "generated_at": idx.get("generated_at")}
+        listed = set(idx["tiles"])
 
-    # 2. Full record of each candidate (geometry, listed sites, reach, source) and the point test.
-    found = []
-    for pid in ids:
-        file = _cached(f"{base}/places/{pid}", f"{base}/places/{urllib.parse.quote(pid)}.json")
-        e = (file or {}).get("place")
-        if not e or activity not in (e.get("rules") or {}):
-            continue
-        hit = _geometry_hit(e.get("geometry"), lat, lng)
-        site = None
-        if hit is None and _applies_at(e) == "own_sites":
-            best = None
-            for s in e.get("sites") or []:
-                if not isinstance(s, dict) or not isinstance(s.get("lat"), (int, float)) or not isinstance(s.get("lng"), (int, float)):
-                    continue
-                d = _site_hit(s, lat, lng)
-                if d is not None and (best is None or d < best[0]):
-                    best = (d, s)
-            if best is None:
-                continue  # a chain or operator without a listed site here never applies
-            hit, site = (True, round(best[0]), "site"), best[1]
-        if hit is None:
-            loc = e.get("location") or {}
-            if loc.get("lat") is None:
+        # 1. Candidate ids from the listed tiles around the point and its 8 neighbours. Chains and operators are
+        #    candidates only where the tile says a listed site matched (match == "site"), never from a representative point.
+        ids = []
+        for ty, tx in _tile_keys(lat, lng):
+            if f"{ty}/{tx}" not in listed:
                 continue
-            d = _haversine(lat, lng, loc["lat"], loc["lng"])
-            hit = (d <= _reach_of(e), round(d), "near_point")
-        if not hit[0]:
-            continue
-        found.append((e, {
-            "id": e["id"], "name": e.get("name"), "value": e["rules"][activity], "state": _lifecycle(e, today),
-            "match": hit[2], "distance_m": hit[1], "source": (e.get("source") or {}).get("url"), "summary": e.get("summary"),
-            "page": e.get("page"), "owner_verified": _is_owner(e), "site": site.get("name") if site else None}))
+            tile = _load(f"{base}/near/{ty}/{tx}", f"{base}/near/{ty}/{tx}.json", f"near/{ty}/{tx}.json (listed in the index)")
+            for p in (tile if isinstance(tile, dict) else {}).get("places", []):
+                if activity not in (p.get("rules") or {}):
+                    continue
+                if p.get("applies_at") == "own_sites" and p.get("match") != "site":
+                    continue
+                if p["id"] not in ids:
+                    ids.append(p["id"])
+
+        # 2. Full record of each candidate (geometry, listed sites, reach, source) and the point test.
+        found = []
+        for pid in ids:
+            file = _load(f"{base}/places/{pid}", f"{base}/places/{urllib.parse.quote(pid)}.json", f"places/{pid}.json")
+            e = (file or {}).get("place")
+            if not e or activity not in (e.get("rules") or {}):
+                continue
+            hit = _geometry_hit(e.get("geometry"), lat, lng)
+            site = None
+            if hit is None and _applies_at(e) == "own_sites":
+                best = None
+                for s in e.get("sites") or []:
+                    if not isinstance(s, dict) or not isinstance(s.get("lat"), (int, float)) or not isinstance(s.get("lng"), (int, float)):
+                        continue
+                    d = _site_hit(s, lat, lng)
+                    if d is not None and (best is None or d < best[0]):
+                        best = (d, s)
+                if best is None:
+                    continue  # a chain or operator without a listed site here never applies
+                hit, site = (True, round(best[0]), "site"), best[1]
+            if hit is None:
+                loc = e.get("location") or {}
+                if loc.get("lat") is None:
+                    continue
+                d = _haversine(lat, lng, loc["lat"], loc["lng"])
+                hit = (d <= _reach_of(e), round(d), "near_point")
+            if not hit[0]:
+                continue
+            found.append((e, {
+                "id": e["id"], "name": e.get("name"), "value": e["rules"][activity], "state": _lifecycle(e, today),
+                "match": hit[2], "distance_m": hit[1], "source": (e.get("source") or {}).get("url"), "summary": e.get("summary"),
+                "page": e.get("page"), "owner_verified": _is_owner(e), "site": site.get("name") if site else None}))
+    except _LookupFailed as err:
+        return _unknown_result(query, own, index, "lookup_error", str(err))
 
     # 3. Decide: owner-verified entries override reported ones; only in-force or temporary entries decide.
     strength = lambda x: (-_RANK[x[1]["value"]], x[1]["distance_m"])
@@ -250,19 +299,42 @@ def check_place_rules(lat, lng, activity="recording", base_url=BASE_URL, date=No
             confidence = "medium-low (near a listed site of a chain or operator)"
         else:
             confidence = "medium (inside a mapped boundary; reported, unverified by owner)"
+    reason = None
+    if not top:
+        reason = "no_matching_rule" if own in listed else "tile_not_listed"
     return {
-        "query": {"lat": lat, "lng": lng, "activity": activity, "date": today},
+        "query": query,
         "answer": top[1]["value"] if top else "unknown",
+        "reason": reason,
+        "retryable": False,
         "decided_by": ("owner_verified" if owner else "reported") if top else None,
         "deciding_entry": top[1] if top else None,
         "source": top[1]["source"] if top else None,
-        "explanation": f"{top[1]['name']}: {top[1]['summary'] or top[1]['value']}" if top else
-            "No in-force rule in this registry covers this point. Unknown does not mean allowed; local law and on-site signs still apply.",
+        "explanation": f"{top[1]['name']}: {top[1]['summary'] or top[1]['value']}" if top else _UNKNOWN_TEXT[reason],
         "confidence": confidence,
         "matches": [x[1] for x in sorted(live, key=strength)],
         "ignored": [x[1] for x in sorted((x for x in found if x not in live), key=strength)],
+        "tile": own,
+        "index": index,
+        "error": None,
         "disclaimer": DISCLAIMER,
         "terms": TERMS_URL,
+    }
+
+
+_UNKNOWN_TEXT = {
+    "no_matching_rule": "No in-force rule in this registry covers this point. Unknown does not mean allowed; local law and on-site signs still apply.",
+    "tile_not_listed": "The registry lists nothing in this 1 degree tile (the index does not list it). Unknown does not mean allowed; local law and on-site signs still apply.",
+    "lookup_error": "The registry could not be read, so nothing is known about this point. Retry later. Unknown does not mean allowed; local law and on-site signs still apply.",
+}
+
+
+def _unknown_result(query, own, index, reason, error=None):
+    return {
+        "query": query, "answer": "unknown", "reason": reason, "retryable": reason == "lookup_error",
+        "decided_by": None, "deciding_entry": None, "source": None, "explanation": _UNKNOWN_TEXT[reason],
+        "confidence": "none", "matches": [], "ignored": [], "tile": own, "index": index, "error": error,
+        "disclaimer": DISCLAIMER, "terms": TERMS_URL,
     }
 
 
@@ -270,5 +342,7 @@ def describe(r):
     """One line for a heads-up, speech or a small display. Always carries the source (when known) and the disclaimer."""
     what = r["query"]["activity"].replace("_", " ")
     if r["answer"] == "unknown":
+        if r.get("reason") == "lookup_error":
+            return f"Could not check {what} rules here (lookup failed, retry later; unknown, not the same as allowed). Informational, not legal advice."
         return f"No published {what} rule found here (unknown, not the same as allowed). Informational, not legal advice."
     return f"{r['deciding_entry']['name']}, {what}: {r['answer']}. Source: {r['source']}. Informational, not legal advice."

@@ -52,6 +52,8 @@ Published rules at 41.90293, 12.45440:
 - photos, video and audio recording: PROHIBITED at Sistine Chapel. Forbidden to take photographs or films with any type of equipment; use of mobile phones is forbidden. Source: https://www.museivaticani.va/content/museivaticani/en/organizza-visita/consigli-utili.html
 - camera glasses: no published rule found here (unknown, which is not the same as allowed).
 - AI capture: no published rule found here (unknown, which is not the same as allowed).
+
+If the registry cannot be read, the line says so instead ("could not be checked right now (lookup failed, try again; unknown, which is not the same as allowed)"): `place_rules.py` returns `unknown` with `reason: "lookup_error"` and never reads a failed lookup as "no rule".
 Informational, not legal advice or permission. 'No published rule' is not the same as allowed. Local law and signs on site come first.
 ```
 

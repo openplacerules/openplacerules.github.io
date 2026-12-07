@@ -1,0 +1,45 @@
+{
+  "about": "Shared fixture for the 'unknown carries a reason' test in every lookup client (Python, TypeScript, Kotlin, Swift). Same coordinate and the same tile response in every case, only the near index changes: the reason must change with it. tiles_requested lists the near tiles the client may have requested (exactly these, no blind fetches). A tile is an HTTP 404 unless the case sets its own tile response.",
+  "point": { "lat": 51.5, "lng": -0.1 },
+  "own_tile": "51/-1",
+  "activity": "recording",
+  "tile_404": { "status": 404 },
+  "cases": [
+    {
+      "name": "index lists the tile, the tile answers 404",
+      "index": { "status": 200, "body": { "version": "v1", "generated_at": "2026-12-07T01:02:03.000Z", "tile_size": 1, "count": 1, "tiles": ["51/-1"] } },
+      "expect": { "answer": "unknown", "reason": "lookup_error", "retryable": true, "tiles_requested": ["51/-1"], "index_version": "v1", "index_generated_at": "2026-12-07T01:02:03.000Z" }
+    },
+    {
+      "name": "index does not list the tile",
+      "index": { "status": 200, "body": { "version": "v1", "generated_at": "2026-12-07T01:02:03.000Z", "tile_size": 1, "count": 2, "tiles": ["40/-3", "13/100"] } },
+      "expect": { "answer": "unknown", "reason": "tile_not_listed", "retryable": false, "tiles_requested": [], "index_version": "v1", "index_generated_at": "2026-12-07T01:02:03.000Z" }
+    },
+    {
+      "name": "index unreadable: HTTP 503 on every try",
+      "index": { "status": 503 },
+      "expect": { "answer": "unknown", "reason": "lookup_error", "retryable": true, "tiles_requested": [], "index_version": null, "index_generated_at": null }
+    },
+    {
+      "name": "index unreadable: HTTP 404",
+      "index": { "status": 404 },
+      "expect": { "answer": "unknown", "reason": "lookup_error", "retryable": true, "tiles_requested": [], "index_version": null, "index_generated_at": null }
+    },
+    {
+      "name": "index unreadable: not JSON",
+      "index": { "status": 200, "raw": "<html>maintenance</html>" },
+      "expect": { "answer": "unknown", "reason": "lookup_error", "retryable": true, "tiles_requested": [], "index_version": null, "index_generated_at": null }
+    },
+    {
+      "name": "index unreadable: JSON without a tiles list",
+      "index": { "status": 200, "body": { "version": "v1", "generated_at": "2026-12-07T01:02:03.000Z" } },
+      "expect": { "answer": "unknown", "reason": "lookup_error", "retryable": true, "tiles_requested": [], "index_version": null, "index_generated_at": null }
+    },
+    {
+      "name": "index lists the tile and the tile is loaded but nothing in it covers the point",
+      "index": { "status": 200, "body": { "version": "v1", "generated_at": "2026-12-07T01:02:03.000Z", "tile_size": 1, "count": 1, "tiles": ["51/-1"] } },
+      "tile": { "status": 200, "body": { "version": "v1", "places": [], "operators": [] } },
+      "expect": { "answer": "unknown", "reason": "no_matching_rule", "retryable": false, "tiles_requested": ["51/-1"], "index_version": "v1", "index_generated_at": "2026-12-07T01:02:03.000Z" }
+    }
+  ]
+}

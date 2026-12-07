@@ -114,7 +114,18 @@ GET /api/check?lat=41.9029&lng=12.4545&activity=recording
 GET /data/seed.json                        full dataset
 GET /spec/place-rules.schema.json
 ```
-`activity` is one of `camera_glasses | recording | ai_capture | robots | drones`. `answer` is `allowed | restricted | prohibited | unknown`. **Unknown never means allowed.**
+`activity` is one of `camera_glasses | recording | ai_capture | robots | drones`. `answer` is `allowed | restricted | prohibited | unknown`. **Unknown never means allowed**, and every unknown carries a machine-readable `reason` (API 1.4.0): `no_matching_rule` here (the registry was read and no in-force rule covers the point), plus `lookup_error` and `tile_not_listed` from the static-API clients below. `reason` is `null` for a decided answer; `retryable` and `index` (`version`, `generated_at`) are added too.
+
+### Unknown always says why (API 1.4.0)
+The lookup clients (Python, TypeScript, Kotlin, Swift, the MCP tool) never let an unknown read as allowed. Every unknown has a `reason`:
+
+| `reason` | Meaning | `retryable` |
+|---|---|---|
+| `tile_not_listed` | the near index (`/api/v1/near/index.json`) loaded and does not list the point's 1° tile: the registry has nothing there. The result carries the index `version` and `generated_at`. | false |
+| `lookup_error` | a file needed could not be read after 3 tries (network, 5xx, bad JSON, a tile the index lists answering 404, or the index itself unreadable). `error` says what failed. | true |
+| `no_matching_rule` | the tile loaded and no in-force rule covers the point | false |
+
+The clients read `near/index.json` first and request only tiles it lists; if the index cannot be read they request no tile and return unknown with `lookup_error`. The MCP server holds the whole registry, so it returns `no_matching_rule` (or `lookup_error` when only its bundled snapshot could be read; the next call retries the live registry) and never `tile_not_listed`. Details and the result shape: [/developers/#unknown](https://openplacerules.org/developers/#unknown). Offline fixture tests (same coordinate, same 404 tile, only the index changes): `examples/python/test_unknown_reason.py`, `examples/typescript/unknownReason.test.ts`, `examples/test/unknown_reason.sh` (Kotlin and Swift), all reading `examples/test/unknown_reason_fixtures.json`.
 
 ### MCP server (for AI agents)
 Zero dependencies, stdio JSON-RPC. By default the server loads the live registry at `https://openplacerules.org/data/seed.json`. Set `PLACE_RULES_DATA` to a directory that contains `seed.json` to use a local snapshot, or `PLACE_RULES_OFFLINE=1` to use the copy bundled in the repo (used if the live fetch fails, too).
