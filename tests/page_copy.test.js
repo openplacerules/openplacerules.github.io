@@ -94,7 +94,7 @@ test('OG cards for proposed keep the existing banner; starts_soon and in-force b
 
 test('built /p/ pages, meta tags, share links and OG alts follow status-aware titles', () => {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'pr-copy-'));
-  const env = Object.assign({}, process.env, { SITE_URL: 'https://example.test' });
+  const env = Object.assign({}, process.env, { SITE_URL: 'https://example.test', TODAY });
   execFileSync('node', [path.join(root, 'scripts/build_growth.js'), out], { env });
   const checks = {
     'randwick-city-council-sydney-smart-glasses-resolution': {
@@ -136,5 +136,31 @@ test('built /p/ pages, meta tags, share links and OG alts follow status-aware ti
   const climb = fs.readFileSync(path.join(out, 'p', 'sydney-harbour-bridgeclimb', 'index.html'), 'utf8');
   assert.match(climb, /<title>Can I wear Meta glasses or other camera glasses at Sydney Harbour BridgeClimb\? Source states smart glasses are not permitted · OpenPlaceRules<\/title>/);
   assert.ok(!/smart glasses is /.test(climb));
+  fs.rmSync(out, { recursive: true, force: true });
+});
+
+test('on the start date, a starts_soon entry is published as in force in the page and API', () => {
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), 'pr-copy-live-'));
+  const env = Object.assign({}, process.env, { SITE_URL: 'https://example.test', TODAY: '2026-12-07' });
+  execFileSync('node', [path.join(root, 'scripts/build_growth.js'), out], { env });
+  const id = 'uk-parliament-westminster-estate-visitor-security';
+  const e = seed.entries.find((x) => x.id === id);
+  const title = copy.pageTitle(e, '2026-12-07');
+  assert.ok(title.startsWith('Can I wear'), title);
+  assert.ok(!title.includes('Restriction starts'), title);
+  const html = fs.readFileSync(path.join(out, 'p', id, 'index.html'), 'utf8');
+  assert.ok(html.includes(`<title>${title.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</title>`), 'title');
+  assert.ok(html.includes('Status: in force'), 'status line');
+  assert.ok(!html.includes('Status: starts soon'), 'no starts-soon line');
+  assert.ok(!html.includes('Restriction starts 2026-12-07'), 'no starts-soon title');
+  const api = JSON.parse(fs.readFileSync(path.join(out, 'api/v1/places', id + '.json'), 'utf8'));
+  assert.strictEqual(api.place.status, 'in_force');
+  const rules = JSON.parse(fs.readFileSync(path.join(out, 'p', id, 'rules.json'), 'utf8'));
+  assert.strictEqual(rules.status, 'in_force');
+  const listed = JSON.parse(fs.readFileSync(path.join(out, 'api/v1/places.json'), 'utf8')).places.find((p) => p.id === id);
+  assert.strictEqual(listed.status, 'in_force');
+  // A later starts_soon entry must not flip early.
+  const miami = JSON.parse(fs.readFileSync(path.join(out, 'api/v1/places', 'miami-g20-summit-drone-restriction-faa-tfr-fdc-6-1301.json'), 'utf8'));
+  assert.strictEqual(miami.place.status, 'starts_soon');
   fs.rmSync(out, { recursive: true, force: true });
 });

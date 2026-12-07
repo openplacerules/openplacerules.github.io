@@ -24,7 +24,10 @@ cp('LICENSE', 'LICENSE.txt');
 
 // Registry data: reported seed plus committed owner-verified files (SPEC §7.1).
 // Claims and the moderation queue stay server-side and are not published.
+const core = require(path.join(root, 'lib/core.js'));
+const today = process.env.TODAY || new Date().toISOString().slice(0, 10);
 const seed = require(path.join(root, 'lib/registry')).loadPublished(path.join(root, 'data'));
+seed.entries = seed.entries.map((e) => core.withPublishedStatus(e, today));
 fs.mkdirSync(path.join(out, 'data'), { recursive: true });
 fs.writeFileSync(path.join(out, 'data/seed.json'), JSON.stringify(seed));
 cp('data/ATTRIBUTION.md', 'data/ATTRIBUTION.md');
@@ -32,7 +35,6 @@ cp('data/ATTRIBUTION.md', 'data/ATTRIBUTION.md');
 // Deployment target (approved name/domain; nothing is deployed by this script).
 const SITE = (process.env.SITE_URL || 'https://openplacerules.org').replace(/\/$/, '');
 const HOST = new URL(SITE).host;
-const today = new Date().toISOString().slice(0, 10);
 for (const f of ['favicon.svg', 'favicon.ico', 'favicon-32.png', 'apple-touch-icon.png', 'og.png']) cp(`web/${f}`, f);
 cp('web/brand', 'brand');
 const esc = (t) => t.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');

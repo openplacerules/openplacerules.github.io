@@ -126,6 +126,23 @@ test('status: proposed entries are listed but never decide', () => {
   assert.strictEqual(seed.entries.find((e) => e.id === 'yarra-city-council-pools-gyms-playgrounds-and-childcare').status, 'proposed');
 });
 
+test('publishedStatus flips starts_soon to in_force on the start date, not before', () => {
+  const soon = mk({ status: 'starts_soon', effective_from: '2026-12-07' });
+  assert.strictEqual(core.publishedStatus(soon, '2026-12-06'), 'starts_soon');
+  assert.strictEqual(core.publishedStatus(soon, '2026-12-07'), 'in_force');
+  assert.strictEqual(core.publishedStatus(soon, '2026-12-08'), 'in_force');
+  assert.strictEqual(core.publishedStatus(mk({ status: 'starts_soon' }), '2026-12-07'), 'starts_soon', 'no date stays starts_soon');
+  const temp = mk({ status: 'starts_soon', effective_from: '2026-12-11', temporary: true, expires: '2026-12-16' });
+  assert.strictEqual(core.publishedStatus(temp, '2026-12-10'), 'starts_soon');
+  assert.strictEqual(core.publishedStatus(temp, '2026-12-11'), 'in_force_temporary');
+  assert.strictEqual(core.publishedStatus(mk({ status: 'proposed', effective_from: '2026-12-01' }), '2026-12-07'), 'proposed');
+  assert.strictEqual(core.publishedStatus(mk({ status: 'in_force' }), '2026-12-07'), 'in_force');
+  const flipped = core.withPublishedStatus(soon, '2026-12-07');
+  assert.strictEqual(flipped.status, 'in_force');
+  assert.notStrictEqual(flipped, soon);
+  assert.strictEqual(core.withPublishedStatus(soon, '2026-12-06'), soon);
+});
+
 test('reach: a single venue counts within 150 m unless its source defines a larger area', () => {
   const E = require('../data/seed.json').entries;
   assert.strictEqual(core.DEFAULT_REACH_M.venue, 150); assert.strictEqual(core.SITE_REACH_M, 150);

@@ -60,11 +60,12 @@ function claimEntryHref(e, pageUrl) {
 
 const qrcode = require(path.join(root, 'web/vendor/qrcode.js'));
 const core = require(path.join(root, 'lib/core.js')); // shared DISCLAIMER / TERMS_URL / withNotice (legal/terms-of-use.md)
+const TODAY = process.env.TODAY || new Date().toISOString().slice(0, 10);
 const seed = require(path.join(root, 'lib/registry')).loadPublished(path.join(root, 'data'));
+seed.entries = seed.entries.map((e) => core.withPublishedStatus(e, TODAY));
 const siteStats = require(path.join(root, 'lib/site_stats.js')); // every count on the site comes from here (same as /data/stats.json)
 const venueBadge = require(path.join(root, 'lib/badge.js'));     // /badge/<id>.svg "Place rules: OpenPlaceRules" + listed | owner-verified
 const entries = seed.entries;
-const TODAY = new Date().toISOString().slice(0, 10);
 const builder = require(path.join(root, 'lib/builder_pages.js'));
 const freshSummary = require(path.join(root, 'lib/freshness_summary.js'));
 const FRESH = freshSummary.summarize(entries, { generated: seed.generated, today: TODAY,
