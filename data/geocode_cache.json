@@ -2006,5 +2006,70 @@
   "lat": 34.05369,
   "lng": -118.24277,
   "osm_name": "Los Angeles, Los Angeles County, California, United States"
+ },
+ "San Diego, California, USA": {
+  "lat": 32.71571,
+  "lng": -117.16383,
+  "osm_name": "San Diego, San Diego County, California, United States"
+ },
+ "1000 East Main Street, Richmond, Virginia": {
+  "lat": 37.53765,
+  "lng": -77.43469,
+  "osm_name": "U.S. Court of Appeals for the Fourth Circuit, 1000, East Main Street, Shockoe Slip, Richmond, Virginia, 23219, United States"
+ },
+ "Denver, Colorado, USA": {
+  "lat": 39.73924,
+  "lng": -104.98486,
+  "osm_name": "Denver, Colorado, United States"
+ },
+ "Allentown, Pennsylvania, USA": {
+  "lat": 40.60226,
+  "lng": -75.47161,
+  "osm_name": "Allentown, Lehigh County, Pennsylvania, United States"
+ },
+ "Melbourne Park, Melbourne, Victoria, Australia": {
+  "lat": -37.82136,
+  "lng": 144.97909,
+  "osm_name": "Melbourne Park, Alexandra Avenue, Melbourne, Victoria, 3004, Australia"
+ },
+ "Rod Laver Arena, Melbourne, Victoria, Australia": {
+  "lat": -37.82157,
+  "lng": 144.97859,
+  "osm_name": "Rod Laver Arena, 200, Batman Avenue, Melbourne, Victoria, 3000, Australia"
+ },
+ "Michelob Ultra Arena, Las Vegas, Nevada": {
+  "lat": 36.09065,
+  "lng": -115.17902,
+  "osm_name": "Michelob Ultra Arena, Frank Sinatra Drive, Paradise, Clark County, Nevada, 89158, United States"
+ },
+ "Park MGM, Las Vegas, Nevada": {
+  "lat": 36.10475,
+  "lng": -115.17526,
+  "osm_name": "Park MGM, 3770, South Las Vegas Boulevard, Las Vegas, Clark County, Nevada, 89109, United States"
+ },
+ "T-Mobile Arena, Las Vegas, Nevada": {
+  "lat": 36.10268,
+  "lng": -115.17822,
+  "osm_name": "T-Mobile Arena, 3780, South Las Vegas Boulevard, Las Vegas, Clark County, Nevada, 89109, United States"
+ },
+ "BG Klinikum Hamburg, Bergedorfer Stra\u00dfe, Hamburg": {
+  "lat": 53.50635,
+  "lng": 10.1767,
+  "osm_name": "BG Klinikum Hamburg, 10, Bergedorfer Stra\u00dfe, Lohbr\u00fcgge, Bergedorf, Hamburg, Brunsbek, 21033, Deutschland"
+ },
+ "Doone Kennedy Hobart Aquatic Centre, Hobart": {
+  "lat": -42.87624,
+  "lng": 147.33211,
+  "osm_name": "Doone Kennedy Hobart Aquatic Centre, Soldiers Memorial Avenue, Queens Domain, Hobart, Tasmania, 7000, Australia"
+ },
+ "Parkes, New South Wales, Australia": {
+  "lat": -32.82254,
+  "lng": 147.97614,
+  "osm_name": "Parkes Shire Council, New South Wales, Australia"
+ },
+ "Disneyland Park, Chessy": {
+  "lat": 48.87232,
+  "lng": 2.77571,
+  "osm_name": "Parc Disneyland, Boulevard du Grand Foss\u00e9, Les Fosses, Chessy, Torcy, Seine-et-Marne, \u00cele-de-France, France m\u00e9tropolitaine, 77777, France"
  }
 }
