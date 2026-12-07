@@ -3,6 +3,19 @@
   "updates": [
     {
       "date": "2026-12-07",
+      "id": "source-audit-2026-12-07",
+      "title": "Source audit of the 80 entries added on 7 December: 17 corrected",
+      "summary": "Each of the 80 entries added on 7 Dec 2026 was re-read against its source. 17 were corrected: rule values that overstated the source now read restricted instead of prohibited where the source limits only recording, filming or part of the place (for example Kunsthaus Zurich, Ateneum, the US Supreme Court); the T-Mobile Arena entry now records that smart glasses are named; the Kapolei TFR now runs on 10 December HST with matching dates; the three US-Mexico border TFR names state their segment; and a few scope sentences and source links were tightened. Tests now pin the dates and status flips of every temporary rule. Data is informational, not legal advice.",
+      "links": [
+        "/recent/",
+        "/changes/"
+      ],
+      "commits": [
+        "44fc134"
+      ]
+    },
+    {
+      "date": "2026-12-07",
       "id": "recent-page-and-feeds",
       "title": "Recently added page and feeds of new registry entries",
       "summary": "New /recent/ page lists the newest registry entries by the date each was added (up to 100), with an Atom feed at /feed.xml, an RSS 2.0 feed at /rss.xml and a JSON Feed at /recent.json. Added dates are stored in data/added-dates.json, taken from git history of data/seed.json. Data is informational, not legal advice.",
