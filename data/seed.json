@@ -115171,18 +115171,18 @@
    },
    "geometry": null,
    "rules": {
-    "camera_glasses": "restricted",
+    "camera_glasses": "prohibited",
     "recording": "restricted",
     "drones": "restricted"
    },
    "zones": [],
-   "summary": "Venues NSW's conditions of entry say all patrons, including accredited media, are prohibited from wearing smart glasses or similar wearable recording devices in and around sensitive areas, including change rooms, toilets, back-of-house areas, prayer rooms, parents' rooms and sensory rooms. Prohibited items include drones or operation of drones on Venues NSW land without prior written consent, cameras with detachable lenses larger than 200 mm, and video cameras and equipment including tripods and sound equipment (accredited media excepted). The page also says the precinct uses CCTV, body-worn cameras and facial recognition technology.",
+   "summary": "Allianz Stadium's conditions of entry (the standard Venues NSW list) ban the use of smart glasses or similar wearable recording devices by all patrons, including accredited media, in and around sensitive areas, including change rooms, toilets, back-of-house areas, prayer rooms, parents' rooms and sensory rooms (the ban is limited to those areas; elsewhere in the stadium the page does not say). Prohibited items also include drones or the operation of drones on Venues NSW land without prior written consent, cameras with detachable lenses larger than 200 mm (accredited media excepted), and video cameras and equipment including tripods and sound equipment (accredited media excepted). The page says specific events may add restrictions, and to check the event page and pre-event emails. The page also says the precinct uses CCTV, body-worn cameras and facial recognition technology.",
    "effective_or_reported_date": "2026-12-06",
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": "Official text (venue conditions of entry, read 2026-12-06): \"All patrons (including accredited media) are prohibited from wearing smart glasses or similar wearable recording devices in and around sensitive areas, including change rooms, toilets, back-of-house areas, prayer rooms, parents' rooms, and sensory rooms.\" and \"Drones or operation of drones on Venues NSW land without prior written consent.\" Event organisers may add conditions.",
+   "lifecycle_note": "Official text (Allianz Stadium, Conditions of Entry, read 2026-12-08): \"Smart Glasses: All patrons (including accredited media) are prohibited from wearing smart glasses or similar wearable recording devices in and around sensitive areas, including change rooms, toilets, back-of-house areas, prayer rooms, parents' rooms, and sensory rooms.\" and \"Drones or operation of drones on Venues NSW land without prior written consent.\" The list is described as the standard restricted items for Venues NSW venues and is subject to change without notice. Camera glasses are marked prohibited with the scope stated, as for other area-limited bans. The same clause appears on the Allianz Stadium, Accor Stadium, CommBank Stadium and Sydney Cricket Ground pages.",
    "source": {
     "url": "https://www.allianzstadium.com.au/venue_entry_conditions",
     "publisher": "Venues NSW",
@@ -115190,7 +115190,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-08"
   },
   {
    "id": "accor-stadium-sydney-olympic-park",
@@ -115209,18 +115209,18 @@
    },
    "geometry": null,
    "rules": {
-    "camera_glasses": "restricted",
+    "camera_glasses": "prohibited",
     "recording": "restricted",
     "drones": "restricted"
    },
    "zones": [],
-   "summary": "Venues NSW's conditions of entry say all patrons, including accredited media, are prohibited from wearing smart glasses or similar wearable recording devices in and around sensitive areas, including change rooms, toilets, back-of-house areas, prayer rooms, parents' rooms and sensory rooms. Prohibited items include drones or operation of drones on Venues NSW land without prior written consent, cameras with detachable lenses larger than 200 mm, and video cameras and equipment including tripods and sound equipment (accredited media excepted). The page also says the precinct uses CCTV, body-worn cameras and facial recognition technology.",
+   "summary": "Accor Stadium's conditions of entry (the standard Venues NSW list) ban the use of smart glasses or similar wearable recording devices by all patrons, including accredited media, in and around sensitive areas, including change rooms, toilets, back-of-house areas, prayer rooms, parents' rooms and sensory rooms (the ban is limited to those areas; elsewhere in the stadium the page does not say). Prohibited items also include drones or the operation of drones on Venues NSW land without prior written consent, cameras with detachable lenses larger than 200 mm (accredited media excepted), and video cameras and equipment including tripods and sound equipment (accredited media excepted). The page says specific events may add restrictions, and to check the event page and pre-event emails. The page also says the precinct uses CCTV, body-worn cameras and facial recognition technology.",
    "effective_or_reported_date": "2026-12-06",
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": "Official text (venue conditions of entry, read 2026-12-06): \"All patrons (including accredited media) are prohibited from wearing smart glasses or similar wearable recording devices in and around sensitive areas, including change rooms, toilets, back-of-house areas, prayer rooms, parents' rooms, and sensory rooms.\" and \"Drones or operation of drones on Venues NSW land without prior written consent.\" Event organisers may add conditions.",
+   "lifecycle_note": "Official text (Accor Stadium, Conditions of Entry, read 2026-12-08): \"Smart Glasses: All patrons (including accredited media) are prohibited from wearing smart glasses or similar wearable recording devices in and around sensitive areas, including change rooms, toilets, back-of-house areas, prayer rooms, parents' rooms, and sensory rooms.\" and \"Drones or operation of drones on Venues NSW land without prior written consent.\" The list is described as the standard restricted items for Venues NSW venues and is subject to change without notice. Camera glasses are marked prohibited with the scope stated, as for other area-limited bans. The same clause appears on the Allianz Stadium, Accor Stadium, CommBank Stadium and Sydney Cricket Ground pages.",
    "source": {
     "url": "https://www.accorstadium.com.au/venue_entry_conditions",
     "publisher": "Venues NSW",
@@ -115228,7 +115228,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-08"
   },
   {
    "id": "commbank-stadium-parramatta",
@@ -115247,18 +115247,18 @@
    },
    "geometry": null,
    "rules": {
-    "camera_glasses": "restricted",
+    "camera_glasses": "prohibited",
     "recording": "restricted",
     "drones": "restricted"
    },
    "zones": [],
-   "summary": "Venues NSW's conditions of entry say all patrons, including accredited media, are prohibited from wearing smart glasses or similar wearable recording devices in and around sensitive areas, including change rooms, toilets, back-of-house areas, prayer rooms, parents' rooms and sensory rooms. Prohibited items include drones or operation of drones on Venues NSW land without prior written consent, cameras with detachable lenses larger than 200 mm, and video cameras and equipment including tripods and sound equipment (accredited media excepted). The page also says the precinct uses CCTV, body-worn cameras and facial recognition technology.",
+   "summary": "CommBank Stadium's conditions of entry (the standard Venues NSW list) ban the use of smart glasses or similar wearable recording devices by all patrons, including accredited media, in and around sensitive areas, including change rooms, toilets, back-of-house areas, prayer rooms, parents' rooms and sensory rooms (the ban is limited to those areas; elsewhere in the stadium the page does not say). Prohibited items also include drones or the operation of drones on Venues NSW land without prior written consent, cameras with detachable lenses larger than 200 mm (accredited media excepted), and video cameras and equipment including tripods and sound equipment (accredited media excepted). The page says specific events may add restrictions, and to check the event page and pre-event emails. The page also says the precinct uses CCTV, body-worn cameras and facial recognition technology.",
    "effective_or_reported_date": "2026-12-06",
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": "Official text (venue conditions of entry, read 2026-12-06): \"All patrons (including accredited media) are prohibited from wearing smart glasses or similar wearable recording devices in and around sensitive areas, including change rooms, toilets, back-of-house areas, prayer rooms, parents' rooms, and sensory rooms.\" and \"Drones or operation of drones on Venues NSW land without prior written consent.\" Event organisers may add conditions.",
+   "lifecycle_note": "Official text (CommBank Stadium, Conditions of Entry, read 2026-12-08): \"Smart Glasses: All patrons (including accredited media) are prohibited from wearing smart glasses or similar wearable recording devices in and around sensitive areas, including change rooms, toilets, back-of-house areas, prayer rooms, parents' rooms, and sensory rooms.\" and \"Drones or operation of drones on Venues NSW land without prior written consent.\" The list is described as the standard restricted items for Venues NSW venues and is subject to change without notice. Camera glasses are marked prohibited with the scope stated, as for other area-limited bans. The same clause appears on the Allianz Stadium, Accor Stadium, CommBank Stadium and Sydney Cricket Ground pages.",
    "source": {
     "url": "https://www.commbankstadium.com.au/venue_entry_conditions",
     "publisher": "Venues NSW",
@@ -115266,7 +115266,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-08"
   },
   {
    "id": "six-flags-fiesta-texas",
@@ -126750,13 +126750,13 @@
     "drones": "restricted"
    },
    "zones": [],
-   "summary": "The Sydney Cricket Ground's conditions of entry (the standard Venues NSW list) bar all patrons, including accredited media, from using smart glasses or similar wearable recording devices in and around sensitive areas, including change rooms, toilets, back-of-house areas, prayer rooms, parents' rooms and sensory rooms (the ban is limited to those areas; elsewhere in the ground the page does not say). Prohibited items also include drones or the operation of drones on Venues NSW land without prior written consent, cameras with detachable lenses larger than 200 mm (accredited media excepted), and video cameras and equipment including tripods and sound equipment (accredited media excepted). The page says specific events may add restrictions, and to check the event page and pre-event emails.",
+   "summary": "The Sydney Cricket Ground's conditions of entry (the standard Venues NSW list) ban the use of smart glasses or similar wearable recording devices by all patrons, including accredited media, in and around sensitive areas, including change rooms, toilets, back-of-house areas, prayer rooms, parents' rooms and sensory rooms (the ban is limited to those areas; elsewhere in the ground the page does not say). Prohibited items also include drones or the operation of drones on Venues NSW land without prior written consent, cameras with detachable lenses larger than 200 mm (accredited media excepted), and video cameras and equipment including tripods and sound equipment (accredited media excepted). The page says specific events may add restrictions, and to check the event page and pre-event emails. The page also says the precinct uses CCTV, body-worn cameras and facial recognition technology.",
    "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": "Official text (Sydney Cricket Ground, Conditions of Entry, read 2026-12-07): \"Smart Glasses: All patrons (including accredited media) are prohibited from wearing smart glasses or similar wearable recording devices in and around sensitive areas, including change rooms, toilets, back-of-house areas, prayer rooms, parents' rooms, and sensory rooms.\" and \"Drones or operation of drones on Venues NSW land without prior written consent.\" The list is described as the standard restricted items for Venues NSW venues and is subject to change without notice. Camera glasses are marked prohibited with the scope stated, as for other area-limited bans.",
+   "lifecycle_note": "Official text (Sydney Cricket Ground, Conditions of Entry, read 2026-12-08): \"Smart Glasses: All patrons (including accredited media) are prohibited from wearing smart glasses or similar wearable recording devices in and around sensitive areas, including change rooms, toilets, back-of-house areas, prayer rooms, parents' rooms, and sensory rooms.\" and \"Drones or operation of drones on Venues NSW land without prior written consent.\" The list is described as the standard restricted items for Venues NSW venues and is subject to change without notice. Camera glasses are marked prohibited with the scope stated, as for other area-limited bans. The same clause appears on the Allianz Stadium, Accor Stadium, CommBank Stadium and Sydney Cricket Ground pages.",
    "source": {
     "url": "https://www.sydneycricketground.com.au/venue_entry_conditions",
     "publisher": "Venues NSW (Sydney Cricket Ground)",
@@ -126764,7 +126764,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-08"
   },
   {
    "id": "times-square-new-years-eve-viewing-areas-dec-2026",
