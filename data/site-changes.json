@@ -3,6 +3,21 @@
   "updates": [
     {
       "date": "2026-12-07",
+      "id": "expansion-batch-3-arenas-museums-parliament-galleries",
+      "title": "Added 10 entries: arenas that ban smart glasses (State Farm Arena, United Center, the Liverpool M and S Bank Arena, Riverbend), museums that ban smart-glasses recording (Huis Marseille, Old Red, Ateneum, Kunsthaus Zurich) and the public-gallery rules of the Australian and New Zealand parliaments",
+      "summary": "Ten entries, each from its official page read on 7 Dec 2026. State Farm Arena (Atlanta) and the United Center (Chicago) list smart glasses with recording capabilities and drones as prohibited items; M&S Bank Arena Liverpool and Riverbend Music Center (Cincinnati) also bar Meta and other video-enabled smart glasses. Huis Marseille (Amsterdam) strictly prohibits smart glasses and other cameras not immediately recognizable as such; the Old Red Medical Museum (UTMB, Galveston) prohibits personal photography and video including with smart glasses; the Ateneum (Helsinki) and Kunsthaus Zurich prohibit recording or filming with smart glasses. Parliament House Canberra and the New Zealand House of Representatives bar recording in their public galleries and keep cameras, phones and other electronic devices out of the galleries. Data is informational, not legal advice.",
+      "links": [
+        "/p/state-farm-arena-atlanta/",
+        "/p/united-center-chicago/",
+        "/p/m-s-bank-arena-liverpool/",
+        "/p/huis-marseille-museum-voor-fotografie-amsterdam/",
+        "/p/kunsthaus-zurich/",
+        "/p/parliament-house-canberra-chamber-public-galleries/",
+        "/p/new-zealand-parliament-house-of-representatives-galleries/"
+      ]
+    },
+    {
+      "date": "2026-12-07",
       "id": "expansion-batch-2-wageningen-hogmanay-aiff",
       "title": "Added 15 entries: Wageningen cultural sector camera-glasses ban and nine of its venues, the Edinburgh Hogmanay Street Party, Atlantic International Film Festival, blu Potsdam, Radar Aarhus and the Forsyth County courthouse device order",
       "summary": "Fifteen entries, each from its official page or order read on 7 Dec 2026. Fifteen Wageningen cultural organisations keep all camera glasses with a filming function out of their locations and events from 1 Nov 2026 (exception: people with severe visual impairment); the registry adds the joint ban and nine venues (Junushoff, Heerenstraat Theater, Stadsmuseum de Casteelse Poort, Grote Kerk, Movie W, Loburg, Belmonte Arboretum, Beeldengalerij Het Depot, De bblthk). Edinburgh's Hogmanay Street Party on 31 Dec 2026 has a strict no-drone policy. The Atlantic International Film Festival prohibits smart glasses and other recording-capable wearables at its events; Potsdam's blu pool expressly bans bringing in glasses with an integrated camera; Aarhus music venue Radar bans smart glasses; and Forsyth County (NC) courthouses prohibit devices capable of recording or transmitting sound or images, with listed exceptions (revised order of 16 Nov 2026). Data is informational, not legal advice.",

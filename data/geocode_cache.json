@@ -2146,5 +2146,55 @@
   "lat": 51.96843,
   "lng": 5.67548,
   "osm_name": "Het Depot, 4, Arboretumlaan, Veluvia, Wageningen, Gelderland, Nederland, 6703 BD, Nederland"
+ },
+ "State Farm Arena, Atlanta, Georgia": {
+  "lat": 33.75737,
+  "lng": -84.39638,
+  "osm_name": "State Farm Arena, 1, State Farm Drive, Atlanta, Fulton County, Georgia, 30303, United States"
+ },
+ "United Center, Chicago, Illinois": {
+  "lat": 41.88068,
+  "lng": -87.67419,
+  "osm_name": "United Center, 1901, West Madison Street, West Haven, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60612, United States"
+ },
+ "M&S Bank Arena, Liverpool": {
+  "lat": 53.39755,
+  "lng": -2.99163,
+  "osm_name": "M&S Bank Arena, Monarchs Quay, Waterfront, Toxteth, Liverpool, Liverpool City Region, England, L3 4FP, United Kingdom"
+ },
+ "Riverbend Music Center, Cincinnati, Ohio": {
+  "lat": 39.05194,
+  "lng": -84.41886,
+  "osm_name": "Riverbend Music Center, 6295, Kellogg Avenue, California, Cincinnati, Anderson Township, Hamilton County, Ohio, 45230, United States"
+ },
+ "Huis Marseille, Amsterdam": {
+  "lat": 52.36764,
+  "lng": 4.88484,
+  "osm_name": "Huis Marseille, 401, Keizersgracht, De 9 Straatjes, Grachtengordel, Centrum, Amsterdam, Noord-Holland, Nederland, 1016 EK, Nederland"
+ },
+ "Ateneum, Helsinki": {
+  "lat": 60.17002,
+  "lng": 24.94407,
+  "osm_name": "Ateneum, 2, Kaivokatu, Keskusta, Kluuvi, Etel\u00e4inen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00100, Suomi / Finland"
+ },
+ "Kunsthaus Z\u00fcrich, Z\u00fcrich": {
+  "lat": 47.37022,
+  "lng": 8.54798,
+  "osm_name": "Kunsthaus, 1, Heimplatz, Hochschulen, Altstadt, Z\u00fcrich, Bezirk Z\u00fcrich, Z\u00fcrich, 8001, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Parliament House, Canberra": {
+  "lat": -35.30756,
+  "lng": 149.1246,
+  "osm_name": "Parliament House, Parliament Drive, Parliamentary Triangle, Capital Hill, Canberra, District of Canberra Central, Australian Capital Territory, 2600, Australia"
+ },
+ "Parliament House, Wellington": {
+  "lat": -41.27783,
+  "lng": 174.77635,
+  "osm_name": "Parliament House, Museum Street, Lambton, Paek\u0101k\u0101, Wellington Central, Wellington, Wellington City, Wellington, 6145, New Zealand / Aotearoa"
+ },
+ "Ashbel Smith Building, Galveston": {
+  "lat": 29.31155,
+  "lng": -94.7791,
+  "osm_name": "Ashbel Smith Building, 914, The Strand, Galveston, Galveston County, Texas, 77555, United States"
  }
 }
