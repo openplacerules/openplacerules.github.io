@@ -117,6 +117,15 @@ fs.writeFileSync(path.join(out, '_headers'), `/data/*
 /.well-known/*
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=3600
+/feed.xml
+  Content-Type: application/atom+xml; charset=utf-8
+  Access-Control-Allow-Origin: *
+/rss.xml
+  Content-Type: application/rss+xml; charset=utf-8
+  Access-Control-Allow-Origin: *
+/recent.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin

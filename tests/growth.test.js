@@ -27,7 +27,7 @@ test('growth layer: one indexable, shareable page per entry, merged sitemap, bad
   assert.ok(locs.length >= seed.entries.length + 20);
   assert.match(fs.readFileSync(path.join(out, 'robots.txt'), 'utf8'), /Sitemap: https:\/\/example\.test\/sitemap\.xml/);
   for (const f of ['check.html', 'sign.html', 'places/index.html', 'c/th/index.html', 'badge/published.svg', 'badge/verified.svg', 'badge/camera-glasses-prohibited.svg', 'llms.txt', 'llms-full.txt', 'vendor/qrcode.js',
-    'new/index.html', 'claim.html', 'submit.html', 'embed.html', 'embed.js', 'changes/index.html', 'changes.xml', 'stats/index.html', 'press/index.html', 'contribute/index.html', 'credits/index.html', 'data/places.csv', 'data/stats.json', 'api/stats.json', 'data/bundle-latest.json', 'lib/validate.browser.js', 'growth/common.js', 'growth/new.js', 'growth/sign.js'])
+    'new/index.html', 'claim.html', 'submit.html', 'embed.html', 'embed.js', 'changes/index.html', 'changes.xml', 'recent/index.html', 'feed.xml', 'rss.xml', 'recent.json', 'stats/index.html', 'press/index.html', 'contribute/index.html', 'credits/index.html', 'data/places.csv', 'data/stats.json', 'api/stats.json', 'data/bundle-latest.json', 'lib/validate.browser.js', 'growth/common.js', 'growth/new.js', 'growth/sign.js'])
     assert.ok(fs.existsSync(path.join(out, f)), f);
   assert.ok(!/fetch\('api\//.test(fs.readFileSync(path.join(out, 'check.html'), 'utf8')), 'check page works without the API');
   // a title must not leak raw HTML even if a name contained it
@@ -66,6 +66,24 @@ test('growth layer: one indexable, shareable page per entry, merged sitemap, bad
   assert.ok(!/presale|pre-sale|deflationary|\btoken sale\b|airdrop|cryptocurrency|\btoken\b/i.test(credits), 'no token talk on credits');
   const feed = fs.readFileSync(path.join(out, 'changes.xml'), 'utf8');
   assert.ok(feed.startsWith('<?xml') && feed.includes('<feed') && /<link href="https:\/\/example\.test\/p\//.test(feed));
+  const added = require('../lib/recent.js');
+  const dates = added.loadDates(path.join(root, 'data'));
+  const recentRows = added.newest(published.entries, dates, { limit: added.LIMIT });
+  const recentFeed = fs.readFileSync(path.join(out, 'feed.xml'), 'utf8');
+  const recentRss = fs.readFileSync(path.join(out, 'rss.xml'), 'utf8');
+  const recentJson = JSON.parse(fs.readFileSync(path.join(out, 'recent.json'), 'utf8'));
+  const recentPage = fs.readFileSync(path.join(out, 'recent/index.html'), 'utf8');
+  assert.ok(recentFeed.startsWith('<?xml') && recentFeed.includes('<feed xmlns="http://www.w3.org/2005/Atom">'));
+  assert.ok(recentRss.startsWith('<?xml') && recentRss.includes('<rss version="2.0"'));
+  assert.ok(recentFeed.includes(`<id>https://example.test/p/${recentRows[0].e.id}/</id>`));
+  assert.ok(recentPage.includes(`href="../p/${recentRows[0].e.id}/"`) && recentPage.includes('not legal advice'));
+  assert.ok(recentPage.includes('application/atom+xml') && recentPage.includes('href="https://example.test/feed.xml"'));
+  assert.strictEqual(recentJson.items[0].id, `https://example.test/p/${recentRows[0].e.id}/`);
+  assert.ok(recentJson.items.length <= added.LIMIT && recentJson.items.length === recentRows.length);
+  assert.ok(locs.includes('https://example.test/recent/'));
+  assert.ok(fs.readFileSync(path.join(out, 'llms.txt'), 'utf8').includes('https://example.test/recent/'));
+  assert.ok(fs.readFileSync(path.join(out, 'developers/index.html'), 'utf8').includes('href="../feed.xml"'));
+  assert.ok(fs.readFileSync(path.join(out, 'index.html'), 'utf8').includes('type="application/atom+xml"'));
   // static claim/submit replace the "not accepted here" notices and never call the API
   for (const f of ['claim.html', 'submit.html', 'new/index.html']) {
     const h = fs.readFileSync(path.join(out, f), 'utf8');

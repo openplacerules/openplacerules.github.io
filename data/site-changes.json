@@ -3,6 +3,18 @@
   "updates": [
     {
       "date": "2026-12-07",
+      "id": "recent-page-and-feeds",
+      "title": "Recently added page and feeds of new registry entries",
+      "summary": "New /recent/ page lists the newest registry entries by the date each was added (up to 100), with an Atom feed at /feed.xml, an RSS 2.0 feed at /rss.xml and a JSON Feed at /recent.json. Added dates are stored in data/added-dates.json, taken from git history of data/seed.json. Data is informational, not legal advice.",
+      "links": [
+        "/recent/",
+        "/feed.xml",
+        "/rss.xml",
+        "/recent.json"
+      ]
+    },
+    {
+      "date": "2026-12-07",
       "id": "expansion-batch-5-parliaments-and-courts",
       "title": "Added 17 entries: visitor rules of the Bundestag, Assemblee nationale, European Parliament, Tweede Kamer, Spanish, Swedish, Austrian, Irish, Scottish, Swiss and Canadian parliaments, and of the CJEU, ECHR, ICC, ICJ and the UK and US Supreme Courts",
       "summary": "Seventeen entries, each from the institution's own visitor rules read on 7 Dec 2026. The Assemblee nationale requires visitors attending debates to leave connected objects (glasses, watch), phones and cameras in a mandatory cloakroom. The Bundestag's house rules require recording devices to be handed in at the cloakroom before sittings. The Tweede Kamer, Congreso de los Diputados, Scottish Parliament, the European Parliament's Hemicycle gallery and the Swiss Parliament's galleries bar photography or recording, and the Irish Oireachtas bars phone photography inside Leinster House. The Riksdag and the Austrian Parliament allow recording only under stated conditions. The ICC bars audio recording, filming and photography in its building and electronic devices in the courtroom gallery; the ICJ, the CJEU, the ECHR and the US and UK Supreme Courts bar photography or recording in the courtroom, and the US Supreme Court also bars drones on its grounds. Data is informational, not legal advice.",

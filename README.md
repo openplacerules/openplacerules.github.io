@@ -31,7 +31,7 @@ Owners prove they control the place with a meta tag or a DNS record. Alongside t
 
 ## v0.4: growth layer (2026-11-22)
 * `npm run site` = `build_static.js` + `build_growth.js` + `render_share_cards.js`, all into `dist/`.
-* One indexable page per place (`/p/<id>/`: the search question as the title, the answer, the source, JSON-LD, a share card, LINE/X/WhatsApp share, badge, embed), 33 jurisdiction pages (`/c/<cc>/`), `/places/`, `/stats/`, `/changes/` + Atom `changes.xml`.
+* One indexable page per place (`/p/<id>/`: the search question as the title, the answer, the source, JSON-LD, a share card, LINE/X/WhatsApp share, badge, embed), 33 jurisdiction pages (`/c/<cc>/`), `/places/`, `/stats/`, `/changes/` + Atom `changes.xml`, `/recent/` + Atom `/feed.xml`, RSS `/rss.xml` and JSON `/recent.json`.
 * Venue tools: `/new/` (place-rules.json generator with templates and validation), `/sign.html` (printable A4/A5/sticker door sign, EN/TH/NL, QR), static `/claim.html` and `/submit.html` (pre-filled GitHub issue), badges in `/badge/`, `/embed.js` widget.
 * **Claim verification on the static site**: issues labelled `claim` are checked server-side by `.github/workflows/verify-claim.yml` (`scripts/verify_claim.js`). A valid well-known file plus proof of domain control (token in the file, home-page meta tag, or DNS TXT) opens a PR that imports `data/owner/<domain>.json`. The site build merges those files; `stats.json` counts `owner_verified`. See `CONTRIBUTING.md`.
 * For agents and journalists: `/llms.txt`, `/llms-full.txt`, `/data/places.csv`, `/data/stats.json`, `/data/bundle-<date>.json`, and a deploy-ready read-only API worker (`deploy/worker/`, `node scripts/build_worker.js`).

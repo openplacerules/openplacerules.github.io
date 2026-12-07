@@ -11,6 +11,7 @@
 //   badge/*.svg         generic "publishes OpenPlaceRules" badges, plus badge/<id>.svg per entry (listed | owner-verified)
 //   badges/             what the venue badge means, its two statuses, how to become owner-verified
 //   sitemap.xml (merged with the one build_static writes), robots.txt Sitemap line if missing, llms.txt
+//   recent/             newest entries by date added; /feed.xml (Atom), /rss.xml (RSS 2.0), /recent.json
 // Nothing is uploaded or published. SITE_URL env sets the canonical origin (default https://openplacerules.org).
 'use strict';
 const fs = require('fs'), path = require('path');
@@ -68,6 +69,7 @@ const venueBadge = require(path.join(root, 'lib/badge.js'));     // /badge/<id>.
 const entries = seed.entries;
 const builder = require(path.join(root, 'lib/builder_pages.js'));
 const freshSummary = require(path.join(root, 'lib/freshness_summary.js'));
+const added = require(path.join(root, 'lib/recent.js'));
 const FRESH = freshSummary.summarize(entries, { generated: seed.generated, today: TODAY,
   lastRun: (() => { try { return JSON.parse(fs.readFileSync(path.join(root, 'data/freshness-last.json'), 'utf8')); } catch { return null; } })() });
 
@@ -143,11 +145,12 @@ function page({ rel, title, desc, body, jsonld, ogImage = '/og.png', ogAlt = 'Op
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${SITE}${ogImage}"><meta name="twitter:image:alt" content="${esc(ogAlt)}">
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#111111">
+<link rel="alternate" type="application/atom+xml" title="Recently added entries" href="${SITE}/feed.xml">
 <style>${CSS}</style></head><body>
 <header><a class="brand" href="${up}"><img src="${up}favicon.svg" width="28" height="28" alt="">OpenPlaceRules</a><span style="opacity:.75;font-size:13px">robots.txt for the physical world</span>
-<nav style="margin-left:auto;display:flex;gap:12px;font-size:13px;flex-wrap:wrap"><a href="${up}near/">Near me</a><a href="${up}places/">All places</a><a href="${up}changes/">Changes</a><a href="${up}stories/">Stories</a><a href="${up}contribute/">Contribute</a><a href="${up}press/">Press</a><a href="${up}new/">Make your file</a><a href="${up}sign.html">Free door sign</a><a href="${up}spec.html">Spec</a><a href="${up}developers/">Developers</a></nav></header>
+<nav style="margin-left:auto;display:flex;gap:12px;font-size:13px;flex-wrap:wrap"><a href="${up}near/">Near me</a><a href="${up}places/">All places</a><a href="${up}changes/">Changes</a><a href="${up}recent/">Recent</a><a href="${up}stories/">Stories</a><a href="${up}contribute/">Contribute</a><a href="${up}press/">Press</a><a href="${up}new/">Make your file</a><a href="${up}sign.html">Free door sign</a><a href="${up}spec.html">Spec</a><a href="${up}developers/">Developers</a></nav></header>
 <main>${body}</main>
-<footer><p class="disclaimer">${esc(core.DISCLAIMER.replace(/ Terms: \S+$/, ''))}</p><p class="muted" id="data-updated">Data updated ${esc(FRESH.data_updated)} · ${FRESH.entries} entries · <a href="${up}developers/#freshness">how fresh is it?</a></p><a href="${up}contribute/">Contribute</a> · <a href="${up}credits/">Credits</a> · <a href="${up}badges/">Badges</a> · <a href="${up}wanted/">Most wanted</a> · <a href="${up}developers/">Developers</a> · <a href="${up}integrations/">Integrations</a> · <a href="${up}examples/">Examples</a> · <a href="${up}validate/">Validate a file</a> · <a href="${up}terms.html">Terms of Use</a> · <a href="${up}privacy.html">Privacy</a> · <a href="${up}data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X (@openplacerules)</a> · <a href="https://bsky.app/profile/openplacerules.bsky.social" rel="me">Bluesky</a> · Data ODbL-1.0 · spec CC-BY-4.0 · code MIT</footer>
+<footer><p class="disclaimer">${esc(core.DISCLAIMER.replace(/ Terms: \S+$/, ''))}</p><p class="muted" id="data-updated">Data updated ${esc(FRESH.data_updated)} · ${FRESH.entries} entries · <a href="${up}developers/#freshness">how fresh is it?</a></p><a href="${up}contribute/">Contribute</a> · <a href="${up}recent/">Recently added</a> · <a href="${up}credits/">Credits</a> · <a href="${up}badges/">Badges</a> · <a href="${up}wanted/">Most wanted</a> · <a href="${up}developers/">Developers</a> · <a href="${up}integrations/">Integrations</a> · <a href="${up}examples/">Examples</a> · <a href="${up}validate/">Validate a file</a> · <a href="${up}terms.html">Terms of Use</a> · <a href="${up}privacy.html">Privacy</a> · <a href="${up}data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X (@openplacerules)</a> · <a href="https://bsky.app/profile/openplacerules.bsky.social" rel="me">Bluesky</a> · Data ODbL-1.0 · spec CC-BY-4.0 · code MIT</footer>
 </body></html>`;
 }
 
@@ -621,7 +624,7 @@ const botwBox = botw.length ? `<div class="box" id="ban-of-the-week"><h2 style="
 const filterJs = `<script>(function(){var btns=[].slice.call(document.querySelectorAll('#chg-filters [data-filter]')),items=[].slice.call(document.querySelectorAll('#chg-list li[data-tags]')),sects=[].slice.call(document.querySelectorAll('#chg-list section[data-section]'));function apply(f){btns.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-filter')===f)});items.forEach(function(li){var tags=(li.getAttribute('data-tags')||'').split(/\\s+/);li.hidden=!(f==='all'||tags.indexOf(f)!==-1)});sects.forEach(function(s){s.hidden=![].slice.call(s.querySelectorAll('li[data-tags]')).some(function(li){return !li.hidden})})}btns.forEach(function(b){b.addEventListener('click',function(){var f=b.getAttribute('data-filter');history.replaceState(null,'','?tag='+encodeURIComponent(f));apply(f)})});var q=new URLSearchParams(location.search).get('tag');apply(q&&btns.some(function(b){return b.getAttribute('data-filter')===q})?q:'all')})();</script>`;
 write('changes/index.html', page({ rel: 'changes/index.html', depth: 1, title: 'Smart-glasses & drone ban tracker: new, expiring and expired rules · OpenPlaceRules',
   desc: 'Ban of the Week and a live, source-linked changelog of rules for camera glasses, recording, AI capture, robots and drones: new rules, temporary bans about to expire, and rules that ended.',
-  body: `<h1>What changed</h1><p>New, expiring and ended rules, from the registry's own dates, plus dated site and data updates. Subscribe: <a href="../changes.xml">Atom/RSS feed</a>.</p>
+  body: `<h1>What changed</h1><p>New, expiring and ended rules, from the registry's own dates, plus dated site and data updates. Subscribe: <a href="../changes.xml">Atom/RSS feed</a>. New entries, by the date they were added, are on <a href="../recent/">Recently added</a> (<a href="../feed.xml">Atom</a>).</p>
 <div class="box" id="freshness-summary"><b>Data updated ${esc(FRESH.data_updated)}.</b> ${FRESH.entries} entries; sources last read between ${esc(FRESH.source_last_read.oldest)} and ${esc(FRESH.source_last_read.newest)}${FRESH.last_link_check ? `; the weekly source-link check last ran ${esc(FRESH.last_link_check.date)}` : ''}. <a href="../developers/#freshness">Details</a>.</div>
 ${botwBox}
 <div id="chg-filters" role="tablist" aria-label="Filter changes"><button type="button" data-filter="all">All</button><button type="button" data-filter="botw">Ban of the Week</button><button type="button" data-filter="camera_glasses">Smart glasses</button><button type="button" data-filter="drones">Drones</button><button type="button" data-filter="recording">Recording</button><button type="button" data-filter="expiring">Expiring</button><button type="button" data-filter="ban">All bans</button><button type="button" data-filter="site">Site updates</button></div>
@@ -636,6 +639,39 @@ write('changes.xml', `<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http:
 ${siteChanges.map((c) => `<entry><title>${xml('Site update: ' + c.title)}</title><link href="${SITE}/changes/#update-${c.id}"/><id>${SITE}/changes/#update-${c.id}</id><updated>${c.date}T00:00:00Z</updated><summary>${xml(c.summary)}</summary></entry>`).join('\n')}
 ${feedItems.map(({ e, kind, d }) => `<entry><title>${xml(kind + ': ' + e.name)}</title><link href="${SITE}/p/${e.id}/"/><id>${SITE}/p/${e.id}/#${slug(kind)}-${d}</id><updated>${d}T00:00:00Z</updated><summary>${xml(e.summary)}</summary></entry>`).join('\n')}
 </feed>\n`);
+
+// Recently added: /recent/ plus Atom, RSS and JSON feeds.
+// Added dates come from data/added-dates.json (scripts/build_added_dates.js), not from seed.json.
+{
+  const addedDates = added.loadDates(path.join(root, 'data'));
+  const recentlyAdded = added.newest(entries, addedDates, { fallbackDate: TODAY, limit: added.LIMIT });
+  const feedOpts = { site: SITE, cname, disclaimer: core.DISCLAIMER, updated: recentlyAdded[0] && recentlyAdded[0].added_at };
+  const recentRows = recentlyAdded.map((row) => {
+    const e = row.e;
+    const src = e.source && e.source.url;
+    const pub = (e.source && e.source.publisher) || src || 'source';
+    return `<tr><td><time datetime="${esc(row.added_at)}">${esc(row.added_at)}</time></td>`
+      + `<td><a href="../p/${esc(e.id)}/">${esc(e.name)}</a></td>`
+      + `<td>${esc(added.jurisdictionOf(e, cname))}</td>`
+      + `<td>${esc(added.statusLabel(e))}</td>`
+      + `<td>${esc(e.summary || '')}</td>`
+      + `<td>${src ? `<a href="${esc(src)}" rel="nofollow noopener">${esc(pub)}</a>` : ''}</td></tr>`;
+  }).join('');
+  write('recent/index.html', page({ rel: 'recent/index.html', depth: 1,
+    title: 'Recently added place rules · OpenPlaceRules',
+    desc: 'The newest source-linked entries in the OpenPlaceRules registry, by the date each was added. Atom, RSS and JSON feeds. Data is informational, not legal advice.',
+    jsonld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Recently added · OpenPlaceRules', url: SITE + '/recent/', description: 'The newest source-linked place rules, by the date each entry was added to the registry.', isPartOf: { '@type': 'WebSite', name: 'OpenPlaceRules', url: SITE + '/' } },
+    body: `<h1>Recently added</h1>
+<p>The newest entries in the registry, sorted by the date each was added, newest first. Each one is reported from a public source and is unverified by the owner unless its page says otherwise. Data is informational, not legal advice.</p>
+<p>Subscribe: <a href="../feed.xml">Atom</a> · <a href="../rss.xml">RSS</a> · <a href="../recent.json">JSON</a>. Site updates and rules that are expiring or coming into force are on <a href="../changes/">What changed</a>.</p>
+<table><thead><tr><th>Added</th><th>Place</th><th>Jurisdiction</th><th>Status</th><th>Summary</th><th>Source</th></tr></thead>
+<tbody>${recentRows}</tbody></table>
+<p class="muted">Showing the ${recentlyAdded.length} most recently added of ${entries.length} entries.</p>` }));
+  write('feed.xml', added.atom(recentlyAdded, feedOpts));
+  write('rss.xml', added.rss(recentlyAdded, feedOpts));
+  write('recent.json', added.jsonFeed(recentlyAdded, feedOpts));
+  urls.push('/recent/', '/feed.xml', '/rss.xml', '/recent.json');
+}
 
 // R3: badges
 write('badge/published.svg', badgeSvg('place rules', 'published', '#1a5fb4'));
@@ -914,6 +950,8 @@ for p in nearest(13.7500, 100.4913):  # Bangkok
 <h2>More</h2>
 ${builder.freshnessHtml(FRESH, { up: '../' })}
 <p>Copy-paste snippets: <a href="../integrations/">Integrations</a> · real answers: <a href="../examples/">Examples</a></p>
+<h2 id="recent">Recently added</h2>
+<p>The <a href="../recent/">recently added</a> page lists the newest registry entries (up to 100), by the date each was added. Machine-readable copies: <a href="../feed.xml">Atom</a>, <a href="../rss.xml">RSS 2.0</a> and <a href="../recent.json">JSON</a> (JSON Feed 1.1). The <a href="../changes.xml">changes feed</a> covers site updates and rules that are expiring or coming into force. Data is informational, not legal advice.</p>
 <p><a href="../validate/">Validate a place-rules.json</a> · <a href="../spec.html">Spec</a> · <a href="../spec/place-rules.schema.json">JSON Schema</a> · <a href="#mcp">MCP server</a> tools <code>check_place_rules</code>, <code>search_place_rules</code>, <code>get_place_rule</code> and <code>validate_place_rules_file</code> · <a href="../llms.txt">llms.txt</a> · <a href="../badges/">Badges</a></p>` }));
   urls.push('/developers/');
 }
@@ -1192,6 +1230,7 @@ Places publish https://<their-domain>/.well-known/place-rules.json. This site al
 - [Most-wanted places](${SITE}/wanted/): open place requests from GitHub issues and Discussions ([JSON](${SITE}/wanted/requests.json))
 - [Contribute](${SITE}/contribute/): discussions, good first issues, and how venues claim a place
 - [Credits](${SITE}/credits/): opt-in contributor list
+- [Recently added](${SITE}/recent/): newest registry entries, by the date each was added ([Atom](${SITE}/feed.xml), [RSS](${SITE}/rss.xml), [JSON](${SITE}/recent.json))
 - [Changes feed](${SITE}/changes.xml): new, expiring and ended rules
 - One page per place: ${SITE}/p/<id>/ (machine copy at ${SITE}/p/<id>/rules.json)
 - [Static JSON API v1](${SITE}/developers/): ${SITE}/api/v1/index.json, places.json, places/<id>.json, countries/<cc>.json, near/<floor(lat)>/<floor(lng)>.json; OpenAPI 3.1 at ${SITE}/api/v1/openapi.json; CORS enabled

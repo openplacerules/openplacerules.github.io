@@ -10,6 +10,7 @@
     "mcp": "node mcp-server.js",
     "test": "node --test tests/*.test.js && python3 tests/test_schema.py && python3 tests/test_openapi.py",
     "build-seed": "python3 scripts/build_seed.py",
+    "added-dates": "node scripts/build_added_dates.js",
     "crawl": "node scripts/crawl.js",
     "moderate": "node scripts/moderate.js",
     "mock-sites": "node scripts/mock-sites.js",
