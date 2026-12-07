@@ -13,7 +13,7 @@ SEED = os.path.join(ROOT, "data", "seed.json")
 cache = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
 bcache = json.load(open(BCACHE)) if os.path.exists(BCACHE) else {}
 UA = {"User-Agent": "OpenPlaceRules-seed/0.3 (+https://openplacerules.org; low volume)"}
-RETRIEVED = "2026-12-06"
+RETRIEVED = "2026-12-07"
 
 def nominatim(params):
     url = "https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode({**params, "format": "json", "limit": 1})
@@ -130,7 +130,7 @@ for e in SRC.E:
         "source": {"url": e["source"], "publisher": e["publisher"], "found_via": e.get("via"),
                    "type": e.get("source_type") or ("secondary" if any(x in e["publisher"].lower() for x in SECONDARY) else "official")},
         "verification": "reported, unverified by owner",
-        "retrieved": RETRIEVED,
+        "retrieved": e.get("retrieved") or RETRIEVED,
     }
     if e["scope"] in ("multi_site", "organization"):
         rec["applies_at"] = "own_sites"; rec["sites"] = []

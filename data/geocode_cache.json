@@ -2001,5 +2001,10 @@
   "lat": -27.49814,
   "lng": 153.01115,
   "osm_name": "University of Queensland, Chancellors Place, St Lucia, Brisbane, Queensland, 4067, Australia"
+ },
+ "Los Angeles, California, USA": {
+  "lat": 34.05369,
+  "lng": -118.24277,
+  "osm_name": "Los Angeles, Los Angeles County, California, United States"
  }
 }

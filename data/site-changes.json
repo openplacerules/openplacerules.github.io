@@ -2,6 +2,16 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2026-12-07",
+      "id": "cacd-go-26-14-and-nyc-parks-drones",
+      "title": "Added: Central District of California courthouse smart-glasses ban (General Order 26-14) and New York City Parks aviation and model-aircraft rules",
+      "summary": "Two entries, each from its official source read on 7 Dec 2026. U.S. District Court for the Central District of California General Order No. 26-14, approved and filed 4 December 2026 and signed by Chief Judge Dolly M. Gee, prohibits smart glasses and other wearable devices designed or configured for discreet audio or video recording from all courthouses and other locations in which court business and proceedings are conducted, except as expressly authorized by the Court; the prohibition applies whether or not the device's recording capabilities are activated. New York City Parks rules (56 RCNY) bar voluntarily bringing or landing an airplane, balloon, parachute, hang glider or other aerial craft or device in a park except at designated medical-evacuation helicopter sites, and bar toy or model aviation except at times and places designated or maintained for that purpose; NYC Parks lists five designated model-aircraft fields. Data is informational, not legal advice.",
+      "links": [
+        "/p/u-s-district-court-for-the-central-district-of-california/",
+        "/p/new-york-city-parks-aviation-and-model-aircraft/"
+      ]
+    },
+    {
       "date": "2026-12-06",
       "id": "uk-prison-drone-zones-si-2023-1101-3",
       "title": "Added 32 more prison drone restriction zones in England and Wales, completing all 98 Schedule rows of SI 2023/1101",
