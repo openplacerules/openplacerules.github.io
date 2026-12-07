@@ -2196,5 +2196,75 @@
   "lat": 29.31155,
   "lng": -94.7791,
   "osm_name": "Ashbel Smith Building, 914, The Strand, Galveston, Galveston County, Texas, 77555, United States"
+ },
+ "ARIA Resort & Casino, Las Vegas, Nevada": {
+  "lat": 36.10703,
+  "lng": -115.178,
+  "osm_name": "Aria Resort & Casino, 3730, Aria Place, Las Vegas, Clark County, Nevada, 89109, United States"
+ },
+ "Mandalay Bay Convention Center, Las Vegas, Nevada": {
+  "lat": 36.0889,
+  "lng": -115.17781,
+  "osm_name": "Mandalay Bay Convention Center, 3950, South Las Vegas Boulevard, Las Vegas, Clark County, Nevada, 89119, United States"
+ },
+ "The Venetian Resort, Las Vegas, Nevada": {
+  "lat": 36.12121,
+  "lng": -115.16207,
+  "osm_name": "Sphere, 255, Sands Avenue, Las Vegas, Clark County, Nevada, 89109, United States"
+ },
+ "Fontainebleau Las Vegas, Nevada": {
+  "lat": 36.13742,
+  "lng": -115.15923,
+  "osm_name": "Fontainebleau Resort & Casino, 2777, South Las Vegas Boulevard, Rancho Oakey, Las Vegas, Clark County, Nevada, 89109, United States"
+ },
+ "Wynn Las Vegas, Nevada": {
+  "lat": 36.12662,
+  "lng": -115.1654,
+  "osm_name": "Wynn Las Vegas, 3131, Sunset Terrace, Las Vegas, Clark County, Nevada, 89109, United States"
+ },
+ "SoFi Stadium, Inglewood, California": {
+  "lat": 33.95341,
+  "lng": -118.33901,
+  "osm_name": "SoFi Stadium, 1001, Champions Way, Hollywood Park, Morningside Park, Inglewood, Los Angeles County, California, 90301, United States"
+ },
+ "Allegiant Stadium, Las Vegas, Nevada": {
+  "lat": 36.09074,
+  "lng": -115.18333,
+  "osm_name": "Allegiant Stadium, 3333, Al Davis Way, Las Vegas, Clark County, Nevada, 89118, United States"
+ },
+ "Hard Rock Stadium, Miami Gardens, Florida": {
+  "lat": 25.9579,
+  "lng": -80.23885,
+  "osm_name": "Hard Rock Stadium, 347, Don Shula Drive, Lake Lucerne, Miami Gardens, Miami-Dade County, Florida, 33056, United States"
+ },
+ "Allianz Stadium, Twickenham, London": {
+  "lat": 51.45601,
+  "lng": -0.3415,
+  "osm_name": "Allianz Stadium, 200, Whitton Road, Strawberry Hill, Twickenham, Greater London, England, TW2 7BA, United Kingdom"
+ },
+ "Daytona International Speedway, Daytona Beach, Florida": {
+  "lat": 29.18401,
+  "lng": -81.07032,
+  "osm_name": "Daytona International Speedway, 1801, West International Speedway Boulevard, Daytona Beach, Volusia County, Florida, 32114, United States"
+ },
+ "Messe Berlin, Berlin": {
+  "lat": 52.50345,
+  "lng": 13.2722,
+  "osm_name": "Messe Berlin, Westend, Charlottenburg-Wilmersdorf, Berlin, Deutschland"
+ },
+ "Boulder, Colorado": {
+  "lat": 40.01499,
+  "lng": -105.27054,
+  "osm_name": "Boulder, Boulder County, Colorado, United States"
+ },
+ "Marrakech, Morocco": {
+  "lat": 31.62583,
+  "lng": -7.98916,
+  "osm_name": "Marrakech \u2d4e\u2d55\u2d55\u2d30\u2d3d\u2d6f\u2d5b \u0645\u0631\u0627\u0643\u0634, Pachalik de Marrakech, Pr\u00e9fecture de Marrakech \u0639\u0645\u0627\u0644\u0629 \u0645\u0631\u0627\u0643\u0634, Marrakech-Safi \u2d4e\u2d55\u2d55\u2d30\u2d3d\u2d5b-\u2d30\u2d59\u2d3c\u2d49 \u0645\u0631\u0627\u0643\u0634-\u0623\u0633\u0641\u064a, Maroc \u2d4d\u2d4e\u2d56\u2d54\u2d49\u2d31 \u0627\u0644\u0645\u063a\u0631\u0628"
+ },
+ "Davos, Switzerland": {
+  "lat": 46.7962,
+  "lng": 9.82369,
+  "osm_name": "Davos, Pr\u00e4ttigau/Davos, Graub\u00fcnden/Grischun/Grigioni, Schweiz / Suisse / Svizzera / Svizra"
  }
 }
