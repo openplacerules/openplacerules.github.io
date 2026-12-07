@@ -1,7 +1,7 @@
 {
  "dataset": "OpenPlaceRules seed",
  "version": "0.2.0",
- "generated": "2026-12-07T13:19:16+0000",
+ "generated": "2026-12-07T13:39:14+0000",
  "notice": "Every entry is reported from a public source and is UNVERIFIED BY THE OWNER of the place. Not legal advice. Coordinates for multi-site entries are a representative point only; admin boundaries are simplified OpenStreetMap polygons.",
  "count": 716,
  "entries": [
@@ -124197,17 +124197,18 @@
    },
    "geometry": null,
    "rules": {
-    "recording": "prohibited",
+    "camera_glasses": "prohibited",
+    "recording": "restricted",
     "drones": "restricted"
    },
    "zones": [],
-   "summary": "T-Mobile Arena's official A-Z Guide says video recording devices, audio recording devices, GoPro cameras, monopods, tripods, selfie sticks and cameras with telephoto or interchangeable lenses are not permitted inside the arena at any time, and that video recording on any device and flash photography are prohibited at all times; management may deny any electronic device. Guests may not bring audio or video recording devices in. Operating drones, unmanned aircraft and remote-controlled aircraft at T-Mobile Arena or Toshiba Plaza is strictly prohibited without the advance written consent of management. Smart glasses are not named.",
+   "summary": "T-Mobile Arena's official A-Z Guide says video recording devices, audio recording devices, GoPro cameras, monopods, tripods, selfie sticks and cameras with telephoto or interchangeable lenses are not permitted inside the arena at any time, and that video recording on any device and flash photography are prohibited at all times; management may deny any electronic device. Guests may not bring audio or video recording devices in. Operating drones, unmanned aircraft and remote-controlled aircraft at T-Mobile Arena or Toshiba Plaza is strictly prohibited without the advance written consent of management. The arena's prohibited-items list also bans \"Audio/Visual Recording Devices\", which it says include GoPro, Google Glass and Spectacles, so camera glasses are covered. Recording is marked restricted, not prohibited: video recording and flash photography are banned, but still photography without flash is not stated to be barred.",
    "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": "Official text (T-Mobile Arena A-Z Guide, read 2026-12-07 on t-mobilearena.com): \"Video recording on any device and/or flash photography is prohibited at all times.\" and \"the operation of drones, unmanned aircraft and remote-controlled aircraft at T-Mobile Arena or Toshiba Plaza is strictly prohibited without the advance written consent of management.\"",
+   "lifecycle_note": "Official text (T-Mobile Arena A-Z Guide, read 2026-12-07 on t-mobilearena.com): \"Video recording on any device and/or flash photography is prohibited at all times.\" and \"the operation of drones, unmanned aircraft and remote-controlled aircraft at T-Mobile Arena or Toshiba Plaza is strictly prohibited without the advance written consent of management.\" Prohibited Items list on the same page: \"Audio/Visual Recording Devices (includes GoPro, Google Glass, Spectacles, etc.)\".",
    "source": {
     "url": "https://www.t-mobilearena.com/plan-your-visit/a-z-guide",
     "publisher": "T-Mobile Arena",
@@ -124234,11 +124235,11 @@
    },
    "geometry": null,
    "rules": {
-    "camera_glasses": "prohibited",
+    "camera_glasses": "restricted",
     "recording": "restricted"
    },
    "zones": [],
-   "summary": "Equinox Member Policies say photography and audio or video recording are prohibited in private or restricted areas of the Club, including locker rooms, saunas, steam rooms, spa treatment rooms, Kids Club, pool areas and during group fitness classes. Members may photograph themselves for personal, noncommercial use in other permitted areas if they do not capture others without permission. Commercial or promotional photography or recording, and bringing photographers or crews, needs Equinox's prior written authorization; lighting, tripods, external microphones and other professional recording equipment are prohibited unless expressly authorized. Recording using smart glasses (including Meta AI glasses), wearable cameras, or other devices capable of discreetly capturing audio, video or images is strictly prohibited, including when recording oneself for personal use. Violations may result in suspension or termination of membership.",
+   "summary": "Equinox Member Policies say photography and audio or video recording are prohibited in private or restricted areas of the Club, including locker rooms, saunas, steam rooms, spa treatment rooms, Kids Club, pool areas and during group fitness classes. Members may photograph themselves for personal, noncommercial use in other permitted areas if they do not capture others without permission. Commercial or promotional photography or recording, and bringing photographers or crews, needs Equinox's prior written authorization; lighting, tripods, external microphones and other professional recording equipment are prohibited unless expressly authorized. Recording using smart glasses (including Meta AI glasses), wearable cameras, or other devices capable of discreetly capturing audio, video or images is strictly prohibited, including when recording oneself for personal use. Violations may result in suspension or termination of membership. The policy bars recording with smart glasses; it does not say that wearing them is prohibited, so camera glasses are marked restricted.",
    "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
@@ -124312,11 +124313,11 @@
    "geometry": null,
    "rules": {
     "camera_glasses": "prohibited",
-    "recording": "prohibited",
+    "recording": "restricted",
     "drones": "restricted"
    },
    "zones": [],
-   "summary": "The BG Klinikum Hamburg house rules (Hausordnung), binding on patients from admission and on visitors and others on entering the grounds, say taking photos, videos or audio recordings of staff, patients, visitors or other guests is prohibited for personality and data-protection reasons. The use of smart glasses (such as Meta glasses) and comparable body-worn devices with recording, voice-recording, transmission or other sensor functions is in principle prohibited in the clinic's premises and grounds where those functions can capture or transmit personal data, images or sound of patients, staff or other people. Filming and photographing the clinic grounds (including with drones) must be registered in advance with Corporate Communications and is allowed only after written consent from its head. (Summary translated from German.)",
+   "summary": "The BG Klinikum Hamburg house rules (Hausordnung), binding on patients from admission and on visitors and others on entering the grounds, say taking photos, videos or audio recordings of staff, patients, visitors or other guests is prohibited for personality and data-protection reasons. The use of smart glasses (such as Meta glasses) and comparable body-worn devices with recording, voice-recording, transmission or other sensor functions is in principle prohibited in the clinic's premises and grounds where those functions can capture or transmit personal data, images or sound of patients, staff or other people. Filming and photographing the clinic grounds (including with drones) must be registered in advance with Corporate Communications and is allowed only after written consent from its head. (Summary translated from German.) Recording is marked restricted: the ban covers photos, video and audio of people, and filming the grounds is possible with written consent.",
    "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
@@ -124528,7 +124529,7 @@
   },
   {
    "id": "kapolei-hawaii-faa-security-tfr-fdc-6-1219",
-   "name": "Kapolei, Hawaii drone restriction, 10 December (FAA TFR FDC 6/1219)",
+   "name": "Kapolei, Hawaii drone restriction, evening of 10 December HST (FAA TFR FDC 6/1219)",
    "kind": "airspace",
    "scope": "radius",
    "country": "US",
@@ -124556,10 +124557,10 @@
    "summary": "FAA NOTAM FDC 6/1219 (temporary flight restrictions for special security reasons) says no UAS operations are authorized within 0.3 nautical miles (about 560 m) of the HONOLULU VORTAC (HNL) 268-degree radial at 10.9 NM (21 deg 20 min 17 sec N, 158 deg 07 min 23 sec W, Kapolei), from the surface up to and including 400 ft AGL, from 10 December 2026 at 1700 HST to 1900 HST (11 December 0300 to 0500 UTC), except as the NOTAM describes. The NOTAM does not name the site being protected.",
    "effective_or_reported_date": "2026-12-04",
    "status": "starts_soon",
-   "effective_from": "2026-12-10",
+   "effective_from": "2026-12-11",
    "expires": "2026-12-11",
    "temporary": true,
-   "lifecycle_note": "Official text (FAA TFR API, NOTAM 6/1219, issued 2026-12-04, read 2026-12-07): \"No UAS operations are authorized in the areas covered by this NOTAM (except as described).\" Effective \"From December 11, 2026 at 0300 UTC (December 10, 2026 at 1700 HST) To December 11, 2026 at 0500 UTC (December 10, 2026 at 1900 HST)\". Times are those of the NOTAM (UTC, with local time as given). Check tfr.faa.gov for changes before flying.",
+   "lifecycle_note": "Official text (FAA TFR API, NOTAM 6/1219, issued 2026-12-04, read 2026-12-07): \"No UAS operations are authorized in the areas covered by this NOTAM (except as described).\" Effective \"From December 11, 2026 at 0300 UTC (December 10, 2026 at 1700 HST) To December 11, 2026 at 0500 UTC (December 10, 2026 at 1900 HST)\". Times are those of the NOTAM (UTC, with local time as given). Check tfr.faa.gov for changes before flying. Registry dates are the NOTAM's UTC dates (11 December 2026, 0300 to 0500 UTC); the restriction is the evening of 10 December in Hawaii.",
    "source": {
     "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1219",
     "publisher": "Federal Aviation Administration (TFR)",
@@ -124571,7 +124572,7 @@
   },
   {
    "id": "us-mexico-border-uas-prohibition-faa-tfr-fdc-6-1205",
-   "name": "US-Mexico border drone prohibition, California segment (FAA TFR FDC 6/1205)",
+   "name": "US-Mexico border drone prohibition, California and western Arizona segment (FAA TFR FDC 6/1205)",
    "kind": "airspace",
    "scope": "zones",
    "country": "US",
@@ -124607,7 +124608,7 @@
   },
   {
    "id": "us-mexico-border-uas-prohibition-faa-tfr-fdc-6-1206",
-   "name": "US-Mexico border drone prohibition, Arizona segment (FAA TFR FDC 6/1206)",
+   "name": "US-Mexico border drone prohibition, Arizona, New Mexico and west Texas segment (FAA TFR FDC 6/1206)",
    "kind": "airspace",
    "scope": "zones",
    "country": "US",
@@ -124880,7 +124881,7 @@
     "camera_glasses": "prohibited"
    },
    "zones": [],
-   "summary": "This organisation is one of fifteen Wageningen cultural organisations listed in the joint announcement of 16 October 2026: from 1 November 2026, Meta's camera glasses and all other camera glasses with a filming function stay outside their locations and events. The only exception is use by people with severe visual impairment who use smart camera glasses to function. (Summary translated from Dutch.)",
+   "summary": "This organisation is one of fifteen Wageningen cultural organisations listed in the joint announcement of 16 October 2026: from 1 November 2026, Meta's camera glasses and all other camera glasses with a filming function stay outside their locations and events. The only exception is use by people with severe visual impairment who use smart camera glasses to function. (Summary translated from Dutch.) The announcement refers to the organisations' locations and events; it does not say whether church services are covered.",
    "effective_or_reported_date": "2026-10-16",
    "status": "in_force",
    "effective_from": "2026-11-01",
@@ -125136,7 +125137,7 @@
     "recording": "restricted"
    },
    "zones": [],
-   "summary": "The house, pool and sauna rules of Potsdam's blu pool (Stadtwerke Potsdam) say bringing smart glasses (all glasses with an integrated camera) and devices with comparable functions into the pool is expressly prohibited; they must be kept in the locker or valuables locker. Photographing and filming other people and groups is not permitted, and photography for commercial purposes or media reporting needs permission. The rules restrict camera devices (cameras, mobile phones, tablets) in the pool, shower and toilet areas, and in the sauna electronic media devices are allowed only with the camera visibly taped over. (Summary translated from German.)",
+   "summary": "The house, pool and sauna rules of Potsdam's blu pool (Stadtwerke Potsdam) say bringing smart glasses (all glasses with an integrated camera) and devices with comparable functions into the pool is expressly prohibited; they must be kept in the locker or valuables locker. Photographing and filming other people and groups is not permitted, and photography for commercial purposes or media reporting needs permission. Taking media devices that can capture images (cameras, mobile phones, tablets or similar) into the pool, shower and toilet areas is prohibited. In the sauna area, telephoning, photographing and filming are expressly prohibited; only in the sauna catering area and the fireplace lounge may electronic media devices be used, and then only with the camera visibly taped over. (Summary translated from German.)",
    "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
@@ -125430,11 +125431,11 @@
    },
    "geometry": null,
    "rules": {
-    "camera_glasses": "prohibited",
+    "camera_glasses": "restricted",
     "recording": "prohibited"
    },
    "zones": [],
-   "summary": "The University of Texas Medical Branch's Old Red Medical Museum visitor and event policies say that, due to the sensitive nature of the collections, personal photography and video are strictly prohibited in the museum, including the use of cameras, smartphones or smart glasses. Museum personnel may photograph museum spaces for research and promotion, and official UTMB photography is allowed case by case at staff discretion.",
+   "summary": "The University of Texas Medical Branch's Old Red Medical Museum visitor and event policies say that, due to the sensitive nature of the collections, personal photography and video are strictly prohibited in the museum, including the use of cameras, smartphones or smart glasses. Museum personnel may photograph museum spaces for research and promotion, and official UTMB photography is allowed case by case at staff discretion. The policy bars photography and video, including with smart glasses; it does not say that wearing them is prohibited, so camera glasses are marked restricted.",
    "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
@@ -125467,11 +125468,11 @@
    },
    "geometry": null,
    "rules": {
-    "camera_glasses": "prohibited",
+    "camera_glasses": "restricted",
     "recording": "restricted"
    },
    "zones": [],
-   "summary": "The Ateneum Art Museum's official FAQ says photographing and video recording in the exhibitions are allowed for private use unless otherwise indicated, that recording with smart glasses is prohibited, and asks visitors to photograph without flash, selfie stick, stabilizer or tripod and to ask permission before photographing other visitors or museum staff.",
+   "summary": "The Ateneum Art Museum's official FAQ says photographing and video recording in the exhibitions are allowed for private use unless otherwise indicated, that recording with smart glasses is prohibited, and asks visitors to photograph without flash, selfie stick, stabilizer or tripod and to ask permission before photographing other visitors or museum staff. Camera glasses are marked restricted because only recording with them is prohibited.",
    "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
@@ -125504,11 +125505,11 @@
    },
    "geometry": null,
    "rules": {
-    "camera_glasses": "prohibited",
+    "camera_glasses": "restricted",
     "recording": "restricted"
    },
    "zones": [],
-   "summary": "Kunsthaus Zürich's house rules (§15 Filming and photography) say filming and photography are permitted in the exhibition and collection rooms, but flash and camera accessories such as selfie sticks, tripods, gimbals and similar extendable accessories are not permitted, filming with smart glasses is prohibited, and other visitors and Kunsthaus staff must not be filmed or photographed. Non-private uses need the Kunsthaus's prior permission. Some artworks are marked with a photography ban.",
+   "summary": "Kunsthaus Zürich's house rules (§15 Filming and photography) say filming and photography are permitted in the exhibition and collection rooms, but flash and camera accessories such as selfie sticks, tripods, gimbals and similar extendable accessories are not permitted, filming with smart glasses is prohibited, and other visitors and Kunsthaus staff must not be filmed or photographed. Non-private uses need the Kunsthaus's prior permission. Some artworks are marked with a photography ban. Camera glasses are marked restricted because only filming with them is prohibited.",
    "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
@@ -126026,7 +126027,7 @@
    "temporary": true,
    "lifecycle_note": "Official text (Sundance Film Festival, How to Fest - Attend in Person, Theater Rules & Regulations, read 2026-12-07; page modified 3 Dec 2026): \"The use of cameras or other recording equipment during screenings is strictly prohibited.\" Read from the festival's content server at live-fest-cms.pantheonsite.io, which backs festival.sundance.org. The registry dates follow the festival's Thursday 21 to Sunday 31 January 2027 listings.",
    "source": {
-    "url": "https://live-fest-cms.pantheonsite.io/how-to-fest/attend-in-person/",
+    "url": "https://festival.sundance.org/how-to-fest/attend-in-person/",
     "publisher": "Sundance Institute (Sundance Film Festival)",
     "found_via": "https://festival.sundance.org/",
     "type": "official"
@@ -126100,7 +126101,7 @@
    "effective_from": "2027-01-15",
    "expires": null,
    "temporary": true,
-   "lifecycle_note": "Official text (Swiss Armed Forces, World Economic Forum (WEF), Airspace protection / air force services, read 2026-12-07): \"all other airspace users are also subject to restrictions that come into force on 15 January 2027. The regulations for model aircraft, UAVs, delta and paragliders are issued by the Graubünden cantonal police.\" The cantonal order was not published at the time of reading, so the drone zone and end date are not stated here.",
+   "lifecycle_note": "Official text (Swiss Armed Forces, World Economic Forum (WEF), Airspace protection / air force services, read 2026-12-07): \"all other airspace users are also subject to restrictions that come into force on 15 January 2027. The regulations for model aircraft, UAVs, delta and paragliders are issued by the Graubünden cantonal police.\" The cantonal order was not published at the time of reading, so the drone zone and end date are not stated here. The page gives 15 January 2027 as the start of the restrictions for model aircraft, UAVs, delta and paragliders and does not state when the 25 NM air-traffic restriction begins or ends, so no end date is claimed and the entry has no expiry.",
    "source": {
     "url": "https://www.vtg.admin.ch/en/wef-en",
     "publisher": "Swiss Armed Forces (VBS/DDPS)",
@@ -126165,11 +126166,11 @@
    },
    "geometry": null,
    "rules": {
-    "camera_glasses": "prohibited",
+    "camera_glasses": "restricted",
     "recording": "restricted"
    },
    "zones": [],
-   "summary": "The Assemblée nationale's page 'Quelles sont les obligations à respecter ?' for the public attending debates says a mandatory, free cloakroom is provided for personal effects: handbags, small backpacks, satchels, coats, connected objects (glasses, watch, etc.), mobile phones, cameras, computers and tablets. Dangerous objects and luggage are not allowed. The public in the chamber must stay silent and show no sign of approval or disapproval. The page says nothing more specific about recording by visitors in the galleries.",
+   "summary": "The Assemblée nationale's page 'Quelles sont les obligations à respecter ?' for the public attending debates says a mandatory, free cloakroom is provided for personal effects: handbags, small backpacks, satchels, coats, connected objects (glasses, watch, etc.), mobile phones, cameras, computers and tablets. Dangerous objects and luggage are not allowed. The public in the chamber must stay silent and show no sign of approval or disapproval. The page does not use the words ban or prohibited for connected glasses, phones or cameras; it lists them among the personal effects for the mandatory cloakroom, which implies they are left there rather than taken into the chamber, but it does not say so in terms. The page says nothing more specific about recording by visitors in the galleries.",
    "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
@@ -126346,10 +126347,10 @@
    },
    "geometry": null,
    "rules": {
-    "recording": "prohibited"
+    "recording": "restricted"
    },
    "zones": [],
-   "summary": "The Dail Procedure Guide's Parliamentary Decorum page says the use of mobile phones for taking photographs within the buildings of Leinster House is strictly prohibited, and that photographing Members on Leinster Lawn and in the Kildare Street courtyard is prohibited unless the Members approve in advance. Use of mobile phones is strictly prohibited in the Dail and Seanad Chambers, in committee rooms when a committee is sitting and in the Library Reading Room, and elsewhere persons other than Members may use them only in silent mode in listed areas. Electronic devices may only be used in silent mode and, where possible, switched off in the Chamber. Smart glasses are not named.",
+   "summary": "The Dail Procedure Guide's Parliamentary Decorum page says the use of mobile phones for taking photographs within the buildings of Leinster House is strictly prohibited, and that photographing Members on Leinster Lawn and in the Kildare Street courtyard is prohibited unless the Members approve in advance. Use of mobile phones is strictly prohibited in the Dail and Seanad Chambers, in committee rooms when a committee is sitting and in the Library Reading Room, and elsewhere persons other than Members may use them only in silent mode in listed areas. Electronic devices may only be used in silent mode and, where possible, switched off in the Chamber. Smart glasses are not named. The photography ban is worded for mobile phones; other cameras and video are not addressed, so recording is marked restricted.",
    "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
@@ -126457,7 +126458,7 @@
     "recording": "prohibited"
    },
    "zones": [],
-   "summary": "Visit Canada's Parliament says that some items are not permitted in the public galleries, including cameras, recording devices, binoculars, umbrellas, overcoats, bags and parcels, and points to the Parliamentary Protective Service for the full list of restricted items. Visitors must pass security screening, may bring one bag smaller than 35.5 x 30.5 x 19 cm, and may not read, write or speak during debates. For the House of Commons at West Block the visit page adds that photography and videos are permitted for personal use only, and that flash photography, large filming equipment and professional-grade cameras are prohibited. Smart glasses are not named.",
+   "summary": "Visit Canada's Parliament says that some items are not permitted in the public galleries, including cameras, recording devices, binoculars, umbrellas, overcoats, bags and parcels, and points to the Parliamentary Protective Service for the full list of restricted items. Visitors must pass security screening, may bring one bag smaller than 35.5 x 30.5 x 19 cm, and may not read, write or speak during debates. Separately, the House of Commons guided-tour page (visit.parl.ca/en/hoc, for West Block tours) says photography and videos are permitted for personal use only and that flash photography, large filming equipment and professional-grade cameras are prohibited; that wording is not on the debates page cited here. Smart glasses are not named.",
    "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
@@ -126670,11 +126671,11 @@
    },
    "geometry": null,
    "rules": {
-    "recording": "prohibited",
+    "recording": "restricted",
     "drones": "prohibited"
    },
    "zones": [],
-   "summary": "The Supreme Court's Prohibited Items page says electronic devices of any kind (laptops, cameras, video recorders, cell phones, tablets, smart watches, etc.) are strictly prohibited in the Courtroom while Court is in session, along with food and drink, bags, hats, overcoats and sunglasses. Its visitor guidelines say visitors may take non-flash photographs and videos for personal use in the public portions of the ground and first floors, that photography and audio/video recording is not permitted inside the Courtroom at any time, and that the use of drones or other unmanned aerial devices is prohibited on the grounds of the Supreme Court Building. Smart glasses are not named; electronic devices of any kind are covered.",
+   "summary": "The Supreme Court's Prohibited Items page says electronic devices of any kind (laptops, cameras, video recorders, cell phones, tablets, smart watches, etc.) are strictly prohibited in the Courtroom while Court is in session, along with food and drink, bags, hats, overcoats and sunglasses. Its visitor guidelines say visitors may take non-flash photographs and videos for personal use in the public portions of the ground and first floors, that photography and audio/video recording is not permitted inside the Courtroom at any time, and that the use of drones or other unmanned aerial devices is prohibited on the grounds of the Supreme Court Building. Smart glasses are not named; electronic devices of any kind are covered. Recording is marked restricted: personal non-flash photos and video are allowed in the public areas and the ban is for the Courtroom; drones are prohibited on the grounds.",
    "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,

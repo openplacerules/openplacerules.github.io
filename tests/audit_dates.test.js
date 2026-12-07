@@ -1,0 +1,66 @@
+'use strict';
+// Source audit of 2026-12-07: the temporary rules added that day carry the dates their own source states,
+// so the build-time status (publishedStatus) flips them to in force and then to expired on the right UTC days.
+const test = require('node:test'), assert = require('node:assert');
+const core = require('../lib/core.js');
+const E = require('../data/seed.json').entries;
+const get = (id) => { const e = E.find((x) => x.id === id); assert.ok(e, id); return e; };
+const DAY = 86400000;
+const shift = (d, n) => new Date(Date.parse(d + 'T00:00:00Z') + n * DAY).toISOString().slice(0, 10);
+
+const EXPECT = {
+  // id: [effective_from, expires or null]
+  'superior-court-of-california-county-of-san-diego-image-capture-order': ['2026-10-30', '2026-12-31'],
+  'tampa-florida-uas-public-gathering-faa-tfr-fdc-6-1430': ['2026-12-11', '2026-12-14'],   // 2200-0430 UTC windows, last one runs into 14 Dec UTC
+  'kapolei-hawaii-faa-security-tfr-fdc-6-1219': ['2026-12-11', '2026-12-11'],               // 11 Dec 0300-0500 UTC = 10 Dec 1700-1900 HST
+  'us-mexico-border-uas-prohibition-faa-tfr-fdc-6-1205': ['2026-12-04', '2027-11-13'],
+  'us-mexico-border-uas-prohibition-faa-tfr-fdc-6-1206': ['2026-12-04', '2027-11-13'],
+  'us-mexico-border-uas-prohibition-faa-tfr-fdc-6-1207': ['2026-12-04', '2027-11-13'],
+  'australian-open-2027-melbourne-park-conditions-of-entry': ['2027-01-11', '2027-01-31'],
+  'edinburghs-hogmanay-street-party-2026': ['2026-12-31', '2027-01-01'],                    // event ends 00:50 on 1 Jan
+  'ces-2027-at-aria-show-rules': ['2027-01-06', '2027-01-08'],
+  'ces-2027-at-mandalay-bay-media-days-show-rules': ['2027-01-04', '2027-01-05'],
+  'ces-2027-at-the-venetian-exhibit-suites-show-rules': ['2027-01-06', '2027-01-09'],
+  'ces-2027-at-the-fontainebleau-las-vegas-show-rules': ['2027-01-06', '2027-01-08'],
+  'ces-2027-at-wynn-and-encore-hospitality-suites': ['2027-01-06', '2027-01-09'],
+  'sundance-film-festival-2027-boulder-theatre-rules': ['2027-01-21', '2027-01-31'],
+  'dakar-rally-2027-service-team-regulations': ['2027-01-09', '2027-01-23'],
+  'wef-2027-davos-airspace-restrictions': ['2027-01-15', null],                              // no end date is published
+};
+
+test('audit: temporary entries added on 2026-12-07 carry their source dates', () => {
+  for (const [id, [from, to]] of Object.entries(EXPECT)) {
+    const e = get(id);
+    assert.strictEqual(e.effective_from, from, id + ' effective_from');
+    assert.strictEqual(e.expires, to, id + ' expires');
+    assert.strictEqual(e.temporary, true, id + ' temporary');
+  }
+});
+
+test('audit: those entries flip to in force on the start date and to expired the day after the last day', () => {
+  for (const [id, [from, to]] of Object.entries(EXPECT)) {
+    const e = get(id);
+    if (e.status === 'starts_soon') assert.strictEqual(core.publishedStatus(e, shift(from, -1)), 'starts_soon', id + ' day before start');
+    assert.strictEqual(core.publishedStatus(e, from), 'in_force_temporary', id + ' on start date');
+    if (to) {
+      assert.strictEqual(core.publishedStatus(e, to), 'in_force_temporary', id + ' still in force on its last day');
+      assert.strictEqual(core.publishedStatus(e, shift(to, 1)), 'expired', id + ' expired after its last day');
+    } else {
+      assert.strictEqual(core.publishedStatus(e, '2030-01-01'), 'in_force_temporary', id + ' no end date is claimed');
+    }
+  }
+});
+
+test('audit: Kapolei TFR is not shown in force before its UTC start', () => {
+  const e = get('kapolei-hawaii-faa-security-tfr-fdc-6-1219');
+  assert.strictEqual(core.publishedStatus(e, '2026-12-10'), 'starts_soon');
+  assert.strictEqual(core.publishedStatus(e, '2026-12-12'), 'expired');
+});
+
+test('audit: wording that the source supports (not a ban where only use or recording is barred)', () => {
+  for (const id of ['ateneum-art-museum-helsinki', 'kunsthaus-zurich', 'equinox-clubs-member-policies', 'old-red-medical-museum-utmb-galveston']) {
+    assert.strictEqual(get(id).rules.camera_glasses, 'restricted', id);
+  }
+  assert.strictEqual(get('t-mobile-arena-las-vegas').rules.camera_glasses, 'prohibited');
+  assert.doesNotMatch(get('t-mobile-arena-las-vegas').summary, /Smart glasses are not named/);
+});
