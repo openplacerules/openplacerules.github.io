@@ -3,6 +3,20 @@
   "updates": [
     {
       "date": "2026-12-07",
+      "id": "audit-followup-disney-sundance-congreso",
+      "title": "Unpublished the Disneyland Paris entry; clarified the Congreso recording rule",
+      "summary": "The official Disneyland Paris Theme Parks Rules page still redirects to a waiting room, and no official disneylandparis.com page or PDF of the park rules could be read, so the entry has been unpublished rather than left standing on unverified text. The Congreso de los Diputados entry now cites Reglamento Art. 98.4, which provides that nobody may make graphic or sound recordings inside the Chamber's premises without the corresponding credential, and keeps recording as prohibited. The Sundance Film Festival 2027 theatre entry is unchanged: recording stays prohibited, consistent with other theatre entries whose ban applies during the performance or screening, with that scope in the summary. Data is informational, not legal advice.",
+      "links": [
+        "/p/congreso-de-los-diputados-public-galleries/",
+        "/p/sundance-film-festival-2027-boulder-theatre-rules/",
+        "/changes/"
+      ],
+      "commits": [
+        "3ff38ca"
+      ]
+    },
+    {
+      "date": "2026-12-07",
       "id": "source-audit-2026-12-07",
       "title": "Source audit of the 80 entries added on 7 December: 17 corrected",
       "summary": "Each of the 80 entries added on 7 Dec 2026 was re-read against its source. 17 were corrected: rule values that overstated the source now read restricted instead of prohibited where the source limits only recording, filming or part of the place (for example Kunsthaus Zurich, Ateneum, the US Supreme Court); the T-Mobile Arena entry now records that smart glasses are named; the Kapolei TFR now runs on 10 December HST with matching dates; the three US-Mexico border TFR names state their segment; and a few scope sentences and source links were tightened. Tests now pin the dates and status flips of every temporary rule. Data is informational, not legal advice.",
