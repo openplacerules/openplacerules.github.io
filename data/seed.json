@@ -127448,7 +127448,7 @@
    },
    "geometry": null,
    "rules": {
-    "camera_glasses": "prohibited",
+    "camera_glasses": "restricted",
     "recording": "restricted"
    },
    "zones": [],
@@ -127458,7 +127458,7 @@
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": "Official text (Southbank Centre Help Centre, 'Photography and Filming', updated 17 November 2026, read 2026-12-08): \"Photography and filming using wearable smart glasses is not permitted.\" (Hayward Gallery); \"iPads, tablets and wearable smart glasses are not permitted for filming during performances.\" (gigs); \"You may not take photographs or videos of our staff, contractors, artists or other visitors without their explicit consent. This includes with the use of personal and wearable devices such as smart glasses or compact point-of-view cameras.\" The glasses rule is worded around photographing and filming, and applies to performances and the Hayward Gallery rather than the whole site, so it is scoped here as a prohibition within those areas. Unauthorised recordings may be confiscated and destroyed.",
+   "lifecycle_note": "Official text (Southbank Centre Help Centre, 'Photography and Filming', updated 17 November 2026, read 2026-12-08): \"Photography and filming using wearable smart glasses is not permitted.\" (Hayward Gallery); \"iPads, tablets and wearable smart glasses are not permitted for filming during performances.\" (gigs); \"You may not take photographs or videos of our staff, contractors, artists or other visitors without their explicit consent. This includes with the use of personal and wearable devices such as smart glasses or compact point-of-view cameras.\" The wording bars photography and filming with wearable smart glasses, and only during performances and inside the Hayward Gallery, rather than a ban on using or wearing the glasses themselves, so camera glasses are coded restricted, with that scope. Unauthorised recordings may be confiscated and destroyed.",
    "source": {
     "url": "https://help.southbankcentre.co.uk/hc/en-us/articles/36628295167389-Photography-and-Filming",
     "publisher": "Southbank Centre (Help Centre)",

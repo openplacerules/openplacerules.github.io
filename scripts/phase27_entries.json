@@ -160,13 +160,13 @@
   "region": "England",
   "geo": "Southbank Centre, London, United Kingdom",
   "rules": {
-   "camera_glasses": "prohibited",
+   "camera_glasses": "restricted",
    "recording": "restricted"
   },
   "summary": "The Southbank Centre's Help Centre article 'Photography and Filming' (updated 17 November 2026) bars wearable smart glasses for photography and filming in three places: during gigs and contemporary music performances ('iPads, tablets and wearable smart glasses are not permitted for filming during performances'), during classical concerts, opera, theatre, dance and spoken word ('photography and filming using wearable smart glasses is not permitted'), and inside the Hayward Gallery ('Photography and filming using wearable smart glasses is not permitted'). Elsewhere, visitors may not photograph or film staff, contractors, artists or other visitors without explicit consent, including with smart glasses or compact point-of-view cameras. Personal photography is otherwise allowed at most gigs and Hayward Gallery exhibitions; photography and filming are prohibited during classical, opera, theatre, dance and spoken word performances.",
   "status": "in_force",
   "date": "2026-11-17",
-  "lifecycle_note": "Official text (Southbank Centre Help Centre, 'Photography and Filming', updated 17 November 2026, read 2026-12-08): \"Photography and filming using wearable smart glasses is not permitted.\" (Hayward Gallery); \"iPads, tablets and wearable smart glasses are not permitted for filming during performances.\" (gigs); \"You may not take photographs or videos of our staff, contractors, artists or other visitors without their explicit consent. This includes with the use of personal and wearable devices such as smart glasses or compact point-of-view cameras.\" The glasses rule is worded around photographing and filming, and applies to performances and the Hayward Gallery rather than the whole site, so it is scoped here as a prohibition within those areas. Unauthorised recordings may be confiscated and destroyed.",
+  "lifecycle_note": "Official text (Southbank Centre Help Centre, 'Photography and Filming', updated 17 November 2026, read 2026-12-08): \"Photography and filming using wearable smart glasses is not permitted.\" (Hayward Gallery); \"iPads, tablets and wearable smart glasses are not permitted for filming during performances.\" (gigs); \"You may not take photographs or videos of our staff, contractors, artists or other visitors without their explicit consent. This includes with the use of personal and wearable devices such as smart glasses or compact point-of-view cameras.\" The wording bars photography and filming with wearable smart glasses, and only during performances and inside the Hayward Gallery, rather than a ban on using or wearing the glasses themselves, so camera glasses are coded restricted, with that scope. Unauthorised recordings may be confiscated and destroyed.",
   "source": "https://help.southbankcentre.co.uk/hc/en-us/articles/36628295167389-Photography-and-Filming",
   "publisher": "Southbank Centre (Help Centre)",
   "source_type": "official",

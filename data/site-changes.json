@@ -3,6 +3,16 @@
   "updates": [
     {
       "date": "2026-12-08",
+      "id": "southbank-centre-camera-glasses-restricted",
+      "title": "Corrected Southbank Centre camera glasses to restricted",
+      "summary": "The Southbank Centre photography and filming article bars photography and filming using wearable smart glasses during performances and inside the Hayward Gallery. It does not bar using or wearing the glasses themselves, so camera glasses changed from prohibited to restricted, with that scope kept. The other ten entries from the 8 Dec batch were checked against the same convention and needed no change. Data is informational, not legal advice.",
+      "links": [
+        "/p/southbank-centre-london/",
+        "/changes/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
       "id": "batch-2026-12-08-airspace-events-ces",
       "title": "Added 11 entries: December and New Year airspace restrictions, HushCon, Southbank Centre, WorldGaming Week and CES venues; Miami TFR updated",
       "summary": "Eleven entries, each from its official page read on 8 Dec 2026: temporary airspace restrictions for Taipei New Year (2 km around City Hall), Edinburgh Torchlight Parade and Hogmanay (SI 2026/1223), Bondi Beach on 14 December (CASA), East Rutherford NJ (FAA 6/1488) and Honolulu (FAA 6/1448); the HushCon 2026 policy on camera glasses; the Southbank Centre photography and filming rules; WorldGaming Week (ICE and iGB Affiliate Barcelona) rule on Meta glasses; and CES 2027 Bellagio and Vdara hospitality suites plus the CES attendee guide on cameras and smart glasses. The Miami G20 drone restriction now cites FAA FDC 6/1671, which replaces 6/1301 with new active times (12 to 16 December, ending 17 December 0459 UTC). Data is informational, not legal advice.",
