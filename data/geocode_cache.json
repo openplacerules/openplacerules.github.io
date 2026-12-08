@@ -2412,5 +2412,42 @@
   "lat": 51.40368,
   "lng": -0.3377,
   "osm_name": "Hampton Court Palace, The Broad Walk, Hampton Wick, London Borough of Richmond upon Thames, Greater London, England, KT8 9AP, United Kingdom"
+ },
+ "Bondi Park, Bondi Beach, New South Wales, Australia": {
+  "lat": -33.89073,
+  "lng": 151.27582,
+  "osm_name": "Bondi Park, Bondi Beach, Eastern Suburbs, Sydney, New South Wales, Australia"
+ },
+ "Seattle, Washington, United States": {
+  "lat": 47.60383,
+  "lng": -122.33006,
+  "osm_name": "Seattle, King County, Washington, United States"
+ },
+ "Southbank Centre, London, United Kingdom": {
+  "lat": 51.50578,
+  "lng": -0.11679,
+  "osm_name": "Southbank Centre, Belvedere Road, South Bank, Waterloo, London Borough of Lambeth, Greater London, England, SE1 8XX, United Kingdom"
+ },
+ "Fira Barcelona Gran Via, L'Hospitalet de Llobregat, Spain": null,
+ "Bellagio, Las Vegas, Nevada": {
+  "lat": 36.11232,
+  "lng": -115.17872,
+  "osm_name": "Bellagio, 3600, South Las Vegas Boulevard, Las Vegas, Clark County, Nevada, 89109, United States"
+ },
+ "Vdara Hotel and Spa, Las Vegas, Nevada": null,
+ "Las Vegas Convention Center, Las Vegas, Nevada": {
+  "lat": 36.13102,
+  "lng": -115.15018,
+  "osm_name": "Las Vegas Convention Center, 3150, Paradise Road, Las Vegas Convention Center, Las Vegas, Clark County, Nevada, 89109, United States"
+ },
+ "Fira de Barcelona Gran Via, Spain": {
+  "lat": 41.355,
+  "lng": 2.13264,
+  "osm_name": "Fira de Barcelona - Gran Via, Carrer del Bronze, Sant Crist\u00f2fol, la Marina de Port, Sants-Montju\u00efc, Barcelona, Barcelon\u00e8s, Barcelona, Catalunya, 08908, Espa\u00f1a"
+ },
+ "Vdara, Las Vegas, Nevada": {
+  "lat": 36.10942,
+  "lng": -115.17772,
+  "osm_name": "Vdara Hotel & Spa, 2600, West Harmon Avenue, Las Vegas, Clark County, Nevada, 89109, United States"
  }
 }

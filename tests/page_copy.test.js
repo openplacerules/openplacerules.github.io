@@ -110,7 +110,7 @@ test('built /p/ pages, meta tags, share links and OG alts follow status-aware ti
     'miami-g20-summit-drone-restriction-faa-tfr-fdc-6-1301': {
       title: copy.pageTitle(seed.entries.find((e) => e.id === 'miami-g20-summit-drone-restriction-faa-tfr-fdc-6-1301'), TODAY),
       share: copy.shareText(seed.entries.find((e) => e.id === 'miami-g20-summit-drone-restriction-faa-tfr-fdc-6-1301'), TODAY),
-      lead: 'Restriction starts 2026-12-11:',
+      lead: 'Restriction starts 2026-12-12:',
     },
     'rijksmuseum': {
       title: copy.pageTitle(seed.entries.find((e) => e.id === 'rijksmuseum'), TODAY),

@@ -1,9 +1,9 @@
 {
  "dataset": "OpenPlaceRules seed",
  "version": "0.2.0",
- "generated": "2026-12-07T17:05:49+0000",
+ "generated": "2026-12-08T09:05:38+0000",
  "notice": "Every entry is reported from a public source and is UNVERIFIED BY THE OWNER of the place. Not legal advice. Coordinates for multi-site entries are a representative point only; admin boundaries are simplified OpenStreetMap polygons.",
- "count": 728,
+ "count": 739,
  "entries": [
   {
    "id": "u-s-district-court-for-the-district-of-maryland",
@@ -100564,7 +100564,7 @@
   },
   {
    "id": "miami-g20-summit-drone-restriction-faa-tfr-fdc-6-1301",
-   "name": "Miami G20 Summit drone restriction (FAA TFR FDC 6/1301)",
+   "name": "Miami G20 Summit drone restriction (FAA TFR FDC 6/1671, replaces 6/1301)",
    "kind": "airspace",
    "scope": "radius",
    "country": "US",
@@ -100589,21 +100589,21 @@
     "drones": "prohibited"
    },
    "zones": [],
-   "summary": "FAA NOTAM FDC 6/1301 (Special Security Instructions, 14 CFR 99.7): no UAS operations are authorized within a 9 nautical mile radius (about 16.7 km) of 25 deg 49 min 46 sec N, 80 deg 13 min 18 sec W (the Virginia Key VOR/DME 326-degree radial at 5.9 NM), from the surface up to and including 2,000 ft AGL, from 11 December 2026 at 0500 UTC (0000 EST) to 17 December 2026 at 0459 UTC (16 December 2026 at 2359 EST). Exceptions need an approved Special Governmental Interest (SGI) airspace waiver, requested at waivers.faa.gov, for UAS operations in direct support of national defense, homeland security, law enforcement, firefighting, search and rescue or disaster response; in support of event operations; or commercial operations with a valid statement of work. The FAA's G20 Summit flight advisory names this area among the airspace restrictions for the 2026 G20 Summit in Miami, 12 to 16 December 2026.",
-   "effective_or_reported_date": "2026-12-05",
+   "summary": "FAA NOTAM FDC 6/1671 (Special Security Instructions, 14 CFR 99.7) replaces FDC 6/1301 with a change in active times: no UAS operations are authorized within a 9 nautical mile radius (about 16.7 km) of 25 deg 49 min 46 sec N, 80 deg 13 min 18 sec W (the Virginia Key VOR/DME 326-degree radial at 5.9 NM), from the surface up to and including 2,000 ft AGL, from 12 December 2026 at 1400 UTC (0900 EST) to 17 December 2026 at 0459 UTC (16 December 2026 at 2359 EST). FDC 6/1301 had started the restriction on 11 December at 0500 UTC. Exceptions need an approved Special Governmental Interest (SGI) airspace waiver, requested at waivers.faa.gov, for UAS operations in direct support of national defense, homeland security, law enforcement, firefighting, search and rescue or disaster response; in support of event operations; or commercial operations with a valid statement of work. The FAA G20 Summit flight advisory names this area among the airspace restrictions for the 2026 G20 Summit in Miami, 12 to 16 December 2026.",
+   "effective_or_reported_date": "2026-12-07",
    "status": "starts_soon",
-   "effective_from": "2026-12-11",
-   "expires": "2026-12-16",
+   "effective_from": "2026-12-12",
+   "expires": "2026-12-17",
    "temporary": true,
-   "lifecycle_note": "Official text of NOTAM FDC 6/1301 (issued 2026-12-05 at 1505 UTC, read 2026-12-06 on tfr.faa.gov): \"No UAS operations are authorized in the areas covered by this NOTAM (except as described).\" Dates and times are those of the NOTAM, in UTC with local EST given. The registry holds one circle; other FAA restrictions for the same summit are separate entries or NOTAMs, for example FDC 6/1302 (2 NM around Doral, all aircraft, 12 to 15 December) and the VIP restrictions the FAA's flight advisory says will be issued (12 NM and 32 NM areas). Check tfr.faa.gov for changes before flying.",
+   "lifecycle_note": "Official text of NOTAM FDC 6/1671 (issued 2026-12-07 at 2237 UTC, read 2026-12-08 on tfr.faa.gov): Replaced NOTAM(s) \"6/1301: Change in active times.\" \"No UAS operations are authorized in the areas covered by this NOTAM (except as described).\" Effective \"From December 12, 2026 at 1400 UTC (December 12, 2026 at 0900 EST) To December 17, 2026 at 0459 UTC (December 16, 2026 at 2359 EST)\". This entry was first created from FDC 6/1301 (issued 2026-12-05, effective from 11 December 0500 UTC) and updated on 2026-12-08 because 6/1671 replaces it; the registry end date is the NOTAM end date in UTC. The registry holds one circle; other FAA restrictions for the same summit are separate entries or NOTAMs, for example FDC 6/1302 (2 NM around Doral, all aircraft, 12 to 15 December) and the VIP restrictions the FAA flight advisory says will be issued. Check tfr.faa.gov for changes before flying.",
    "source": {
-    "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1301",
+    "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1671",
     "publisher": "Federal Aviation Administration (TFR)",
     "found_via": "https://www.faasafety.gov/files/notices/2026/Nov/G20_Flight_Advisory_Final.pdf",
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-08"
   },
   {
    "id": "london-new-year-2026-restriction-of-flying-si-2026-1221",
@@ -116479,7 +116479,7 @@
     "drones": "prohibited"
    },
    "zones": [],
-   "summary": "FAA NOTAM FDC 6/1302 (temporary flight restrictions for special security reasons) says no pilots may operate an aircraft, drones included, within 2 nautical miles (about 3.7 km) of the Dolphin VORTAC 016-degree radial at 1.3 NM (25 deg 49 min 15 sec N, 80 deg 20 min 39 sec W, near Doral, Miami), from the surface up to and including 7,000 ft AGL, daily from 0800 to 1700 EST (1300 to 2200 UTC) from 12 to 15 December 2026, except as the NOTAM describes. It is one of the FAA's airspace restrictions for the 2026 G20 Summit in Miami; the 9 NM UAS restriction FDC 6/1301 is a separate entry.",
+   "summary": "FAA NOTAM FDC 6/1302 (temporary flight restrictions for special security reasons) says no pilots may operate an aircraft, drones included, within 2 nautical miles (about 3.7 km) of the Dolphin VORTAC 016-degree radial at 1.3 NM (25 deg 49 min 15 sec N, 80 deg 20 min 39 sec W, near Doral, Miami), from the surface up to and including 7,000 ft AGL, daily from 0800 to 1700 EST (1300 to 2200 UTC) from 12 to 15 December 2026, except as the NOTAM describes. It is one of the FAA's airspace restrictions for the 2026 G20 Summit in Miami; the 9 NM UAS restriction FDC 6/1671 (which replaced FDC 6/1301) is a separate entry.",
    "effective_or_reported_date": "2026-12-06",
    "status": "starts_soon",
    "effective_from": "2026-12-12",
@@ -116522,7 +116522,7 @@
     "drones": "prohibited"
    },
    "zones": [],
-   "summary": "FAA NOTAM FDC 6/0495 (temporary flight restrictions for special security reasons) says no UAS operations are authorized within 9 nautical miles (about 16.7 km) of the Virginia Key VOR/DME 326-degree radial at 5.9 NM (25 deg 49 min 46 sec N, 80 deg 13 min 18 sec W), from the surface up to and including 2,000 ft AGL, daily from 0800 to 1700 EST (1300 to 2200 UTC) from 6 to 9 December 2026, except as the NOTAM describes. The same circle is covered around the clock from 11 to 16 December by FDC 6/1301, a separate entry.",
+   "summary": "FAA NOTAM FDC 6/0495 (temporary flight restrictions for special security reasons) says no UAS operations are authorized within 9 nautical miles (about 16.7 km) of the Virginia Key VOR/DME 326-degree radial at 5.9 NM (25 deg 49 min 46 sec N, 80 deg 13 min 18 sec W), from the surface up to and including 2,000 ft AGL, daily from 0800 to 1700 EST (1300 to 2200 UTC) from 6 to 9 December 2026, except as the NOTAM describes. The same circle is covered around the clock from 12 to 16 December by FDC 6/1671 (which replaced FDC 6/1301), a separate entry.",
    "effective_or_reported_date": "2026-12-06",
    "status": "in_force_temporary",
    "effective_from": "2026-12-06",
@@ -127178,6 +127178,440 @@
    },
    "verification": "reported, unverified by owner",
    "retrieved": "2026-12-07"
+  },
+  {
+   "id": "taipei-new-year-city-2027-drone-prohibition",
+   "name": "Taipei New Year's Eve Party 2027: drone prohibition zone (2 km around Taipei City Hall)",
+   "kind": "airspace",
+   "scope": "radius",
+   "country": "TW",
+   "region": "Taipei City",
+   "location": {
+    "lat": 25.037528,
+    "lng": 121.564556,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": 2000,
+    "coordinates_source": "Taipei City Government announcement attachment (25 02 15.1N / 121 33 52.4E, centre point of Taipei City Hall)"
+   },
+   "geometry": {
+    "type": "circle",
+    "center": [
+     25.037528,
+     121.564556
+    ],
+    "radius_m": 2000
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Taipei City Government's Department of Sports announced a new prohibition on remote-controlled drone flying for the 'Taipei Most High New Year City - 2027 New Year's Eve Party', which runs from 19:00 on 31 December 2026 to 01:00 on 1 January 2027 (Taiwan time). The attached map gives the prohibited area as a 2 km radius around 25 deg 02 min 15.1 sec N, 121 deg 33 min 52.4 sec E (the centre point of Taipei City Hall). The prohibition runs from 00:00 on 31 December 2026 to 05:00 on 1 January 2027 Taiwan time (UTC+8), which is 16:00 UTC on 30 December to 21:00 UTC on 31 December. Flying for official duties is possible with the consent of the Taipei City Government's tourism and communications department. The announcement is in Chinese.",
+   "effective_or_reported_date": "2026-11-26",
+   "status": "starts_soon",
+   "effective_from": "2026-12-30",
+   "expires": "2026-12-31",
+   "temporary": true,
+   "lifecycle_note": "Official text (Taipei City Government, Department of Sports announcement dated 115-11-26 (26 November 2026), items 1 to 4 and the attached map, read 2026-12-08; the announcement uses Republic of China years, 115 = 2026): the event is 'from 19:00 on 31 December 115 to 01:00 on 1 January 116'; 'the prohibited period within this area is from 00:00 on 31 December 115 to 05:00 on 1 January 116'; flying for official duties may be done 'after obtaining the consent of the Taipei City Government Department of Information and Tourism'. Times are Taiwan time (UTC+8); registry dates are the UTC dates of that window. Check the city's announcement for changes.",
+   "source": {
+    "url": "https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&s=B385391FB0CCA1A4&sms=78D644F2755ACCAA",
+    "publisher": "Taipei City Government (Department of Sports)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "edinburgh-torchlight-parade-hogmanay-2026-restriction-of-flying-si-2026-1223",
+   "name": "Edinburgh Torchlight Parade and Hogmanay: restriction of flying (SI 2026/1223)",
+   "kind": "airspace",
+   "scope": "radius",
+   "country": "GB",
+   "region": "Scotland",
+   "location": {
+    "lat": 55.948611,
+    "lng": -3.200556,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": 1852,
+    "coordinates_source": "SI 2026/1223 reg. 3(1): circle of 1 NM centred 555655N 0031202W"
+   },
+   "geometry": {
+    "type": "circle",
+    "center": [
+     55.948611,
+     -3.200556
+    ],
+    "radius_m": 1852
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Air Navigation (Restriction of Flying) (Edinburgh) (No. 3) Regulations 2026 (SI 2026/1223, made 20 November 2026, in force 29 December 2026) say that no unmanned aircraft is to fly below 1,600 feet above mean sea level within a circle of 1 nautical mile (about 1.85 km) centred at 55 deg 56 min 55 sec N, 3 deg 12 min 02 sec W, from 1700 to 0100 UTC on 29 to 30 December 2026 and from 1800 UTC on 31 December 2026 to 0200 UTC on 1 January 2027. The restriction does not apply to an unmanned aircraft flying in accordance with a permission issued by the Police Scotland Aviation Safety and Security Unit. The explanatory note ties it to the Torchlight Parade and Hogmanay celebrations. The event's own rules are a separate entry.",
+   "effective_or_reported_date": "2026-11-20",
+   "status": "starts_soon",
+   "effective_from": "2026-12-29",
+   "expires": "2027-01-01",
+   "temporary": true,
+   "lifecycle_note": "Official text (SI 2026/1223, reg. 3(1) and (2), read 2026-12-08 on legislation.gov.uk): \"no unmanned aircraft is to fly below 1,600 feet above mean sea level within the area bounded by a circle having a radius of 1 nautical mile which is centred at 555655N 0031202W\"; periods \"1700 hours on 29 December 2026 and end with 0100 hours on 30 December 2026\" and \"1800 hours on 31 December 2026 and end with 0200 hours on 01 January 2027\". Times are UTC (the same as GMT). Reg. 3(3) exempts flights with a Police Scotland Aviation Safety and Security Unit permission. Full details are to be promulgated by AIC and NOTAM.",
+   "source": {
+    "url": "https://www.legislation.gov.uk/uksi/2026/1223/made",
+    "publisher": "UK legislation (legislation.gov.uk), Department for Transport",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "bondi-beach-temporary-airspace-restriction-14-december-2026",
+   "name": "Bondi Beach temporary airspace restriction, 14 December 2026 (CASA)",
+   "kind": "airspace",
+   "scope": "radius",
+   "country": "AU",
+   "region": "New South Wales",
+   "location": {
+    "lat": -33.89073,
+    "lng": 151.27582,
+    "precision": "landmark",
+    "geocode_query": "Bondi Park, Bondi Beach, New South Wales, Australia",
+    "radius_m": 1390,
+    "coordinates_source": null
+   },
+   "geometry": {
+    "type": "circle",
+    "center": [
+     -33.89073,
+     151.27582
+    ],
+    "radius_m": 1390
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Civil Aviation Safety Authority (CASA) says temporary airspace restrictions apply over the Bondi Beach area to manage increased aircraft activity and low-flying operations by the NSW Police Force. The first applied on Sunday 6 December from 3pm to 10:30pm. 'Further restrictions are expected to be in place on Monday 14 December 2026, with times to be advised.' While in place, aircraft and drones must not fly within 1.39 km (0.75 nautical miles) of Bondi Park unless specifically authorised, and the Victor 1 South flight route also becomes a Temporary Restricted Area. The no-fly zone applies to recreational and commercial drones, including drones under 250 g. Surf Life Saving NSW shark-spotting drones may continue. The 14 December times were not yet published on the page.",
+   "effective_or_reported_date": "2026-12-03",
+   "status": "starts_soon",
+   "effective_from": "2026-12-13",
+   "expires": "2026-12-14",
+   "temporary": true,
+   "lifecycle_note": "Official text (CASA media release, 3 December 2026, read 2026-12-08): \"Further restrictions are expected to be in place on Monday 14 December 2026, with times to be advised.\" \"During these times, aircraft and drones must not fly within 1.39 km (0.75 nautical miles) of Bondi Park, unless specifically authorised.\" The 14 December restriction is described as expected, with no times given, so this entry is unconfirmed until the NOTAM or CASA update. Registry dates cover 14 December in Sydney (AEDT, UTC+11), which is 13 December 13:00 UTC to 14 December 13:00 UTC. The 6 December restriction has passed and is not listed. Check NAIPS NOTAMs or a CASA-verified drone app before flying. The circle is centred on Bondi Park (looked up by place name; CASA gives no coordinates).",
+   "source": {
+    "url": "https://www.casa.gov.au/about-us/news-media-releases-and-speeches/airspace-restrictions-bondi-beach-6-and-14-december",
+    "publisher": "Civil Aviation Safety Authority (CASA)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "east-rutherford-new-jersey-faa-security-tfr-fdc-6-1488",
+   "name": "East Rutherford, New Jersey drone restriction, 9 to 11 December (FAA TFR FDC 6/1488)",
+   "kind": "airspace",
+   "scope": "radius",
+   "country": "US",
+   "region": "New Jersey",
+   "location": {
+    "lat": 40.813611,
+    "lng": -74.074444,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": 926,
+    "coordinates_source": "FAA NOTAM FDC 6/1488 (40 48 49N / 74 04 28W)"
+   },
+   "geometry": {
+    "type": "circle",
+    "center": [
+     40.813611,
+     -74.074444
+    ],
+    "radius_m": 926
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "FAA NOTAM FDC 6/1488 (temporary flight restrictions for special security reasons) says no UAS operations are authorized within 0.5 nautical miles (about 930 m) of the Teterboro VOR/DME (TEB) 206-degree radial at 2.2 NM (40 deg 48 min 49 sec N, 74 deg 04 min 28 sec W, East Rutherford), from the surface up to and including 400 ft AGL, daily from 1500 to 2000 UTC (1000 to 1500 EST) from 9 to 11 December 2026, except as the NOTAM describes. The NOTAM does not name the site being protected.",
+   "effective_or_reported_date": "2026-12-07",
+   "status": "starts_soon",
+   "effective_from": "2026-12-09",
+   "expires": "2026-12-11",
+   "temporary": true,
+   "lifecycle_note": "Official text (FAA TFR API, NOTAM 6/1488, issued 2026-12-07 at 1614 UTC, read 2026-12-08): \"No UAS operations are authorized in the areas covered by this NOTAM (except as described).\" Effective \"1500 to 2000 UTC Daily starting December 9 and ending December 11\" (1000 to 1500 EST). Exceptions need an approved Special Governmental Interest (SGI) airspace waiver. Times are those of the NOTAM (UTC, with local time as given). Check tfr.faa.gov for changes before flying.",
+   "source": {
+    "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1488",
+    "publisher": "Federal Aviation Administration (TFR)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "honolulu-hawaii-faa-security-tfr-fdc-6-1448",
+   "name": "Honolulu drone restriction, 13 December (FAA TFR FDC 6/1448)",
+   "kind": "airspace",
+   "scope": "radius",
+   "country": "US",
+   "region": "Hawaii",
+   "location": {
+    "lat": 21.2875,
+    "lng": -157.845556,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": 1852,
+    "coordinates_source": "FAA NOTAM FDC 6/1448 Area A (21 17 15N / 157 50 44W)"
+   },
+   "geometry": {
+    "type": "circle",
+    "center": [
+     21.2875,
+     -157.845556
+    ],
+    "radius_m": 1852
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "FAA NOTAM FDC 6/1448 (temporary flight restrictions for special security reasons) says no UAS operations are authorized in two areas of Honolulu on 13 December 2026, each within 1 nautical mile (about 1.85 km) and from the surface up to and including 400 ft AGL, except as the NOTAM describes. Area A is centred on the Honolulu VORTAC (HNL) 094-degree radial at 4.9 NM (21 deg 17 min 15 sec N, 157 deg 50 min 44 sec W), from 1300 to 1600 UTC (0300 to 0600 HST). Area B is centred on the HNL 093-degree radial at 4.3 NM (21 deg 17 min 28 sec N, 157 deg 51 min 24 sec W), from 1600 to 1900 UTC (0600 to 0900 HST). The map circle shows Area A. The NOTAM does not name the site or event being protected.",
+   "effective_or_reported_date": "2026-12-07",
+   "status": "starts_soon",
+   "effective_from": "2026-12-13",
+   "expires": "2026-12-13",
+   "temporary": true,
+   "lifecycle_note": "Official text (FAA TFR API, NOTAM 6/1448, issued 2026-12-07 at 1459 UTC, read 2026-12-08): \"No UAS operations are authorized in the areas covered by this NOTAM (except as described).\" Area A \"From December 13, 2026 at 1300 UTC (December 13, 2026 at 0300 HST) To December 13, 2026 at 1600 UTC\"; Area B \"From December 13, 2026 at 1600 UTC ... To December 13, 2026 at 1900 UTC\". Exceptions need an approved SGI airspace waiver. Separate from the Kapolei restriction FDC 6/1219. Registry dates are the NOTAM's UTC date. Times are those of the NOTAM (UTC, with local time as given). Check tfr.faa.gov for changes before flying.",
+   "source": {
+    "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1448",
+    "publisher": "Federal Aviation Administration (TFR)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "hushcon-2026-seattle",
+   "name": "HushCon 2026 (Seattle, 11 and 12 December)",
+   "kind": "event",
+   "scope": "venue",
+   "country": "US",
+   "region": "Washington",
+   "location": {
+    "lat": 47.60383,
+    "lng": -122.33006,
+    "precision": "landmark",
+    "geocode_query": "Seattle, Washington, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "prohibited",
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "HushCon 2026 (Seattle, 11 and 12 December 2026) says in its Policy page: 'HushCon is off the record.' It does not allow audio or video recording, including on phones, and says 'Camera-equipped glasses and other wearable recording devices are not allowed in the conference.' Turning them off is not an exception. A person who arrives with a wearable recording device 'will be treated the same as recording a session, and either will get you removed.' Attendees who need prescription glasses are asked to bring a pair without a camera. The page does not name the venue, so the map point is the city.",
+   "effective_or_reported_date": "2026-12-08",
+   "status": "starts_soon",
+   "effective_from": "2026-12-11",
+   "expires": "2026-12-13",
+   "temporary": true,
+   "lifecycle_note": "Official text (HushCon 2026 Policy page, Recordings section, read 2026-12-08): \"Camera-equipped glasses and other wearable recording devices are not allowed in the conference. 'It's turned off' is not an exception.\" Dates are those on the page (11 and 12 December 2026, Seattle time); the registry end date is the UTC day after the last event day. The page says the organisers may update it without notice.",
+   "source": {
+    "url": "https://www.hushcon.com/policy/",
+    "publisher": "HushCon (conference organisers)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "southbank-centre-london",
+   "name": "Southbank Centre, London (photography and filming)",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.50578,
+    "lng": -0.11679,
+    "precision": "landmark",
+    "geocode_query": "Southbank Centre, London, United Kingdom",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "prohibited",
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The Southbank Centre's Help Centre article 'Photography and Filming' (updated 17 November 2026) bars wearable smart glasses for photography and filming in three places: during gigs and contemporary music performances ('iPads, tablets and wearable smart glasses are not permitted for filming during performances'), during classical concerts, opera, theatre, dance and spoken word ('photography and filming using wearable smart glasses is not permitted'), and inside the Hayward Gallery ('Photography and filming using wearable smart glasses is not permitted'). Elsewhere, visitors may not photograph or film staff, contractors, artists or other visitors without explicit consent, including with smart glasses or compact point-of-view cameras. Personal photography is otherwise allowed at most gigs and Hayward Gallery exhibitions; photography and filming are prohibited during classical, opera, theatre, dance and spoken word performances.",
+   "effective_or_reported_date": "2026-11-17",
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Southbank Centre Help Centre, 'Photography and Filming', updated 17 November 2026, read 2026-12-08): \"Photography and filming using wearable smart glasses is not permitted.\" (Hayward Gallery); \"iPads, tablets and wearable smart glasses are not permitted for filming during performances.\" (gigs); \"You may not take photographs or videos of our staff, contractors, artists or other visitors without their explicit consent. This includes with the use of personal and wearable devices such as smart glasses or compact point-of-view cameras.\" The glasses rule is worded around photographing and filming, and applies to performances and the Hayward Gallery rather than the whole site, so it is scoped here as a prohibition within those areas. Unauthorised recordings may be confiscated and destroyed.",
+   "source": {
+    "url": "https://help.southbankcentre.co.uk/hc/en-us/articles/36628295167389-Photography-and-Filming",
+    "publisher": "Southbank Centre (Help Centre)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "ces-2027-at-bellagio-hospitality-suites",
+   "name": "CES 2027 at Bellagio (hospitality suites guide)",
+   "kind": "event",
+   "scope": "venue",
+   "country": "US",
+   "region": "Nevada",
+   "location": {
+    "lat": 36.11232,
+    "lng": -115.17872,
+    "precision": "landmark",
+    "geocode_query": "Bellagio, Las Vegas, Nevada",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The CES 2027 Exhibitor Guide for Bellagio Hospitality Suites (CES dates 6 to 9 January 2027) says: 'Cameras and video equipment are permitted in suites. Exhibitors and attendees may take pictures/video within the show for purposes of company media pieces, marketing materials, etc. Under no circumstances will anyone be permitted to take pictures/video of an exhibitor's product without permission of the exhibitor.' Exhibitors may report inappropriate recording of company products or displays to security. The guide covers the hospitality suites, not the whole resort. Camera glasses and drones are not stated.",
+   "effective_or_reported_date": "2026-12-08",
+   "status": "starts_soon",
+   "effective_from": "2027-01-06",
+   "expires": "2027-01-09",
+   "temporary": true,
+   "lifecycle_note": "Official text (CES 2027 Exhibitor Guide: Bellagio Hospitality Suites, Photography/Video Regulations, read 2026-12-08 on ces.tech): \"Cameras and video equipment are permitted in suites.\" Bellagio's own property-rules page was not loaded, so this entry rests on CES's guide only.",
+   "source": {
+    "url": "https://www.ces.tech/media/vy4ndm1q/revised-ces-2027-bellagio-hs-exhibitor-guide.pdf",
+    "publisher": "Consumer Technology Association, CES 2027 Bellagio Hospitality Suites Exhibitor Guide",
+    "found_via": "https://www.ces.tech/exhibitor-guides/exhibitor-manuals/",
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "ces-2027-attendee-guide-cameras-and-smart-glasses",
+   "name": "CES 2027 attendee guide (On-Site Services: cameras and smart glasses)",
+   "kind": "event",
+   "scope": "venue",
+   "country": "US",
+   "region": "Nevada",
+   "location": {
+    "lat": 36.13102,
+    "lng": -115.15018,
+    "precision": "landmark",
+    "geocode_query": "Las Vegas Convention Center, Las Vegas, Nevada",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "restricted",
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "CES 2027's attendee On-Site Services guide (CES dates 6 to 9 January 2027) says: 'Attendees are permitted to bring camera equipment onto the exhibit floor. Exhibitors retain the right to restrict photography, including the use of smart glasses, of their products or displays and such decisions are within the discretion of the exhibitor and are not controlled by CES.' The page covers the show as a whole (LVCC and Venetian campuses); the hotel and exhibitor-suite rules are separate entries.",
+   "effective_or_reported_date": "2026-12-08",
+   "status": "starts_soon",
+   "effective_from": "2027-01-06",
+   "expires": "2027-01-09",
+   "temporary": true,
+   "lifecycle_note": "Official text (CES 2027 attendee guide, On-Site Services, Cameras, read 2026-12-08 on ces.tech): \"Exhibitors retain the right to restrict photography, including the use of smart glasses, of their products or displays\". Smart glasses are allowed on the floor unless an exhibitor restricts them, so this is a permission-based rule. The map point is the LVCC.",
+   "source": {
+    "url": "https://www.ces.tech/attendee-guides/on-site-services/",
+    "publisher": "Consumer Technology Association (CES attendee guide)",
+    "found_via": "https://www.ces.tech/",
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "worldgaming-ice-igb-affiliate-barcelona-2027",
+   "name": "WorldGaming Week: ICE Barcelona and iGB Affiliate Barcelona 2027 (Fira Barcelona Gran Via)",
+   "kind": "event",
+   "scope": "venue",
+   "country": "ES",
+   "region": "Catalonia",
+   "location": {
+    "lat": 41.355,
+    "lng": 2.13264,
+    "precision": "landmark",
+    "geocode_query": "Fira de Barcelona Gran Via, Spain",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "prohibited"
+   },
+   "zones": [],
+   "summary": "WorldGaming, the organiser of ICE and iGB Affiliate Barcelona, announced on 25 September 2026 that it updated its Good Neighbour policy 'to ban the use of Meta Glasses and Wearable Recording Devices at show'. The updated conditions say: 'Meta Glasses and other wearable devices capable of discreetly recording audio, video or images are not permitted to be worn or used at the event.' Any photography, filming or recording at the event must be done openly, under its Code of Conduct and with appropriate consent. ICE Barcelona 2027 runs 18 to 20 January 2027 and iGB Affiliate Barcelona 19 to 20 January 2027, both at Fira Barcelona Gran Via.",
+   "effective_or_reported_date": "2026-09-25",
+   "status": "starts_soon",
+   "effective_from": "2027-01-18",
+   "expires": "2027-01-20",
+   "temporary": true,
+   "lifecycle_note": "Official text (WorldGaming announcement on the iGB Affiliate Barcelona site, 25 September 2026, read 2026-12-08, quoting the updated Good Neighbour policy): \"Meta Glasses and other wearable devices capable of discreetly recording audio, video or images are not permitted to be worn or used at the event.\" Dates are from icegaming.com (ICE Barcelona 18 to 20 January 2027) and barcelona.igbaffiliate.com (19 to 20 January 2027). The Good Neighbour policy page itself was not loaded, so the announcement is the source.",
+   "source": {
+    "url": "https://barcelona.igbaffiliate.com/news/worldgaming-week-announces-ban-meta-glasses-wearable-recording-devices-protect-exhibitor-ip",
+    "publisher": "WorldGaming (organiser of ICE and iGB Affiliate Barcelona)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "ces-2027-at-vdara-hospitality-suites",
+   "name": "CES 2027 at Vdara (hospitality suites guide)",
+   "kind": "event",
+   "scope": "venue",
+   "country": "US",
+   "region": "Nevada",
+   "location": {
+    "lat": 36.10942,
+    "lng": -115.17772,
+    "precision": "landmark",
+    "geocode_query": "Vdara, Las Vegas, Nevada",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The CES 2027 Exhibitor Guide for Vdara Hospitality Suites (CES dates 6 to 9 January 2027) says: 'Cameras and video equipment are permitted in suites. Exhibitors and attendees may take pictures/video within the show for purposes of company media pieces, marketing materials, etc. Under no circumstances will anyone be permitted to take pictures/video of an exhibitor's product without permission of the exhibitor.' Exhibitors may report inappropriate recording of company products or displays to security. The guide covers the hospitality suites, not the whole resort. Camera glasses and drones are not stated.",
+   "effective_or_reported_date": "2026-12-08",
+   "status": "starts_soon",
+   "effective_from": "2027-01-06",
+   "expires": "2027-01-09",
+   "temporary": true,
+   "lifecycle_note": "Official text (CES 2027 Exhibitor Guide: Vdara Hospitality Suites, Photography/Video Regulations, read 2026-12-08 on ces.tech): \"Cameras and video equipment are permitted in suites.\" Vdara's own property-rules page was not loaded, so this entry rests on CES's guide only.",
+   "source": {
+    "url": "https://www.ces.tech/media/c13pdttk/revised-ces-2027-vdara-hs-exhibitor-guide.pdf",
+    "publisher": "Consumer Technology Association, CES 2027 Vdara Hospitality Suites Exhibitor Guide",
+    "found_via": "https://www.ces.tech/exhibitor-guides/exhibitor-manuals/",
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-08"
   }
  ]
 }

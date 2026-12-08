@@ -27,6 +27,17 @@ const EXPECT = {
   'nrf-2027-retails-big-show-javits-rules': ['2027-01-10', '2027-01-12'],
   'sundance-film-festival-2027-boulder-theatre-rules': ['2027-01-21', '2027-01-31'],
   'dakar-rally-2027-service-team-regulations': ['2027-01-09', '2027-01-23'],
+  'miami-g20-summit-drone-restriction-faa-tfr-fdc-6-1301': ['2026-12-12', '2026-12-17'],   // FDC 6/1671 replaces 6/1301; ends 17 Dec 0459 UTC
+  'taipei-new-year-city-2027-drone-prohibition': ['2026-12-30', '2026-12-31'],   // 31 Dec 0000 to 1 Jan 0500 Taiwan time = 30 Dec 1600 to 31 Dec 2100 UTC
+  'edinburgh-torchlight-parade-hogmanay-2026-restriction-of-flying-si-2026-1223': ['2026-12-29', '2027-01-01'],   // UTC windows 29 Dec 1700 to 1 Jan 0200
+  'bondi-beach-temporary-airspace-restriction-14-december-2026': ['2026-12-13', '2026-12-14'],   // 14 Dec in Sydney (UTC+11), times not yet published
+  'east-rutherford-new-jersey-faa-security-tfr-fdc-6-1488': ['2026-12-09', '2026-12-11'],   // 1500 to 2000 UTC daily
+  'honolulu-hawaii-faa-security-tfr-fdc-6-1448': ['2026-12-13', '2026-12-13'],   // 13 Dec 1300 to 1900 UTC
+  'hushcon-2026-seattle': ['2026-12-11', '2026-12-13'],   // 11 and 12 Dec Seattle time
+  'worldgaming-ice-igb-affiliate-barcelona-2027': ['2027-01-18', '2027-01-20'],   // ICE 18 to 20 Jan 2027
+  'ces-2027-at-bellagio-hospitality-suites': ['2027-01-06', '2027-01-09'],
+  'ces-2027-at-vdara-hospitality-suites': ['2027-01-06', '2027-01-09'],
+  'ces-2027-attendee-guide-cameras-and-smart-glasses': ['2027-01-06', '2027-01-09'],
   'wef-2027-davos-airspace-restrictions': ['2027-01-15', null],                              // no end date is published
 };
 
