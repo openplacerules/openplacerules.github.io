@@ -2,6 +2,20 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2026-12-10",
+      "id": "batch-2026-12-10-nsw-schools-top-up",
+      "title": "Added 5 entries: NSW public schools smart glasses ban from Term 1 2027, two FAA national defense TFRs, Mumbai Police drone order, Arizona courts recording rules",
+      "summary": "Five entries, each from its official source read on 10 Dec 2026. The NSW Department of Education announced on 9 Dec 2026 that NSW public schools will ban the use of smart glasses in schools and at school events from Term 1 2027, with case-by-case exemptions for students on medical or disability grounds; the start date 3 February 2027 is the Eastern division first day for students on the Department term dates page. Also added: the Concord, California FAA national defense airspace TFR FDC 6/1677, the Naval Station Mayport FAA national defense airspace TFR FDC 6/1371, the Mumbai Police order banning drones and other aerial devices from 15 Dec 2026 to 13 Jan 2027, and the Arizona Supreme Court updated courtroom recording rules from 1 Jan 2027. Data is informational, not legal advice.",
+      "links": [
+        "/p/nsw-public-schools/",
+        "/p/concord-california-faa-security-tfr-fdc-6-1677/",
+        "/p/naval-station-mayport-florida-faa-security-tfr-fdc-6-1371/",
+        "/p/mumbai-police-drone-and-aerial-device-ban-december-2026/",
+        "/p/arizona-state-courts-courtroom-recording-rules-2027/",
+        "/changes/"
+      ]
+    },
+    {
       "date": "2026-12-08",
       "id": "southbank-centre-camera-glasses-restricted",
       "title": "Corrected Southbank Centre camera glasses to restricted",

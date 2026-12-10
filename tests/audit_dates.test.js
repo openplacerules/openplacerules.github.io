@@ -38,6 +38,9 @@ const EXPECT = {
   'ces-2027-at-bellagio-hospitality-suites': ['2027-01-06', '2027-01-09'],
   'ces-2027-at-vdara-hospitality-suites': ['2027-01-06', '2027-01-09'],
   'ces-2027-attendee-guide-cameras-and-smart-glasses': ['2027-01-06', '2027-01-09'],
+  'concord-california-faa-security-tfr-fdc-6-1677': ['2026-12-10', '2027-01-19'],   // 10 Dec 0801 UTC to 19 Jan 0759 UTC
+  'naval-station-mayport-florida-faa-security-tfr-fdc-6-1371': ['2026-12-07', '2026-12-12'],   // ends 12 Dec 0700 UTC
+  'mumbai-police-drone-and-aerial-device-ban-december-2026': ['2026-12-15', '2027-01-13'],   // order dates, IST
   'wef-2027-davos-airspace-restrictions': ['2027-01-15', null],                              // no end date is published
 };
 

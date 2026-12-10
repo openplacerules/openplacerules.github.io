@@ -1,9 +1,9 @@
 {
  "dataset": "OpenPlaceRules seed",
  "version": "0.2.0",
- "generated": "2026-12-08T09:05:38+0000",
+ "generated": "2026-12-10T03:33:49+0000",
  "notice": "Every entry is reported from a public source and is UNVERIFIED BY THE OWNER of the place. Not legal advice. Coordinates for multi-site entries are a representative point only; admin boundaries are simplified OpenStreetMap polygons.",
- "count": 739,
+ "count": 744,
  "entries": [
   {
    "id": "u-s-district-court-for-the-district-of-maryland",
@@ -127612,6 +127612,511 @@
    },
    "verification": "reported, unverified by owner",
    "retrieved": "2026-12-08"
+  },
+  {
+   "id": "nsw-public-schools",
+   "name": "NSW public schools (smart glasses ban from Term 1, 2027)",
+   "kind": "school",
+   "scope": "multi_site",
+   "country": "AU",
+   "region": "New South Wales",
+   "location": {
+    "lat": -33.86984,
+    "lng": 151.20828,
+    "precision": "representative_point",
+    "geocode_query": "Sydney, New South Wales, Australia",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "prohibited"
+   },
+   "zones": [],
+   "summary": "The NSW Government announced on 9 December 2026 that NSW public schools will introduce a ban on the use of smart glasses from Term 1, 2027. It bans the use of smart glasses in schools and at any school events, to reduce classroom distractions and guard against the secret recording of students and staff on school grounds. Exemptions will be available on a case-by-case basis for students on medical or disability grounds, for example students who are blind or have low vision. The decision will also be supported by Department of Education policy updates on the appropriate management of other wearable technology in schools; those updates are not described.",
+   "effective_or_reported_date": "2026-12-09",
+   "status": "starts_soon",
+   "effective_from": "2027-02-03",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (NSW Department of Education news, 'Smart glasses to be banned in NSW public schools from 2027', 9 December 2026, read 2026-12-10): \"Schools will implement the ban on smart glasses from Term 1, 2027\"; \"This ban will prevent these devices being used in schools or at any school events\"; \"Exemptions will of course be available on a case-by-case basis for students on medical or disability grounds, for example for students who are blind or have low vision.\" The announcement gives only 'Term 1, 2027', not a calendar date. The NSW Department of Education 2027 term dates page gives the first day for students in Term 1 as Wednesday 3 February 2027 (Eastern division) and Wednesday 10 February 2027 (Western division, far west of NSW), so effective_from is 3 February 2027, the Eastern division date; Western division schools start a week later. School development days for staff run from 28 January 2027 (Eastern division). The announcement does not say whether the ban applies to staff, parents and visitors as well as students.",
+   "source": {
+    "url": "https://education.nsw.gov.au/news/latest-news/smart-glasses-to-be-banned-in-nsw-public-schools-from-2027",
+    "publisher": "NSW Department of Education",
+    "found_via": "https://education.nsw.gov.au/schooling/calendars/2027",
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-10",
+   "applies_at": "own_sites",
+   "sites": []
+  },
+  {
+   "id": "concord-california-faa-security-tfr-fdc-6-1677",
+   "name": "Concord, California national defense airspace (FAA TFR FDC 6/1677)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 38.049028,
+    "lng": -122.017917,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "FAA NOTAM FDC 6/1677 polygon (four corners, CCR VOR/DME radials)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.053333,
+       38.061944
+      ],
+      [
+       -121.983056,
+       38.062778
+      ],
+      [
+       -121.9825,
+       38.036111
+      ],
+      [
+       -122.052778,
+       38.035278
+      ],
+      [
+       -122.053333,
+       38.061944
+      ]
+     ]
+    ],
+    "source": "FAA NOTAM FDC 6/1677 polygon (four corners, CCR VOR/DME radials)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "FAA NOTAM FDC 6/1677 (temporary flight restriction for special security reasons) classifies the airspace over a polygon in Concord, California as national defense airspace. No pilots may operate an aircraft, drones included, in the area from the surface up to and including 1,499 ft AGL, from 10 December 2026 at 0801 UTC (0001 PST) to 19 January 2027 at 0759 UTC (18 January 2027 at 2359 PST), except as the NOTAM describes: all aircraft entering or exiting must be on an active IFR or VFR flight plan and remain in two-way radio communication with ATC, unless authorised by ATC. The NOTAM does not name the site being protected.",
+   "effective_or_reported_date": "2026-12-08",
+   "status": "starts_soon",
+   "effective_from": "2026-12-10",
+   "expires": "2027-01-19",
+   "temporary": true,
+   "lifecycle_note": "Official text (FAA TFR API and NOTAM XML, FDC 6/1677, issued 2026-12-08 at 0028 UTC, read 2026-12-10): \"No pilots may operate an aircraft in the areas covered by this NOTAM (except as described).\" The NOTAM says the FAA \"classifies the airspace defined in this NOTAM as 'NTL DEFENSE AIRSPACE'\". Effective \"From December 10, 2026 at 0801 UTC (December 10, 2026 at 0001 PST) To January 19, 2027 at 0759 UTC (January 18, 2027 at 2359 PST)\". Registry dates are the NOTAM's UTC dates; it is an all-aircraft restriction, coded drones prohibited as in the registry's other all-aircraft security TFRs. Times are those of the NOTAM (UTC, with local time as given). Check tfr.faa.gov for changes before flying.",
+   "source": {
+    "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1677",
+    "publisher": "Federal Aviation Administration (TFR)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "naval-station-mayport-florida-faa-security-tfr-fdc-6-1371",
+   "name": "Naval Station Mayport, Florida national defense airspace, 7 to 12 December (FAA TFR FDC 6/1371)",
+   "kind": "airspace",
+   "scope": "venue",
+   "country": "US",
+   "region": "Florida",
+   "location": {
+    "lat": 30.391389,
+    "lng": -81.424444,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": null,
+    "coordinates_source": "FAA NOTAM FDC 6/1371 Area A (4.2 NM arc centred 30 23 29N / 81 25 28W, CRG VOR/DME)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -81.435,
+       30.321667
+      ],
+      [
+       -81.43417,
+       30.321732
+      ],
+      [
+       -81.427135,
+       30.321263
+      ],
+      [
+       -81.420079,
+       30.321326
+      ],
+      [
+       -81.413057,
+       30.321922
+      ],
+      [
+       -81.406121,
+       30.323047
+      ],
+      [
+       -81.399325,
+       30.324691
+      ],
+      [
+       -81.392719,
+       30.326843
+      ],
+      [
+       -81.386354,
+       30.329485
+      ],
+      [
+       -81.380279,
+       30.332599
+      ],
+      [
+       -81.374539,
+       30.336159
+      ],
+      [
+       -81.369178,
+       30.34014
+      ],
+      [
+       -81.364237,
+       30.344511
+      ],
+      [
+       -81.359754,
+       30.349238
+      ],
+      [
+       -81.355763,
+       30.354287
+      ],
+      [
+       -81.352293,
+       30.359617
+      ],
+      [
+       -81.349372,
+       30.36519
+      ],
+      [
+       -81.347022,
+       30.370962
+      ],
+      [
+       -81.345261,
+       30.376889
+      ],
+      [
+       -81.344102,
+       30.382927
+      ],
+      [
+       -81.343555,
+       30.38903
+      ],
+      [
+       -81.343623,
+       30.395151
+      ],
+      [
+       -81.344306,
+       30.401243
+      ],
+      [
+       -81.3456,
+       30.407261
+      ],
+      [
+       -81.347494,
+       30.413157
+      ],
+      [
+       -81.349973,
+       30.418889
+      ],
+      [
+       -81.35302,
+       30.424411
+      ],
+      [
+       -81.356611,
+       30.429682
+      ],
+      [
+       -81.360719,
+       30.434661
+      ],
+      [
+       -81.365313,
+       30.439311
+      ],
+      [
+       -81.370357,
+       30.443597
+      ],
+      [
+       -81.375814,
+       30.447485
+      ],
+      [
+       -81.381641,
+       30.450945
+      ],
+      [
+       -81.387795,
+       30.453953
+      ],
+      [
+       -81.394228,
+       30.456484
+      ],
+      [
+       -81.400892,
+       30.458519
+      ],
+      [
+       -81.407735,
+       30.460043
+      ],
+      [
+       -81.414705,
+       30.461044
+      ],
+      [
+       -81.42175,
+       30.461514
+      ],
+      [
+       -81.428816,
+       30.461451
+      ],
+      [
+       -81.435848,
+       30.460854
+      ],
+      [
+       -81.442793,
+       30.459728
+      ],
+      [
+       -81.449598,
+       30.458081
+      ],
+      [
+       -81.456211,
+       30.455927
+      ],
+      [
+       -81.462583,
+       30.453281
+      ],
+      [
+       -81.468663,
+       30.450164
+      ],
+      [
+       -81.474406,
+       30.446599
+      ],
+      [
+       -81.479768,
+       30.442614
+      ],
+      [
+       -81.484709,
+       30.438239
+      ],
+      [
+       -81.48919,
+       30.433507
+      ],
+      [
+       -81.493178,
+       30.428455
+      ],
+      [
+       -81.496642,
+       30.423121
+      ],
+      [
+       -81.499557,
+       30.417545
+      ],
+      [
+       -81.501899,
+       30.41177
+      ],
+      [
+       -81.503611,
+       30.405833
+      ],
+      [
+       -81.435,
+       30.321667
+      ]
+     ]
+    ],
+    "source": "FAA NOTAM FDC 6/1371 Area A (4.2 NM arc centred 30 23 29N / 81 25 28W, CRG VOR/DME)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "FAA NOTAM FDC 6/1371 (temporary flight restrictions for special security reasons) classifies the airspace around Mayport, Florida as national defense airspace. No pilots may operate an aircraft, drones included, in the areas covered, daily from 1300 to 0700 UTC (0800 to 0200 EST) from 7 to 12 December 2026, except as the NOTAM describes: all aircraft entering or exiting must squawk a discrete ATC code and remain in two-way radio communication with ATC. The NOTAM defines four areas at different altitudes; Area A runs from the surface up to and including 2,500 ft MSL and is the area drawn here. The NOTAM's end is 12 December 2026 at 0700 UTC.",
+   "effective_or_reported_date": "2026-12-06",
+   "status": "in_force_temporary",
+   "effective_from": "2026-12-07",
+   "expires": "2026-12-12",
+   "temporary": true,
+   "lifecycle_note": "Official text (FAA TFR API and NOTAM XML, FDC 6/1371, issued 2026-12-06 at 1905 UTC, read 2026-12-10): \"No pilots may operate an aircraft in the areas covered by this NOTAM (except as described).\" The NOTAM says the FAA \"classifies the airspace defined in this NOTAM as 'NTL DEFENSE AIRSPACE'\". Daily \"1300 to 0700 UTC ... starting December 7 and ending December 12\"; the NOTAM data gives the end as 12 December 2026 at 0700 UTC. Registry dates are the NOTAM's UTC dates. It is an all-aircraft restriction, coded drones prohibited as in the registry's other all-aircraft security TFRs. Times are those of the NOTAM (UTC, with local time as given). Check tfr.faa.gov for changes before flying.",
+   "source": {
+    "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1371",
+    "publisher": "Federal Aviation Administration (TFR)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "mumbai-police-drone-and-aerial-device-ban-december-2026",
+   "name": "Mumbai (Brihanmumbai Police Commissionerate): ban on drones, paragliders and other aerial devices, 15 December 2026 to 13 January 2027",
+   "kind": "jurisdiction",
+   "scope": "jurisdiction",
+   "country": "IN",
+   "region": "Maharashtra",
+   "location": {
+    "lat": 19.055,
+    "lng": 72.8692,
+    "precision": "admin_boundary",
+    "geocode_query": "Mumbai, Maharashtra, India",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        72.776,
+        19.2245
+       ],
+       [
+        72.8381,
+        19.0484
+       ],
+       [
+        72.8081,
+        18.8922
+       ],
+       [
+        72.9587,
+        19.0279
+       ],
+       [
+        72.9817,
+        19.1704
+       ],
+       [
+        72.8626,
+        19.2685
+       ],
+       [
+        72.776,
+        19.2245
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        72.7803,
+        19.1338
+       ],
+       [
+        72.7811,
+        19.1325
+       ],
+       [
+        72.7819,
+        19.1322
+       ],
+       [
+        72.7822,
+        19.1316
+       ],
+       [
+        72.7839,
+        19.1306
+       ],
+       [
+        72.7803,
+        19.1338
+       ]
+      ]
+     ]
+    ],
+    "source": "OpenStreetMap relation/7888990 (simplified)"
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "An order of the Commissioner of Police, Greater Mumbai (No. CP/XI (6)/163/(12)/2026, signed by Akbar Pathan, Deputy Commissioner of Police (Operations), on 7 December 2026, under section 163 of the Bharatiya Nagarik Suraksha Sanhita, 2023) orders that no flying activities of drones, remote controlled micro-light aircrafts, para-gliders, para motors, hand gliders, hot air balloons, etc. shall be allowed in the jurisdiction of Brihanmumbai Police Commissionerate from 15/12/2026 to 13/01/2027, except for aerial surveillance by Mumbai Police or by specific permission in writing by the Deputy Commissioner of Police (Operations). It runs from 00.01 hrs on 15/12/2026 till 24.00 hrs on 13/01/2027 unless withdrawn earlier. Contravention is punishable under section 223 of the Bharatiya Nyaya Sanhita, 2023.",
+   "effective_or_reported_date": "2026-12-07",
+   "status": "starts_soon",
+   "effective_from": "2026-12-15",
+   "expires": "2027-01-13",
+   "temporary": true,
+   "lifecycle_note": "Official text (Mumbai Police, Order CP/XI (6)/163/(12)/2026, 7 December 2026, scanned order on mumbaipolice.gov.in, read 2026-12-10): \"no flying activities of drones, remote controlled micro-light aircrafts, para-gliders, para motors, hand gliders, hot air balloons, etc., shall be allowed in the jurisdiction of Brihanmumbai Police Commissionerate for the period of next 30 Days, i.e. from 15/12/2026 to 13/01/2027 except for aerial surveillance by Mumbai Police or by specific permission in writing by Dy. Commissioner of Police (Operations), Brihanmumbai.\" \"This order shall remain in force with effect 00.01 hrs. of 15/12/2026 till 24.00 hrs. of 13/01/2027 unless withdrawn earlier.\" The times are India time (IST, UTC+5:30): 00:01 IST on 15 December is 18:31 UTC on 14 December, and 24:00 IST on 13 January is 18:30 UTC on 13 January. The registry uses the order's own calendar dates, 15 December 2026 to 13 January 2027. The map shows the Mumbai district boundary from OpenStreetMap as a stand-in for the police commissionerate area.",
+   "source": {
+    "url": "https://www.mumbaipolice.gov.in/files/PressRelease/4166.pdf",
+    "publisher": "Mumbai Police (Commissioner of Police, Greater Mumbai)",
+    "found_via": "https://www.mumbaipolice.gov.in/PressRelease",
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "arizona-state-courts-courtroom-recording-rules-2027",
+   "name": "Arizona state courts (updated courtroom recording rules, from 1 January 2027)",
+   "kind": "court",
+   "scope": "jurisdiction",
+   "country": "US",
+   "region": "Arizona",
+   "location": {
+    "lat": 33.44844,
+    "lng": -112.07414,
+    "precision": "representative_point",
+    "geocode_query": "Phoenix, Arizona, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The Arizona Supreme Court approved updated rules on cell phones, cameras and other recording devices in courtrooms and courthouses statewide: amendments to Rule 122.1, a new Rule 122.2 and the removal of Rule 122 of the Rules of the Supreme Court of Arizona, taking effect on 1 January 2027. Everyone, public and news media alike, must ask the judge or other designated court representative for permission to take photos, record video or audio, or broadcast a court hearing. Requests to record a trial are due seven calendar days before the first day a person wants to record, and for other hearings five calendar days ahead. Recording in a hallway, lobby or other area of the courthouse is generally allowed, but no one may photograph or record another person there without that person's consent. Jurors may never be shown in a video recording, and juvenile court and mental health hearings generally cannot be recorded. Phones must be silenced in the courtroom. The release does not mention smart glasses.",
+   "effective_or_reported_date": "2026-12-04",
+   "status": "starts_soon",
+   "effective_from": "2027-01-01",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Arizona Supreme Court, Administrative Office of the Courts, news release 'Arizona Supreme Court Updates Courtroom Recording Rules', 4 December 2026, read 2026-12-10): \"The amendments to Rule 122.1, the new Rule 122.2, and the removal of Rule 122 of the Rules of the Supreme Court of Arizona will take effect on Jan. 1, 2027.\" \"Everyone must ask permission to record in a courtroom.\" The release links the full rules text on the Arizona rules forum (petition R-26-0003, 'R-26-0003 Final Rules Order'); that attachment and the azcourts.gov orders index returned an access error to this check, so this entry rests on the Court's news release. An earlier release dated 2 December 2026 gave the request deadlines in business days; the 4 December release says calendar days. Permission-based, so recording is coded restricted.",
+   "source": {
+    "url": "https://www.azcourts.gov/Portals/0/201/Press%20Releases/2026/News%20Release%20-%20New%20Rules%20for%20Phones%20and%20Recording%20in%20Arizona%20Courts%2012.04.26.pdf",
+    "publisher": "Arizona Supreme Court, Administrative Office of the Courts (news release, 4 December 2026)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-10"
   }
  ]
 }

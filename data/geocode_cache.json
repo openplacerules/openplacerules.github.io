@@ -2449,5 +2449,10 @@
   "lat": 36.10942,
   "lng": -115.17772,
   "osm_name": "Vdara Hotel & Spa, 2600, West Harmon Avenue, Las Vegas, Clark County, Nevada, 89109, United States"
+ },
+ "Phoenix, Arizona, United States": {
+  "lat": 33.44844,
+  "lng": -112.07414,
+  "osm_name": "Phoenix, Maricopa County, Arizona, United States"
  }
 }
