@@ -167,6 +167,15 @@ Tools: `check_place_rules(lat, lng, activity)`, `search_place_rules(q, activity,
 
 Mobile and smart-glasses apps: single-file [Swift](examples/swift/) and [Kotlin](examples/kotlin/) helpers, `OpenPlaceRules.check(lat, lon, radiusMeters)`, an advisory check before capturing, recording or streaming (see [developers/#mobile-glasses](https://openplacerules.org/developers/#mobile-glasses)).
 
+### Agent skill: check-place-rules
+An [Agent Skills](https://agentskills.io) folder, `skills/check-place-rules/SKILL.md`, tells an AI agent when and how to check this registry before it records, captures, flies a drone or drives a robot at a place. It reads the static JSON API (or the MCP server), explains how to read the results (unknown never means allowed) and carries the disclaimer. Information only, not legal advice.
+
+```bash
+npx skills add openplacerules/openplacerules.github.io --skill check-place-rules
+```
+
+Works with Claude Code, Cursor, Codex, OpenCode, Gemini CLI and other agents that load `SKILL.md` folders (the `skills` CLI places the folder in the right directory for each). You can also copy `skills/check-place-rules/` into your agent's skills directory by hand. Listed on [skills.sh](https://skills.sh/openplacerules/openplacerules.github.io).
+
 ### Rebuild the seed
 ```bash
 python3 scripts/build_seed.py     # re-geocodes only new queries (1 req/s, cached)
