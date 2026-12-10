@@ -1,0 +1,4 @@
+FAIL  route bkk-sample-crossing-001: 1 of 3 legs cross Suvarnabhumi Airport 9 km drone zone [suvarnabhumi-airport-9-km-drone-zone]: leg 2 (waypoint 2 -> 3)
+      source: https://www.thailand.go.th/issue-focus-detail/updated-guide-for-tourists-regarding-flying-a-drone-in-thailand
+PASS  route bkk-sample-detour-002: 0 of 4 legs cross Suvarnabhumi Airport 9 km drone zone [suvarnabhumi-airport-9-km-drone-zone]
+      source: https://www.thailand.go.th/issue-focus-detail/updated-guide-for-tourists-regarding-flying-a-drone-in-thailand

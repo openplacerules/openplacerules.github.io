@@ -1,0 +1,32 @@
+{
+  "type": "Feature",
+  "properties": {
+    "route_id": "bkk-sample-crossing-001",
+    "agent": "sample-delivery-drone-planner",
+    "created_at": "2026-12-10T16:30:00Z",
+    "activity": "drone",
+    "note": "Sample route, west to east, straight across the Suvarnabhumi 9 km drone zone.",
+    "registry_entry_checked": "suvarnabhumi-airport-9-km-drone-zone"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        100.619305,
+        13.685799
+      ],
+      [
+        100.642445,
+        13.68581
+      ],
+      [
+        100.855333,
+        13.68581
+      ],
+      [
+        100.878473,
+        13.685799
+      ]
+    ]
+  }
+}

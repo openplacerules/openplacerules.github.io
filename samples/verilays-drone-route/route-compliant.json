@@ -1,0 +1,36 @@
+{
+  "type": "Feature",
+  "properties": {
+    "route_id": "bkk-sample-detour-002",
+    "agent": "sample-delivery-drone-planner",
+    "created_at": "2026-12-10T16:30:00Z",
+    "activity": "drone",
+    "note": "Sample route, west to east, detouring south around the Suvarnabhumi 9 km drone zone.",
+    "registry_entry_checked": "suvarnabhumi-airport-9-km-drone-zone"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        100.619305,
+        13.685799
+      ],
+      [
+        100.650754,
+        13.590426
+      ],
+      [
+        100.748889,
+        13.559928
+      ],
+      [
+        100.847024,
+        13.590426
+      ],
+      [
+        100.878473,
+        13.685799
+      ]
+    ]
+  }
+}

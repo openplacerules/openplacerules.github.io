@@ -1,0 +1,43 @@
+{
+  "id": "suvarnabhumi-airport-9-km-drone-zone",
+  "name": "Suvarnabhumi Airport 9 km drone zone",
+  "kind": "airport",
+  "scope": "radius",
+  "country": "TH",
+  "region": null,
+  "location": {
+    "lat": 13.685833,
+    "lng": 100.748889,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": 9000,
+    "coordinates_source": "Aerodrome reference point, AIP Thailand AD 2.2 VTBS (AIRAC 2026-10-29): https://aip.caat.or.th/2026-10-29-AIRAC/html/eAIP/VT-AD-2.VTBS-en-GB.html"
+  },
+  "geometry": {
+    "type": "circle",
+    "center": [
+      13.685833,
+      100.748889
+    ],
+    "radius_m": 9000
+  },
+  "rules": {
+    "drones": "prohibited"
+  },
+  "zones": [],
+  "summary": "No drone flights within 9 km of an aerodrome without prior CAAT approval. Circle centred on the official aerodrome reference point of VTBS (AIP Thailand).",
+  "effective_or_reported_date": "2025-06-27",
+  "status": "in_force",
+  "effective_from": null,
+  "expires": null,
+  "temporary": false,
+  "lifecycle_note": null,
+  "source": {
+    "url": "https://www.thailand.go.th/issue-focus-detail/updated-guide-for-tourists-regarding-flying-a-drone-in-thailand",
+    "publisher": "Royal Thai Government (thailand.go.th), citing CAAT",
+    "found_via": null,
+    "type": "official"
+  },
+  "verification": "reported, unverified by owner",
+  "retrieved": "2026-11-21"
+}
