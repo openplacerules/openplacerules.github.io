@@ -16,34 +16,90 @@
 
 <link rel="stylesheet" href="vendor/leaflet.css">
 <style>
- :root{--p:#c0392b;--r:#d68910;--a:#1e8449;--u:#7f8c8d;--bg:#f7f7f5;--ink:#1c1c1c}
- *{box-sizing:border-box} body{margin:0;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
- header{padding:10px 16px;background:#111;color:#fff;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
- header h1{font-size:18px;margin:0;display:flex;align-items:center;gap:8px} header h1 img{width:28px;height:28px;display:block} header span{opacity:.75;font-size:13px}
- .wrap{display:grid;grid-template-columns:1fr 420px;height:calc(100vh - 44px)}
- #map{height:100%} aside{overflow:auto;border-left:1px solid #ddd;background:#fff}
- .controls{position:sticky;top:0;background:#fff;padding:10px;border-bottom:1px solid #eee;display:grid;gap:6px;z-index:2}
- input,select{width:100%;padding:7px;border:1px solid #ccc;border-radius:6px;font:inherit}
- .row{display:flex;gap:6px} .count{font-size:12px;color:#555}
- .item{padding:10px;border-bottom:1px solid #f0f0f0;cursor:pointer} .item:hover{background:#fafafa}
- .item h3{margin:0 0 4px;font-size:14px} .meta{font-size:12px;color:#666}
- .pill{display:inline-block;padding:1px 7px;border-radius:10px;color:#fff;font-size:11px;margin:2px 3px 2px 0}
- .legend i.ring{background:#fff;border:2px solid #555;box-sizing:border-box} .legend i.faded{background:var(--p);opacity:.35} .prohibited{background:var(--p)} .restricted{background:var(--r)} .allowed{background:var(--a)} .unknown{background:var(--u)}
- .legend{position:absolute;bottom:18px;left:10px;z-index:500;background:#fff;padding:8px 10px;border-radius:8px;box-shadow:0 1px 4px #0003;font-size:12px}
- .badge{display:inline-block;font-size:10px;padding:0 5px;border-radius:4px;margin-left:4px;vertical-align:middle;border:1px solid #bbb;color:#555}.badge.owner{background:#1a5fb4;color:#fff;border-color:#1a5fb4}.badge.warn{background:#fff3cd;border-color:#d68910;color:#8a5a00}
- .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 4px 0 8px}
- .note{font-size:11px;color:#777;padding:8px 10px}
- #checkOut{font-size:13px;padding:6px 8px;border-radius:6px;background:#f4f4f4;display:none}
- a{color:#1a5fb4}
- @media (max-width:800px){.wrap{grid-template-columns:1fr;grid-template-rows:55vh auto;height:auto}}
+ :root{--p:#d64541;--r:#e08e1b;--a:#2e9e5b;--u:#8a949c;--bg:#eef1f4;--ink:#1d1d1f;--muted:#6e6e73;--link:#0a66d8;
+  --glass:rgba(255,255,255,.72);--glass-strong:rgba(255,255,255,.86);--hair:rgba(0,0,0,.08);--shadow:0 8px 30px rgba(20,30,45,.12),0 1px 3px rgba(20,30,45,.08);--blur:saturate(180%) blur(20px)}
+ *{box-sizing:border-box}
+ html,body{margin:0;height:100%}
+ body{font:14px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);display:flex;flex-direction:column;-webkit-font-smoothing:antialiased}
+ a{color:var(--link);text-decoration:none} a:hover{text-decoration:underline}
+ header{position:relative;z-index:1000;padding:10px 18px;background:var(--glass-strong);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border-bottom:1px solid var(--hair);display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+ header h1{font-size:17px;font-weight:650;letter-spacing:-.01em;margin:0;display:flex;align-items:center;gap:8px;white-space:nowrap} header h1 img{width:26px;height:26px;display:block}
+ header .tag{color:var(--muted);font-size:12.5px;flex:1 1 320px;min-width:0}
+ header nav{display:flex;gap:4px;font-size:13px;margin-left:auto}
+ header nav a{padding:5px 10px;border-radius:999px;color:var(--ink);white-space:nowrap} header nav a:hover{background:rgba(0,0,0,.05);text-decoration:none}
+ .wrap{position:relative;flex:1;min-height:0}
+ .mapbox{position:absolute;inset:0}
+ #map{position:absolute;inset:0;background:#e9eef0;outline:none}
+ aside{position:absolute;z-index:800;top:14px;right:14px;bottom:14px;width:400px;overflow:auto;overscroll-behavior:contain;border-radius:20px;background:var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid rgba(255,255,255,.6);box-shadow:var(--shadow)}
+ .controls{position:sticky;top:0;padding:12px;display:grid;gap:8px;z-index:2;background:var(--glass-strong);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border-bottom:1px solid var(--hair)}
+ input,select{width:100%;padding:9px 11px;border:1px solid rgba(0,0,0,.1);border-radius:11px;font:inherit;background:rgba(255,255,255,.85);color:var(--ink);-webkit-appearance:none;appearance:none}
+ select{background-image:linear-gradient(45deg,transparent 50%,#888 50%),linear-gradient(135deg,#888 50%,transparent 50%);background-position:calc(100% - 15px) 55%,calc(100% - 10px) 55%;background-size:5px 5px;background-repeat:no-repeat;padding-right:26px}
+ input:focus,select:focus{outline:2px solid rgba(10,102,216,.35);outline-offset:0;border-color:rgba(10,102,216,.5)}
+ #q{padding-left:34px;background:rgba(255,255,255,.85) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%238a8a8e' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat 11px 50%}
+ input[type=checkbox]{-webkit-appearance:auto;appearance:auto;width:auto;accent-color:var(--link)}
+ .row{display:flex;gap:6px;align-items:center;min-width:0} .row select{flex:1 1 0;min-width:0} .count{font-size:12px;color:var(--muted)}
+ #list{padding:4px 0}
+ .item{margin:6px 10px;padding:11px 12px;border-radius:14px;cursor:pointer;background:rgba(255,255,255,.55);border:1px solid rgba(0,0,0,.04);transition:background .15s} .item:hover{background:rgba(255,255,255,.95)}
+ .item{overflow-wrap:anywhere}
+ .item h3{margin:0 0 5px;font-size:14px;font-weight:600;letter-spacing:-.005em} .meta{font-size:12px;color:var(--muted);margin-top:2px}
+ .pill{display:inline-block;padding:1px 8px;border-radius:999px;color:#fff;font-size:11px;font-weight:500;margin:2px 3px 2px 0}
+ .prohibited{background:var(--p)} .restricted{background:var(--r)} .allowed{background:var(--a)} .unknown{background:var(--u)}
+ .badge{display:inline-block;font-size:10px;padding:0 6px;border-radius:999px;margin-left:4px;vertical-align:middle;border:1px solid rgba(0,0,0,.15);color:#555}.badge.owner{background:var(--link);color:#fff;border-color:var(--link)}.badge.warn{background:#fff3d6;border-color:#e8b04a;color:#8a5a00}
+ .legend{position:absolute;bottom:30px;left:12px;z-index:700;max-width:min(560px,calc(100% - 440px));padding:8px 12px;border-radius:14px;background:var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid rgba(255,255,255,.6);box-shadow:var(--shadow);font-size:11.5px;color:#3a3a3c}
+ .legend summary{cursor:pointer;font-weight:600;list-style:none} .legend summary::-webkit-details-marker{display:none} .legend summary::after{content:" ▾";color:var(--muted)} .legend[open] summary::after{content:" ▴"}
+ .legend .keys{margin-top:4px}
+ .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 4px 0 8px;vertical-align:-1px;box-shadow:0 0 0 1.5px #fff,0 1px 2px rgba(0,0,0,.3)}
+ .legend i:first-child{margin-left:0}
+ .legend i.ring{background:#fff;border:2px solid #555} .legend i.faded{background:var(--p);opacity:.4}
+ .note{font-size:11.5px;color:var(--muted);padding:10px 14px 14px}
+ #checkOut{font-size:13px;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.9);border:1px solid var(--hair);display:none}
+ .jump{display:none}
+ .hint{position:absolute;inset:0;z-index:750;display:flex;align-items:center;justify-content:center;pointer-events:none;opacity:0;transition:opacity .25s;background:rgba(20,25,35,.28)}
+ .hint span{padding:10px 16px;border-radius:999px;background:var(--glass-strong);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);font-weight:600;font-size:13.5px;box-shadow:var(--shadow)}
+ .hint.on{opacity:1}
+ /* map chrome: frosted controls, quiet attribution, crisp markers */
+ .leaflet-container{font:inherit;background:#e8ecef}
+ .leaflet-bar{border:1px solid rgba(255,255,255,.6)!important;border-radius:14px!important;overflow:hidden;box-shadow:var(--shadow)!important;background:var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+ .leaflet-bar a{background:transparent!important;color:#1d1d1f!important;border-bottom:1px solid var(--hair)!important;width:36px!important;height:36px!important;line-height:36px!important;font-size:19px!important;font-weight:400}
+ .leaflet-bar a:hover{background:rgba(255,255,255,.6)!important} .leaflet-bar a:last-child{border-bottom:0!important}
+ .leaflet-top.leaflet-left{top:4px;left:4px}
+ .leaflet-control-attribution{background:rgba(255,255,255,.6)!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:8px 0 0 0;font-size:10.5px;color:#555}
+ .leaflet-overlay-pane svg{filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.28))}
+ .leaflet-popup-content-wrapper{border-radius:16px;background:var(--glass-strong);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--shadow)}
+ .leaflet-popup-tip{background:var(--glass-strong)} .leaflet-popup-content{margin:12px 16px;line-height:1.45}
+ .leaflet-container img.leaflet-tile{filter:saturate(.45) brightness(1.06) contrast(.9);mix-blend-mode:normal} /* normal blend: no bright seams where tiles meet */
+ @media (max-width:800px){
+  html,body{height:auto} body{display:block}
+  header{padding:10px 14px 8px;gap:6px 10px;overflow:hidden}
+  header .tag{flex-basis:100%;order:3;font-size:11.5px;line-height:1.35}
+  header nav{order:2;margin-left:0;flex:0 0 calc(100% + 16px);min-width:0;max-width:calc(100% + 16px);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:0 -8px;padding:0 4px}
+  header nav::-webkit-scrollbar{display:none}
+  header nav a{background:rgba(0,0,0,.045)}
+  .wrap{flex:none}
+  .mapbox{position:relative;inset:auto;height:clamp(300px,52vh,520px);height:round(down,clamp(300px,52vh,520px),2px);margin:10px 10px 0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);isolation:isolate}
+  aside{position:static;width:auto;margin:12px 10px 16px;overflow:visible;border-radius:20px}
+  .controls{top:0;border-radius:20px 20px 0 0}
+  .legend{left:8px;right:8px;bottom:8px;max-width:none;padding:7px 11px}
+  .legend:not([open]){right:auto}
+  .leaflet-control-attribution{display:none}
+  .jump{display:inline-flex;align-items:center;gap:6px;position:absolute;z-index:760;right:10px;top:10px;padding:8px 13px;border-radius:999px;background:var(--glass-strong);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--shadow);color:var(--ink);font-weight:600;font-size:13px;border:1px solid rgba(255,255,255,.6)}
+  .jump:hover{text-decoration:none}
+  .mapattr{display:block}
+ }
+ .mapattr{display:none;font-size:10.5px;color:var(--muted);text-align:right;margin:4px 16px 0}
+ @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+ @media (prefers-reduced-transparency:reduce){aside,.controls,.legend,header,.leaflet-bar,.jump{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}}
 </style>
 </head>
 <body>
-<header><h1><img src="favicon.svg" width="28" height="28" alt="">OpenPlaceRules</h1><span>Open registry of camera-glasses, recording, AI-capture, robot &amp; drone rules · local preview · reported entries are unverified by owner</span><nav style="margin-left:auto;display:flex;gap:12px;font-size:13px"><a style="color:#9cf" href="near/">Near me</a><a style="color:#9cf" href="submit.html">Report a place</a><a style="color:#9cf" href="claim.html">Claim your place</a><a style="color:#9cf" href="contribute/">Contribute</a><a style="color:#9cf" href="press/">Press</a><a style="color:#9cf" href="spec.html">Spec</a><a style="color:#9cf" href="developers/">Developers</a></nav></header>
+<header><h1><img src="favicon.svg" width="26" height="26" alt="">OpenPlaceRules</h1><span class="tag">Open registry of camera-glasses, recording, AI-capture, robot &amp; drone rules · local preview · reported entries are unverified by owner</span><nav aria-label="Site"><a href="near/">Near me</a><a href="submit.html">Report a place</a><a href="claim.html">Claim your place</a><a href="contribute/">Contribute</a><a href="press/">Press</a><a href="spec.html">Spec</a><a href="developers/">Developers</a></nav></header>
 <div class="wrap">
- <div style="position:relative"><div id="map"></div>
-  <div class="legend"><b>Strictest rule in the source</b><i class="prohibited"></i>source: not permitted<i class="restricted"></i>source: restricted<i class="allowed"></i>source: permitted<br><i class="ring"></i>ring: chain or operator at a representative point (applies only at its own sites) <i class="faded"></i>faded: proposed, not in force</div></div>
- <aside>
+ <div class="mapbox"><div id="map" role="region" aria-label="Map of place rules"></div>
+  <div class="hint" id="hint" aria-hidden="true"><span>Use two fingers to move the map</span></div>
+  <a class="jump" href="#directory">Directory ↓</a>
+  <details class="legend" id="legend" open><summary>Strictest rule in the source</summary><div class="keys"><i class="prohibited"></i>source: not permitted<i class="restricted"></i>source: restricted<i class="allowed"></i>source: permitted<br><i class="ring"></i>ring: chain or operator at a representative point (applies only at its own sites) <i class="faded"></i>faded: proposed, not in force</div></details></div>
+ <div class="mapattr">Map © OpenStreetMap contributors</div>
+ <aside id="directory" aria-label="Directory">
   <div class="controls">
    <input id="q" placeholder="Search: court, pool, London, drones…">
    <div class="row">
@@ -65,12 +121,29 @@
 const RANK={allowed:1,restricted:2,prohibited:3};
 const LABEL={camera_glasses:'Camera glasses',recording:'Recording',ai_capture:'AI capture',robots:'Robots',drones:'Drones'};
 const strictest=r=>Object.values(r).sort((a,b)=>RANK[b]-RANK[a])[0]||'unknown';
-const color=v=>({prohibited:'#c0392b',restricted:'#d68910',allowed:'#1e8449'})[v]||'#7f8c8d';
+const color=v=>({prohibited:'#d64541',restricted:'#e08e1b',allowed:'#2e9e5b'})[v]||'#8a949c';
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const map=L.map('map',{worldCopyJump:true}).setView([30,0],2);
+// Phones: one finger scrolls the page, two fingers move and pinch the map (cooperative gestures).
+// Stacked layout: scroll-wheel zoom only after the map is clicked, so the page scroll never gets stuck.
+const COARSE=matchMedia('(pointer: coarse)').matches, STACKED=()=>matchMedia('(max-width: 800px)').matches;
+const map=L.map('map',{worldCopyJump:true,dragging:!COARSE,tap:false,scrollWheelZoom:!STACKED(),wheelPxPerZoomLevel:120,minZoom:1}).setView([30,0],STACKED()?1:2);
+// wide layout: centre the world in the part of the map not covered by the floating directory panel
+if(!STACKED())map.panBy([207,0],{animate:false});
+{const hint=document.getElementById('hint'),mc=document.getElementById('map');let ht;
+ const flash=()=>{hint.classList.add('on');clearTimeout(ht);ht=setTimeout(()=>hint.classList.remove('on'),1100);};
+ if(COARSE){let sy=null;
+  mc.addEventListener('touchstart',e=>{sy=e.touches.length===1?e.touches[0].clientY:null;hint.classList.remove('on');},{passive:true});
+  mc.addEventListener('touchmove',e=>{if(sy!=null&&e.touches.length===1&&Math.abs(e.touches[0].clientY-sy)>12){flash();sy=null;}},{passive:true});}
+ map.on('click focus',()=>{if(STACKED())map.scrollWheelZoom.enable();});
+ mc.addEventListener('mouseleave',()=>{if(STACKED())map.scrollWheelZoom.disable();});
+ matchMedia('(max-width: 800px)').addEventListener('change',e=>{if(e.matches)map.scrollWheelZoom.disable();else map.scrollWheelZoom.enable();map.invalidateSize();});
+ if(STACKED())document.getElementById('legend').open=false;
+ document.querySelector('.jump').addEventListener('click',e=>{e.preventDefault();document.getElementById('directory').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});});}
 const hv=location.hash.slice(1).split(',').map(Number);if(hv.length===3&&hv.every(Number.isFinite))map.setView([hv[0],hv[1]],hv[2]);
 if(/bounds/.test(location.search))setTimeout(()=>{document.getElementById('bounds').checked=true;showBounds=true;render()},0);
-L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap contributors'}).addTo(map);
+// Soft, muted basemap: standard OpenStreetMap tiles (free, no key), calmed with a CSS filter
+// (img.leaflet-tile). keepBuffer keeps nearby tiles loaded so panning shows no blank edges.
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,keepBuffer:6,updateWhenZooming:false,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
 let showBounds=false,all=[],layer=L.layerGroup().addTo(map),markers={};
 const TODAY=new Date().toISOString().slice(0,10);
 function fillStats(){const v={entries:all.length,jurisdictions:new Set(all.map(e=>e.country)).size,owner_verified:all.filter(e=>PlaceRulesCore.isOwner(e)).length};document.querySelectorAll('[data-stat]').forEach(el=>{const k=el.getAttribute('data-stat');if(k in v&&!el.textContent.trim())el.textContent=v[k];});}
@@ -98,10 +171,10 @@ function render(){
   // Chains and operators: a filled dot at each listed site; at the representative point only a hollow ring, so a chain never paints an area.
   // A site with an outline (e.g. a named park) is matched by containment, so its outline is drawn too.
   sites.forEach(s=>{if(s.geometry)L.geoJSON(s.geometry,{style:{color:color(v),weight:1.5,fillOpacity:.1},interactive:false}).addTo(layer);});
-  const sm=sites.map(s=>L.circleMarker([s.lat,s.lng],{radius:7,color:'#fff',weight:1.5,fillColor:color(v),fillOpacity:op}).bindPopup(popup(e)+`<br><small>Site: ${esc(s.name)}</small>`).addTo(layer));
+  const sm=sites.map(s=>L.circleMarker([s.lat,s.lng],{radius:7,color:'#fff',weight:2,fillColor:color(v),fillOpacity:op}).bindPopup(popup(e)+`<br><small>Site: ${esc(s.name)}</small>`).addTo(layer));
   if(sm.length){markers[e.id]=sm[0];return;} // listed sites replace the representative point
   const m=own?L.circleMarker([lat,lng],{radius:6,color:color(v),weight:2,fillColor:'#fff',fillOpacity:.6,dashArray:'2'}).bindPopup(popup(e))
-   :L.circleMarker([lat,lng],{radius:e.scope==='venue'||e.scope==='zones'||e.scope==='radius'?8:6,color:'#fff',weight:1.5,fillColor:color(v),fillOpacity:op,dashArray:e.location.precision==='representative_point'?'2':null}).bindPopup(popup(e));
+   :L.circleMarker([lat,lng],{radius:e.scope==='venue'||e.scope==='zones'||e.scope==='radius'?8:6,color:'#fff',weight:2,fillColor:color(v),fillOpacity:op,dashArray:e.location.precision==='representative_point'?'2':null}).bindPopup(popup(e));
   const g=e.geometry;
   if(g&&g.type==='circle') L.circle(g.center,{radius:g.radius_m,color:color(v),weight:1,fillOpacity:.08}).addTo(layer);
   else if(g&&showBounds) L.geoJSON(g,{style:{color:color(v),weight:1,fillOpacity:.04},interactive:false}).addTo(layer);
