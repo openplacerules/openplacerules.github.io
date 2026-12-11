@@ -3,6 +3,27 @@
   "updates": [
     {
       "date": "2026-12-11",
+      "id": "batch-2026-12-11-china-hong-kong",
+      "title": "Added 27 entries: Beijing drone ban, Tianjin and Shanghai drone airspace, mainland China museums, Hong Kong museums, MTA New York, LEGOLAND parks, Heathrow and Gatwick",
+      "summary": "Mainland China had only three entries, so this batch adds 14 for it, each from its official page read on 11 Dec 2026: Beijing's revised unmanned aircraft provisions (in force 15 Nov 2026: no drone flights, possession or carriage into the city), Tianjin whole-city controlled airspace, Shanghai's 2026 suitable-airspace notice, the Hangzhou Xiaoshan airport clearance measures (in force 1 Nov 2026), the national real-name registration standard (1 May 2026), three categories of controlled airspace from Article 19 of the national drone regulation, the Military Facilities Protection Law photography and low-flying ban, and the National Museum of China, Shanghai Museum, Capital Museum, Terracotta Army museum and Mogao Caves. Also added: seven Hong Kong entries (Palace Museum, Museums of History, Heritage and Art, Correctional Services and Police museums, the airport filming rule), MTA New York filming and photography rules, drone bans at LEGOLAND Billund, California and Florida, and the Heathrow and Gatwick drone zones. Summaries say only what each source says; no sourced rule found in this registry is not permission. Data is informational, not legal advice.",
+      "links": [
+        "/p/beijing-drone-flight-possession-and-carriage-ban-2026/",
+        "/p/tianjin-whole-city-drone-controlled-airspace/",
+        "/p/shanghai-drone-controlled-airspace-outside-suitable-zones/",
+        "/p/hangzhou-xiaoshan-international-airport-clearance-protection-drones/",
+        "/p/china-civil-drone-real-name-registration-and-activation/",
+        "/p/national-museum-of-china-beijing/",
+        "/p/shanghai-museum/",
+        "/p/capital-museum-beijing/",
+        "/p/mogao-caves-dunhuang-academy/",
+        "/p/hong-kong-palace-museum/",
+        "/p/mta-new-york-filming-photography-and-audio-recording/",
+        "/p/heathrow-airport-drone-flight-restriction-zone/",
+        "/changes/"
+      ]
+    },
+    {
+      "date": "2026-12-11",
       "id": "openplacerules-1-4",
       "title": "OpenPlaceRules 1.4",
       "summary": "A calmer home page. The map now has a softer, muted basemap with frosted-glass panels, controls and popups, and crisper markers. On phones, one finger scrolls the page past the map and two fingers move the map, and a Directory button jumps straight to the list. When a lookup finds no in-force rule, the answer now reads: no sourced rule found in this registry for this point, this is not permission. The registry also gained new and corrected entries this week, listed below. Thanks to the people who gave feedback in public on The Colony. Details are in the entries below.",

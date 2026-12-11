@@ -59,3 +59,16 @@ test('seed: mainland China drone rules exclude Hong Kong and Macao', () => {
   assert.ok(!hit(22.30, 114.17), 'Hong Kong');
   assert.ok(!hit(22.19, 113.54), 'Macao');
 });
+
+test('seed: Beijing bans drone flights city-wide and mainland entries carry official sources (phase 29)', () => {
+  const bj = byName(/^Beijing \(drone flight, possession and carriage ban\)/)[0];
+  assert.ok(bj && bj.country === 'CN' && bj.rules.drones === 'prohibited');
+  assert.ok(['Polygon', 'MultiPolygon'].includes(bj.geometry.type));
+  assert.match(bj.summary, /whole of Beijing/);
+  const hit = core.check(E, { lat: 39.9042, lng: 116.4074, activity: 'drones' });
+  assert.strictEqual(hit.answer, 'prohibited');
+  assert.ok(hit.matches.some((m) => m.id === bj.id));
+  const cn = E.filter((e) => e.country === 'CN');
+  assert.ok(cn.length >= 15, 'mainland China entries ' + cn.length);
+  for (const e of cn) assert.strictEqual(e.source.type, 'official', e.id);
+});

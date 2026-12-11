@@ -2454,5 +2454,100 @@
   "lat": 33.44844,
   "lng": -112.07414,
   "osm_name": "Phoenix, Maricopa County, Arizona, United States"
+ },
+ "Hangzhou Xiaoshan International Airport": {
+  "lat": 30.23687,
+  "lng": 120.42912,
+  "osm_name": "\u676d\u5dde\u8427\u5c71\u56fd\u9645\u673a\u573a, \u9752\u516d\u7ebf, \u74dc\u6ca5\u9547, \u8427\u5c71\u533a, \u676d\u5dde\u5e02, \u6d59\u6c5f\u7701, 311223, \u4e2d\u56fd"
+ },
+ "China": {
+  "lat": 34.54123,
+  "lng": 108.92371,
+  "osm_name": "\u4e2d\u56fd"
+ },
+ "National Museum of China": {
+  "lat": 39.90375,
+  "lng": 116.39539,
+  "osm_name": "\u4e2d\u56fd\u56fd\u5bb6\u535a\u7269\u9986, 16, \u4e1c\u957f\u5b89\u8857, \u5357\u6c60\u5b50\u793e\u533a, \u4e1c\u534e\u95e8\u8857\u9053, \u9996\u90fd\u529f\u80fd\u6838\u5fc3\u533a, \u4e1c\u57ce\u533a, \u5317\u4eac\u5e02, 100006, \u4e2d\u56fd"
+ },
+ "Shanghai Museum": {
+  "lat": 31.23016,
+  "lng": 121.471,
+  "osm_name": "\u4e0a\u6d77\u535a\u7269\u9986, 201, \u4eba\u6c11\u5927\u9053, \u6c5f\u9634\u793e\u533a, \u5357\u4eac\u4e1c\u8def\u8857\u9053, \u4e0a\u6d77\u5e02, \u9ec4\u6d66\u533a, \u4e0a\u6d77\u5e02, 200001, \u4e2d\u56fd"
+ },
+ "Capital Museum Beijing": {
+  "lat": 39.90502,
+  "lng": 116.33587,
+  "osm_name": "\u9996\u90fd\u535a\u7269\u9986, 16, \u590d\u5174\u95e8\u5916\u5927\u8857, \u6708\u575b\u8857\u9053, \u9996\u90fd\u529f\u80fd\u6838\u5fc3\u533a, \u897f\u57ce\u533a, \u5317\u4eac\u5e02, 100032, \u4e2d\u56fd"
+ },
+ "Qin Shi Huang Mausoleum Lintong": {
+  "lat": 34.37904,
+  "lng": 109.25394,
+  "osm_name": "\u79e6\u59cb\u7687\u5e1d\u9675\u535a\u7269\u9662\u4e3d\u5c71\u56ed, \u4e34\u6f7c\u533a, \u897f\u5b89\u5e02, \u9655\u897f\u7701, \u4e2d\u56fd"
+ },
+ "Mogao Caves, Dunhuang, Gansu": {
+  "lat": 40.03732,
+  "lng": 94.80421,
+  "osm_name": "\u83ab\u9ad8\u7a9f, \u6148\u6c0f\u5854\u5e7f\u573a, \u6708\u7259\u6cc9\u9547, \u6566\u714c\u5e02, \u9152\u6cc9\u5e02, \u7518\u8083\u7701, 736200, \u4e2d\u56fd"
+ },
+ "Hong Kong Palace Museum": {
+  "lat": 22.30158,
+  "lng": 114.15622,
+  "osm_name": "\u9999\u6e2f\u6545\u5bae\u6587\u5316\u535a\u7269\u9928 Hong Kong Palace Museum, \u535a\u7269\u9928\u9053 Museum Drive, \u6cb9\u9ebb\u5730 Yau Ma Tei, \u6cb9\u5c16\u65fa\u5340 Yau Tsim Mong District, \u4e5d\u9f8d Kowloon, \u9999\u6e2f Hong Kong, \u4e2d\u56fd"
+ },
+ "Hong Kong Museum of History, Tsim Sha Tsui": {
+  "lat": 22.30194,
+  "lng": 114.17741,
+  "osm_name": "\u9999\u6e2f\u6b77\u53f2\u535a\u7269\u9928 Hong Kong Museum of History, 100, \u6f06\u54b8\u9053\u5357 Chatham Road South, \u69cd\u6703\u5c71 Gun Club Hill, \u5c16\u6c99\u5480 Tsim Sha Tsui, \u6cb9\u5c16\u65fa\u5340 Yau Tsim Mong District, \u4e5d\u9f8d Kowloon, \u9999\u6e2f Hong Kong, \u4e2d\u56fd"
+ },
+ "Hong Kong Heritage Museum, Sha Tin": {
+  "lat": 22.37735,
+  "lng": 114.18539,
+  "osm_name": "\u9999\u6e2f\u6587\u5316\u535a\u7269\u9928 Hong Kong Heritage Museum, T4, \u6c99\u7530\u982d Sha Tin Tau, \u6c99\u7530\u5340 Sha Tin District, \u65b0\u754c New Territories, \u9999\u6e2f Hong Kong, \u4e2d\u56fd"
+ },
+ "Hong Kong Museum of Art, Tsim Sha Tsui": {
+  "lat": 22.29353,
+  "lng": 114.17203,
+  "osm_name": "\u9999\u6e2f\u85dd\u8853\u9928 Hong Kong Museum of Art, \u661f\u5149\u5927\u9053 Avenue of Stars, \u5c16\u6c99\u5480 Tsim Sha Tsui, \u6cb9\u5c16\u65fa\u5340 Yau Tsim Mong District, \u4e5d\u9f8d Kowloon, \u9999\u6e2f Hong Kong, \u4e2d\u56fd"
+ },
+ "Hong Kong Correctional Services Museum, Stanley": {
+  "lat": 22.21629,
+  "lng": 114.218,
+  "osm_name": "\u9999\u6e2f\u61f2\u6559\u535a\u7269\u9928 Hong Kong Correctional Services Museum, 45, \u6771\u982d\u7063\u9053 Tung Tau Wan Road, \u8d64\u67f1\u6751 Stanley Village, \u5357\u5340 Southern District, \u9999\u6e2f\u5cf6 Hong Kong Island, \u9999\u6e2f Hong Kong, \u4e2d\u56fd"
+ },
+ "Hong Kong Police Museum": {
+  "lat": 22.26766,
+  "lng": 114.16928,
+  "osm_name": "\u8b66\u968a\u535a\u7269\u9928 Police Museum, \u7518\u9053 Coombe Road, \u7063\u4ed4\u5cfd Wan Chai Gap, \u7063\u4ed4\u5340 Wan Chai District, \u9999\u6e2f\u5cf6 Hong Kong Island, \u9999\u6e2f Hong Kong, \u4e2d\u56fd"
+ },
+ "Grand Central Terminal, New York": {
+  "lat": 40.75269,
+  "lng": -73.97725,
+  "osm_name": "Grand Central Terminal, 89, East 42nd Street, Midtown, Manhattan Community Board 5, Manhattan, New York County, New York, 10178, United States"
+ },
+ "LEGOLAND Billund, Denmark": {
+  "lat": 55.73593,
+  "lng": 9.12676,
+  "osm_name": "Legoland, H\u00f8jmarksvej, Travbyen, Billund, Billund Kommune, Region Syddanmark, 7190, Danmark"
+ },
+ "LEGOLAND California, Carlsbad": {
+  "lat": 33.12787,
+  "lng": -117.31166,
+  "osm_name": "Legoland California, 1, Legoland Drive, Carlsbad Ranch, Carlsbad, San Diego County, California, 92008, United States"
+ },
+ "LEGOLAND Florida, Winter Haven": {
+  "lat": 27.99206,
+  "lng": -81.69197,
+  "osm_name": "Legoland Florida, 1, Marshall Drive, Cypress Gardens, Winter Haven, Polk County, Florida, 33884, United States"
+ },
+ "Heathrow Airport, London": {
+  "lat": 51.46774,
+  "lng": -0.45878,
+  "osm_name": "London Heathrow Airport, Inner Ring West, Harmondsworth, London Borough of Hillingdon, Greater London, England, TW6 1DB, United Kingdom"
+ },
+ "London Gatwick Airport": {
+  "lat": 51.15408,
+  "lng": -0.18232,
+  "osm_name": "London Gatwick Airport, Charlwood Road, Lowfield Heath, Langley Green, Crawley, West Sussex, England, RH11 0QA, United Kingdom"
  }
 }
