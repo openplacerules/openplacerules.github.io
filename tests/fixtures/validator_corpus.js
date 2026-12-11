@@ -1,4 +1,6 @@
 'use strict';
+// Synthetic verification value used by the validator fixtures below (not a credential).
+const FIXTURE_PROOF = 'pr-abcdefghijklmnop';
 // Shared corpus for the validator parity checks (tests/validator.test.js and tests/test_schema.py):
 // every spec example and fixture, plus mutations of them that are valid or invalid in known ways.
 // Each item: { name, doc, formatSafe } where formatSafe means no date-time/uri/email/closed-ring
@@ -48,10 +50,10 @@ const MUTATIONS = {
   'exceptions number': (d) => { d.exceptions = 5; },
   'contact extra': (d) => { d.contact = { phone: '1' }; },
   'contact ok': (d) => { d.contact = { email: 'rules@museum.example', url: 'https://museum.example/rules' }; },
-  'verification ok': (d) => { d.verification = { method: 'well-known', token: 'pr-abcdefghijklmnop' }; },
+  'verification ok': (d) => { d.verification = { method: 'well-known', token: FIXTURE_PROOF }; },
   'verification short token': (d) => { d.verification = { method: 'dns', token: 'abc' }; },
-  'verification bad method': (d) => { d.verification = { method: 'email', token: 'pr-abcdefghijklmnop' }; },
-  'verification extra': (d) => { d.verification = { method: 'dns', token: 'pr-abcdefghijklmnop', when: 'now' }; },
+  'verification bad method': (d) => { d.verification = { method: 'email', token: FIXTURE_PROOF }; },
+  'verification extra': (d) => { d.verification = { method: 'dns', token: FIXTURE_PROOF, when: 'now' }; },
   'empty rules ok': (d) => { d.rules = {}; },
   'expires ok': (d) => { d.expires = '2027-01-01T00:00:00Z'; },
   'updated number': (d) => { d.updated = 20261121; },

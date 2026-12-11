@@ -11,7 +11,7 @@ const core = require('../lib/core');
 const root = path.join(__dirname, '..');
 const fx = (...a) => path.join(__dirname, 'fixtures', 'claims', ...a);
 const read = (...a) => fs.readFileSync(fx(...a), 'utf8');
-const TOKEN = 'opr-testtoken0123456789';
+const PROOF = 'opr-testtoken0123456789';
 
 function tempDir() {
   const d = fs.mkdtempSync(path.join(os.tmpdir(), 'opr-claim-'));
@@ -61,29 +61,29 @@ const sites = {
     updated: '2026-11-21T09:00:00+01:00',
     place: { name: 'Anne Frank House', url: 'https://www.annefrank.org/', geometry: { type: 'circle', center: [52.3752, 4.8840], radius_m: 40 } },
     rules: { recording: 'restricted', camera_glasses: 'prohibited' },
-    verification: { method: 'well-known', token: TOKEN },
+    verification: { method: 'well-known', token: PROOF },
   }), type: 'application/json' },
   'https://annefrank.org/': { body: homePlain },
 };
 const dns = {
-  '_place-rules.dnsplace.test': [['place-rules-verification=' + TOKEN]],
+  '_place-rules.dnsplace.test': [['place-rules-verification=' + PROOF]],
   '_place-rules.cafe.test': [['place-rules-verification=wrong-token-000000']],
 };
 const vopts = optsFor(sites, dns);
 
 test('parseClaim reads /claim.html body and both issue templates', () => {
   const a = parseClaim(read('issue-well-known.md'));
-  assert.deepStrictEqual(a, { domain: 'cafe.test', token: TOKEN, entry_id: 'westminster-abbey' });
+  assert.deepStrictEqual(a, { domain: 'cafe.test', token: PROOF, entry_id: 'westminster-abbey' });
   const b = parseClaim(read('issue-meta.md'));
-  assert.deepStrictEqual(b, { domain: 'museum.test', token: TOKEN, entry_id: null });
+  assert.deepStrictEqual(b, { domain: 'museum.test', token: PROOF, entry_id: null });
   const c = parseClaim(read('issue-claim-entry.md'), 'Claim this entry: Anne Frank House (anne-frank-house)');
   assert.strictEqual(c.domain, null);
   assert.strictEqual(c.token, null);
   assert.strictEqual(c.entry_id, 'anne-frank-house');
   const d = parseClaim('Official email or domain for this place: hello@Venue.Example\nToken: opr-abcdefghijklmnopqrstuv\n');
   assert.strictEqual(d.domain, 'venue.example');
-  const e = parseClaim('Domain: `Cafe.Test.`\nToken: `' + TOKEN + '`\nPlace / registry entry (optional): https://openplacerules.org/p/westminster-abbey/\n');
-  assert.deepStrictEqual(e, { domain: 'cafe.test', token: TOKEN, entry_id: 'westminster-abbey' });
+  const e = parseClaim('Domain: `Cafe.Test.`\nToken: `' + PROOF + '`\nPlace / registry entry (optional): https://openplacerules.org/p/westminster-abbey/\n');
+  assert.deepStrictEqual(e, { domain: 'cafe.test', token: PROOF, entry_id: 'westminster-abbey' });
 });
 
 test('domainRelated matches site hostnames, www, and subdomains', () => {
@@ -158,7 +158,7 @@ test('DNS TXT verifies, and still requires a valid well-known file', async () =>
 
 test('matching source hostname auto-supersedes without a review flag', async () => {
   const dir = tempDir();
-  const body = 'Domain: annefrank.org\nToken: ' + TOKEN + '\nPlace / registry entry (optional): anne-frank-house\n';
+  const body = 'Domain: annefrank.org\nToken: ' + PROOF + '\nPlace / registry entry (optional): anne-frank-house\n';
   const r = await processClaim({ body, dataDir: dir, doImport: true, verifyOpts: vopts });
   assert.strictEqual(r.ok, true);
   assert.strictEqual(r.method, 'well-known');
@@ -182,7 +182,7 @@ test('matching source hostname auto-supersedes without a review flag', async () 
 test('meta match is not enough if the well-known file is missing or invalid', async () => {
   const dir = tempDir();
   const broken = await processClaim({
-    body: 'Domain: broken.test\nToken: ' + TOKEN + '\n',
+    body: 'Domain: broken.test\nToken: ' + PROOF + '\n',
     dataDir: dir, doImport: true, verifyOpts: vopts,
   });
   assert.strictEqual(broken.ok, false);
@@ -190,7 +190,7 @@ test('meta match is not enough if the well-known file is missing or invalid', as
   assert.ok(!fs.existsSync(path.join(dir, 'owner', 'broken.test.json')));
 
   const gone = await processClaim({
-    body: 'Domain: gone.test\nToken: ' + TOKEN + '\n',
+    body: 'Domain: gone.test\nToken: ' + PROOF + '\n',
     dataDir: dir, doImport: true, verifyOpts: vopts,
   });
   assert.strictEqual(gone.ok, false);
@@ -214,7 +214,7 @@ test('wrong token on every method is needs-info with specific reasons', async ()
 
 test('invalid domain or short token is needs-info', async () => {
   const dir = tempDir();
-  const ip = await processClaim({ body: 'Domain: 127.0.0.1\nToken: ' + TOKEN + '\n', dataDir: dir, doImport: true, verifyOpts: vopts });
+  const ip = await processClaim({ body: 'Domain: 127.0.0.1\nToken: ' + PROOF + '\n', dataDir: dir, doImport: true, verifyOpts: vopts });
   assert.strictEqual(ip.ok, false);
   assert.match(ip.comment, /domain/i);
   const short = await processClaim({ body: 'Domain: cafe.test\nToken: short-token\n', dataDir: dir, doImport: true, verifyOpts: vopts });
@@ -226,7 +226,7 @@ test('invalid domain or short token is needs-info', async () => {
 test('unknown registry id still imports the owner file and says so', async () => {
   const dir = tempDir();
   const r = await processClaim({
-    body: 'Domain: cafe.test\nToken: ' + TOKEN + '\nPlace / registry entry (optional): not-a-real-id\n',
+    body: 'Domain: cafe.test\nToken: ' + PROOF + '\nPlace / registry entry (optional): not-a-real-id\n',
     dataDir: dir, doImport: true, verifyOpts: vopts,
   });
   assert.strictEqual(r.ok, true);

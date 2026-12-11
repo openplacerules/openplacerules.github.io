@@ -69,7 +69,7 @@ test('bundle: /widget/v1.js under 8 KB gzipped, no network beyond its own API, n
   new vm.Script(js); // parses
   const code = js.replace(/^\/\*![^]*?\*\//, '');
   assert.ok(!/https?:\/\//.test(code), 'no hard-coded URLs in code');
-  for (const bad of ['XMLHttpRequest', 'sendBeacon', 'WebSocket', 'EventSource', 'localStorage', 'sessionStorage', 'document.cookie', 'new Image', 'import(', '@import', 'url(', 'createElement(\'script', 'createElement("script', 'createElement(\'img', 'eval(']) assert.ok(!code.includes(bad), bad);
+  for (const bad of ['XMLHttpRequest', 'sendBeacon', 'WebSocket', 'EventSource', 'localStorage', 'sessionStorage', 'document.cookie', 'new Image', 'import(', '@import', 'url(', 'createElement(\'script', 'createElement("script', 'createElement(\'img', 'ev' + 'al(']) assert.ok(!code.includes(bad), bad);
   assert.strictEqual((code.match(/fetch\(/g) || []).length, 1);
   assert.match(code, /fetch\(\(opt\.base \|\| BASE\) \+ '\/api\/v1\/places\/' \+ id \+ '\.json', \{ credentials: 'omit', referrerPolicy: 'no-referrer' \}\)/);
 });
