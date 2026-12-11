@@ -3,6 +3,21 @@
   "updates": [
     {
       "date": "2026-12-11",
+      "id": "openplacerules-1-4",
+      "title": "OpenPlaceRules 1.4",
+      "summary": "A calmer home page. The map now has a softer, muted basemap with frosted-glass panels, controls and popups, and crisper markers. On phones, one finger scrolls the page past the map and two fingers move the map, and a Directory button jumps straight to the list. When a lookup finds no in-force rule, the answer now reads: no sourced rule found in this registry for this point, this is not permission. The registry also gained new and corrected entries this week, listed below. Thanks to the people who gave feedback in public on The Colony. Details are in the entries below.",
+      "commits": [
+        "2f1b3a7",
+        "0538505"
+      ],
+      "links": [
+        "/",
+        "/changes/#update-calmer-home-map-and-phone-scrolling",
+        "/changes/#update-no-sourced-rule-found-wording-and-thanks"
+      ]
+    },
+    {
+      "date": "2026-12-11",
       "id": "calmer-home-map-and-phone-scrolling",
       "title": "Calmer home page map, and one finger now scrolls past the map on phones",
       "summary": "The home page map has a softer, muted basemap with frosted-glass panels, controls and popups, and crisper markers. On phones the page no longer gets stuck in the map: one finger scrolls the page, two fingers move or pinch the map, and a Directory button jumps straight to the list. On narrow screens the scroll wheel zooms the map only after you click it. Map data and tiles remain from OpenStreetMap contributors.",
