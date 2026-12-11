@@ -227,7 +227,7 @@ async function load(cache: Map<string, unknown>, key: string, f: typeof fetch, u
 const defaultCache = new Map<string, unknown>();
 
 const UNKNOWN_TEXT: Record<UnknownReason, string> = {
-  no_matching_rule: "No in-force rule in this registry covers this point. Unknown does not mean allowed; local law and on-site signs still apply.",
+  no_matching_rule: "No sourced rule found in this registry for this point. This is not permission: unknown does not mean allowed; local law and on-site signs still apply.",
   tile_not_listed: "The registry lists nothing in this 1 degree tile (the index does not list it). Unknown does not mean allowed; local law and on-site signs still apply.",
   lookup_error: "The registry could not be read, so nothing is known about this point. Retry later. Unknown does not mean allowed; local law and on-site signs still apply.",
 };

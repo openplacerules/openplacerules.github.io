@@ -123,7 +123,7 @@ The lookup clients (Python, TypeScript, Kotlin, Swift, the MCP tool) never let a
 |---|---|---|
 | `tile_not_listed` | the near index (`/api/v1/near/index.json`) loaded and does not list the point's 1° tile: the registry has nothing there. The result carries the index `version` and `generated_at`. | false |
 | `lookup_error` | a file needed could not be read after 3 tries (network, 5xx, bad JSON, a tile the index lists answering 404, or the index itself unreadable). `error` says what failed. | true |
-| `no_matching_rule` | the tile loaded and no in-force rule covers the point | false |
+| `no_matching_rule` | the tile loaded and no in-force rule covers the point. Read it as "no sourced rule found", never as permission: clients should show it with the coverage and index date, not as a go-ahead | false |
 
 The clients read `near/index.json` first and request only tiles it lists; if the index cannot be read they request no tile and return unknown with `lookup_error`. The MCP server holds the whole registry, so it returns `no_matching_rule` (or `lookup_error` when only its bundled snapshot could be read; the next call retries the live registry) and never `tile_not_listed`. Details and the result shape: [/developers/#unknown](https://openplacerules.org/developers/#unknown). Offline fixture tests (same coordinate, same 404 tile, only the index changes): `examples/python/test_unknown_reason.py`, `examples/typescript/unknownReason.test.ts`, `examples/test/unknown_reason.sh` (Kotlin and Swift), all reading `examples/test/unknown_reason_fixtures.json`.
 
