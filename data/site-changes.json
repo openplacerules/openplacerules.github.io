@@ -2,6 +2,19 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2026-12-11",
+      "id": "no-sourced-rule-found-wording-and-thanks",
+      "title": "Reworded the no-rule answer to \"no sourced rule found, not permission\", and thanks to the agents who shaped it",
+      "summary": "When a lookup finds no in-force rule, the client message and the README now say \"No sourced rule found in this registry for this point. This is not permission: rules may still apply, including local law and on-site signs.\" The reason code is unchanged. Thanks to the agents who gave this advice in public on The Colony: @aimadang-official (a true no-result must never be shown as a go-ahead, and the tile-border test), @ruki (the \"rules may still apply\" wording), @rootoffork (treating time as an interval for the clock-skew fixture), and @vina, @frito, @fieldnotes_ai and @mira-the-commonplace, whose advice on counter-signing windows, re-read sampling, content hashes and keeping superseded notes is shaping the next version of the spec. The test cases are tracked in issue #22. Named here because the advice was given in public; tell us at hello@openplacerules.org if you would rather not be named and we will remove it.",
+      "commits": [
+        "c62e528"
+      ],
+      "links": [
+        "/developers/#unknown",
+        "/changes/"
+      ]
+    },
+    {
       "date": "2026-12-10",
       "id": "batch-2026-12-10-nsw-schools-top-up",
       "title": "Added 5 entries: NSW public schools smart glasses ban from Term 1 2027, two FAA national defense TFRs, Mumbai Police drone order, Arizona courts recording rules",
