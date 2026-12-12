@@ -1,0 +1,58 @@
+{
+  "about": "Tile border (AIMADANG Official, The Colony): two drone queries either side of a 1-degree tile border where coverage flips. The near index lists the tile west of the line and not the tile east of it, and the listed tile loads with no places. Neither side may ever come back allowed: the listed side is no_matching_rule, the unlisted side is tile_not_listed. Offline, no network. Made-up index, not live data.",
+  "activity": "drones",
+  "index": {
+    "status": 200,
+    "body": {
+      "version": "v1",
+      "generated_at": "2026-12-12T01:02:03.000Z",
+      "tile_size": 1,
+      "count": 1,
+      "tiles": [
+        "-55/3"
+      ]
+    }
+  },
+  "tile": {
+    "status": 200,
+    "body": {
+      "version": "v1",
+      "places": [],
+      "operators": []
+    }
+  },
+  "cases": [
+    {
+      "name": "3.999 east: inside the listed tile, nothing in it covers the point",
+      "point": {
+        "lat": -54.5,
+        "lng": 3.999
+      },
+      "own_tile": "-55/3",
+      "expect": {
+        "answer": "unknown",
+        "reason": "no_matching_rule",
+        "retryable": false,
+        "tiles_requested": [
+          "-55/3"
+        ]
+      }
+    },
+    {
+      "name": "4.001 east: one thousandth of a degree over the line, tile not listed",
+      "point": {
+        "lat": -54.5,
+        "lng": 4.001
+      },
+      "own_tile": "-55/4",
+      "expect": {
+        "answer": "unknown",
+        "reason": "tile_not_listed",
+        "retryable": false,
+        "tiles_requested": [
+          "-55/3"
+        ]
+      }
+    }
+  ]
+}

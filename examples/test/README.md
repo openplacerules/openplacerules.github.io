@@ -47,4 +47,4 @@ ORGJSON=/path/to/json.jar bash examples/test/unknown_reason.sh   # Kotlin + Swif
 
 ## Spec fixtures for reading a place-rules.json file
 
-[`spec_fixtures/`](spec_fixtures/) holds four synthetic file-level cases (overlap, unknown activity, expired, malformed) with the fixed point, activity and expected answer in `spec_fixtures/expected.json`.
+[`spec_fixtures/`](spec_fixtures/) holds synthetic file-level cases (overlap, tie, unknown device class, expired, malformed) plus clock cases, with the fixed point, activity and expected answer in `spec_fixtures/expected.json`.

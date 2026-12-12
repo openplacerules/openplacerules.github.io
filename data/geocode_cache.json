@@ -2549,5 +2549,25 @@
   "lat": 51.15408,
   "lng": -0.18232,
   "osm_name": "London Gatwick Airport, Charlwood Road, Lowfield Heath, Langley Green, Crawley, West Sussex, England, RH11 0QA, United Kingdom"
+ },
+ "Shakespeare's Globe, Bankside, London": {
+  "lat": 51.50812,
+  "lng": -0.09719,
+  "osm_name": "Shakespeare's Globe, 21, New Globe Walk, Bankside, Southwark, London Borough of Southwark, Greater London, England, SE1 9DT, United Kingdom"
+ },
+ "Kennedy Space Center Visitor Complex, Florida": {
+  "lat": 28.52428,
+  "lng": -80.68186,
+  "osm_name": "Kennedy Space Center Visitor Complex, 9500, Space Commerce Way, Merritt Island, Brevard County, Florida, 32953, United States"
+ },
+ "Warner Bros. Studio Tour London, Leavesden": {
+  "lat": 51.69098,
+  "lng": -0.41829,
+  "osm_name": "Warner Bros. Studio Tour London, Studio Tour Drive, Warner Bros. Studios Leavesden, Abbots Langley, Leavesden, Watford, Hertfordshire, England, WD25 7LR, United Kingdom"
+ },
+ "Library of Congress, Washington": {
+  "lat": 38.88867,
+  "lng": -77.00464,
+  "osm_name": "Library of Congress, 1st Street Southeast, Capitol Hill, Washington, District of Columbia, 20540, United States"
  }
 }

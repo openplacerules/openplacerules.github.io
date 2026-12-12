@@ -1,56 +1,167 @@
 {
-  "about": "Expected answers for the synthetic place-rules.json fixtures in this folder. Every input is a made-up place at made-up coordinates (Null Island), not real venue data. A reader answers for the fixed point and activity in each check; 'unknown' never means allowed. These answers come from SPEC.md rules about reading a file, not from document-shape validation (MCP validate_place_rules_file and validate-action only check shape).",
+  "about": "Each case: a file, a fixed point and activity, the date the reader runs at (now), and the one answer every reader must give. Files are made-up examples with no real venue data. 'reason' is the fixture's own label for why an answer is unknown; SPEC.md only requires the answer to be unknown, never allowed.",
+  "now": "2026-12-12T00:00:00Z",
   "cases": [
     {
-      "name": "overlap",
-      "file": "overlap.json",
-      "spec_rule": "SPEC.md section 5, Resolution: the most specific matching zone wins; on an equal tie the most restrictive value wins (prohibited > restricted > allowed)",
-      "checks": [
+      "name": "overlap: smaller zone inside a larger one wins",
+      "file": "overlap.place-rules.json",
+      "spec_rule": "SPEC.md section 5, Resolution: the most specific matching zone wins",
+      "queries": [
         {
-          "point": { "lat": 0, "lng": 0 },
+          "point": {
+            "lat": 51.5,
+            "lng": -0.1
+          },
           "activity": "recording",
-          "expect": { "answer": "allowed" }
+          "expect": {
+            "answer": "prohibited",
+            "decided_by": "Vault (smaller zone inside it)"
+          }
         },
         {
-          "point": { "lat": 0.0001, "lng": 0 },
+          "point": {
+            "lat": 51.5003,
+            "lng": -0.1
+          },
           "activity": "recording",
-          "expect": { "answer": "prohibited" }
+          "expect": {
+            "answer": "restricted",
+            "decided_by": "Whole gallery (larger zone)"
+          }
+        },
+        {
+          "point": {
+            "lat": 51.5008,
+            "lng": -0.1
+          },
+          "activity": "recording",
+          "expect": {
+            "answer": "allowed",
+            "decided_by": "place defaults"
+          }
         }
       ]
     },
     {
-      "name": "unknown activity",
-      "file": "unknown_activity.json",
-      "spec_rule": "SPEC.md section 4, omitted activity: the file makes no claim, so the answer is unknown and never allowed",
-      "checks": [
+      "name": "tie: equal zones, the most restrictive value wins",
+      "file": "tie.place-rules.json",
+      "spec_rule": "SPEC.md section 5, Resolution: if several match equally, the most restrictive value wins",
+      "queries": [
         {
-          "point": { "lat": 0, "lng": 0 },
-          "activity": "robots",
-          "expect": { "answer": "unknown" }
+          "point": {
+            "lat": 51.5,
+            "lng": -0.1
+          },
+          "activity": "recording",
+          "expect": {
+            "answer": "prohibited"
+          }
         }
       ]
     },
     {
-      "name": "expired file",
-      "file": "expired.json",
-      "spec_rule": "SPEC.md section 5 expires and section 9 fail safe: an expired file is stale, so the old rules must not be used",
-      "checks": [
+      "name": "unknown device class: the file says nothing about this activity",
+      "file": "unknown-device-class.place-rules.json",
+      "spec_rule": "SPEC.md section 9, Fail safe: say unknown, not allowed",
+      "queries": [
         {
-          "point": { "lat": 0, "lng": 0 },
+          "point": {
+            "lat": 51.5,
+            "lng": -0.1
+          },
+          "activity": "drones",
+          "expect": {
+            "answer": "unknown",
+            "reason": "activity_not_covered"
+          }
+        },
+        {
+          "point": {
+            "lat": 51.5,
+            "lng": -0.1
+          },
+          "activity": "camera_glasses",
+          "expect": {
+            "answer": "unknown",
+            "reason": "activity_not_covered"
+          }
+        },
+        {
+          "point": {
+            "lat": 51.5,
+            "lng": -0.1
+          },
           "activity": "recording",
-          "expect": { "answer": "unknown" }
+          "expect": {
+            "answer": "allowed"
+          }
         }
       ]
     },
     {
-      "name": "malformed file",
-      "file": "malformed.json",
-      "spec_rule": "SPEC.md section 9 fail safe: a file missing a required field is invalid, so answer unknown and report a validation error",
-      "checks": [
+      "name": "expired file: expires is in the past",
+      "file": "expired.place-rules.json",
+      "spec_rule": "SPEC.md section 5 (expires) and section 9 (stale means unknown)",
+      "queries": [
         {
-          "point": { "lat": 0, "lng": 0 },
+          "point": {
+            "lat": 51.5,
+            "lng": -0.1
+          },
+          "activity": "drones",
+          "expect": {
+            "answer": "unknown",
+            "reason": "expired"
+          }
+        },
+        {
+          "point": {
+            "lat": 51.5,
+            "lng": -0.1
+          },
           "activity": "recording",
-          "expect": { "answer": "unknown", "validation_error": "$: missing required \"rules\"" }
+          "expect": {
+            "answer": "unknown",
+            "reason": "expired"
+          }
+        }
+      ]
+    },
+    {
+      "name": "malformed: not JSON at all",
+      "file": "malformed-not-json.place-rules.txt",
+      "spec_rule": "SPEC.md section 9, Fail safe: invalid means unknown",
+      "queries": [
+        {
+          "point": {
+            "lat": 51.5,
+            "lng": -0.1
+          },
+          "activity": "recording",
+          "expect": {
+            "answer": "unknown",
+            "reason": "malformed",
+            "validation_error": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "malformed: required field missing (updated)",
+      "file": "malformed-missing-field.place-rules.json",
+      "spec_rule": "SPEC.md section 8 (updated is required) and section 9",
+      "queries": [
+        {
+          "point": {
+            "lat": 51.5,
+            "lng": -0.1
+          },
+          "activity": "recording",
+          "expect": {
+            "answer": "unknown",
+            "reason": "malformed",
+            "validation_error": true
+          }
         }
       ]
     }

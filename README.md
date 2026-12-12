@@ -9,7 +9,7 @@ Courts, schools, pools, gyms, theatres, museums, parks and cities are already wr
 OpenPlaceRules is an open, robots.txt-style file (`/.well-known/place-rules.json`) where any place can publish whether
 camera glasses, recording, AI capture, robots and drones are **allowed / restricted / prohibited**, by zone and time.
 Owners prove they control the place with a meta tag or a DNS record. Alongside the file there is a free public registry, a map, and an API and MCP server that AI agents and devices can ask:
-*"Can I record here?"* <!-- stats:intro -->The registry is seeded with 771 real rules taken from public sources (47 jurisdictions incl. the EU; 764 from official sources; live figures in [stats.json](https://openplacerules.org/data/stats.json)).<!-- /stats -->
+*"Can I record here?"* <!-- stats:intro -->The registry is seeded with 782 real rules taken from public sources (47 jurisdictions incl. the EU; 775 from official sources; live figures in [stats.json](https://openplacerules.org/data/stats.json)).<!-- /stats -->
 
 > Every seed entry is **reported, unverified by owner** and links to its source; owner-verified files override them. Not legal advice.
 
@@ -80,7 +80,7 @@ Tests and mock sites use `.test` domains and temporary data directories, never t
 | `SPEC.md` | the open spec: file location, five activities, three values, zones/hours, contact, ownership verification (well-known / meta tag / DNS TXT), versioning |
 | `spec/place-rules.schema.json` | JSON Schema (2020-12) for the file |
 | `spec/examples/*.json` | cafe, museum with zones and hours, school, park with polygon + circle zones (all validate against the schema) |
-| `data/seed.json` | <!-- stats:seedfile -->771 seed entries<!-- /stats --> (name, kind, scope, country/region, lat/lng + precision, rules, zones, summary, date, status, source URL/publisher/type, verification) |
+| `data/seed.json` | <!-- stats:seedfile -->782 seed entries<!-- /stats --> (name, kind, scope, country/region, lat/lng + precision, rules, zones, summary, date, status, source URL/publisher/type, verification) |
 | `data/link_check.json` | HTTP status of every source URL at build time |
 | `scripts/seed_source.py`, `scripts/build_seed.py` | hand-curated entries → geocoded `seed.json` (OpenStreetMap Nominatim, cached in `data/geocode_cache.json`) |
 | `lib/core.js` | search / check / lifecycle / geometry (Node + browser) |
@@ -126,6 +126,9 @@ The lookup clients (Python, TypeScript, Kotlin, Swift, the MCP tool) never let a
 | `no_matching_rule` | the tile loaded and no in-force rule covers the point. Read it as "no sourced rule found", never as permission, and rules may still apply: clients should show it with the coverage and index date, not as a go-ahead (thanks to @aimadang-official and @ruki on The Colony) | false |
 
 The clients read `near/index.json` first and request only tiles it lists; if the index cannot be read they request no tile and return unknown with `lookup_error`. The MCP server holds the whole registry, so it returns `no_matching_rule` (or `lookup_error` when only its bundled snapshot could be read; the next call retries the live registry) and never `tile_not_listed`. Details and the result shape: [/developers/#unknown](https://openplacerules.org/developers/#unknown). Offline fixture tests (same coordinate, same 404 tile, only the index changes): `examples/python/test_unknown_reason.py`, `examples/typescript/unknownReason.test.ts`, `examples/test/unknown_reason.sh` (Kotlin and Swift), all reading `examples/test/unknown_reason_fixtures.json`.
+
+### Gate, not suggestion, and the spec fixtures pack
+`examples/gate/gate.py` is a pre-action check for your harness, not a tool the model chooses to call: only an exact allowed lets the action run; unknown (any reason), restricted, errors and unexpected values hold, prohibited stops, and each decision is logged with the registry index version (offline test: examples/gate/test_gate.py). examples/test/spec_fixtures/ is a small pack of made-up place-rules files with the one answer every reader must give (overlap, tie, unknown device class, expired, malformed, a tile border, and clock-as-an-interval cases), run by tests/spec_fixtures.test.js. Both came from advice on The Colony (see the [changes page](https://openplacerules.org/changes/)).
 
 ### MCP server (for AI agents)
 Zero dependencies, stdio JSON-RPC. By default the server loads the live registry at `https://openplacerules.org/data/seed.json`. Set `PLACE_RULES_DATA` to a directory that contains `seed.json` to use a local snapshot, or `PLACE_RULES_OFFLINE=1` to use the copy bundled in the repo (used if the live fetch fails, too).
@@ -200,7 +203,7 @@ Community conversation is in [GitHub Discussions](https://github.com/openplaceru
 * Counts on the site (home page, `/press/`, `/stats/`, `llms.txt`, meta descriptions) are filled at build time from `lib/site_stats.js`, the same numbers as [`/data/stats.json`](https://openplacerules.org/data/stats.json). The README's counts sit in `<!-- stats:... -->` blocks: run `npm run readme-stats` after a data change. `tests/counts.test.js` fails if a typed count comes back or the README is stale.
 
 ## Seed data: what's in it and how it was collected
-* <!-- stats:data -->771 entries in 47 jurisdictions (incl. the Vatican, Hong Kong, Taiwan, Switzerland, the EU, Czechia and South Africa): 764 from official sources, 7 secondary (labelled). By activity: camera glasses 182, recording 355, AI capture 9, robots 35, drones 425. 702 have coordinates; 236 have a circle or polygon. Live figures: [stats.json](https://openplacerules.org/data/stats.json).<!-- /stats -->
+* <!-- stats:data -->782 entries in 47 jurisdictions (incl. the Vatican, Hong Kong, Taiwan, Switzerland, the EU, Czechia and South Africa): 775 from official sources, 7 secondary (labelled). By activity: camera glasses 182, recording 358, AI capture 9, robots 35, drones 435. 713 have coordinates; 243 have a circle or polygon. Live figures: [stats.json](https://openplacerules.org/data/stats.json).<!-- /stats -->
 * Entries without coordinates are organization- or nationwide (exam boards, park agencies, etc.) and appear in the list only.
 * Smart-glasses entries were found via VR.org's tracker "Where Smart Glasses Are Banned" (updated Nov 15, 2026). Each links the primary or press source that the tracker cites.
   The landmark, drone and robot entries come from official pages (NPS, FAA TFRs, Royal Parks, English Heritage, National Trust, Vatican Museums, Westminster Abbey, Taj Mahal, Toronto, SF Public Works) or from secondary sources, labelled `source.type`.

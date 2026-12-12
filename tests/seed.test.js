@@ -72,3 +72,17 @@ test('seed: Beijing bans drone flights city-wide and mainland entries carry offi
   assert.ok(cn.length >= 15, 'mainland China entries ' + cn.length);
   for (const e of cn) assert.strictEqual(e.source.type, 'official', e.id);
 });
+
+test('seed: Army-Navy Game day VIP restriction covers MetLife Stadium and Manhattan (phase 30)', () => {
+  const an = E.find((e) => e.id === 'army-navy-game-metlife-stadium-vip-tfr-fdc-6-2175');
+  assert.ok(an && an.rules.drones === 'prohibited' && an.temporary === true);
+  assert.strictEqual(an.geometry.type, 'circle');
+  assert.strictEqual(an.geometry.radius_m, 55560);
+  assert.strictEqual(an.effective_from, '2026-12-12');
+  assert.strictEqual(an.expires, '2026-12-13');
+  assert.match(an.source.url, /detail_6_2175$/);
+  for (const [lat, lng] of [[40.8135, -74.0744], [40.7580, -73.9855]]) {
+    const hit = core.check(E, { lat, lng, activity: 'drones' });
+    assert.ok(hit.matches.some((m) => m.id === an.id), 'covered ' + lat + ',' + lng);
+  }
+});

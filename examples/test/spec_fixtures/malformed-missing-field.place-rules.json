@@ -1,0 +1,9 @@
+{
+  "spec": "place-rules/0.1",
+  "place": {
+    "name": "Fixture missing field (made-up example)"
+  },
+  "rules": {
+    "recording": "allowed"
+  }
+}

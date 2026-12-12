@@ -1,34 +1,34 @@
 'use strict';
+// The spec fixtures pack (examples/test/spec_fixtures): each case must give the one answer every reader should give.
 const test = require('node:test'), assert = require('node:assert');
 const fs = require('fs'), path = require('path');
-const { validate } = require('../lib/validate.js');
-const dir = path.join(__dirname, '..', 'examples/test/spec_fixtures');
+const dir = path.join(__dirname, '..', 'examples', 'test', 'spec_fixtures');
+const { readPlaceRules, readAtDeviceTime } = require(path.join(dir, 'reader.js'));
 const expected = JSON.parse(fs.readFileSync(path.join(dir, 'expected.json'), 'utf8'));
-const ACTS = ['camera_glasses', 'recording', 'ai_capture', 'robots', 'drones'];
-const ANS = ['allowed', 'restricted', 'prohibited', 'unknown'];
+const clock = JSON.parse(fs.readFileSync(path.join(dir, 'clock.json'), 'utf8'));
 
-test('spec fixtures: every case has an input, a fixed point, an activity and an expected answer', () => {
-  assert.deepStrictEqual(expected.cases.map((c) => c.file).sort(), ['expired.json', 'malformed.json', 'overlap.json', 'unknown_activity.json']);
-  for (const c of expected.cases) {
-    assert.match(c.spec_rule, /^SPEC\.md/, c.name);
-    assert.ok(fs.existsSync(path.join(dir, c.file)), c.file);
-    assert.ok(c.checks.length > 0, c.name);
-    for (const chk of c.checks) {
-      assert.equal(typeof chk.point.lat, 'number', c.name);
-      assert.equal(typeof chk.point.lng, 'number', c.name);
-      assert.ok(ACTS.includes(chk.activity), c.name + ': ' + chk.activity);
-      assert.ok(ANS.includes(chk.expect.answer), c.name + ': ' + chk.expect.answer);
-    }
-  }
+function same(r, want) {
+  assert.strictEqual(r.answer, want.answer, JSON.stringify(r));
+  if (want.reason) assert.strictEqual(r.reason, want.reason);
+  if (want.decided_by) assert.strictEqual(r.decided_by, want.decided_by);
+  if (want.validation_error) assert.ok(r.errors && r.errors.length, 'a validation error is reported');
+  if (want.clock_fault_logged) assert.strictEqual(r.clock_fault_logged, true);
+  if (want.answer === 'unknown') assert.notStrictEqual(r.answer, 'allowed', 'unknown is never allowed');
+}
+
+test('the pack covers the four edge cases of issue 22 and every case names its SPEC.md rule', () => {
+  const names = expected.cases.map((c) => c.name).join(' | ');
+  for (const w of ['overlap', 'unknown device class', 'expired', 'malformed']) assert.ok(names.includes(w), w);
+  for (const c of expected.cases) { assert.ok(c.spec_rule && c.spec_rule.includes('SPEC.md'), c.name); assert.ok(fs.existsSync(path.join(dir, c.file)), c.file); }
 });
 
-test('spec fixtures: shape validation agrees with the malformed case', () => {
-  for (const c of expected.cases) {
-    const doc = JSON.parse(fs.readFileSync(path.join(dir, c.file), 'utf8'));
-    const v = validate(doc);
-    if (c.name === 'malformed file') {
-      assert.equal(v.valid, false, c.file);
-      assert.ok(v.errors.includes(c.checks[0].expect.validation_error), c.file + ': ' + JSON.stringify(v.errors));
-    } else assert.deepStrictEqual(v.errors, [], c.file);
-  }
-});
+for (const c of expected.cases) {
+  test('spec fixture: ' + c.name, () => {
+    const text = fs.readFileSync(path.join(dir, c.file), 'utf8');
+    for (const q of c.queries) same(readPlaceRules(text, { lat: q.point.lat, lng: q.point.lng, activity: q.activity }, new Date(expected.now)), q.expect);
+  });
+}
+
+for (const c of clock.cases) {
+  test('clock fixture: ' + c.name, () => same(readAtDeviceTime(clock.rule_versions, clock.activity, c), c.expect));
+}
