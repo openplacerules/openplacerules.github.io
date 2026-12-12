@@ -21,7 +21,7 @@ test('static build includes meta/OG, favicon, robots, sitemap, 404 (CNAME only w
   const env = Object.assign({}, process.env, { WRITE_CNAME: '' });
   execFileSync('node', [path.join(__dirname, '../scripts/build_static.js'), out], { env });
   const rd = (f) => fs.readFileSync(path.join(out, f), 'utf8');
-  for (const f of ['.nojekyll', '_headers', '404.html', 'robots.txt', 'sitemap.xml', 'favicon.svg', 'favicon.ico', 'apple-touch-icon.png', 'og.png', 'spec/examples/index.html'])
+  for (const f of ['.nojekyll', '_headers', '404.html', 'robots.txt', 'sitemap.xml', 'favicon.svg', 'favicon.ico', 'apple-touch-icon.png', 'og.png', 'og-front-2026-12-12.png', 'spec/examples/index.html'])
     assert.ok(fs.existsSync(path.join(out, f)), f);
   assert.ok(!fs.existsSync(path.join(out, 'CNAME')), 'CNAME is omitted unless WRITE_CNAME=1');
   assert.match(rd('robots.txt'), /Sitemap: https:\/\/openplacerules\.org\/sitemap\.xml/);
@@ -29,7 +29,8 @@ test('static build includes meta/OG, favicon, robots, sitemap, 404 (CNAME only w
   for (const f of ['index.html', 'spec.html', 'claim.html', 'submit.html']) {
     const h = rd(f);
     assert.match(h, /<title>[^<]*OpenPlaceRules/, f);
-    assert.match(h, /property="og:image" content="https:\/\/openplacerules\.org\/og\.png"/, f);
+    assert.match(h, f === 'index.html' ? /property="og:image" content="https:\/\/openplacerules\.org\/og-front-2026-12-12\.png"/ : /property="og:image" content="https:\/\/openplacerules\.org\/og\.png"/, f);
+    if (f === 'index.html') assert.match(h, /name="twitter:image" content="https:\/\/openplacerules\.org\/og-front-2026-12-12\.png"/);
     assert.match(h, /rel="canonical" href="https:\/\/openplacerules\.org\//, f);
     assert.match(h, /rel="icon"/, f);
   }

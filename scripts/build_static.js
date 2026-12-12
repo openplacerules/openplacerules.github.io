@@ -35,7 +35,7 @@ cp('data/ATTRIBUTION.md', 'data/ATTRIBUTION.md');
 // Deployment target (approved name/domain; nothing is deployed by this script).
 const SITE = (process.env.SITE_URL || 'https://openplacerules.org').replace(/\/$/, '');
 const HOST = new URL(SITE).host;
-for (const f of ['favicon.svg', 'favicon.ico', 'favicon-32.png', 'apple-touch-icon.png', 'og.png']) cp(`web/${f}`, f);
+for (const f of ['favicon.svg', 'favicon.ico', 'favicon-32.png', 'apple-touch-icon.png', 'og.png', 'og-front-2026-12-12.png']) cp(`web/${f}`, f);
 cp('web/brand', 'brand');
 const esc = (t) => t.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 

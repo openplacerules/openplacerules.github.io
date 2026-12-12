@@ -1194,7 +1194,7 @@ for (const old of seed.superseded || []) {
     const figs = { entries: stats.entries, jurisdictions: stats.jurisdictions, owner_verified: stats.owner_verified, official_sources: stats.official_sources };
     const line = ` ${stats.entries} source-linked entries in ${stats.jurisdictions} jurisdictions.`;
     let h = fs.readFileSync(f, 'utf8').replace(/(<[a-z]+ data-stat="([a-z_]+)">)[^<]*(<\/[a-z]+>)/g, (m, open, k, close) => (k in figs ? open + figs[k] + close : m));
-    h = h.replace(/(<meta (?:name|property)="(?:description|og:description|twitter:description)" content=")([^"]*)(")/g, (m, a, d, b) => a + d.replace(/ Map, API and MCP server\.$/, line + ' Map, API and MCP server.') + b);
+    h = h.replace(/(<meta name="description" content=")([^"]*)(")/g, (m, a, d, b) => a + d.replace(/ Map, API and MCP server\.$/, line + ' Map, API and MCP server.') + b);
     fs.writeFileSync(f, h);
   }
 }

@@ -57,9 +57,14 @@ test('built pages show the same counts as /data/stats.json', () => {
 
   const home = fs.readFileSync(path.join(out, 'index.html'), 'utf8');
   assert.ok(home.includes(`<b data-stat="entries">${st.entries}</b>`) && home.includes(`<b data-stat="jurisdictions">${st.jurisdictions}</b>`) && home.includes(`<b data-stat="owner_verified">${st.owner_verified}</b>`), 'home stat line');
-  for (const k of ['description', 'og:description', 'twitter:description']) {
+  for (const k of ['description']) {
     const m = home.match(new RegExp(`<meta (?:name|property)="${k}" content="([^"]*)"`));
     assert.ok(m && m[1].includes(`${st.entries} source-linked entries in ${st.jurisdictions} jurisdictions`), k);
+  }
+  // og/twitter descriptions (link previews, e.g. the LinkedIn card) carry no entry counts
+  for (const k of ['og:description', 'twitter:description']) {
+    const m = home.match(new RegExp(`<meta (?:name|property)="${k}" content="([^"]*)"`));
+    assert.ok(m && !/source-linked entries in \d+ jurisdictions/.test(m[1]), k);
   }
   const press = fs.readFileSync(path.join(out, 'press/index.html'), 'utf8');
   assert.ok(press.includes(`(${st.entries} places, ${st.jurisdictions} jurisdictions)`), 'press title');
