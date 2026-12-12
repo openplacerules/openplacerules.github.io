@@ -1,0 +1,58 @@
+{
+  "about": "Expected answers for the synthetic place-rules.json fixtures in this folder. Every input is a made-up place at made-up coordinates (Null Island), not real venue data. A reader answers for the fixed point and activity in each check; 'unknown' never means allowed. These answers come from SPEC.md rules about reading a file, not from document-shape validation (MCP validate_place_rules_file and validate-action only check shape).",
+  "cases": [
+    {
+      "name": "overlap",
+      "file": "overlap.json",
+      "spec_rule": "SPEC.md section 5, Resolution: the most specific matching zone wins; on an equal tie the most restrictive value wins (prohibited > restricted > allowed)",
+      "checks": [
+        {
+          "point": { "lat": 0, "lng": 0 },
+          "activity": "recording",
+          "expect": { "answer": "allowed" }
+        },
+        {
+          "point": { "lat": 0.0001, "lng": 0 },
+          "activity": "recording",
+          "expect": { "answer": "prohibited" }
+        }
+      ]
+    },
+    {
+      "name": "unknown activity",
+      "file": "unknown_activity.json",
+      "spec_rule": "SPEC.md section 4, omitted activity: the file makes no claim, so the answer is unknown and never allowed",
+      "checks": [
+        {
+          "point": { "lat": 0, "lng": 0 },
+          "activity": "robots",
+          "expect": { "answer": "unknown" }
+        }
+      ]
+    },
+    {
+      "name": "expired file",
+      "file": "expired.json",
+      "spec_rule": "SPEC.md section 5 expires and section 9 fail safe: an expired file is stale, so the old rules must not be used",
+      "checks": [
+        {
+          "point": { "lat": 0, "lng": 0 },
+          "activity": "recording",
+          "expect": { "answer": "unknown" }
+        }
+      ]
+    },
+    {
+      "name": "malformed file",
+      "file": "malformed.json",
+      "spec_rule": "SPEC.md section 9 fail safe: a file missing a required field is invalid, so answer unknown and report a validation error",
+      "checks": [
+        {
+          "point": { "lat": 0, "lng": 0 },
+          "activity": "recording",
+          "expect": { "answer": "unknown", "validation_error": "$: missing required \"rules\"" }
+        }
+      ]
+    }
+  ]
+}

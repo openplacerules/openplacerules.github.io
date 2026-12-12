@@ -1,0 +1,12 @@
+{
+  "spec": "place-rules/0.1",
+  "updated": "2026-12-01T00:00:00Z",
+  "place": {
+    "name": "Made-up Example Shop (synthetic fixture, not a real venue)",
+    "url": "https://example.invalid/shop",
+    "geometry": { "type": "circle", "center": [0, 0], "radius_m": 100 }
+  },
+  "conditions": "Synthetic fixture with the required rules field deliberately missing; no real venue or rule is described.",
+  "source": "https://example.invalid/shop/rules",
+  "contact": { "email": "rules@example.invalid" }
+}
