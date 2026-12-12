@@ -2,6 +2,26 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2026-12-12",
+      "id": "batch-2026-12-12-army-navy-tfr-and-faa-tfrs",
+      "title": "Added 11 entries: Army-Navy Game VIP drone restriction over MetLife Stadium and New York, other FAA restrictions for 12 to 18 December, Library of Congress, Shakespeare’s Globe, Kennedy Space Center Visitor Complex and Warner Bros. Studio Tour London",
+      "summary": "The FAA temporary flight restriction for VIP movement on 12 December 2026 over Newark and East Rutherford (FDC 6/2175, also issued as 6/2177 and 6/2178), on the day of the Army-Navy Game at MetLife Stadium, is now listed: a 10 NM inner core and 30 NM outer ring, surface to 17,999 ft MSL, from 1815 UTC (1315 EST) to 0045 UTC on 13 December (1945 EST), with unmanned aircraft listed as not authorised. The rings cover New York City. Also added from the FAA TFR list: the Palm Beach drone restriction 6/2225, the Middleburg, Doral and West Palm Beach VIP restrictions, and the Santa Rosa Island (Eglin) and Idaho National Laboratory security restrictions. Venue rules added from official pages: Library of Congress photography rules and drone ban, Shakespeare's Globe filming and photography permission rule, the Kennedy Space Center Visitor Complex drone ban, and Warner Bros. Studio Tour London photography and drone rules. For Yango's delivery robots in Dubai, no public Dubai or UAE rule on where delivery robots may operate was found, so no entry was added. Summaries say only what each source says; no sourced rule found in this registry is not permission. Data is informational, not legal advice.",
+      "links": [
+        "/p/army-navy-game-metlife-stadium-vip-tfr-fdc-6-2175/",
+        "/p/palm-beach-florida-drone-restriction-faa-tfr-fdc-6-2225/",
+        "/p/middleburg-virginia-vip-tfr-fdc-6-2593/",
+        "/p/doral-florida-vip-tfr-fdc-6-2592/",
+        "/p/west-palm-beach-florida-vip-tfr-fdc-6-2800/",
+        "/p/santa-rosa-island-eglin-florida-faa-security-tfr-fdc-6-2761/",
+        "/p/idaho-national-laboratory-faa-security-tfr-fdc-6-2436/",
+        "/p/library-of-congress-washington-photography-rules/",
+        "/p/shakespeares-globe-london/",
+        "/p/kennedy-space-center-visitor-complex/",
+        "/p/warner-bros-studio-tour-london/",
+        "/changes/"
+      ]
+    },
+    {
       "date": "2026-12-11",
       "id": "batch-2026-12-11-china-hong-kong",
       "title": "Added 27 entries: Beijing drone ban, Tianjin and Shanghai drone airspace, mainland China museums, Hong Kong museums, MTA New York, LEGOLAND parks, Heathrow and Gatwick",
