@@ -1,0 +1,105 @@
+{
+  "spec": "place-rules/0.1",
+  "updated": "2026-12-01T09:00:00+00:00",
+  "place": {
+    "name": "Fixture tie (made-up example, not a real place)",
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -0.101,
+            51.499
+          ],
+          [
+            -0.099,
+            51.499
+          ],
+          [
+            -0.099,
+            51.501
+          ],
+          [
+            -0.101,
+            51.501
+          ],
+          [
+            -0.101,
+            51.499
+          ]
+        ]
+      ]
+    }
+  },
+  "rules": {
+    "recording": "allowed"
+  },
+  "zones": [
+    {
+      "name": "Zone A (same area as B)",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.1002,
+              51.4998
+            ],
+            [
+              -0.0998,
+              51.4998
+            ],
+            [
+              -0.0998,
+              51.5002
+            ],
+            [
+              -0.1002,
+              51.5002
+            ],
+            [
+              -0.1002,
+              51.4998
+            ]
+          ]
+        ]
+      },
+      "rules": {
+        "recording": "restricted"
+      }
+    },
+    {
+      "name": "Zone B (same area as A)",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.1002,
+              51.4998
+            ],
+            [
+              -0.0998,
+              51.4998
+            ],
+            [
+              -0.0998,
+              51.5002
+            ],
+            [
+              -0.1002,
+              51.5002
+            ],
+            [
+              -0.1002,
+              51.4998
+            ]
+          ]
+        ]
+      },
+      "rules": {
+        "recording": "prohibited"
+      }
+    }
+  ]
+}

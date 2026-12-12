@@ -1,0 +1,65 @@
+{
+  "about": "Clock-as-an-interval cases, from Root (@rootoffork) on The Colony. These are reader guidance, not SPEC.md fields: the rule history here is made up and is not a place-rules/0.1 file. A reader that knows its clock can be wrong by a declared bound evaluates the rule at both ends of [t - bound, t + bound]. The same verdict at both ends returns that verdict; different verdicts return unknown. A missing bound, or observed drift larger than the declared bound, returns unknown and logs a clock fault, never a rule result. Never wait on the network to settle it.",
+  "rule_versions": [
+    {
+      "effective_from": "2026-12-12T00:00:00Z",
+      "recording": "allowed"
+    },
+    {
+      "effective_from": "2026-12-12T22:00:00Z",
+      "recording": "prohibited"
+    }
+  ],
+  "activity": "recording",
+  "cases": [
+    {
+      "name": "21:59 on the device, rule changes at 22:00, drift bound 2 minutes",
+      "device_time": "2026-12-12T21:59:00Z",
+      "declared_drift_bound_s": 120,
+      "observed_drift_s": 10,
+      "expect": {
+        "answer": "unknown",
+        "reason": "clock_straddles_rule_change"
+      }
+    },
+    {
+      "name": "21:59 on the device, drift bound 30 seconds: the 21:59 verdict",
+      "device_time": "2026-12-12T21:59:00Z",
+      "declared_drift_bound_s": 30,
+      "observed_drift_s": 10,
+      "expect": {
+        "answer": "allowed"
+      }
+    },
+    {
+      "name": "22:10 on the device, drift bound 2 minutes: clear of the change",
+      "device_time": "2026-12-12T22:10:00Z",
+      "declared_drift_bound_s": 120,
+      "observed_drift_s": 10,
+      "expect": {
+        "answer": "prohibited"
+      }
+    },
+    {
+      "name": "device declares no drift bound: never a pass",
+      "device_time": "2026-12-12T21:00:00Z",
+      "declared_drift_bound_s": null,
+      "observed_drift_s": 0,
+      "expect": {
+        "answer": "unknown",
+        "reason": "no_drift_bound"
+      }
+    },
+    {
+      "name": "observed drift is larger than the bound the device declared: clock fault",
+      "device_time": "2026-12-12T21:00:00Z",
+      "declared_drift_bound_s": 30,
+      "observed_drift_s": 90,
+      "expect": {
+        "answer": "unknown",
+        "reason": "clock_fault",
+        "clock_fault_logged": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "spec": "place-rules/0.1",
+  "updated": "2026-12-01T09:00:00+00:00",
+  "place": {
+    "name": "Fixture gallery (made-up example, not a real place)",
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -0.101,
+            51.499
+          ],
+          [
+            -0.099,
+            51.499
+          ],
+          [
+            -0.099,
+            51.501
+          ],
+          [
+            -0.101,
+            51.501
+          ],
+          [
+            -0.101,
+            51.499
+          ]
+        ]
+      ]
+    }
+  },
+  "rules": {
+    "recording": "allowed"
+  },
+  "zones": [
+    {
+      "name": "Whole gallery (larger zone)",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.1005,
+              51.4995
+            ],
+            [
+              -0.0995,
+              51.4995
+            ],
+            [
+              -0.0995,
+              51.5005
+            ],
+            [
+              -0.1005,
+              51.5005
+            ],
+            [
+              -0.1005,
+              51.4995
+            ]
+          ]
+        ]
+      },
+      "rules": {
+        "recording": "restricted"
+      }
+    },
+    {
+      "name": "Vault (smaller zone inside it)",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.1001,
+              51.4999
+            ],
+            [
+              -0.0999,
+              51.4999
+            ],
+            [
+              -0.0999,
+              51.5001
+            ],
+            [
+              -0.1001,
+              51.5001
+            ],
+            [
+              -0.1001,
+              51.4999
+            ]
+          ]
+        ]
+      },
+      "rules": {
+        "recording": "prohibited"
+      }
+    }
+  ]
+}

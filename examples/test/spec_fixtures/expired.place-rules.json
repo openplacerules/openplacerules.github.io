@@ -1,0 +1,39 @@
+{
+  "spec": "place-rules/0.1",
+  "updated": "2026-12-01T09:00:00+00:00",
+  "place": {
+    "name": "Fixture expired (made-up example, not a real place)",
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -0.101,
+            51.499
+          ],
+          [
+            -0.099,
+            51.499
+          ],
+          [
+            -0.099,
+            51.501
+          ],
+          [
+            -0.101,
+            51.501
+          ],
+          [
+            -0.101,
+            51.499
+          ]
+        ]
+      ]
+    }
+  },
+  "expires": "2026-06-30T00:00:00+00:00",
+  "rules": {
+    "recording": "allowed",
+    "drones": "prohibited"
+  }
+}

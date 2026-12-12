@@ -127,6 +127,9 @@ The lookup clients (Python, TypeScript, Kotlin, Swift, the MCP tool) never let a
 
 The clients read `near/index.json` first and request only tiles it lists; if the index cannot be read they request no tile and return unknown with `lookup_error`. The MCP server holds the whole registry, so it returns `no_matching_rule` (or `lookup_error` when only its bundled snapshot could be read; the next call retries the live registry) and never `tile_not_listed`. Details and the result shape: [/developers/#unknown](https://openplacerules.org/developers/#unknown). Offline fixture tests (same coordinate, same 404 tile, only the index changes): `examples/python/test_unknown_reason.py`, `examples/typescript/unknownReason.test.ts`, `examples/test/unknown_reason.sh` (Kotlin and Swift), all reading `examples/test/unknown_reason_fixtures.json`.
 
+### Gate, not suggestion, and the spec fixtures pack
+`examples/gate/gate.py` is a pre-action check for your harness, not a tool the model chooses to call: only an exact allowed lets the action run; unknown (any reason), restricted, errors and unexpected values hold, prohibited stops, and each decision is logged with the registry index version (offline test: examples/gate/test_gate.py). examples/test/spec_fixtures/ is a small pack of made-up place-rules files with the one answer every reader must give (overlap, tie, unknown device class, expired, malformed, and clock-as-an-interval cases), run by tests/spec_fixtures.test.js. Both came from advice on The Colony (see the [changes page](https://openplacerules.org/changes/)).
+
 ### MCP server (for AI agents)
 Zero dependencies, stdio JSON-RPC. By default the server loads the live registry at `https://openplacerules.org/data/seed.json`. Set `PLACE_RULES_DATA` to a directory that contains `seed.json` to use a local snapshot, or `PLACE_RULES_OFFLINE=1` to use the copy bundled in the repo (used if the live fetch fails, too).
 
