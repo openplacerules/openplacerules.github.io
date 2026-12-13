@@ -2569,5 +2569,40 @@
   "lat": 38.88867,
   "lng": -77.00464,
   "osm_name": "Library of Congress, 1st Street Southeast, Capitol Hill, Washington, District of Columbia, 20540, United States"
+ },
+ "Amerant Bank Arena, Sunrise, Florida": {
+  "lat": 26.15837,
+  "lng": -80.32543,
+  "osm_name": "Amerant Bank Arena, 1, Northwest 137th Way, Sunrise, Broward County, Florida, 33323, United States"
+ },
+ "Edinburgh Zoo, Edinburgh": {
+  "lat": 55.94236,
+  "lng": -3.26696,
+  "osm_name": "Edinburgh Zoo, Corstorphine Road, Corstorphine, City of Edinburgh, Alba / Scotland, EH12 7AU, United Kingdom"
+ },
+ "Alton Towers, Staffordshire": {
+  "lat": 52.98826,
+  "lng": -1.88834,
+  "osm_name": "Alton Towers Resort, Alton, Staffordshire Moorlands, Staffordshire, England, ST10 4DB, United Kingdom"
+ },
+ "Windsor Castle, Windsor": {
+  "lat": 51.48379,
+  "lng": -0.60404,
+  "osm_name": "Windsor Castle, Thames Street, Clewer New Town, Clewer Village, Windsor, Windsor and Maidenhead, England, SL4 1LP, United Kingdom"
+ },
+ "Chester Zoo, Chester": {
+  "lat": 53.22627,
+  "lng": -2.88531,
+  "osm_name": "Chester Zoo, Alwyn Gardens, Upton Heath, Upton-by-Chester, Chester, Cheshire West and Chester, England, CH2 1LH, United Kingdom"
+ },
+ "Royal Albert Hall, London": {
+  "lat": 51.50101,
+  "lng": -0.17741,
+  "osm_name": "Royal Albert Hall, 4, Kensington Gore, Knightsbridge, City of Westminster, Greater London, England, SW7 2AP, United Kingdom"
+ },
+ "Madame Tussauds, Marylebone Road, London": {
+  "lat": 51.52292,
+  "lng": -0.15485,
+  "osm_name": "Madame Tussauds, 8-10, Marylebone Road, East Marylebone, Marylebone, City of Westminster, Greater London, England, NW1 5LR, United Kingdom"
  }
 }

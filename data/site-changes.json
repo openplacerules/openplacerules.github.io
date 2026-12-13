@@ -2,6 +2,24 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2026-12-13",
+      "id": "batch-2026-12-13-g20-32-nm-amerant-uk-venues",
+      "title": "Added 9 entries: the 32 NM VIP restrictions over Doral for the Miami G20 (FAA FDC 6/2803 and 6/2809), the camera-free Janet Jackson night at Amerant Bank Arena, Edinburgh Zoo, Alton Towers Resort, Windsor Castle, Chester Zoo, the Royal Albert Hall and Madame Tussauds London",
+      "summary": "The FAA temporary flight restrictions for VIP movement over Doral, Florida (FDC 6/2803 from 13 December 2145 UTC to 14 December 2245 UTC, and FDC 6/2809 from 15 December 0200 UTC to 16 December 0130 UTC) are now listed: each a 12 NM inner core inside a 32 NM outer ring, surface to 17,999 ft MSL, with unmanned aircraft listed as not authorised. The FAA's flight advisory for the 2026 G20 Summit in Miami describes this 12 NM inner core and 32 NM outer area around the same point. Amerant Bank Arena's own post says the Janet Jackson show on 12 December 2026 was a camera-free night with phones in Yondr pouches, and guests who opened a pouch or recorded would be removed without refund. Venue rules added from official pages: Edinburgh Zoo (no recording people without consent, smart glasses named; drones forbidden), Alton Towers Resort (drones prohibited; on-ride and Waterpark filming limits), Windsor Castle (no photography or filming, wearable devices included, in the State Apartments or St George's Chapel; no drones), Chester Zoo (no drone filming; permission before photographing people), the Royal Albert Hall (promoter sets the policy; no persistent recording) and Madame Tussauds London (no photography or filming on the Spirit of London ride). Summaries say only what each source says; no sourced rule found in this registry is not permission. Data is informational, not legal advice.",
+      "links": [
+        "/p/doral-florida-vip-tfr-32-nm-fdc-6-2803/",
+        "/p/doral-florida-vip-tfr-32-nm-fdc-6-2809/",
+        "/p/janet-jackson-amerant-bank-arena-camera-free-night-2026-12-12/",
+        "/p/edinburgh-zoo-rzss/",
+        "/p/alton-towers-resort/",
+        "/p/windsor-castle/",
+        "/p/chester-zoo/",
+        "/p/royal-albert-hall-london/",
+        "/p/madame-tussauds-london/",
+        "/changes/"
+      ]
+    },
+    {
       "date": "2026-12-12",
       "id": "gate-example-and-spec-fixtures-pack",
       "title": "Added a gate example for agents and a spec fixtures pack, both from advice on The Colony",
