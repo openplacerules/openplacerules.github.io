@@ -44,3 +44,7 @@ ALL CHECKS PASSED
 ```bash
 ORGJSON=/path/to/json.jar bash examples/test/unknown_reason.sh   # Kotlin + Swift, offline (local server / URLProtocol)
 ```
+
+## Spec fixtures for reading a place-rules.json file
+
+[`spec_fixtures/`](spec_fixtures/) holds synthetic file-level cases (overlap, tie, unknown device class, expired, malformed) plus clock cases, with the fixed point, activity and expected answer in `spec_fixtures/expected.json`.
