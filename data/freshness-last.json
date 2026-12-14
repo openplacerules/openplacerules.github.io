@@ -1,11 +1,11 @@
 {
   "about": "Summary of the last weekly source-link check (scripts/freshness.js, .github/workflows/freshness.yml). Written by that script; the workflow commits it. The site shows it as it is.",
-  "run_at": "2026-12-07T04:31:49Z",
-  "run_url": "https://github.com/openplacerules/openplacerules.github.io/actions/runs/47749115501",
-  "entries_checked": 638,
-  "source_urls_checked": 453,
-  "ok": 400,
-  "blocked": 49,
+  "run_at": "2026-12-14T05:04:22Z",
+  "run_url": "https://github.com/openplacerules/openplacerules.github.io/actions/runs/49215819510",
+  "entries_checked": 791,
+  "source_urls_checked": 592,
+  "ok": 515,
+  "blocked": 73,
   "dead": 4,
-  "entries_with_problems": 4
+  "entries_with_problems": 23
 }
