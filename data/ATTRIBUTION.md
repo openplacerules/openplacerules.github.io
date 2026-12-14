@@ -16,3 +16,5 @@
   No source text is redistributed; check the linked source before relying on an entry.
 - **Owner-verified entries** come from the owner's own `/.well-known/place-rules.json` and stay
   the owner's statement of their rules.
+
+Wikidata item ids (the `wikidata` field) come from Wikidata, whose data is CC0 1.0 (https://www.wikidata.org/wiki/Wikidata:Licensing). We record only the id.

@@ -689,6 +689,14 @@
               "$ref": "#/components/schemas/Site"
             },
             "description": "Added in API 1.2.0. Listed sites for own_sites entries (often empty: the registry has no site locations for most chains). Always empty for area entries."
+          },
+          "wikidata": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^Q[1-9][0-9]*$",
+            "description": "Wikidata item id of the place or organisation this entry is about, e.g. Q421084 (https://www.wikidata.org/wiki/Q421084). Added 2026-12-14. Only set where the match was confident (name, country and, for venues, coordinates agree); null otherwise. Wikidata data is CC0."
           }
         },
         "additionalProperties": false
@@ -974,6 +982,14 @@
               "source_url",
               "retrieved"
             ]
+          },
+          "wikidata": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^Q[1-9][0-9]*$",
+            "description": "Wikidata item id of the place or organisation this entry is about, e.g. Q421084 (https://www.wikidata.org/wiki/Q421084). Added 2026-12-14. Only set where the match was confident (name, country and, for venues, coordinates agree); null otherwise. Wikidata data is CC0."
           }
         },
         "additionalProperties": true,

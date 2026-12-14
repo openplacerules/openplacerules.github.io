@@ -249,7 +249,11 @@
         },
         "timezone": {
           "type": "string",
-          "description": "IANA zone, e.g. Asia/Bangkok, used for hours."
+          "description": "IANA zone, e.g. Asia/Bangkok, used for hours."},
+        "wikidata": {
+          "type": "string",
+          "pattern": "^Q[1-9][0-9]*$",
+          "description": "Optional. The Wikidata item for this place, e.g. Q12345 (https://www.wikidata.org/wiki/Q12345). Lets map tools that already follow Wikidata links from OpenStreetMap objects find these rules."
         }
       }
     },

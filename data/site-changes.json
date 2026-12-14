@@ -12,6 +12,17 @@
       ]
     },
     {
+      "date": "2026-12-14",
+      "id": "wikidata-ids-on-entries",
+      "title": "Entries can now carry a Wikidata id, a suggestion from the OpenStreetMap US board",
+      "summary": "279 entries now have an optional wikidata field (for example Q421084 for the Acropolis Museum) in the API JSON and as a small “Wikidata: Q…” link on each place page. Many OpenStreetMap objects already carry a wikidata tag, so a map tool can follow it to the rules here. We only added an id where the name, the country and (for venues) the coordinates all agree, and skipped anything unclear; temporary airspace restrictions and events get none. Owners' place-rules.json files may carry the same optional place.wikidata. Thanks to Matt Whilden of the OpenStreetMap US board, who suggested using Wikidata as the cross-link. Wikidata data is CC0.",
+      "links": [
+        "/p/acropolis-museum/",
+        "/developers/#wikidata",
+        "/changes/"
+      ]
+    },
+    {
       "date": "2026-12-13",
       "id": "batch-2026-12-13-g20-32-nm-amerant-uk-venues",
       "title": "Added 9 entries: the 32 NM VIP restrictions over Doral for the Miami G20 (FAA FDC 6/2803 and 6/2809), the camera-free Janet Jackson night at Amerant Bank Arena, Edinburgh Zoo, Alton Towers Resort, Windsor Castle, Chester Zoo, the Royal Albert Hall and Madame Tussauds London",

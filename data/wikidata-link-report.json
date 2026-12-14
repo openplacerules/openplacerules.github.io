@@ -1,0 +1,1685 @@
+{
+ "accepted": {
+  "polk-county-public-schools": {
+   "qid": "Q3907585",
+   "why": "organisation: exact name + country",
+   "name": "Polk County Public Schools"
+  },
+  "new-york-state-unified-court-system-all-state-and-local-cour": {
+   "qid": "Q6303129",
+   "why": "organisation: exact name + country",
+   "name": "New York State Unified Court System (all state and local courts)"
+  },
+  "marine-corps-installations-east-mcb-camp-lejeune": {
+   "qid": "Q6764094",
+   "why": "organisation: exact name + country",
+   "name": "Marine Corps Installations East (MCB Camp Lejeune)"
+  },
+  "soho-house-uk": {
+   "qid": "Q7554758",
+   "why": "organisation: exact name + country",
+   "name": "Soho House (UK)"
+  },
+  "sistine-chapel": {
+   "qid": "Q2943",
+   "why": "coords 0.01 km",
+   "name": "Sistine Chapel"
+  },
+  "vatican-museums-excluding-sistine-chapel": {
+   "qid": "Q182955",
+   "why": "coords 0.16 km",
+   "name": "Vatican Museums (excluding Sistine Chapel)"
+  },
+  "taj-mahal": {
+   "qid": "Q9141",
+   "why": "coords 0.02 km",
+   "name": "Taj Mahal"
+  },
+  "grand-canyon-national-park": {
+   "qid": "Q220289",
+   "why": "coords 0.62 km",
+   "name": "Grand Canyon National Park"
+  },
+  "stonehenge": {
+   "qid": "Q39671",
+   "why": "coords 0.01 km",
+   "name": "Stonehenge"
+  },
+  "toronto-sidewalks-and-cycle-tracks": {
+   "qid": "Q172",
+   "why": "admin area",
+   "name": "Toronto sidewalks and cycle tracks"
+  },
+  "san-francisco-public-sidewalks": {
+   "qid": "Q62",
+   "why": "admin area",
+   "name": "San Francisco public sidewalks"
+  },
+  "san-jose-sidewalks": {
+   "qid": "Q16553",
+   "why": "admin area",
+   "name": "San José sidewalks"
+  },
+  "arizona-sidewalks-state-delivery-robot-law": {
+   "qid": "Q816",
+   "why": "admin area",
+   "name": "Arizona sidewalks (state delivery-robot law)"
+  },
+  "arkansas-sidewalks-state-delivery-robot-law": {
+   "qid": "Q1612",
+   "why": "admin area",
+   "name": "Arkansas sidewalks (state delivery-robot law)"
+  },
+  "florida-sidewalks-state-delivery-robot-law": {
+   "qid": "Q812",
+   "why": "admin area",
+   "name": "Florida sidewalks (state delivery-robot law)"
+  },
+  "georgia-sidewalks-state-delivery-robot-law": {
+   "qid": "Q1428",
+   "why": "admin area",
+   "name": "Georgia sidewalks (state delivery-robot law)"
+  },
+  "idaho-sidewalks-state-delivery-robot-law": {
+   "qid": "Q1221",
+   "why": "admin area",
+   "name": "Idaho sidewalks (state delivery-robot law)"
+  },
+  "iowa-sidewalks-state-delivery-robot-law": {
+   "qid": "Q1546",
+   "why": "admin area",
+   "name": "Iowa sidewalks (state delivery-robot law)"
+  },
+  "maryland-sidewalks-state-delivery-robot-law": {
+   "qid": "Q1391",
+   "why": "admin area",
+   "name": "Maryland sidewalks (state delivery-robot law)"
+  },
+  "mississippi-sidewalks-state-delivery-robot-law": {
+   "qid": "Q1494",
+   "why": "admin area",
+   "name": "Mississippi sidewalks (state delivery-robot law)"
+  },
+  "missouri-sidewalks-state-delivery-robot-law": {
+   "qid": "Q1581",
+   "why": "admin area",
+   "name": "Missouri sidewalks (state delivery-robot law)"
+  },
+  "new-hampshire-sidewalks-state-delivery-robot-law": {
+   "qid": "Q759",
+   "why": "admin area",
+   "name": "New Hampshire sidewalks (state delivery-robot law)"
+  },
+  "north-carolina-sidewalks-state-delivery-robot-law": {
+   "qid": "Q1454",
+   "why": "admin area",
+   "name": "North Carolina sidewalks (state delivery-robot law)"
+  },
+  "ohio-sidewalks-state-delivery-robot-law": {
+   "qid": "Q1397",
+   "why": "admin area",
+   "name": "Ohio sidewalks (state delivery-robot law)"
+  },
+  "oklahoma-sidewalks-state-delivery-robot-law": {
+   "qid": "Q1649",
+   "why": "admin area",
+   "name": "Oklahoma sidewalks (state delivery-robot law)"
+  },
+  "pennsylvania-sidewalks-state-delivery-robot-law": {
+   "qid": "Q1400",
+   "why": "admin area",
+   "name": "Pennsylvania sidewalks (state delivery-robot law)"
+  },
+  "tennessee-sidewalks-state-delivery-robot-law": {
+   "qid": "Q1509",
+   "why": "admin area",
+   "name": "Tennessee sidewalks (state delivery-robot law)"
+  },
+  "texas-sidewalks-state-delivery-robot-law": {
+   "qid": "Q1439",
+   "why": "admin area",
+   "name": "Texas sidewalks (state delivery-robot law)"
+  },
+  "utah-sidewalks-state-delivery-robot-law": {
+   "qid": "Q829",
+   "why": "admin area",
+   "name": "Utah sidewalks (state delivery-robot law)"
+  },
+  "virginia-sidewalks-state-delivery-robot-law": {
+   "qid": "Q1370",
+   "why": "admin area",
+   "name": "Virginia sidewalks (state delivery-robot law)"
+  },
+  "west-virginia-sidewalks-state-delivery-robot-law": {
+   "qid": "Q1371",
+   "why": "admin area",
+   "name": "West Virginia sidewalks (state delivery-robot law)"
+  },
+  "wisconsin-sidewalks-state-delivery-robot-law": {
+   "qid": "Q1537",
+   "why": "admin area",
+   "name": "Wisconsin sidewalks (state delivery-robot law)"
+  },
+  "bang-pa-in-royal-palace": {
+   "qid": "Q2522114",
+   "why": "coords 0.03 km",
+   "name": "Bang Pa-In Royal Palace"
+  },
+  "bhubing-palace-chiang-mai": {
+   "qid": "Q4902096",
+   "why": "coords 0.24 km",
+   "name": "Bhubing Palace (Chiang Mai)"
+  },
+  "thailand-national-drone-rules": {
+   "qid": "Q869",
+   "why": "admin area",
+   "name": "Thailand (national drone rules)"
+  },
+  "hat-noppharat-tharamu-ko-phi-phi-national-park": {
+   "qid": "Q15707827",
+   "why": "coords 2.37 km",
+   "name": "Hat Noppharat Thara–Mu Ko Phi Phi National Park"
+  },
+  "national-diet-building-drone-act-zone": {
+   "qid": "Q1338856",
+   "why": "coords 0.03 km",
+   "name": "National Diet Building — Drone Act zone"
+  },
+  "supreme-court-of-japan-drone-act-zone": {
+   "qid": "Q1142255",
+   "why": "coords 0.01 km",
+   "name": "Supreme Court of Japan — Drone Act zone"
+  },
+  "akasaka-estate-drone-act-zone": {
+   "qid": "Q11635414",
+   "why": "coords 0.33 km",
+   "name": "Akasaka Estate — Drone Act zone"
+  },
+  "national-diet-library-drone-act-zone": {
+   "qid": "Q477675",
+   "why": "coords 0.03 km",
+   "name": "National Diet Library — Drone Act zone"
+  },
+  "japan-national-drone-flight-rules": {
+   "qid": "Q17",
+   "why": "admin area",
+   "name": "Japan (national drone flight rules)"
+  },
+  "ueno-park-ueno-onshi-koen": {
+   "qid": "Q746216",
+   "why": "coords 0.42 km",
+   "name": "Ueno Park (Ueno Onshi Koen)"
+  },
+  "singapore-national-drone-rules": {
+   "qid": "Q334",
+   "why": "admin area",
+   "name": "Singapore (national drone rules)"
+  },
+  "india-drone-airspace-zones": {
+   "qid": "Q668",
+   "why": "admin area",
+   "name": "India (drone airspace zones)"
+  },
+  "malaysia-drone-authorisation": {
+   "qid": "Q833",
+   "why": "admin area",
+   "name": "Malaysia (drone authorisation)"
+  },
+  "anne-frank-house": {
+   "qid": "Q165366",
+   "why": "coords 0.00 km",
+   "name": "Anne Frank House"
+  },
+  "van-gogh-museum": {
+   "qid": "Q224124",
+   "why": "coords 0.00 km",
+   "name": "Van Gogh Museum"
+  },
+  "musee-du-louvre": {
+   "qid": "Q19675",
+   "why": "coords 0.16 km",
+   "name": "Musée du Louvre"
+  },
+  "paris-drone-filming": {
+   "qid": "Q90",
+   "why": "admin area",
+   "name": "Paris (drone filming)"
+  },
+  "neuschwanstein-castle": {
+   "qid": "Q4152",
+   "why": "coords 0.02 km",
+   "name": "Neuschwanstein Castle"
+  },
+  "united-states-recreational-drone-rules": {
+   "qid": "Q30",
+   "why": "admin area",
+   "name": "United States (recreational drone rules)"
+  },
+  "canada-where-to-fly-a-drone": {
+   "qid": "Q16",
+   "why": "admin area",
+   "name": "Canada (where to fly a drone)"
+  },
+  "australia-flying-drones-near-airports": {
+   "qid": "Q408",
+   "why": "admin area",
+   "name": "Australia (flying drones near airports)"
+  },
+  "european-union-easa-open-category": {
+   "qid": "Q458",
+   "why": "EU itself",
+   "name": "European Union (EASA open category)"
+  },
+  "new-zealand-drones-near-aerodromes": {
+   "qid": "Q664",
+   "why": "admin area",
+   "name": "New Zealand (drones near aerodromes)"
+  },
+  "hong-kong-small-unmanned-aircraft-rules": {
+   "qid": "Q8646",
+   "why": "admin area",
+   "name": "Hong Kong (small unmanned aircraft rules)"
+  },
+  "national-gallery-london": {
+   "qid": "Q180788",
+   "why": "coords 0.03 km",
+   "name": "National Gallery, London"
+  },
+  "tate-galleries": {
+   "qid": "Q430682",
+   "why": "organisation: exact name + country",
+   "name": "Tate galleries"
+  },
+  "natural-history-museum-london": {
+   "qid": "Q309388",
+   "why": "coords 0.05 km",
+   "name": "Natural History Museum, London"
+  },
+  "st-paul-s-cathedral": {
+   "qid": "Q173882",
+   "why": "coords 0.01 km",
+   "name": "St Paul's Cathedral"
+  },
+  "buckingham-palace": {
+   "qid": "Q42182",
+   "why": "coords 0.07 km",
+   "name": "Buckingham Palace"
+  },
+  "palace-of-versailles": {
+   "qid": "Q2946",
+   "why": "coords 0.03 km",
+   "name": "Palace of Versailles"
+  },
+  "museo-nacional-del-prado": {
+   "qid": "Q160112",
+   "why": "coords 0.02 km",
+   "name": "Museo Nacional del Prado"
+  },
+  "basilica-de-la-sagrada-familia": {
+   "qid": "Q48435",
+   "why": "coords 0.02 km",
+   "name": "Basílica de la Sagrada Família"
+  },
+  "museo-reina-sofia": {
+   "qid": "Q460889",
+   "why": "coords 0.07 km",
+   "name": "Museo Reina Sofía"
+  },
+  "guggenheim-museum-bilbao": {
+   "qid": "Q179199",
+   "why": "coords 0.04 km",
+   "name": "Guggenheim Museum Bilbao"
+  },
+  "acropolis-museum": {
+   "qid": "Q421084",
+   "why": "coords 0.01 km",
+   "name": "Acropolis Museum"
+  },
+  "schonbrunn-palace": {
+   "qid": "Q131330",
+   "why": "coords 0.06 km",
+   "name": "Schönbrunn Palace"
+  },
+  "staatliche-museen-zu-berlin": {
+   "qid": "Q700216",
+   "why": "organisation: exact name + country",
+   "name": "Staatliche Museen zu Berlin"
+  },
+  "j-paul-getty-museum-getty-center-and-getty-villa": {
+   "qid": "Q731126",
+   "why": "organisation: exact name + country",
+   "name": "J. Paul Getty Museum (Getty Center and Getty Villa)"
+  },
+  "san-francisco-museum-of-modern-art-sfmoma": {
+   "qid": "Q913672",
+   "why": "coords 0.04 km",
+   "name": "San Francisco Museum of Modern Art (SFMOMA)"
+  },
+  "museum-of-fine-arts-boston": {
+   "qid": "Q49133",
+   "why": "coords 0.02 km",
+   "name": "Museum of Fine Arts, Boston"
+  },
+  "los-angeles-county-museum-of-art-lacma": {
+   "qid": "Q1641836",
+   "why": "coords 0.05 km",
+   "name": "Los Angeles County Museum of Art (LACMA)"
+  },
+  "the-broad": {
+   "qid": "Q17060100",
+   "why": "coords 0.00 km",
+   "name": "The Broad"
+  },
+  "national-september-11-memorial-museum": {
+   "qid": "Q1136137",
+   "why": "coords 0.03 km",
+   "name": "National September 11 Memorial & Museum"
+  },
+  "royal-ontario-museum": {
+   "qid": "Q649250",
+   "why": "coords 0.01 km",
+   "name": "Royal Ontario Museum"
+  },
+  "national-gallery-of-victoria": {
+   "qid": "Q1464509",
+   "why": "coords 0.05 km",
+   "name": "National Gallery of Victoria"
+  },
+  "australian-war-memorial": {
+   "qid": "Q782783",
+   "why": "coords 0.03 km",
+   "name": "Australian War Memorial"
+  },
+  "museum-of-new-zealand-te-papa-tongarewa": {
+   "qid": "Q915603",
+   "why": "coords 0.03 km",
+   "name": "Museum of New Zealand Te Papa Tongarewa"
+  },
+  "robben-island-museum": {
+   "qid": "Q27031320",
+   "why": "coords 0.68 km",
+   "name": "Robben Island Museum"
+  },
+  "tokyo-national-museum": {
+   "qid": "Q653433",
+   "why": "coords 0.04 km",
+   "name": "Tokyo National Museum"
+  },
+  "kiyomizu-dera": {
+   "qid": "Q221716",
+   "why": "coords 0.08 km",
+   "name": "Kiyomizu-dera"
+  },
+  "meiji-jingu": {
+   "qid": "Q287165",
+   "why": "coords 0.15 km",
+   "name": "Meiji Jingu"
+  },
+  "hiroshima-peace-memorial-museum": {
+   "qid": "Q1200076",
+   "why": "coords 0.19 km",
+   "name": "Hiroshima Peace Memorial Museum"
+  },
+  "the-palace-museum-forbidden-city": {
+   "qid": "Q2047427",
+   "why": "coords 0.19 km",
+   "name": "The Palace Museum (Forbidden City)"
+  },
+  "sheikh-zayed-grand-mosque": {
+   "qid": "Q695604",
+   "why": "coords 0.06 km",
+   "name": "Sheikh Zayed Grand Mosque"
+  },
+  "museum-of-islamic-art-doha": {
+   "qid": "Q1148353",
+   "why": "coords 0.06 km",
+   "name": "Museum of Islamic Art, Doha"
+  },
+  "national-gallery-singapore": {
+   "qid": "Q6970475",
+   "why": "coords 0.05 km",
+   "name": "National Gallery Singapore"
+  },
+  "museo-frida-kahlo-casa-azul": {
+   "qid": "Q2663377",
+   "why": "coords 0.02 km",
+   "name": "Museo Frida Kahlo (Casa Azul)"
+  },
+  "the-metropolitan-museum-of-art": {
+   "qid": "Q160236",
+   "why": "coords 0.00 km",
+   "name": "The Metropolitan Museum of Art"
+  },
+  "museum-of-modern-art-moma": {
+   "qid": "Q188740",
+   "why": "coords 0.01 km",
+   "name": "Museum of Modern Art (MoMA)"
+  },
+  "national-gallery-of-art-washington": {
+   "qid": "Q214867",
+   "why": "coords 0.01 km",
+   "name": "National Gallery of Art, Washington"
+  },
+  "columbus-museum-of-art": {
+   "qid": "Q5935366",
+   "why": "coords 0.00 km",
+   "name": "Columbus Museum of Art"
+  },
+  "national-archives-museum": {
+   "qid": "Q72201999",
+   "why": "coords 0.02 km",
+   "name": "National Archives Museum"
+  },
+  "tower-of-london": {
+   "qid": "Q62378",
+   "why": "coords 0.00 km",
+   "name": "Tower of London"
+  },
+  "cathedrale-notre-dame-de-paris": {
+   "qid": "Q2981",
+   "why": "coords 0.02 km",
+   "name": "Cathédrale Notre-Dame de Paris"
+  },
+  "colosseum-parco-archeologico-del-colosseo": {
+   "qid": "Q10285",
+   "why": "coords 0.08 km",
+   "name": "Colosseum (Parco archeologico del Colosseo)"
+  },
+  "roman-forum-parco-archeologico-del-colosseo": {
+   "qid": "Q180212",
+   "why": "coords 0.14 km",
+   "name": "Roman Forum (Parco archeologico del Colosseo)"
+  },
+  "palatine-hill-parco-archeologico-del-colosseo": {
+   "qid": "Q200642",
+   "why": "coords 0.11 km",
+   "name": "Palatine Hill (Parco archeologico del Colosseo)"
+  },
+  "changdeokgung": {
+   "qid": "Q477157",
+   "why": "coords 0.33 km",
+   "name": "Changdeokgung"
+  },
+  "changgyeonggung": {
+   "qid": "Q482852",
+   "why": "coords 0.23 km",
+   "name": "Changgyeonggung"
+  },
+  "deoksugung": {
+   "qid": "Q482631",
+   "why": "coords 0.02 km",
+   "name": "Deoksugung"
+  },
+  "eiffel-tower": {
+   "qid": "Q243",
+   "why": "coords 0.00 km",
+   "name": "Eiffel Tower"
+  },
+  "louvre-abu-dhabi": {
+   "qid": "Q3176133",
+   "why": "coords 0.16 km",
+   "name": "Louvre Abu Dhabi"
+  },
+  "national-gallery-of-australia": {
+   "qid": "Q795228",
+   "why": "coords 0.08 km",
+   "name": "National Gallery of Australia"
+  },
+  "national-palace-museum-taipei": {
+   "qid": "Q540668",
+   "why": "coords 0.08 km",
+   "name": "National Palace Museum (Taipei)"
+  },
+  "galleria-borghese": {
+   "qid": "Q841506",
+   "why": "coords 0.01 km",
+   "name": "Galleria Borghese"
+  },
+  "harvard-art-museums": {
+   "qid": "Q3783572",
+   "why": "coords 0.05 km",
+   "name": "Harvard Art Museums"
+  },
+  "forum-groningen": {
+   "qid": "Q3076424",
+   "why": "coords 0.00 km",
+   "name": "Forum Groningen"
+  },
+  "groninger-archieven": {
+   "qid": "Q2190733",
+   "why": "coords 0.01 km",
+   "name": "Groninger Archieven"
+  },
+  "groninger-museum": {
+   "qid": "Q1542668",
+   "why": "coords 0.05 km",
+   "name": "Groninger Museum"
+  },
+  "museum-aan-de-a": {
+   "qid": "Q121900753",
+   "why": "coords 0.00 km",
+   "name": "Museum aan de A"
+  },
+  "museum-klooster-ter-apel": {
+   "qid": "Q110978413",
+   "why": "coords 0.04 km",
+   "name": "Museum Klooster Ter Apel"
+  },
+  "museum-wierdenland": {
+   "qid": "Q23437720",
+   "why": "coords 0.01 km",
+   "name": "Museum Wierdenland"
+  },
+  "simplon": {
+   "qid": "Q2795688",
+   "why": "coords 0.02 km",
+   "name": "Simplon"
+  },
+  "landgoed-fraeylemaborg": {
+   "qid": "Q110414392",
+   "why": "coords 0.01 km",
+   "name": "Landgoed Fraeylemaborg"
+  },
+  "tivolivredenburg": {
+   "qid": "Q16901749",
+   "why": "coords 0.05 km",
+   "name": "TivoliVredenburg"
+  },
+  "ghibli-museum-mitaka": {
+   "qid": "Q947907",
+   "why": "coords 0.00 km",
+   "name": "Ghibli Museum, Mitaka"
+  },
+  "prague-castle": {
+   "qid": "Q193369",
+   "why": "coords 0.10 km",
+   "name": "Prague Castle"
+  },
+  "national-corvette-museum": {
+   "qid": "Q6971870",
+   "why": "coords 0.05 km",
+   "name": "National Corvette Museum"
+  },
+  "high-museum-of-art": {
+   "qid": "Q953345",
+   "why": "coords 0.09 km",
+   "name": "High Museum of Art"
+  },
+  "puregym-uk-clubs": {
+   "qid": "Q18345898",
+   "why": "organisation: exact name + country",
+   "name": "PureGym (UK clubs)"
+  },
+  "united-states-holocaust-memorial-museum": {
+   "qid": "Q238990",
+   "why": "coords 0.02 km",
+   "name": "United States Holocaust Memorial Museum"
+  },
+  "kyoto-national-museum": {
+   "qid": "Q147286",
+   "why": "coords 0.03 km",
+   "name": "Kyoto National Museum"
+  },
+  "lord-s-cricket-ground": {
+   "qid": "Q331613",
+   "why": "coords 0.06 km",
+   "name": "Lord's Cricket Ground"
+  },
+  "fushimi-inari-taisha": {
+   "qid": "Q714828",
+   "why": "coords 0.58 km",
+   "name": "Fushimi Inari Taisha"
+  },
+  "himeji-castle": {
+   "qid": "Q188754",
+   "why": "coords 0.04 km",
+   "name": "Himeji Castle"
+  },
+  "fenway-park": {
+   "qid": "Q49136",
+   "why": "coords 0.03 km",
+   "name": "Fenway Park"
+  },
+  "science-museum-london": {
+   "qid": "Q674773",
+   "why": "coords 0.01 km",
+   "name": "Science Museum, London"
+  },
+  "wrigley-field": {
+   "qid": "Q1052807",
+   "why": "coords 0.01 km",
+   "name": "Wrigley Field"
+  },
+  "dodger-stadium": {
+   "qid": "Q247420",
+   "why": "coords 0.01 km",
+   "name": "Dodger Stadium"
+  },
+  "oriole-park-at-camden-yards": {
+   "qid": "Q1141174",
+   "why": "coords 0.02 km",
+   "name": "Oriole Park at Camden Yards"
+  },
+  "citi-field": {
+   "qid": "Q1072882",
+   "why": "coords 0.01 km",
+   "name": "Citi Field"
+  },
+  "oracle-park": {
+   "qid": "Q298585",
+   "why": "coords 0.03 km",
+   "name": "Oracle Park"
+  },
+  "kauffman-stadium": {
+   "qid": "Q1737017",
+   "why": "coords 0.02 km",
+   "name": "Kauffman Stadium"
+  },
+  "petco-park": {
+   "qid": "Q1194586",
+   "why": "coords 0.02 km",
+   "name": "Petco Park"
+  },
+  "angel-stadium": {
+   "qid": "Q531897",
+   "why": "coords 0.10 km",
+   "name": "Angel Stadium"
+  },
+  "daikin-park": {
+   "qid": "Q1193671",
+   "why": "coords 0.04 km",
+   "name": "Daikin Park"
+  },
+  "truist-park": {
+   "qid": "Q17003430",
+   "why": "coords 0.08 km",
+   "name": "Truist Park"
+  },
+  "t-mobile-park": {
+   "qid": "Q1193117",
+   "why": "coords 0.00 km",
+   "name": "T-Mobile Park"
+  },
+  "coors-field": {
+   "qid": "Q1129916",
+   "why": "coords 0.11 km",
+   "name": "Coors Field"
+  },
+  "chase-field": {
+   "qid": "Q1068011",
+   "why": "coords 0.02 km",
+   "name": "Chase Field"
+  },
+  "great-american-ball-park": {
+   "qid": "Q979975",
+   "why": "coords 0.03 km",
+   "name": "Great American Ball Park"
+  },
+  "progressive-field": {
+   "qid": "Q1154053",
+   "why": "coords 0.01 km",
+   "name": "Progressive Field"
+  },
+  "pnc-park": {
+   "qid": "Q1151177",
+   "why": "coords 0.02 km",
+   "name": "PNC Park"
+  },
+  "nationals-park": {
+   "qid": "Q517545",
+   "why": "coords 0.04 km",
+   "name": "Nationals Park"
+  },
+  "loandepot-park": {
+   "qid": "Q1368138",
+   "why": "coords 0.02 km",
+   "name": "loanDepot park"
+  },
+  "tropicana-field": {
+   "qid": "Q1810119",
+   "why": "coords 0.03 km",
+   "name": "Tropicana Field"
+  },
+  "rate-field": {
+   "qid": "Q633613",
+   "why": "coords 0.04 km",
+   "name": "Rate Field"
+  },
+  "rogers-centre": {
+   "qid": "Q76318",
+   "why": "coords 0.03 km",
+   "name": "Rogers Centre"
+  },
+  "the-dudley-group-nhs-foundation-trust": {
+   "qid": "Q17060399",
+   "why": "organisation: exact name + country",
+   "name": "The Dudley Group NHS Foundation Trust"
+  },
+  "nottingham-university-hospitals-nhs-trust": {
+   "qid": "Q7063709",
+   "why": "organisation: exact name + country",
+   "name": "Nottingham University Hospitals NHS Trust"
+  },
+  "memorial-sloan-kettering-cancer-center": {
+   "qid": "Q1808012",
+   "why": "organisation: exact name + country",
+   "name": "Memorial Sloan Kettering Cancer Center"
+  },
+  "school-of-visual-arts": {
+   "qid": "Q1279835",
+   "why": "coords 0.02 km",
+   "name": "School of Visual Arts"
+  },
+  "colorado-community-college-system": {
+   "qid": "Q5148766",
+   "why": "organisation: exact name + country",
+   "name": "Colorado Community College System"
+  },
+  "yeshiva-university": {
+   "qid": "Q1048851",
+   "why": "organisation: exact name + country",
+   "name": "Yeshiva University"
+  },
+  "jesus-college-cambridge": {
+   "qid": "Q1146700",
+   "why": "coords 0.05 km",
+   "name": "Jesus College, Cambridge"
+  },
+  "paradiso": {
+   "qid": "Q1535378",
+   "why": "coords 0.01 km",
+   "name": "Paradiso"
+  },
+  "elbphilharmonie": {
+   "qid": "Q673223",
+   "why": "coords 0.01 km",
+   "name": "Elbphilharmonie"
+  },
+  "laeiszhalle": {
+   "qid": "Q881121",
+   "why": "coords 0.05 km",
+   "name": "Laeiszhalle"
+  },
+  "semperoper-dresden": {
+   "qid": "Q127097",
+   "why": "coords 0.01 km",
+   "name": "Semperoper Dresden"
+  },
+  "palau-de-la-musica-catalana": {
+   "qid": "Q327940",
+   "why": "coords 0.01 km",
+   "name": "Palau de la Música Catalana"
+  },
+  "europa-park": {
+   "qid": "Q159144",
+   "why": "coords 0.37 km",
+   "name": "Europa-Park"
+  },
+  "phantasialand": {
+   "qid": "Q819530",
+   "why": "coords 0.06 km",
+   "name": "Phantasialand"
+  },
+  "tivoli-gardens": {
+   "qid": "Q110289",
+   "why": "coords 0.06 km",
+   "name": "Tivoli Gardens"
+  },
+  "artis": {
+   "qid": "Q713124",
+   "why": "coords 0.02 km",
+   "name": "ARTIS"
+  },
+  "pairi-daiza": {
+   "qid": "Q2154395",
+   "why": "coords 0.06 km",
+   "name": "Pairi Daiza"
+  },
+  "atomium": {
+   "qid": "Q180901",
+   "why": "coords 0.01 km",
+   "name": "Atomium"
+  },
+  "rulantica": {
+   "qid": "Q51162550",
+   "why": "coords 0.09 km",
+   "name": "Rulantica"
+  },
+  "prince-william-county-public-schools": {
+   "qid": "Q7244292",
+   "why": "organisation: exact name + country",
+   "name": "Prince William County Public Schools"
+  },
+  "boulder-valley-school-district": {
+   "qid": "Q4949604",
+   "why": "organisation: exact name + country",
+   "name": "Boulder Valley School District"
+  },
+  "federal-court-of-australia-court-premises": {
+   "qid": "Q1400030",
+   "why": "organisation: exact name + country",
+   "name": "Federal Court of Australia (court premises)"
+  },
+  "mayo-clinic": {
+   "qid": "Q1130172",
+   "why": "organisation: exact name + country",
+   "name": "Mayo Clinic"
+  },
+  "melbourne-cricket-ground-mcg": {
+   "qid": "Q330136",
+   "why": "coords 0.02 km",
+   "name": "Melbourne Cricket Ground (MCG)"
+  },
+  "johan-cruijff-arena": {
+   "qid": "Q207109",
+   "why": "coords 0.06 km",
+   "name": "Johan Cruijff ArenA"
+  },
+  "pride-park-stadium-derby-county": {
+   "qid": "Q201612",
+   "why": "coords 0.01 km",
+   "name": "Pride Park Stadium (Derby County)"
+  },
+  "germany-drones-near-airfields-and-airports": {
+   "qid": "Q183",
+   "why": "admin area",
+   "name": "Germany (drones near airfields and airports)"
+  },
+  "austria-drones-near-airfields-and-heliports": {
+   "qid": "Q40",
+   "why": "admin area",
+   "name": "Austria (drones near airfields and heliports)"
+  },
+  "sweden-drones-near-airports": {
+   "qid": "Q34",
+   "why": "admin area",
+   "name": "Sweden (drones near airports)"
+  },
+  "italy-drone-uas-geographical-zones-near-airports": {
+   "qid": "Q38",
+   "why": "admin area",
+   "name": "Italy (drone UAS geographical zones near airports)"
+  },
+  "finland-drones-near-airports": {
+   "qid": "Q33",
+   "why": "admin area",
+   "name": "Finland (drones near airports)"
+  },
+  "norway-drones-near-airports": {
+   "qid": "Q20",
+   "why": "admin area",
+   "name": "Norway (drones near airports)"
+  },
+  "portugal-drones-near-aerodromes": {
+   "qid": "Q45",
+   "why": "admin area",
+   "name": "Portugal (drones near aerodromes)"
+  },
+  "poland-drone-geographical-zones-around-airports": {
+   "qid": "Q36",
+   "why": "admin area",
+   "name": "Poland (drone geographical zones around airports)"
+  },
+  "china-drone-controlled-airspace-around-airports": {
+   "qid": "Q148",
+   "why": "admin area",
+   "name": "China (drone controlled airspace around airports)"
+  },
+  "indonesia-drones-near-airports": {
+   "qid": "Q252",
+   "why": "admin area",
+   "name": "Indonesia (drones near airports)"
+  },
+  "south-korea-drone-flight-approval-areas": {
+   "qid": "Q884",
+   "why": "admin area",
+   "name": "South Korea (drone flight approval areas)"
+  },
+  "shanghai-disneyland": {
+   "qid": "Q865312",
+   "why": "coords 0.26 km",
+   "name": "Shanghai Disneyland"
+  },
+  "universal-studios-japan": {
+   "qid": "Q1375103",
+   "why": "coords 0.12 km",
+   "name": "Universal Studios Japan"
+  },
+  "allianz-arena-munich": {
+   "qid": "Q127429",
+   "why": "coords 0.08 km",
+   "name": "Allianz Arena, Munich"
+  },
+  "lambeau-field-green-bay": {
+   "qid": "Q860790",
+   "why": "coords 0.05 km",
+   "name": "Lambeau Field, Green Bay"
+  },
+  "sydney-opera-house": {
+   "qid": "Q45178",
+   "why": "coords 0.03 km",
+   "name": "Sydney Opera House"
+  },
+  "cn-tower-toronto": {
+   "qid": "Q134883",
+   "why": "coords 0.02 km",
+   "name": "CN Tower, Toronto"
+  },
+  "space-needle-seattle": {
+   "qid": "Q5317",
+   "why": "coords 0.02 km",
+   "name": "Space Needle, Seattle"
+  },
+  "golden-gate-bridge": {
+   "qid": "Q44440",
+   "why": "coords 0.34 km",
+   "name": "Golden Gate Bridge"
+  },
+  "table-mountain-aerial-cableway-cape-town": {
+   "qid": "Q7673149",
+   "why": "coords 0.83 km",
+   "name": "Table Mountain Aerial Cableway, Cape Town"
+  },
+  "cologne-cathedral": {
+   "qid": "Q4176",
+   "why": "coords 0.02 km",
+   "name": "Cologne Cathedral"
+  },
+  "grand-egyptian-museum-giza": {
+   "qid": "Q2583681",
+   "why": "coords 0.12 km",
+   "name": "Grand Egyptian Museum, Giza"
+  },
+  "randwick-city-council-sydney-smart-glasses-resolution": {
+   "qid": "Q56477556",
+   "why": "organisation: exact name + country",
+   "name": "Randwick City Council (Sydney): smart glasses resolution"
+  },
+  "accor-stadium-sydney-olympic-park": {
+   "qid": "Q295886",
+   "why": "coords 0.01 km",
+   "name": "Accor Stadium (Sydney Olympic Park)"
+  },
+  "commbank-stadium-parramatta": {
+   "qid": "Q28003839",
+   "why": "coords 0.12 km",
+   "name": "CommBank Stadium (Parramatta)"
+  },
+  "six-flags-fiesta-texas": {
+   "qid": "Q2521644",
+   "why": "coords 0.06 km",
+   "name": "Six Flags Fiesta Texas"
+  },
+  "six-flags-magic-mountain": {
+   "qid": "Q1515080",
+   "why": "coords 0.14 km",
+   "name": "Six Flags Magic Mountain"
+  },
+  "six-flags-great-adventure": {
+   "qid": "Q1064760",
+   "why": "coords 0.38 km",
+   "name": "Six Flags Great Adventure"
+  },
+  "six-flags-great-america": {
+   "qid": "Q611275",
+   "why": "coords 0.08 km",
+   "name": "Six Flags Great America"
+  },
+  "six-flags-new-england": {
+   "qid": "Q846548",
+   "why": "coords 0.23 km",
+   "name": "Six Flags New England"
+  },
+  "six-flags-over-georgia": {
+   "qid": "Q2403850",
+   "why": "coords 0.10 km",
+   "name": "Six Flags Over Georgia"
+  },
+  "six-flags-discovery-kingdom": {
+   "qid": "Q2001885",
+   "why": "coords 0.35 km",
+   "name": "Six Flags Discovery Kingdom"
+  },
+  "six-flags-darien-lake": {
+   "qid": "Q3016111",
+   "why": "coords 0.46 km",
+   "name": "Six Flags Darien Lake"
+  },
+  "six-flags-over-texas": {
+   "qid": "Q2074361",
+   "why": "coords 0.17 km",
+   "name": "Six Flags Over Texas"
+  },
+  "florida-drones-critical-infrastructure-and-schools-s-330-41": {
+   "qid": "Q812",
+   "why": "admin area",
+   "name": "Florida: drones over critical infrastructure and schools (s. 330.41, F.S.)"
+  },
+  "arizona-unlawful-drone-operation-a-r-s-13-3729": {
+   "qid": "Q816",
+   "why": "admin area",
+   "name": "Arizona: unlawful drone operation near critical facilities, ticketed events and schools (A.R.S. 13-3729)"
+  },
+  "tulane-university-drones-on-university-property": {
+   "qid": "Q1193547",
+   "why": "coords 0.06 km",
+   "name": "Tulane University (drones on university property)"
+  },
+  "east-tennessee-state-university-drone-operations": {
+   "qid": "Q634669",
+   "why": "coords 0.10 km",
+   "name": "East Tennessee State University (drone operations)"
+  },
+  "london-school-of-economics-teaching-rooms": {
+   "qid": "Q174570",
+   "why": "coords 0.08 km",
+   "name": "London School of Economics (teaching rooms)"
+  },
+  "university-of-st-andrews-learning-environments": {
+   "qid": "Q216273",
+   "why": "coords 1.17 km",
+   "name": "University of St Andrews (learning environments)"
+  },
+  "university-of-glasgow-recording-of-teaching": {
+   "qid": "Q192775",
+   "why": "coords 0.07 km",
+   "name": "University of Glasgow (recording of teaching)"
+  },
+  "university-of-aberdeen-drones-on-university-grounds": {
+   "qid": "Q270532",
+   "why": "coords 0.12 km",
+   "name": "University of Aberdeen (drones on university grounds)"
+  },
+  "middlesbrough-theatre": {
+   "qid": "Q6841862",
+   "why": "coords 0.00 km",
+   "name": "Middlesbrough Theatre"
+  },
+  "millerntor-stadion-fc-st-pauli-hamburg": {
+   "qid": "Q339572",
+   "why": "coords 0.01 km",
+   "name": "Millerntor-Stadion (FC St. Pauli, Hamburg)"
+  },
+  "marvel-stadium-melbourne": {
+   "qid": "Q917998",
+   "why": "coords 0.02 km",
+   "name": "Marvel Stadium (Melbourne)"
+  },
+  "university-of-melbourne-wearable-devices": {
+   "qid": "Q319078",
+   "why": "coords 0.04 km",
+   "name": "University of Melbourne (wearable devices)"
+  },
+  "university-of-queensland-recording-of-teaching": {
+   "qid": "Q866012",
+   "why": "coords 0.21 km",
+   "name": "University of Queensland (recording of teaching)"
+  },
+  "sutherland-shire-council-facilities-smart-glasses": {
+   "qid": "Q56477617",
+   "why": "organisation: exact name + country",
+   "name": "Sutherland Shire Council facilities (smart glasses and recording)"
+  },
+  "rod-laver-arena-melbourne-park-conditions-of-entry": {
+   "qid": "Q222878",
+   "why": "coords 0.01 km",
+   "name": "Rod Laver Arena, Melbourne Park (conditions of entry)"
+  },
+  "michelob-ultra-arena-mandalay-bay-las-vegas": {
+   "qid": "Q1888848",
+   "why": "coords 0.01 km",
+   "name": "Michelob ULTRA Arena, Mandalay Bay, Las Vegas"
+  },
+  "dolby-live-park-mgm-las-vegas": {
+   "qid": "Q62090853",
+   "why": "coords 0.08 km",
+   "name": "Dolby Live, Park MGM, Las Vegas"
+  },
+  "t-mobile-arena-las-vegas": {
+   "qid": "Q3338973",
+   "why": "coords 0.03 km",
+   "name": "T-Mobile Arena, Las Vegas"
+  },
+  "bg-klinikum-hamburg-house-rules": {
+   "qid": "Q828953",
+   "why": "coords 0.04 km",
+   "name": "BG Klinikum Hamburg (house rules)"
+  },
+  "doone-kennedy-hobart-aquatic-centre": {
+   "qid": "Q5874651",
+   "why": "coords 0.02 km",
+   "name": "Doone Kennedy Hobart Aquatic Centre"
+  },
+  "junushoff-wageningen": {
+   "qid": "Q35100345",
+   "why": "coords 0.10 km",
+   "name": "Junushoff (Wageningen)"
+  },
+  "heerenstraat-theater-wageningen": {
+   "qid": "Q38241506",
+   "why": "coords 0.00 km",
+   "name": "Heerenstraat Theater (Wageningen)"
+  },
+  "belmonte-arboretum-wageningen": {
+   "qid": "Q2332962",
+   "why": "coords 0.05 km",
+   "name": "Belmonte Arboretum (Wageningen)"
+  },
+  "beeldengalerij-het-depot-wageningen": {
+   "qid": "Q21004657",
+   "why": "coords 0.06 km",
+   "name": "Beeldengalerij Het Depot (Wageningen)"
+  },
+  "state-farm-arena-atlanta": {
+   "qid": "Q1123297",
+   "why": "coords 0.02 km",
+   "name": "State Farm Arena, Atlanta"
+  },
+  "united-center-chicago": {
+   "qid": "Q639975",
+   "why": "coords 0.01 km",
+   "name": "United Center, Chicago"
+  },
+  "parliament-house-canberra-chamber-public-galleries": {
+   "qid": "Q1858105",
+   "why": "coords 0.06 km",
+   "name": "Parliament House, Canberra (Chamber public galleries)"
+  },
+  "sofi-stadium-inglewood": {
+   "qid": "Q19520501",
+   "why": "coords 0.35 km",
+   "name": "SoFi Stadium, Inglewood (Super Bowl LXI venue)"
+  },
+  "allegiant-stadium-las-vegas": {
+   "qid": "Q27768421",
+   "why": "coords 0.03 km",
+   "name": "Allegiant Stadium, Las Vegas (2027 CFP National Championship venue)"
+  },
+  "hard-rock-stadium-miami-gardens": {
+   "qid": "Q864339",
+   "why": "coords 0.02 km",
+   "name": "Hard Rock Stadium, Miami Gardens"
+  },
+  "daytona-international-speedway": {
+   "qid": "Q1179250",
+   "why": "coords 0.19 km",
+   "name": "Daytona International Speedway"
+  },
+  "scottish-parliament-visitor-behaviour-policy": {
+   "qid": "Q206171",
+   "why": "coords 0.06 km",
+   "name": "Scottish Parliament, Holyrood (visitor behaviour policy)"
+  },
+  "court-of-justice-of-the-european-union-visitors": {
+   "qid": "Q4951",
+   "why": "coords 0.16 km",
+   "name": "Court of Justice of the European Union, Luxembourg (visitors' rules)"
+  },
+  "european-court-of-human-rights-public-hearings": {
+   "qid": "Q122880",
+   "why": "coords 0.01 km",
+   "name": "European Court of Human Rights, Strasbourg (public hearings)"
+  },
+  "international-criminal-court-visitors": {
+   "qid": "Q47488",
+   "why": "coords 0.02 km",
+   "name": "International Criminal Court, The Hague (visitors and courtroom gallery)"
+  },
+  "international-court-of-justice-attending-a-hearing": {
+   "qid": "Q7801",
+   "why": "coords 0.03 km",
+   "name": "International Court of Justice, Peace Palace (attending a hearing)"
+  },
+  "supreme-court-of-the-united-kingdom-visitors": {
+   "qid": "Q1122261",
+   "why": "coords 0.02 km",
+   "name": "Supreme Court of the United Kingdom (visitors and courtrooms)"
+  },
+  "supreme-court-of-the-united-states-visitors": {
+   "qid": "Q11201",
+   "why": "coords 0.00 km",
+   "name": "Supreme Court of the United States (courtroom and grounds)"
+  },
+  "austrian-parliament-internal-rules": {
+   "qid": "Q4817650",
+   "why": "coords 0.05 km",
+   "name": "Austrian Parliament, Vienna (Internal Rules for the Parliament Buildings)"
+  },
+  "sydney-cricket-ground-conditions-of-entry": {
+   "qid": "Q856393",
+   "why": "coords 0.03 km",
+   "name": "Sydney Cricket Ground (Venues NSW conditions of entry)"
+  },
+  "kensington-palace-photography-and-filming": {
+   "qid": "Q207385",
+   "why": "coords 0.05 km",
+   "name": "Kensington Palace (photography and filming)"
+  },
+  "national-trust-photography-and-filming-policy": {
+   "qid": "Q333515",
+   "why": "organisation: exact name + country",
+   "name": "National Trust (photography and filming at its places)"
+  },
+  "cadw-scheduled-monuments-drone-policy": {
+   "qid": "Q1025341",
+   "why": "organisation: exact name + country",
+   "name": "Cadw (drones at scheduled monuments in Wales)"
+  },
+  "frankston-city-council-smart-glasses-review": {
+   "qid": "Q132472668",
+   "why": "organisation: exact name + country",
+   "name": "Frankston City Council (smart glasses review: leisure facilities, childcare centres)"
+  },
+  "hampton-court-palace-photography-and-drones": {
+   "qid": "Q205666",
+   "why": "coords 0.03 km",
+   "name": "Hampton Court Palace (photography, filming and drones)"
+  },
+  "southbank-centre-london": {
+   "qid": "Q2339207",
+   "why": "coords 0.05 km",
+   "name": "Southbank Centre, London (photography and filming)"
+  },
+  "beijing-drone-flight-possession-and-carriage-ban-2026": {
+   "qid": "Q956",
+   "why": "admin area",
+   "name": "Beijing (drone flight, possession and carriage ban)"
+  },
+  "tianjin-whole-city-drone-controlled-airspace": {
+   "qid": "Q11736",
+   "why": "admin area",
+   "name": "Tianjin (whole city is drone controlled airspace)"
+  },
+  "shanghai-drone-controlled-airspace-outside-suitable-zones": {
+   "qid": "Q8686",
+   "why": "admin area",
+   "name": "Shanghai (drone controlled airspace outside the designated suitable zones)"
+  },
+  "hangzhou-xiaoshan-international-airport-clearance-protection-drones": {
+   "qid": "Q1197691",
+   "why": "coords 0.97 km",
+   "name": "Hangzhou Xiaoshan International Airport (clearance protection and drone approval)"
+  },
+  "china-civil-drone-real-name-registration-and-activation": {
+   "qid": "Q148",
+   "why": "admin area",
+   "name": "China (civil drone real-name registration and activation)"
+  },
+  "national-museum-of-china-beijing": {
+   "qid": "Q1074318",
+   "why": "coords 0.04 km",
+   "name": "National Museum of China (Beijing)"
+  },
+  "shanghai-museum": {
+   "qid": "Q1051293",
+   "why": "coords 0.04 km",
+   "name": "Shanghai Museum"
+  },
+  "capital-museum-beijing": {
+   "qid": "Q1189666",
+   "why": "coords 0.01 km",
+   "name": "Capital Museum (Beijing)"
+  },
+  "mogao-caves-dunhuang-academy": {
+   "qid": "Q43286",
+   "why": "coords 0.01 km",
+   "name": "Mogao Caves (Dunhuang Academy)"
+  },
+  "legoland-billund": {
+   "qid": "Q1063513",
+   "why": "coords 0.06 km",
+   "name": "LEGOLAND Billund"
+  },
+  "legoland-florida-resort": {
+   "qid": "Q646122",
+   "why": "coords 0.38 km",
+   "name": "LEGOLAND Florida Resort"
+  },
+  "heathrow-airport-drone-flight-restriction-zone": {
+   "qid": "Q8691",
+   "why": "coords 1.10 km",
+   "name": "Heathrow Airport (drone flight restriction zone)"
+  },
+  "london-gatwick-airport-5-km-drone-restricted-zone": {
+   "qid": "Q8703",
+   "why": "coords 0.94 km",
+   "name": "London Gatwick Airport (5 km drone restricted zone)"
+  },
+  "library-of-congress-washington-photography-rules": {
+   "qid": "Q131454",
+   "why": "coords 0.01 km",
+   "name": "Library of Congress (Thomas Jefferson Building), Washington"
+  },
+  "shakespeares-globe-london": {
+   "qid": "Q7725501",
+   "why": "coords 0.00 km",
+   "name": "Shakespeare's Globe, London"
+  },
+  "kennedy-space-center-visitor-complex": {
+   "qid": "Q6389687",
+   "why": "coords 0.11 km",
+   "name": "Kennedy Space Center Visitor Complex"
+  },
+  "warner-bros-studio-tour-london": {
+   "qid": "Q27924395",
+   "why": "coords 0.06 km",
+   "name": "Warner Bros. Studio Tour London"
+  },
+  "edinburgh-zoo-rzss": {
+   "qid": "Q1284778",
+   "why": "coords 0.19 km",
+   "name": "Edinburgh Zoo (Royal Zoological Society of Scotland)"
+  },
+  "alton-towers-resort": {
+   "qid": "Q443909",
+   "why": "coords 0.38 km",
+   "name": "Alton Towers Resort"
+  },
+  "windsor-castle": {
+   "qid": "Q42646",
+   "why": "coords 0.03 km",
+   "name": "Windsor Castle"
+  },
+  "chester-zoo": {
+   "qid": "Q3139243",
+   "why": "coords 0.09 km",
+   "name": "Chester Zoo"
+  },
+  "royal-albert-hall-london": {
+   "qid": "Q193639",
+   "why": "coords 0.01 km",
+   "name": "Royal Albert Hall, London"
+  },
+  "madame-tussauds-london": {
+   "qid": "Q2900180",
+   "why": "coords 0.00 km",
+   "name": "Madame Tussauds London"
+  }
+ },
+ "skipped": {
+  "u-s-district-court-for-the-district-of-maryland": "no search hit",
+  "philadelphia-first-judicial-district-courthouses": "no search hit",
+  "u-s-district-court-for-the-western-district-of-wisconsin": "no search hit",
+  "u-s-district-court-for-the-middle-district-of-florida": "no search hit",
+  "royal-caribbean-ships-onboard-zones": "no search hit",
+  "u-s-immigration-and-customs-enforcement-workplaces": "entry covers several places",
+  "courts-and-tribunals-of-england-and-wales-hmcts": "entry covers several places",
+  "atg-theatres-uk": "no search hit",
+  "jeremy-king-restaurants-london": "no search hit",
+  "western-australia-public-schools": "no search hit",
+  "city-of-sydney-pools": "no search hit",
+  "yarra-city-council-pools-gyms-playgrounds-and-childcare": "entry covers several places",
+  "brisbane-city-council-public-pools": "no search hit",
+  "early-childhood-education-and-care-services-australia-staff": "entry covers several places",
+  "victoria-schools-students": "no confident match (country AU vs ['GB'])",
+  "victoria-government-schools-adults-and-visitors": "no search hit",
+  "city-of-canterbury-bankstown-leisure-and-aquatic-centres": "entry covers several places",
+  "oslo-municipal-schools": "no search hit",
+  "canadian-department-of-national-defence-caf-secure-zones": "no search hit",
+  "courts-service-of-ireland-court-buildings": "no search hit",
+  "bd-gyms-5-gyms-dublin-and-laois": "no search hit",
+  "flyefit-22-gyms-in-dublin-cork-and-galway": "no search hit",
+  "west-wood-club-6-dublin-clubs": "no confident match (country IE vs [])",
+  "westminster-abbey": "ambiguous: Q5933, Q3329769",
+  "yosemite-national-park": "no confident match (coords 10.9 km > 5 km; name)",
+  "yellowstone-national-park": "no confident match (coords 5.3 km > 5 km; country US vs []; name)",
+  "zion-national-park": "no confident match (coords 13.4 km > 5 km; name)",
+  "walt-disney-world-theme-park-airspace-faa-tfr-fdc-4-3634": "no search hit",
+  "disneyland-theme-park-airspace-faa-tfr-fdc-4-3635": "no search hit",
+  "richmond-park-flying-field": "no search hit",
+  "central-london-royal-parks-hyde-park-kensington-gardens-st-j": "no search hit",
+  "english-heritage-sites": "no search hit",
+  "national-trust-land-and-properties": "entry covers several places",
+  "machu-picchu-llaqta-historic-sanctuary": "ambiguous: Q676203, Q45776914",
+  "santa-monica-sidewalks": "no confident match (country US vs ['BR']; country US vs ['MX']; country US vs ['PH'])",
+  "glendale-ca-public-rights-of-way": "ambiguous: Q485716, Q51682, Q2709188, Q5568334",
+  "west-hollywood": "ambiguous: Q846421, Q7985407",
+  "district-of-columbia-sidewalks-state-delivery-robot-law": "ambiguous: Q61, Q3551781",
+  "indiana-sidewalks-state-delivery-robot-law": "ambiguous: Q1415, Q1184769",
+  "louisiana-sidewalks-state-delivery-robot-law": "ambiguous: Q1588, Q773345",
+  "nevada-sidewalks-state-delivery-robot-law": "ambiguous: Q1227, Q959584",
+  "washington-sidewalks-state-delivery-robot-law": "ambiguous: Q1223, Q1026008, Q61",
+  "los-angeles-delivery-robot-permit-pilot": "no search hit",
+  "fremont-ca-doordash-robot-encroachment-permit": "no search hit",
+  "concord-ca-delivery-robot-encroachment-permits": "no search hit",
+  "the-grand-palace-and-wat-phra-kaew-temple-of-the-emerald-bud": "no search hit",
+  "phu-phan-rajaniwet-palace-sakon-nakhon": "no search hit",
+  "thaksin-rajaniwet-palace-narathiwat": "no search hit",
+  "suvarnabhumi-airport-9-km-drone-zone": "no search hit",
+  "don-mueang-international-airport-9-km-drone-zone": "no search hit",
+  "phuket-international-airport-9-km-drone-zone": "no search hit",
+  "chiang-mai-international-airport-9-km-drone-zone": "no search hit",
+  "krabi-international-airport-9-km-drone-zone": "no search hit",
+  "samui-airport-9-km-drone-zone": "no search hit",
+  "hat-yai-international-airport-9-km-drone-zone": "no search hit",
+  "u-tapao-international-airport-9-km-drone-zone": "no search hit",
+  "mae-fah-luangchiang-rai-international-airport-9-km-drone-zon": "no search hit",
+  "khon-kaen-airport-9-km-drone-zone": "no search hit",
+  "buri-ram-airport-9-km-drone-zone": "no search hit",
+  "lampang-airport-9-km-drone-zone": "no search hit",
+  "loei-airport-9-km-drone-zone": "no search hit",
+  "chumphon-airport-9-km-drone-zone": "no search hit",
+  "lop-buri-khok-kathiam-aerodrome-9-km-drone-zone": "no search hit",
+  "thai-national-parks-dnp": "no search hit",
+  "khao-yai-national-park": "no confident match (coords 14.9 km > 5 km)",
+  "nam-tok-chet-sao-noi-national-park": "no search hit",
+  "khao-laem-yamu-ko-samet-national-park": "no search hit",
+  "erawan-national-park": "no confident match (coords 6.4 km > 5 km)",
+  "prime-minister-s-office-kantei-drone-act-zone": "no confident match (country JP vs ['FI']; country JP vs ['HU']; country JP vs ['IL'])",
+  "imperial-palace-tokyo-drone-act-zone": "no confident match (country JP vs ['BR']; country JP vs ['CN']; country JP vs ['FR'])",
+  "haneda-airport-airspace-drones": "no search hit",
+  "narita-international-airport-airspace-drones": "no search hit",
+  "kansai-international-airport-airspace-drones": "no search hit",
+  "new-chitose-airport-airspace-drones": "no search hit",
+  "chubu-centrair-international-airport-airspace-drones": "no search hit",
+  "osaka-international-airport-itami-airspace-drones": "no search hit",
+  "fukuoka-airport-airspace-drones": "no search hit",
+  "naha-airport-airspace-drones": "no search hit",
+  "tokyo-metropolitan-parks": "no search hit",
+  "kosode-koji-private-lane-gion-kyoto": "no search hit",
+  "singapore-changi-airport-5-km-drone-zone": "no search hit",
+  "seletar-airport-5-km-drone-zone": "no search hit",
+  "paya-lebar-air-base-5-km-drone-zone": "no search hit",
+  "tengah-air-base-5-km-drone-zone": "no search hit",
+  "sembawang-air-base-5-km-drone-zone": "no search hit",
+  "gwangnaru-hangang-drone-park-seoul": "no search hit",
+  "hangang-parks-seoul-drones": "no search hit",
+  "gimpo-international-airport-control-zone-seoul": "no search hit",
+  "angkor-archaeological-park": "no search hit",
+  "rijksmuseum": "ambiguous: Q190804, Q111291263",
+  "uk-aerodrome-flight-restriction-zones": "no search hit",
+  "uluru-kata-tjuta-national-park": "no confident match (coords 5.8 km > 5 km; country AU vs []; name)",
+  "nsw-national-parks-and-reserves-npws": "entry covers several places",
+  "new-zealand-public-conservation-land-doc": "no search hit",
+  "parks-canada-places-all-national-parks-and-sites": "no search hit",
+  "u-s-national-park-system-default": "no search hit",
+  "portland-or-places-of-public-accommodation": "no search hit",
+  "taiwan-drone-zones-around-airports": "ambiguous: Q865, Q22502",
+  "british-museum": "ambiguous: Q6373, Q450810",
+  "victoria-and-albert-museum-v-a": "entry covers several places",
+  "historic-environment-scotland-sites": "no search hit",
+  "edinburgh-castle": "ambiguous: Q212065, Q31118002",
+  "royal-opera-house-covent-garden": "ambiguous: Q55018, Q113069937",
+  "centre-pompidou": "ambiguous: Q178065, Q1895953",
+  "paris-opera-palais-garnier-and-opera-bastille": "ambiguous: Q283339, Q30742602, Q187840",
+  "alhambra-and-generalife": "entry covers several places",
+  "park-guell": "ambiguous: Q212867, Q11938096",
+  "patrimonio-nacional-palaces-and-royal-sites": "entry covers several places",
+  "uffizi-galleries": "no confident match (no coordinates on Wikidata)",
+  "pompeii-archaeological-park": "no search hit",
+  "teatro-alla-scala": "ambiguous: Q5471, Q135671871",
+  "kunsthistorisches-museum-vienna": "no search hit",
+  "belvedere": "ambiguous: Q303139, Q211818",
+  "whitney-museum-of-american-art": "ambiguous: Q639791, Q9049779, Q106843470",
+  "statue-of-liberty-national-monument-and-ellis-island": "entry covers several places",
+  "united-states-capitol-grounds": "no search hit",
+  "gardens-by-the-bay": "ambiguous: Q630135, Q5522477",
+  "m-museum-hong-kong": "no search hit",
+  "auschwitz-birkenau-state-museum": "no confident match (coords 2.1 km > 2 km)",
+  "inah-archaeological-zones-and-museums": "entry covers several places",
+  "smithsonian-institution-museums-and-gardens": "entry covers several places",
+  "art-institute-of-chicago": "ambiguous: Q239303, Q7432601",
+  "domus-aurea-parco-archeologico-del-colosseo": "ambiguous: Q622438, Q21328958",
+  "chateau-de-chillon": "ambiguous: Q372647, Q27489731",
+  "gyeongbokgung": "ambiguous: Q482485, Q79971",
+  "jongmyo-shrine": "no search hit",
+  "joseon-royal-tombs": "no search hit",
+  "musee-d-orsay": "ambiguous: Q23402, Q15260427, Q86252387, Q56703853, Q60291651, Q2698691",
+  "south-african-national-parks-sanparks": "ambiguous: Q108353496, Q1364273",
+  "kruger-national-park": "no confident match (coords 8.7 km > 5 km; country ZA vs []; disambiguation/list/category)",
+  "southern-branch-of-the-national-palace-museum": "ambiguous: Q10927084, Q126707516",
+  "norwegian-museum-of-science-and-technology-norsk-teknisk-mus": "entry covers several places",
+  "groningen-cultural-sector-smart-glasses-house-rule-ban": "no search hit",
+  "club-guy-roni": "no confident match (no coordinates on Wikidata)",
+  "de-noorderlingen": "no confident match (no coordinates on Wikidata)",
+  "domies-toen": "no confident match (no coordinates on Wikidata)",
+  "em2-groningen": "no search hit",
+  "grand-theatre-groningen": "no search hit",
+  "het-houten-huis": "no search hit",
+  "nite-groningen": "no search hit",
+  "noorderlicht": "no confident match (coords 133.8 km > 2 km; coords 138.4 km > 2 km; coords 162.8 km > 2 km)",
+  "noordstaat": "no search hit",
+  "np3": "no confident match (country NL vs []; name)",
+  "sign-groningen": "no search hit",
+  "spot-groningen": "no confident match (no coordinates on Wikidata)",
+  "stichting-oude-groninger-kerken": "no confident match (entry has no coordinates)",
+  "theater-de-steeg": "no search hit",
+  "tumult-groningen": "no search hit",
+  "vera-groningen": "no search hit",
+  "zummerbuhne": "no confident match (no coordinates on Wikidata)",
+  "musis-stadstheater-arnhem": "no search hit",
+  "u-s-district-court-for-the-northern-district-of-illinois": "no search hit",
+  "u-s-district-court-for-the-southern-district-of-iowa": "no search hit",
+  "u-s-district-court-for-the-northern-district-of-mississippi": "no search hit",
+  "u-s-district-court-for-the-southern-district-of-mississippi": "no search hit",
+  "u-s-district-court-for-the-middle-district-of-georgia": "no search hit",
+  "u-s-district-court-for-the-district-of-minnesota": "no search hit",
+  "u-s-district-court-for-the-district-of-south-carolina": "no search hit",
+  "u-s-district-court-for-the-northern-district-of-california": "no search hit",
+  "cleveland-museum-of-art": "ambiguous: Q657415, Q130255573",
+  "california-state-parks-default": "ambiguous: Q2933976, Q122905544, Q137915827",
+  "wembley-stadium": "ambiguous: Q43279, Q128468, Q2587124",
+  "tokyo-skytree": "ambiguous: Q57965, Q900250",
+  "old-trafford": "ambiguous: Q83457, Q1455478, Q1572215, Q7085320",
+  "u-s-district-court-for-the-district-of-arizona": "no search hit",
+  "yankee-stadium": "ambiguous: Q753529, Q675214",
+  "busch-stadium": "ambiguous: Q253546, Q1017286",
+  "fifth-third-park": "no confident match (coords 827.8 km > 2 km)",
+  "target-field": "ambiguous: Q5326847, Q1156635",
+  "sandwell-and-west-birmingham-nhs-trust": "entry covers several places",
+  "community-memorial-hospitals": "no search hit",
+  "larkin-health": "no confident match (name)",
+  "concertgebouw": "ambiguous: Q849957, Q111307976",
+  "berliner-philharmonie": "ambiguous: Q32653910, Q23767065",
+  "vienna-state-opera": "no confident match (country AT vs []; name)",
+  "efteling": "ambiguous: Q733234, Q2936629",
+  "keukenhof": "ambiguous: Q18769666, Q19299663",
+  "madurodam": "ambiguous: Q66763399, Q747322",
+  "macao-casinos": "no search hit",
+  "singapore-court-buildings-judiciary": "no search hit",
+  "hong-kong-court-premises-judiciary": "no confident match (name)",
+  "ontario-superior-court-of-justice-courthouses": "no search hit",
+  "scottish-courts-and-tribunals-scts": "entry covers several places",
+  "montgomery-county-judicial-facilities-pennsylvania": "no search hit",
+  "adams-county-judicial-facilities-pennsylvania": "no search hit",
+  "illinois-state-courthouses": "no search hit",
+  "asklepios-hospitals": "no search hit",
+  "nhs-university-hospitals-of-liverpool-group": "no search hit",
+  "tokyo-dome-city": "ambiguous: Q564554, Q733748",
+  "switzerland-drones-near-aerodromes": "ambiguous: Q39, Q435583",
+  "netherlands-drone-no-fly-zones": "ambiguous: Q55, Q29999, Q774783",
+  "denmark-drones-near-airfields": "ambiguous: Q35, Q756617",
+  "inner-west-council-premises": "ambiguous: Q56477648, Q24067070",
+  "inner-west-council-aquatic-and-recreation-centres": "entry covers several places",
+  "inner-west-council-area-filming-and-photography-permits": "no search hit",
+  "inner-west-council-parks-drones-and-model-aircraft": "entry covers several places",
+  "walt-disney-world-resort-property-rules": "no confident match (coords 6.1 km > 2 km)",
+  "disneyland-resort-anaheim-property-rules": "ambiguous: Q1229066, Q181185",
+  "hong-kong-disneyland": "no confident match (country HK vs ['CN']; name)",
+  "tokyo-disneyland-and-tokyo-disneysea": "entry covers several places",
+  "ocean-park-hong-kong": "no confident match (country HK vs ['CN'])",
+  "teamlab-planets-tokyo": "no confident match (name)",
+  "anfield-liverpool": "ambiguous: Q769186, Q45671, Q4761787",
+  "madison-square-garden-new-york": "ambiguous: Q186125, Q6728098, Q9026714, Q3754550, Q5522338",
+  "sydney-harbour-bridgeclimb": "no search hit",
+  "empire-state-building-observation-decks": "no search hit",
+  "christ-the-redeemer-sanctuary-corcovado-rio-de-janeiro": "no search hit",
+  "petra-archaeological-park": "no search hit",
+  "milan-cathedral-duomo-di-milano-complex": "no search hit",
+  "piazza-dei-miracoli-monuments-pisa-leaning-tower-and-cathedr": "no search hit",
+  "heathrow-airport-flight-restriction-zone": "no search hit",
+  "uk-parliament-westminster-estate-visitor-security": "no confident match (name; no coordinates on Wikidata)",
+  "united-kingdom-drone-and-model-aircraft-code-caa": "no search hit",
+  "australia-recreational-drone-safety-rules-casa": "no search hit",
+  "veltins-arena-gelsenkirchen": "ambiguous: Q150961, Q136235844",
+  "delaware-unlawful-use-of-drones-11-del-c-1334": "ambiguous: Q1393, Q986183",
+  "nevada-drones-critical-facilities-and-airports-nrs-493-109": "ambiguous: Q1227, Q959584",
+  "oregon-state-parks-and-ocean-shore-drones": "entry covers several places",
+  "maine-state-parks-and-historic-sites-drones": "entry covers several places",
+  "vermont-state-parks-and-forests-drones": "entry covers several places",
+  "new-york-state-parks-and-historic-sites-aircraft-permits": "entry covers several places",
+  "university-of-oklahoma-drones-on-university-property": "ambiguous: Q640652, Q116712628",
+  "university-of-the-incarnate-word-drones-on-university-proper": "no confident match (coords 3.7 km > 2 km; name)",
+  "university-of-chicago-graham-school-classrooms": "no search hit",
+  "assembly-festival-and-assembly-theatre-venues": "entry covers several places",
+  "knot-springs-portland-oregon": "no search hit",
+  "hartpury-university-and-college-teaching-and-recording": "entry covers several places",
+  "sohoplace-theatre-london": "no search hit",
+  "u-s-district-court-for-the-central-district-of-california": "no search hit",
+  "new-york-city-parks-aviation-and-model-aircraft": "no confident match (disambiguation/list/category; name)",
+  "u-s-court-of-appeals-for-the-fourth-circuit-richmond": "no search hit",
+  "u-s-district-court-for-the-district-of-colorado": "no search hit",
+  "lehigh-county-courthouses-31st-judicial-district-pennsylvania": "entry covers several places",
+  "equinox-clubs-member-policies": "no search hit",
+  "anytime-fitness-south-africa-club-rules": "no search hit",
+  "parkes-shire-council-facilities-smart-glasses-proposed": "no confident match (org coord 39 km)",
+  "wageningen-cultural-sector-camera-glasses-ban": "no search hit",
+  "stadsmuseum-de-casteelse-poort-wageningen": "no search hit",
+  "grote-kerk-wageningen": "no search hit",
+  "movie-w-wageningen": "no confident match (name)",
+  "loburg-wageningen": "no confident match (country NL vs ['DE']; name)",
+  "de-bblthk-wageningen-library": "no search hit",
+  "blu-sport-und-freizeitbad-potsdam": "no search hit",
+  "radar-music-venue-aarhus": "no confident match (country DK vs ['CZ']; country DK vs ['EE']; country DK vs [])",
+  "forsyth-county-courthouses-north-carolina-electronic-devices": "no search hit",
+  "m-s-bank-arena-liverpool": "no search hit",
+  "riverbend-music-center-and-pnc-pavilion-cincinnati": "entry covers several places",
+  "huis-marseille-museum-voor-fotografie-amsterdam": "ambiguous: Q2141968, Q17290777",
+  "old-red-medical-museum-utmb-galveston": "no search hit",
+  "ateneum-art-museum-helsinki": "no search hit",
+  "kunsthaus-zurich": "ambiguous: Q685038, Q68323691, Q98918573",
+  "new-zealand-parliament-house-of-representatives-galleries": "no confident match (name; no coordinates on Wikidata)",
+  "allianz-stadium-twickenham": "no search hit",
+  "messe-berlin-exhibition-grounds-house-rules": "no search hit",
+  "german-bundestag-house-rules": "no confident match (name; no coordinates on Wikidata)",
+  "european-parliament-hemicycle-visitors": "no confident match (country BE vs []; name)",
+  "tweede-kamer-house-rules": "ambiguous: Q233262, Q2016188",
+  "congreso-de-los-diputados-public-galleries": "ambiguous: Q539149, Q9054619",
+  "sveriges-riksdag-photography-rules": "no confident match (disambiguation/list/category; name; no coordinates on Wikidata)",
+  "oireachtas-leinster-house-phone-photography-rules": "no confident match (name)",
+  "swiss-parliament-bundeshaus-visitors": "no confident match (name; no coordinates on Wikidata)",
+  "parliament-of-canada-public-galleries": "no confident match (name; no coordinates on Wikidata)",
+  "waverley-council-smart-glasses-resolution": "ambiguous: Q56477506, Q2299900",
+  "kew-gardens-visitor-rules-drones-and-cameras": "ambiguous: Q18748726, Q188617",
+  "bayside-council-nsw-smart-glasses-review": "no search hit",
+  "glen-eira-leisure-centre-rules": "no search hit",
+  "wynactive-wyndham-conditions-of-entry": "no search hit",
+  "nsw-public-schools": "no search hit",
+  "arizona-state-courts-courtroom-recording-rules-2027": "no search hit",
+  "hong-kong-palace-museum": "no confident match (country HK vs ['CN'])",
+  "hong-kong-museum-of-history": "no confident match (country HK vs ['CN'])",
+  "hong-kong-heritage-museum": "no confident match (country HK vs ['CN'])",
+  "hong-kong-museum-of-art": "no confident match (country HK vs ['CN']; country HK vs [])",
+  "hong-kong-correctional-services-museum": "no confident match (country HK vs ['CN'])",
+  "hong-kong-police-museum": "no confident match (country HK vs ['CN'])",
+  "hong-kong-international-airport-filming-and-photography": "no confident match (country HK vs ['CN']; name)",
+  "mta-new-york-filming-photography-and-audio-recording": "no confident match (name)",
+  "banff-national-park": "rejected on review: Q6007840 is the improvement district, not the national park",
+  "assemblee-nationale-public-attending-debates": "rejected on review: Q740744 is the Paris metro station, not the chamber",
+  "china-military-restricted-zones-photography-and-low-flying-ban": "rejected on review: Q7262427 is the term \"mainland China\", not a restricted-zone rule area",
+  "legoland-california-resort": "rejected on review: Q111393751 is the resort hotel, not the park",
+  "emperor-qinshihuang-s-mausoleum-site-museum-terracotta-army": "rejected on review: 1.9 km away and no description on the item: not confident",
+  "allianz-stadium-sydney-football-stadium": "rejected on review: Q1053447 is the demolished former stadium, not the 2022 Allianz Stadium",
+  "balranald-shire-council-smart-glasses-and-recording-policy": "rejected on review: Q751598 is the local government area, the entry is about the council"
+ }
+}

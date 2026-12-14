@@ -79,7 +79,8 @@
    "verification": "reported, unverified by owner",
    "retrieved": "2026-11-21",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "wikidata": "Q3907585"
   },
   {
    "id": "new-york-state-unified-court-system-all-state-and-local-cour",
@@ -117,7 +118,8 @@
    "verification": "reported, unverified by owner",
    "retrieved": "2026-11-21",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "wikidata": "Q6303129"
   },
   {
    "id": "philadelphia-first-judicial-district-courthouses",
@@ -194,7 +196,8 @@
    "verification": "reported, unverified by owner",
    "retrieved": "2026-11-21",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "wikidata": "Q6764094"
   },
   {
    "id": "u-s-district-court-for-the-western-district-of-wisconsin",
@@ -4099,7 +4102,8 @@
    "verification": "reported, unverified by owner",
    "retrieved": "2026-11-30",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "wikidata": "Q7554758"
   },
   {
    "id": "jeremy-king-restaurants-london",
@@ -5161,7 +5165,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q2943"
   },
   {
    "id": "vatican-museums-excluding-sistine-chapel",
@@ -5207,7 +5212,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q182955"
   },
   {
    "id": "westminster-abbey",
@@ -5302,7 +5308,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q9141"
   },
   {
    "id": "yosemite-national-park",
@@ -5446,7 +5453,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q220289"
   },
   {
    "id": "walt-disney-world-theme-park-airspace-faa-tfr-fdc-4-3634",
@@ -7055,7 +7063,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q39671"
   },
   {
    "id": "english-heritage-sites",
@@ -7303,7 +7312,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q172"
   },
   {
    "id": "san-francisco-public-sidewalks",
@@ -7476,7 +7486,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q62"
   },
   {
    "id": "santa-monica-sidewalks",
@@ -8836,7 +8847,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q16553"
   },
   {
    "id": "arizona-sidewalks-state-delivery-robot-law",
@@ -8991,7 +9003,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q816"
   },
   {
    "id": "arkansas-sidewalks-state-delivery-robot-law",
@@ -9282,7 +9295,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "wikidata": "Q1612"
   },
   {
    "id": "district-of-columbia-sidewalks-state-delivery-robot-law",
@@ -9690,7 +9704,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q812"
   },
   {
    "id": "georgia-sidewalks-state-delivery-robot-law",
@@ -9877,7 +9892,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q1428"
   },
   {
    "id": "idaho-sidewalks-state-delivery-robot-law",
@@ -10132,7 +10148,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q1221"
   },
   {
    "id": "indiana-sidewalks-state-delivery-robot-law",
@@ -10582,7 +10599,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q1546"
   },
   {
    "id": "louisiana-sidewalks-state-delivery-robot-law",
@@ -11116,7 +11134,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q1391"
   },
   {
    "id": "mississippi-sidewalks-state-delivery-robot-law",
@@ -11479,7 +11498,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q1494"
   },
   {
    "id": "missouri-sidewalks-state-delivery-robot-law",
@@ -11746,7 +11766,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q1581"
   },
   {
    "id": "nevada-sidewalks-state-delivery-robot-law",
@@ -11968,7 +11989,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q759"
   },
   {
    "id": "north-carolina-sidewalks-state-delivery-robot-law",
@@ -12163,7 +12185,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q1454"
   },
   {
    "id": "ohio-sidewalks-state-delivery-robot-law",
@@ -12358,7 +12381,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q1397"
   },
   {
    "id": "oklahoma-sidewalks-state-delivery-robot-law",
@@ -12561,7 +12585,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q1649"
   },
   {
    "id": "pennsylvania-sidewalks-state-delivery-robot-law",
@@ -12688,7 +12713,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q1400"
   },
   {
    "id": "tennessee-sidewalks-state-delivery-robot-law",
@@ -12903,7 +12929,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q1509"
   },
   {
    "id": "texas-sidewalks-state-delivery-robot-law",
@@ -13358,7 +13385,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q1439"
   },
   {
    "id": "utah-sidewalks-state-delivery-robot-law",
@@ -13429,7 +13457,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q829"
   },
   {
    "id": "virginia-sidewalks-state-delivery-robot-law",
@@ -13668,7 +13697,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q1370"
   },
   {
    "id": "washington-sidewalks-state-delivery-robot-law",
@@ -14134,7 +14164,8 @@
     "type": "secondary"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "wikidata": "Q1371"
   },
   {
    "id": "wisconsin-sidewalks-state-delivery-robot-law",
@@ -14357,7 +14388,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q1537"
   },
   {
    "id": "los-angeles-delivery-robot-permit-pilot",
@@ -15810,7 +15842,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q2522114"
   },
   {
    "id": "bhubing-palace-chiang-mai",
@@ -15847,7 +15880,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q4902096"
   },
   {
    "id": "phu-phan-rajaniwet-palace-sakon-nakhon",
@@ -16824,7 +16858,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q869"
   },
   {
    "id": "suvarnabhumi-airport-9-km-drone-zone",
@@ -17543,7 +17578,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q15707827"
   },
   {
    "id": "khao-yai-national-park",
@@ -17793,7 +17829,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q1338856"
   },
   {
    "id": "prime-minister-s-office-kantei-drone-act-zone",
@@ -17879,7 +17916,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q1142255"
   },
   {
    "id": "imperial-palace-tokyo-drone-act-zone",
@@ -17965,7 +18003,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q11635414"
   },
   {
    "id": "national-diet-library-drone-act-zone",
@@ -18008,7 +18047,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q477675"
   },
   {
    "id": "japan-national-drone-flight-rules",
@@ -19773,7 +19813,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q17"
   },
   {
    "id": "haneda-airport-airspace-drones",
@@ -20147,7 +20188,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q746216"
   },
   {
    "id": "kosode-koji-private-lane-gion-kyoto",
@@ -20300,7 +20342,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q334"
   },
   {
    "id": "singapore-changi-airport-5-km-drone-zone",
@@ -23038,7 +23081,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q668"
   },
   {
    "id": "malaysia-drone-authorisation",
@@ -23767,7 +23811,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q833"
   },
   {
    "id": "anne-frank-house",
@@ -23803,7 +23848,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q165366"
   },
   {
    "id": "rijksmuseum",
@@ -23884,7 +23930,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q224124"
   },
   {
    "id": "musee-du-louvre",
@@ -23920,7 +23967,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q19675"
   },
   {
    "id": "paris-drone-filming",
@@ -24043,7 +24091,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q90"
   },
   {
    "id": "neuschwanstein-castle",
@@ -24089,7 +24138,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q4152"
   },
   {
    "id": "uk-aerodrome-flight-restriction-zones",
@@ -49504,7 +49554,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q30"
   },
   {
    "id": "canada-where-to-fly-a-drone",
@@ -55057,7 +55108,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q16"
   },
   {
    "id": "australia-flying-drones-near-airports",
@@ -68070,7 +68122,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q408"
   },
   {
    "id": "european-union-easa-open-category",
@@ -68106,7 +68159,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q458"
   },
   {
    "id": "ap-exams-college-board",
@@ -71954,7 +72008,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q664"
   },
   {
    "id": "taiwan-drone-zones-around-airports",
@@ -72998,7 +73053,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-11-21",
+   "wikidata": "Q8646"
   },
   {
    "id": "psat-nmsqt-college-board",
@@ -73163,7 +73219,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q180788"
   },
   {
    "id": "tate-galleries",
@@ -73234,7 +73291,8 @@
      "address_source": "https://www.tate.org.uk/visit/tate-st-ives",
      "coordinates_source": "OpenStreetMap Nominatim geocode of the site name/address printed on the official page"
     }
-   ]
+   ],
+   "wikidata": "Q430682"
   },
   {
    "id": "victoria-and-albert-museum-v-a",
@@ -73307,7 +73365,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q309388"
   },
   {
    "id": "st-paul-s-cathedral",
@@ -73364,7 +73423,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q173882"
   },
   {
    "id": "buckingham-palace",
@@ -73410,7 +73470,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q42182"
   },
   {
    "id": "historic-environment-scotland-sites",
@@ -73568,7 +73629,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q2946"
   },
   {
    "id": "centre-pompidou",
@@ -73695,7 +73757,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q160112"
   },
   {
    "id": "basilica-de-la-sagrada-familia",
@@ -73731,7 +73794,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q48435"
   },
   {
    "id": "alhambra-and-generalife",
@@ -73839,7 +73903,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q460889"
   },
   {
    "id": "guggenheim-museum-bilbao",
@@ -73875,7 +73940,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q179199"
   },
   {
    "id": "patrimonio-nacional-palaces-and-royal-sites",
@@ -74067,7 +74133,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q421084"
   },
   {
    "id": "schonbrunn-palace",
@@ -74103,7 +74170,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q131330"
   },
   {
    "id": "kunsthistorisches-museum-vienna",
@@ -74215,7 +74283,8 @@
    "verification": "reported, unverified by owner",
    "retrieved": "2026-11-22",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "wikidata": "Q700216"
   },
   {
    "id": "j-paul-getty-museum-getty-center-and-getty-villa",
@@ -74271,7 +74340,8 @@
      "address_source": "https://www.getty.edu/visit/",
      "coordinates_source": "OpenStreetMap Nominatim geocode of the site name/address printed on the official page"
     }
-   ]
+   ],
+   "wikidata": "Q731126"
   },
   {
    "id": "san-francisco-museum-of-modern-art-sfmoma",
@@ -74307,7 +74377,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q913672"
   },
   {
    "id": "museum-of-fine-arts-boston",
@@ -74343,7 +74414,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q49133"
   },
   {
    "id": "whitney-museum-of-american-art",
@@ -74415,7 +74487,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q1641836"
   },
   {
    "id": "the-broad",
@@ -74451,7 +74524,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q17060100"
   },
   {
    "id": "national-september-11-memorial-museum",
@@ -74500,7 +74574,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q1136137"
   },
   {
    "id": "statue-of-liberty-national-monument-and-ellis-island",
@@ -74609,7 +74684,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q649250"
   },
   {
    "id": "national-gallery-of-victoria",
@@ -74645,7 +74721,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q1464509"
   },
   {
    "id": "australian-war-memorial",
@@ -74681,7 +74758,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q782783"
   },
   {
    "id": "museum-of-new-zealand-te-papa-tongarewa",
@@ -74717,7 +74795,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q915603"
   },
   {
    "id": "robben-island-museum",
@@ -74754,7 +74833,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q27031320"
   },
   {
    "id": "tokyo-national-museum",
@@ -74803,7 +74883,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q653433"
   },
   {
    "id": "kiyomizu-dera",
@@ -74840,7 +74921,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q221716"
   },
   {
    "id": "meiji-jingu",
@@ -74886,7 +74968,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q287165"
   },
   {
    "id": "hiroshima-peace-memorial-museum",
@@ -74922,7 +75005,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q1200076"
   },
   {
    "id": "the-palace-museum-forbidden-city",
@@ -74958,7 +75042,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q2047427"
   },
   {
    "id": "sheikh-zayed-grand-mosque",
@@ -75003,7 +75088,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q695604"
   },
   {
    "id": "museum-of-islamic-art-doha",
@@ -75039,7 +75125,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q1148353"
   },
   {
    "id": "national-gallery-singapore",
@@ -75084,7 +75171,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q6970475"
   },
   {
    "id": "gardens-by-the-bay",
@@ -75260,7 +75348,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q2663377"
   },
   {
    "id": "inah-archaeological-zones-and-museums",
@@ -75335,7 +75424,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q160236"
   },
   {
    "id": "museum-of-modern-art-moma",
@@ -75372,7 +75462,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q188740"
   },
   {
    "id": "smithsonian-institution-museums-and-gardens",
@@ -75446,7 +75537,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q214867"
   },
   {
    "id": "art-institute-of-chicago",
@@ -75519,7 +75611,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q5935366"
   },
   {
    "id": "national-archives-museum",
@@ -75555,7 +75648,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q72201999"
   },
   {
    "id": "tower-of-london",
@@ -75604,7 +75698,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q62378"
   },
   {
    "id": "cathedrale-notre-dame-de-paris",
@@ -75649,7 +75744,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q2981"
   },
   {
    "id": "colosseum-parco-archeologico-del-colosseo",
@@ -75686,7 +75782,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q10285"
   },
   {
    "id": "roman-forum-parco-archeologico-del-colosseo",
@@ -75723,7 +75820,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q180212"
   },
   {
    "id": "palatine-hill-parco-archeologico-del-colosseo",
@@ -75760,7 +75858,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q200642"
   },
   {
    "id": "domus-aurea-parco-archeologico-del-colosseo",
@@ -75908,7 +76007,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q477157"
   },
   {
    "id": "changgyeonggung",
@@ -75945,7 +76045,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q482852"
   },
   {
    "id": "deoksugung",
@@ -75982,7 +76083,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-11-22",
+   "wikidata": "Q482631"
   },
   {
    "id": "jongmyo-shrine",
@@ -76130,7 +76232,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-11-23",
+   "wikidata": "Q243"
   },
   {
    "id": "louvre-abu-dhabi",
@@ -76166,7 +76269,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-11-23",
+   "wikidata": "Q3176133"
   },
   {
    "id": "national-gallery-of-australia",
@@ -76202,7 +76306,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-11-23",
+   "wikidata": "Q795228"
   },
   {
    "id": "south-african-national-parks-sanparks",
@@ -76312,7 +76417,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-11-23",
+   "wikidata": "Q540668"
   },
   {
    "id": "southern-branch-of-the-national-palace-museum",
@@ -76384,7 +76490,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-11-23",
+   "wikidata": "Q841506"
   },
   {
    "id": "norwegian-museum-of-science-and-technology-norsk-teknisk-mus",
@@ -76458,7 +76565,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-11-23",
+   "wikidata": "Q3783572"
   },
   {
    "id": "groningen-cultural-sector-smart-glasses-house-rule-ban",
@@ -76748,7 +76856,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-11-23",
+   "wikidata": "Q3076424"
   },
   {
    "id": "grand-theatre-groningen",
@@ -76820,7 +76929,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-11-23",
+   "wikidata": "Q2190733"
   },
   {
    "id": "groninger-museum",
@@ -76856,7 +76966,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-11-23",
+   "wikidata": "Q1542668"
   },
   {
    "id": "het-houten-huis",
@@ -77000,7 +77111,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-11-23",
+   "wikidata": "Q121900753"
   },
   {
    "id": "museum-klooster-ter-apel",
@@ -77036,7 +77148,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-11-23",
+   "wikidata": "Q110978413"
   },
   {
    "id": "museum-wierdenland",
@@ -77072,7 +77185,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-11-23",
+   "wikidata": "Q23437720"
   },
   {
    "id": "nite-groningen",
@@ -77324,7 +77438,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-11-23",
+   "wikidata": "Q2795688"
   },
   {
    "id": "spot-groningen",
@@ -77396,7 +77511,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-11-23",
+   "wikidata": "Q110414392"
   },
   {
    "id": "stichting-oude-groninger-kerken",
@@ -77650,7 +77766,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-11-23",
+   "wikidata": "Q16901749"
   },
   {
    "id": "ghibli-museum-mitaka",
@@ -77686,7 +77803,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-11-23",
+   "wikidata": "Q947907"
   },
   {
    "id": "prague-castle",
@@ -77722,7 +77840,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-11-23",
+   "wikidata": "Q193369"
   },
   {
    "id": "u-s-district-court-for-the-northern-district-of-illinois",
@@ -78115,7 +78234,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q6971870"
   },
   {
    "id": "cleveland-museum-of-art",
@@ -78187,7 +78307,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q953345"
   },
   {
    "id": "puregym-uk-clubs",
@@ -82223,7 +82344,8 @@
     "source_url": "https://www.puregym.com/gyms/",
     "retrieved": "2026-11-30",
     "file": "data/site_lists/puregym-uk-clubs.json"
-   }
+   },
+   "wikidata": "Q18345898"
   },
   {
    "id": "california-state-parks-default",
@@ -82335,7 +82457,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q238990"
   },
   {
    "id": "kyoto-national-museum",
@@ -82371,7 +82494,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q147286"
   },
   {
    "id": "tokyo-skytree",
@@ -82445,7 +82569,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q331613"
   },
   {
    "id": "old-trafford",
@@ -82518,7 +82643,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q714828"
   },
   {
    "id": "himeji-castle",
@@ -82554,7 +82680,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q188754"
   },
   {
    "id": "fenway-park",
@@ -82590,7 +82717,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q49136"
   },
   {
    "id": "u-s-district-court-for-the-district-of-arizona",
@@ -82664,7 +82792,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q674773"
   },
   {
    "id": "yankee-stadium",
@@ -82737,7 +82866,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q1052807"
   },
   {
    "id": "dodger-stadium",
@@ -82774,7 +82904,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q247420"
   },
   {
    "id": "oriole-park-at-camden-yards",
@@ -82811,7 +82942,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q1141174"
   },
   {
    "id": "citi-field",
@@ -82848,7 +82980,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q1072882"
   },
   {
    "id": "oracle-park",
@@ -82885,7 +83018,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q298585"
   },
   {
    "id": "kauffman-stadium",
@@ -82922,7 +83056,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q1737017"
   },
   {
    "id": "petco-park",
@@ -82959,7 +83094,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q1194586"
   },
   {
    "id": "angel-stadium",
@@ -82996,7 +83132,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q531897"
   },
   {
    "id": "daikin-park",
@@ -83033,7 +83170,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q1193671"
   },
   {
    "id": "truist-park",
@@ -83070,7 +83208,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q17003430"
   },
   {
    "id": "t-mobile-park",
@@ -83107,7 +83246,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q1193117"
   },
   {
    "id": "coors-field",
@@ -83144,7 +83284,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q1129916"
   },
   {
    "id": "chase-field",
@@ -83181,7 +83322,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q1068011"
   },
   {
    "id": "busch-stadium",
@@ -83255,7 +83397,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q979975"
   },
   {
    "id": "progressive-field",
@@ -83291,7 +83434,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q1154053"
   },
   {
    "id": "fifth-third-park",
@@ -83402,7 +83546,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q1151177"
   },
   {
    "id": "nationals-park",
@@ -83439,7 +83584,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q517545"
   },
   {
    "id": "loandepot-park",
@@ -83476,7 +83622,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q1368138"
   },
   {
    "id": "tropicana-field",
@@ -83513,7 +83660,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q1810119"
   },
   {
    "id": "rate-field",
@@ -83550,7 +83698,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q633613"
   },
   {
    "id": "rogers-centre",
@@ -83587,7 +83736,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25"
+   "retrieved": "2026-11-25",
+   "wikidata": "Q76318"
   },
   {
    "id": "the-dudley-group-nhs-foundation-trust",
@@ -83626,7 +83776,8 @@
    "verification": "reported, unverified by owner",
    "retrieved": "2026-11-26",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "wikidata": "Q17060399"
   },
   {
    "id": "sandwell-and-west-birmingham-nhs-trust",
@@ -83704,7 +83855,8 @@
    "verification": "reported, unverified by owner",
    "retrieved": "2026-11-26",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "wikidata": "Q7063709"
   },
   {
    "id": "memorial-sloan-kettering-cancer-center",
@@ -83743,7 +83895,8 @@
    "verification": "reported, unverified by owner",
    "retrieved": "2026-11-26",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "wikidata": "Q1808012"
   },
   {
    "id": "community-memorial-hospitals",
@@ -83864,7 +84017,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "wikidata": "Q1279835"
   },
   {
    "id": "colorado-community-college-system",
@@ -83904,7 +84058,8 @@
    "verification": "reported, unverified by owner",
    "retrieved": "2026-11-26",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "wikidata": "Q5148766"
   },
   {
    "id": "yeshiva-university",
@@ -83949,7 +84104,8 @@
    "verification": "reported, unverified by owner",
    "retrieved": "2026-11-26",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "wikidata": "Q1048851"
   },
   {
    "id": "jesus-college-cambridge",
@@ -83987,7 +84143,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "wikidata": "Q1146700"
   },
   {
    "id": "paradiso",
@@ -84024,7 +84181,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "wikidata": "Q1535378"
   },
   {
    "id": "concertgebouw",
@@ -84096,7 +84254,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "wikidata": "Q673223"
   },
   {
    "id": "laeiszhalle",
@@ -84132,7 +84291,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "wikidata": "Q881121"
   },
   {
    "id": "berliner-philharmonie",
@@ -84240,7 +84400,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "wikidata": "Q127097"
   },
   {
    "id": "palau-de-la-musica-catalana",
@@ -84276,7 +84437,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "wikidata": "Q327940"
   },
   {
    "id": "efteling",
@@ -84350,7 +84512,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "wikidata": "Q159144"
   },
   {
    "id": "phantasialand",
@@ -84388,7 +84551,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "wikidata": "Q819530"
   },
   {
    "id": "tivoli-gardens",
@@ -84425,7 +84589,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "wikidata": "Q110289"
   },
   {
    "id": "keukenhof",
@@ -84535,7 +84700,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "wikidata": "Q713124"
   },
   {
    "id": "pairi-daiza",
@@ -84572,7 +84738,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "wikidata": "Q2154395"
   },
   {
    "id": "atomium",
@@ -84608,7 +84775,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "wikidata": "Q180901"
   },
   {
    "id": "rulantica",
@@ -84644,7 +84812,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-11-26",
+   "wikidata": "Q51162550"
   },
   {
    "id": "macao-casinos",
@@ -85140,7 +85309,8 @@
    "verification": "reported, unverified by owner",
    "retrieved": "2026-11-29",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "wikidata": "Q7244292"
   },
   {
    "id": "boulder-valley-school-district",
@@ -85178,7 +85348,8 @@
    "verification": "reported, unverified by owner",
    "retrieved": "2026-11-29",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "wikidata": "Q4949604"
   },
   {
    "id": "singapore-court-buildings-judiciary",
@@ -85254,7 +85425,8 @@
    "verification": "reported, unverified by owner",
    "retrieved": "2026-11-29",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "wikidata": "Q1400030"
   },
   {
    "id": "hong-kong-court-premises-judiciary",
@@ -85561,7 +85733,8 @@
    "verification": "reported, unverified by owner",
    "retrieved": "2026-11-29",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "wikidata": "Q1130172"
   },
   {
    "id": "nhs-university-hospitals-of-liverpool-group",
@@ -85637,7 +85810,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "wikidata": "Q330136"
   },
   {
    "id": "tokyo-dome-city",
@@ -85710,7 +85884,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "wikidata": "Q207109"
   },
   {
    "id": "pride-park-stadium-derby-county",
@@ -85746,7 +85921,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "wikidata": "Q201612"
   },
   {
    "id": "germany-drones-near-airfields-and-airports",
@@ -86693,7 +86869,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "wikidata": "Q183"
   },
   {
    "id": "austria-drones-near-airfields-and-heliports",
@@ -87138,7 +87315,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "wikidata": "Q40"
   },
   {
    "id": "switzerland-drones-near-aerodromes",
@@ -89472,7 +89650,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "wikidata": "Q34"
   },
   {
    "id": "italy-drone-uas-geographical-zones-near-airports",
@@ -90393,7 +90572,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "wikidata": "Q38"
   },
   {
    "id": "finland-drones-near-airports",
@@ -90972,7 +91152,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "wikidata": "Q33"
   },
   {
    "id": "norway-drones-near-airports",
@@ -92093,7 +92274,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "wikidata": "Q20"
   },
   {
    "id": "portugal-drones-near-aerodromes",
@@ -92618,7 +92800,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "wikidata": "Q45"
   },
   {
    "id": "poland-drone-geographical-zones-around-airports",
@@ -93085,7 +93268,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "wikidata": "Q36"
   },
   {
    "id": "china-drone-controlled-airspace-around-airports",
@@ -97512,7 +97696,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "wikidata": "Q148"
   },
   {
    "id": "indonesia-drones-near-airports",
@@ -98399,7 +98584,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "wikidata": "Q252"
   },
   {
    "id": "south-korea-drone-flight-approval-areas",
@@ -98752,7 +98938,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29"
+   "retrieved": "2026-11-29",
+   "wikidata": "Q884"
   },
   {
    "id": "inner-west-council-premises",
@@ -99583,7 +99770,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "wikidata": "Q865312"
   },
   {
    "id": "tokyo-disneyland-and-tokyo-disneysea",
@@ -99676,7 +99864,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "wikidata": "Q1375103"
   },
   {
    "id": "ocean-park-hong-kong",
@@ -99785,7 +99974,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "wikidata": "Q127429"
   },
   {
    "id": "anfield-liverpool",
@@ -99858,7 +100048,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "wikidata": "Q860790"
   },
   {
    "id": "madison-square-garden-new-york",
@@ -100004,7 +100195,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "wikidata": "Q45178"
   },
   {
    "id": "sydney-harbour-bridgeclimb",
@@ -100118,7 +100310,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "wikidata": "Q134883"
   },
   {
    "id": "space-needle-seattle",
@@ -100154,7 +100347,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "wikidata": "Q5317"
   },
   {
    "id": "golden-gate-bridge",
@@ -100190,7 +100384,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "wikidata": "Q44440"
   },
   {
    "id": "christ-the-redeemer-sanctuary-corcovado-rio-de-janeiro",
@@ -100264,7 +100459,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "wikidata": "Q7673149"
   },
   {
    "id": "petra-archaeological-park",
@@ -100338,7 +100534,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "wikidata": "Q4176"
   },
   {
    "id": "milan-cathedral-duomo-di-milano-complex",
@@ -100448,7 +100645,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "wikidata": "Q2583681"
   },
   {
    "id": "heathrow-airport-flight-restriction-zone",
@@ -100560,7 +100758,8 @@
    "verification": "reported, unverified by owner",
    "retrieved": "2026-12-06",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "wikidata": "Q56477556"
   },
   {
    "id": "miami-g20-summit-drone-restriction-faa-tfr-fdc-6-1301",
@@ -115228,7 +115427,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-08"
+   "retrieved": "2026-12-08",
+   "wikidata": "Q295886"
   },
   {
    "id": "commbank-stadium-parramatta",
@@ -115266,7 +115466,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-08"
+   "retrieved": "2026-12-08",
+   "wikidata": "Q28003839"
   },
   {
    "id": "six-flags-fiesta-texas",
@@ -115303,7 +115504,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q2521644"
   },
   {
    "id": "six-flags-magic-mountain",
@@ -115341,7 +115543,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q1515080"
   },
   {
    "id": "six-flags-great-adventure",
@@ -115378,7 +115581,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q1064760"
   },
   {
    "id": "six-flags-great-america",
@@ -115415,7 +115619,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q611275"
   },
   {
    "id": "six-flags-new-england",
@@ -115452,7 +115657,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q846548"
   },
   {
    "id": "six-flags-over-georgia",
@@ -115489,7 +115695,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q2403850"
   },
   {
    "id": "six-flags-discovery-kingdom",
@@ -115526,7 +115733,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q2001885"
   },
   {
    "id": "six-flags-darien-lake",
@@ -115563,7 +115771,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q3016111"
   },
   {
    "id": "six-flags-over-texas",
@@ -115601,7 +115810,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q2074361"
   },
   {
    "id": "united-states-sporting-events-drone-restriction-faa-fdc-4-3621",
@@ -115673,7 +115883,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q812"
   },
   {
    "id": "arizona-unlawful-drone-operation-a-r-s-13-3729",
@@ -115709,7 +115920,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q816"
   },
   {
    "id": "delaware-unlawful-use-of-drones-11-del-c-1334",
@@ -116006,7 +116218,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q1193547"
   },
   {
    "id": "university-of-the-incarnate-word-drones-on-university-proper",
@@ -116079,7 +116292,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q634669"
   },
   {
    "id": "university-of-chicago-graham-school-classrooms",
@@ -116155,7 +116369,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q174570"
   },
   {
    "id": "university-of-st-andrews-learning-environments",
@@ -116192,7 +116407,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q216273"
   },
   {
    "id": "university-of-glasgow-recording-of-teaching",
@@ -116229,7 +116445,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q192775"
   },
   {
    "id": "university-of-aberdeen-drones-on-university-grounds",
@@ -116265,7 +116482,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q270532"
   },
   {
    "id": "assembly-festival-and-assembly-theatre-venues",
@@ -116450,7 +116668,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q6841862"
   },
   {
    "id": "miami-g20-summit-doral-faa-tfr-fdc-6-1302",
@@ -119089,7 +119308,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q339572"
   },
   {
    "id": "marvel-stadium-melbourne",
@@ -119126,7 +119346,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q917998"
   },
   {
    "id": "university-of-melbourne-wearable-devices",
@@ -119163,7 +119384,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q319078"
   },
   {
    "id": "university-of-queensland-recording-of-teaching",
@@ -119199,7 +119421,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-06",
+   "wikidata": "Q866012"
   },
   {
    "id": "sutherland-shire-council-facilities-smart-glasses",
@@ -119238,7 +119461,8 @@
    "verification": "reported, unverified by owner",
    "retrieved": "2026-12-06",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "wikidata": "Q56477617"
   },
   {
    "id": "balranald-shire-council-smart-glasses-and-recording-policy",
@@ -124065,7 +124289,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q222878"
   },
   {
    "id": "michelob-ultra-arena-mandalay-bay-las-vegas",
@@ -124103,7 +124328,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q1888848"
   },
   {
    "id": "dolby-live-park-mgm-las-vegas",
@@ -124141,7 +124367,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q62090853"
   },
   {
    "id": "t-mobile-arena-las-vegas",
@@ -124179,7 +124406,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q3338973"
   },
   {
    "id": "equinox-clubs-member-policies",
@@ -124294,7 +124522,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q828953"
   },
   {
    "id": "doone-kennedy-hobart-aquatic-centre",
@@ -124331,7 +124560,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q5874651"
   },
   {
    "id": "parkes-shire-council-facilities-smart-glasses-proposed",
@@ -124750,7 +124980,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q35100345"
   },
   {
    "id": "heerenstraat-theater-wageningen",
@@ -124786,7 +125017,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q38241506"
   },
   {
    "id": "stadsmuseum-de-casteelse-poort-wageningen",
@@ -124966,7 +125198,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q2332962"
   },
   {
    "id": "beeldengalerij-het-depot-wageningen",
@@ -125002,7 +125235,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q21004657"
   },
   {
    "id": "de-bblthk-wageningen-library",
@@ -125226,7 +125460,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q1123297"
   },
   {
    "id": "united-center-chicago",
@@ -125264,7 +125499,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q639975"
   },
   {
    "id": "m-s-bank-arena-liverpool",
@@ -125522,7 +125758,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q1858105"
   },
   {
    "id": "new-zealand-parliament-house-of-representatives-galleries",
@@ -125776,7 +126013,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q19520501"
   },
   {
    "id": "allegiant-stadium-las-vegas",
@@ -125813,7 +126051,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q27768421"
   },
   {
    "id": "hard-rock-stadium-miami-gardens",
@@ -125850,7 +126089,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q864339"
   },
   {
    "id": "allianz-stadium-twickenham",
@@ -125923,7 +126163,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q1179250"
   },
   {
    "id": "messe-berlin-exhibition-grounds-house-rules",
@@ -126363,7 +126604,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q206171"
   },
   {
    "id": "swiss-parliament-bundeshaus-visitors",
@@ -126471,7 +126713,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q4951"
   },
   {
    "id": "european-court-of-human-rights-public-hearings",
@@ -126507,7 +126750,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q122880"
   },
   {
    "id": "international-criminal-court-visitors",
@@ -126543,7 +126787,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q47488"
   },
   {
    "id": "international-court-of-justice-attending-a-hearing",
@@ -126579,7 +126824,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q7801"
   },
   {
    "id": "supreme-court-of-the-united-kingdom-visitors",
@@ -126615,7 +126861,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q1122261"
   },
   {
    "id": "supreme-court-of-the-united-states-visitors",
@@ -126652,7 +126899,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q11201"
   },
   {
    "id": "austrian-parliament-internal-rules",
@@ -126688,7 +126936,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q4817650"
   },
   {
    "id": "waverley-council-smart-glasses-resolution",
@@ -126764,7 +127013,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-08"
+   "retrieved": "2026-12-08",
+   "wikidata": "Q856393"
   },
   {
    "id": "times-square-new-years-eve-viewing-areas-dec-2026",
@@ -126872,7 +127122,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q207385"
   },
   {
    "id": "national-trust-photography-and-filming-policy",
@@ -126910,7 +127161,8 @@
    "verification": "reported, unverified by owner",
    "retrieved": "2026-12-07",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "wikidata": "Q333515"
   },
   {
    "id": "kew-gardens-visitor-rules-drones-and-cameras",
@@ -126985,7 +127237,8 @@
    "verification": "reported, unverified by owner",
    "retrieved": "2026-12-07",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "wikidata": "Q1025341"
   },
   {
    "id": "bayside-council-nsw-smart-glasses-review",
@@ -127061,7 +127314,8 @@
    "verification": "reported, unverified by owner",
    "retrieved": "2026-12-07",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "wikidata": "Q132472668"
   },
   {
    "id": "glen-eira-leisure-centre-rules",
@@ -127177,7 +127431,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "wikidata": "Q205666"
   },
   {
    "id": "taipei-new-year-city-2027-drone-prohibition",
@@ -127466,7 +127721,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-08"
+   "retrieved": "2026-12-08",
+   "wikidata": "Q2339207"
   },
   {
    "id": "ces-2027-at-bellagio-hospitality-suites",
@@ -129789,7 +130045,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-11"
+   "retrieved": "2026-12-11",
+   "wikidata": "Q956"
   },
   {
    "id": "tianjin-whole-city-drone-controlled-airspace",
@@ -131880,7 +132137,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-11"
+   "retrieved": "2026-12-11",
+   "wikidata": "Q11736"
   },
   {
    "id": "shanghai-drone-controlled-airspace-outside-suitable-zones",
@@ -132409,7 +132667,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-11"
+   "retrieved": "2026-12-11",
+   "wikidata": "Q8686"
   },
   {
    "id": "hangzhou-xiaoshan-international-airport-clearance-protection-drones",
@@ -132445,7 +132704,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-11"
+   "retrieved": "2026-12-11",
+   "wikidata": "Q1197691"
   },
   {
    "id": "china-civil-drone-real-name-registration-and-activation",
@@ -136872,7 +137132,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-11"
+   "retrieved": "2026-12-11",
+   "wikidata": "Q148"
   },
   {
    "id": "china-airspace-over-military-detention-defence-nuclear-and-hazmat-sites",
@@ -137061,7 +137322,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-11"
+   "retrieved": "2026-12-11",
+   "wikidata": "Q1074318"
   },
   {
    "id": "shanghai-museum",
@@ -137097,7 +137359,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-11"
+   "retrieved": "2026-12-11",
+   "wikidata": "Q1051293"
   },
   {
    "id": "capital-museum-beijing",
@@ -137133,7 +137396,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-11"
+   "retrieved": "2026-12-11",
+   "wikidata": "Q1189666"
   },
   {
    "id": "emperor-qinshihuang-s-mausoleum-site-museum-terracotta-army",
@@ -137206,7 +137470,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-11"
+   "retrieved": "2026-12-11",
+   "wikidata": "Q43286"
   },
   {
    "id": "hong-kong-palace-museum",
@@ -137532,7 +137797,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-11"
+   "retrieved": "2026-12-11",
+   "wikidata": "Q1063513"
   },
   {
    "id": "legoland-california-resort",
@@ -137604,7 +137870,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-11"
+   "retrieved": "2026-12-11",
+   "wikidata": "Q646122"
   },
   {
    "id": "heathrow-airport-drone-flight-restriction-zone",
@@ -137640,7 +137907,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-11"
+   "retrieved": "2026-12-11",
+   "wikidata": "Q8691"
   },
   {
    "id": "london-gatwick-airport-5-km-drone-restricted-zone",
@@ -137676,7 +137944,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-11"
+   "retrieved": "2026-12-11",
+   "wikidata": "Q8703"
   },
   {
    "id": "army-navy-game-metlife-stadium-vip-tfr-fdc-6-2175",
@@ -138086,7 +138355,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-12"
+   "retrieved": "2026-12-12",
+   "wikidata": "Q131454"
   },
   {
    "id": "shakespeares-globe-london",
@@ -138122,7 +138392,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-12"
+   "retrieved": "2026-12-12",
+   "wikidata": "Q7725501"
   },
   {
    "id": "kennedy-space-center-visitor-complex",
@@ -138158,7 +138429,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-12"
+   "retrieved": "2026-12-12",
+   "wikidata": "Q6389687"
   },
   {
    "id": "warner-bros-studio-tour-london",
@@ -138195,7 +138467,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-12"
+   "retrieved": "2026-12-12",
+   "wikidata": "Q27924395"
   },
   {
    "id": "doral-florida-vip-tfr-32-nm-fdc-6-2803",
@@ -138355,7 +138628,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-13"
+   "retrieved": "2026-12-13",
+   "wikidata": "Q1284778"
   },
   {
    "id": "alton-towers-resort",
@@ -138392,7 +138666,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-13"
+   "retrieved": "2026-12-13",
+   "wikidata": "Q443909"
   },
   {
    "id": "windsor-castle",
@@ -138429,7 +138704,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-13"
+   "retrieved": "2026-12-13",
+   "wikidata": "Q42646"
   },
   {
    "id": "chester-zoo",
@@ -138466,7 +138742,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-13"
+   "retrieved": "2026-12-13",
+   "wikidata": "Q3139243"
   },
   {
    "id": "royal-albert-hall-london",
@@ -138502,7 +138779,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-13"
+   "retrieved": "2026-12-13",
+   "wikidata": "Q193639"
   },
   {
    "id": "madame-tussauds-london",
@@ -138538,7 +138816,8 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-13"
+   "retrieved": "2026-12-13",
+   "wikidata": "Q2900180"
   }
  ]
 }

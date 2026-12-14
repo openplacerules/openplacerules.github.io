@@ -21,6 +21,7 @@ Owners prove they control the place with a meta tag or a DNS record. Alongside t
 * **Crawler / refresher** (`scripts/crawl.js`): fetches owner files for domains in `data/crawl-domains.txt`, validates them, updates owner records,
   re-checks every source link (`data/link_check.json`), and writes `data/refresh-report.md` flagging expired, expiring (30 days), temporary,
   not-yet-in-force, review-due and broken-link entries. Its first real run caught Punjab's 30-day ban expiring; the 30-day extension was then verified and recorded.
+* **Wikidata ids** (optional `wikidata`, e.g. `Q421084`): set on entries for real named places and jurisdictions where the name, country and coordinates agree, so tools that follow OpenStreetMap's `wikidata` tag can find the rules. Never on temporary airspace or events. Suggested by Matt Whilden (OpenStreetMap US board). Wikidata data is CC0; `scripts/wikidata_link.py` shows how matches are made and `data/wikidata-link-report.json` lists what was linked or skipped.
 * **Lifecycle fields**: `effective_from`, `expires`, `temporary`, `lifecycle_note`. Only in-force/temporary entries decide `check`.
 * **Submissions** (`web/submit.html` → `POST /api/submissions` → `data/moderation/queue.jsonl`), moderated with `node scripts/moderate.js list|approve|reject`.
 * **Geometry**: circle (`radius_m`) and GeoJSON Polygon/MultiPolygon in the spec, schema, `check` API and map (67 entries; jurisdiction boundaries from OpenStreetMap).

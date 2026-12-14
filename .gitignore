@@ -26,3 +26,4 @@ launch/
 legal/legal-memo.md
 legal/token-design-checklist.md
 .wanted/
+data/.wikidata_cache.json
