@@ -40,7 +40,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-ACTIVITIES = ("camera_glasses", "recording", "ai_capture", "robots", "drones")
+ACTIVITIES = ("camera_glasses", "recording", "ai_capture", "robots", "drones", "ai_agents")
 BASE_URL = "https://openplacerules.org/api/v1"
 TERMS_URL = "https://openplacerules.org/terms.html"
 DISCLAIMER = ("Informational, not legal advice or permission. Reported entries come from public sources and are "

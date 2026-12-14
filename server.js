@@ -30,7 +30,7 @@ const API_DOC = () => ({
   read: {
     'GET /api/places?q=&activity=&value=&country=&verified=true&limit=': 'search entries',
     'GET /api/places/:id': 'one entry',
-    'GET /api/check?lat=&lng=&activity=recording|camera_glasses|ai_capture|robots|drones[&date=YYYY-MM-DD]': 'allowed | restricted | prohibited | unknown; owner-verified entries override reported ones',
+    'GET /api/check?lat=&lng=&activity=recording|camera_glasses|ai_capture|robots|drones|ai_agents[&date=YYYY-MM-DD]': 'allowed | restricted | prohibited | unknown; owner-verified entries override reported ones',
     'GET /api/stats': 'dataset counts', 'GET /api/report': 'last refresh report (expired/expiring/temporary rules, link problems)',
     'GET /data/seed.json': 'full dataset', 'GET /spec/place-rules.schema.json': 'JSON Schema',
   },

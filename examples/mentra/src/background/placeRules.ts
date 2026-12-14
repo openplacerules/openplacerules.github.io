@@ -29,7 +29,7 @@
 // Advisory only. Information only, not legal advice or permission. Law and signs on site come first.
 // Code: MIT (The OpenPlaceRules contributors). Data: ODbL-1.0, credit "OpenPlaceRules" and keep source links.
 
-export type Activity = "camera_glasses" | "recording" | "ai_capture" | "robots" | "drones";
+export type Activity = "camera_glasses" | "recording" | "ai_capture" | "robots" | "drones" | "ai_agents";
 export type Value = "allowed" | "restricted" | "prohibited";
 
 export interface RuleMatch {
@@ -98,7 +98,7 @@ export interface Options {
   cache?: Map<string, unknown>;
 }
 
-export const ACTIVITIES: Activity[] = ["camera_glasses", "recording", "ai_capture", "robots", "drones"];
+export const ACTIVITIES: Activity[] = ["camera_glasses", "recording", "ai_capture", "robots", "drones", "ai_agents"];
 export const DISCLAIMER =
   "Informational, not legal advice or permission. Reported entries come from public sources and are unverified by the place owner; unknown does not mean allowed. Law and on-site rules prevail. Terms: https://openplacerules.org/terms.html";
 export const TERMS_URL = "https://openplacerules.org/terms.html";

@@ -7,7 +7,7 @@
 })(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
   const ACTS = ['camera_glasses', 'recording', 'ai_capture', 'robots', 'drones'];
-  const LABEL = { camera_glasses: 'Camera glasses', recording: 'Recording / photos', ai_capture: 'AI capture', robots: 'Robots', drones: 'Drones' };
+  const LABEL = { camera_glasses: 'Camera glasses', recording: 'Recording / photos', ai_capture: 'AI capture', robots: 'Robots', drones: 'Drones', ai_agents: 'AI agents' };
   // EU-wide entries also apply in member states.
   const EU = new Set(['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE']);
 
@@ -131,7 +131,8 @@
     const scopeLine = own ? '<div class="near-scope">' + (opts.site ? 'Chain or operator: this distance is to its listed site <b>' + esc(opts.site.name) + '</b>. The rule applies only at its own sites.'
       : 'Applies only at ' + esc(e.name) + '’s own sites' + (n ? ' (' + n + ' listed, none this close)' : ', not across this area. The registry has no site locations for it') + '.') + '</div>' : '';
     const proposed = e.status === 'proposed' ? '<div class="near-scope near-proposed"><b>Proposed, not in force.</b> The official record shows this rule under consideration, not adopted.</div>' : '';
-    const set = ACTS.filter((a) => e.rules && e.rules[a]);
+    // ai_agents is optional and self-declared: shown only where it is stated.
+    const set = ACTS.concat(e.rules && e.rules.ai_agents ? ['ai_agents'] : []).filter((a) => e.rules && e.rules[a]);
     const unset = ACTS.filter((a) => !(e.rules && e.rules[a]));
     const src = e.source || {};
     const href = safeUrl(src.url);

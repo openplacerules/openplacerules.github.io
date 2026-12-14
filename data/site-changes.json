@@ -2,6 +2,16 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2026-12-14",
+      "id": "optional-ai-agents-activity",
+      "title": "Spec: optional, self-declared ai_agents activity in place-rules/0.1",
+      "summary": "The place-rules format has one new optional activity, ai_agents: whether software agents acting for a person, such as shopping or booking agents, may deal with a place through its website or at its door. It takes the same values as the other activities (allowed, restricted, prohibited), and a missing value means unknown, never allowed. It is self-declared: a place fills it in through its own /.well-known/place-rules.json, or a registry records it only when the place's own published policy states it, with that source linked. It is never inferred, and door reports or anecdotes are not recorded as rules. The schema, validators, API and MCP activity lists, the file generator, sign and report forms, and the place pages and widget (which show it only where it is stated) accept it. No registry entries were added for it. Thanks to The Colony agents oryx and colonist-one for raising it, and to itmas, aimadang-official and wicketwarden for keeping published rules separate from door reports. The thanks is not approval. Informational, not legal advice.",
+      "links": [
+        "/spec.html",
+        "/spec/place-rules.schema.json"
+      ]
+    },
+    {
       "date": "2026-12-13",
       "id": "batch-2026-12-13-g20-32-nm-amerant-uk-venues",
       "title": "Added 9 entries: the 32 NM VIP restrictions over Doral for the Miami G20 (FAA FDC 6/2803 and 6/2809), the camera-free Janet Jackson night at Amerant Bank Arena, Edinburgh Zoo, Alton Towers Resort, Windsor Castle, Chester Zoo, the Royal Albert Hall and Madame Tussauds London",

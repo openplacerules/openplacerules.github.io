@@ -6,7 +6,7 @@
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const json = (id) => JSON.parse($(id).textContent);
   const schema = json('opr-schema'), samples = json('opr-samples');
-  const ACTS = { camera_glasses: 'Camera glasses', recording: 'Recording / photos', ai_capture: 'AI capture', robots: 'Robots', drones: 'Drones' };
+  const ACTS = { camera_glasses: 'Camera glasses', recording: 'Recording / photos', ai_capture: 'AI capture', robots: 'Robots', drones: 'Drones', ai_agents: 'AI agents' };
 
   // "Unexpected token } in JSON at position 41" -> line and column
   function parseError(text, e) {

@@ -42,6 +42,11 @@ Formal schema: `spec/place-rules.schema.json` (JSON Schema 2020-12).
 | `ai_capture` | sending live camera/microphone input to an AI (scene description, face recognition, live transcription) |
 | `robots` | ground robots: delivery robots, humanoids, mobile service robots |
 | `drones` | take-off, landing or flight of uncrewed aircraft |
+| `ai_agents` | optional, self-declared: software agents acting for a person, such as shopping or booking agents, arriving through the place's website or at its door |
+
+### 3.1 `ai_agents` (optional, self-declared)
+
+`ai_agents` says whether software agents acting for a person, such as shopping or booking agents, may deal with the place through its website or at its door. It is optional and self-declared: a place fills it in through its own `/.well-known/place-rules.json`, or a registry records it only when the place's own published policy states it, with that policy linked as the source. It is never inferred, and door reports or anecdotes are never recorded as a rule. Like every activity it takes `allowed`, `restricted` or `prohibited`; if it is missing, the answer is unknown, never allowed. Example: a shop whose own policy page says automated shopping agents may browse but must not place orders could publish `"rules": { "ai_agents": "restricted" }` with `"conditions": "Agents may browse; orders need a person to confirm."`.
 
 ## 4. Values
 
@@ -147,6 +152,6 @@ A place that is already listed can be marked **verified by owner** without a new
 ## 10. Why this shape
 
 * Same mental model as `robots.txt` / `security.txt`: one obvious URL, owner-controlled, no account needed.
-* Five keys and three values keep it writable by hand and readable by any device.
+* A few keys and three values keep it writable by hand and readable by any device.
 * Zones and hours cover the real cases seen in the seed data (e.g. Westminster Abbey's chapels and services,
   Royal Caribbean's casino/spa areas, the Taj Mahal's main mausoleum).

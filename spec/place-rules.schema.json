@@ -43,6 +43,10 @@
         "drones": {
           "$ref": "#/$defs/value",
           "description": "Take-off, landing or flight of uncrewed aircraft."
+        },
+        "ai_agents": {
+          "$ref": "#/$defs/value",
+          "description": "Optional, self-declared. Software agents acting for a person, such as shopping or booking agents, arriving through the place's website or at its door. Set only by the place itself, or recorded only when the place's own published policy states it (source linked). Never inferred; door reports and anecdotes are not rules. Omitted means unknown, never allowed."
         }
       }
     },

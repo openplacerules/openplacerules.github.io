@@ -23,3 +23,22 @@ const bad = {
   'extra top-level field': (d) => { d.foo = 1; },
 };
 for (const [name, mut] of Object.entries(bad)) test('rejects: ' + name, () => { const d = base(); mut(d); assert.equal(validate(d).valid, false); });
+
+test('optional self-declared ai_agents activity is accepted with the usual values', () => {
+  for (const v of ['allowed', 'restricted', 'prohibited']) {
+    const d = base(); d.rules.ai_agents = v;
+    assert.equal(validate(d).valid, true, v);
+  }
+  const z = base(); z.zones = [{ name: 'Online orders', rules: { ai_agents: 'restricted' } }];
+  assert.equal(validate(z).valid, true);
+  const badv = base(); badv.rules.ai_agents = 'maybe';
+  assert.equal(validate(badv).valid, false);
+});
+
+test('check: ai_agents is a known activity and answers unknown when no entry states it', () => {
+  const core = require('../lib/core');
+  assert.ok(core.ACTIVITIES.includes('ai_agents'));
+  const e = { id: 'shop', name: 'Shop', kind: 'venue', scope: 'venue', location: { lat: 1, lng: 1 }, rules: { ai_agents: 'restricted' }, verification: 'reported' };
+  assert.equal(core.check([e], { lat: 1, lng: 1, activity: 'ai_agents' }).answer, 'restricted');
+  assert.equal(core.check([{ ...e, rules: { recording: 'allowed' } }], { lat: 1, lng: 1, activity: 'ai_agents' }).answer, 'unknown');
+});

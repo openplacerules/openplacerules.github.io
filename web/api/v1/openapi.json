@@ -280,6 +280,10 @@
           },
           "drones": {
             "$ref": "#/components/schemas/RuleValue"
+          },
+          "ai_agents": {
+            "$ref": "#/components/schemas/RuleValue",
+            "description": "Optional, self-declared. Software agents acting for a person (e.g. shopping or booking agents) arriving through the place's website or at its door. Omitted means unknown, never allowed."
           }
         }
       },

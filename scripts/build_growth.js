@@ -74,9 +74,12 @@ const FRESH = freshSummary.summarize(entries, { generated: seed.generated, today
   lastRun: (() => { try { return JSON.parse(fs.readFileSync(path.join(root, 'data/freshness-last.json'), 'utf8')); } catch { return null; } })() });
 
 const ACTS = ['camera_glasses', 'recording', 'ai_capture', 'robots', 'drones'];
-const LABEL = { camera_glasses: 'Camera glasses', recording: 'Recording / photos', ai_capture: 'AI capture', robots: 'Robots', drones: 'Drones' };
-const SHORT = { camera_glasses: 'smart glasses', recording: 'recording', ai_capture: 'AI capture', robots: 'robots', drones: 'drones' };
-const VERB = { camera_glasses: 'wear Meta glasses or other camera glasses', recording: 'record or take photos', ai_capture: 'use AI camera capture', robots: 'run a robot', drones: 'fly a drone' };
+const LABEL = { camera_glasses: 'Camera glasses', recording: 'Recording / photos', ai_capture: 'AI capture', robots: 'Robots', drones: 'Drones', ai_agents: 'AI agents' };
+// ai_agents is optional and self-declared: forms offer it, and pages show it only where it is stated.
+const FORM_ACTS = ACTS.concat(['ai_agents']);
+const shownActs = (e) => ACTS.concat(e && e.rules && e.rules.ai_agents ? ['ai_agents'] : []);
+const SHORT = { camera_glasses: 'smart glasses', recording: 'recording', ai_capture: 'AI capture', robots: 'robots', drones: 'drones', ai_agents: 'AI agents' };
+const VERB = { camera_glasses: 'wear Meta glasses or other camera glasses', recording: 'record or take photos', ai_capture: 'use AI camera capture', robots: 'run a robot', drones: 'fly a drone', ai_agents: 'send an AI agent' };
 const IN_KINDS = new Set(['jurisdiction', 'airspace', 'park', 'street', 'local_government', 'heritage', 'theme_park']);
 const COLOR = { prohibited: '#c0392b', restricted: '#b9770e', allowed: '#1e8449', unspecified: '#7f8c8d' };
 const COUNTRY = { TH: 'Thailand', JP: 'Japan', US: 'the United States', GB: 'the United Kingdom', SG: 'Singapore', KR: 'South Korea', NO: 'Norway',
@@ -222,10 +225,10 @@ for (const e of entries) {
   const ans = pageCopy.answer(e);
   const title = pageCopy.pageTitle(e, TODAY);
   const desc = pageCopy.pageDescription(e, TODAY);
-  const chips = ACTS.map((a) => `<div class="rule ${ruleOf(e, a)}"><b>${LABEL[a]}</b><span>${esc(displayVal(ruleOf(e, a)))}</span></div>`).join('');
+  const chips = shownActs(e).map((a) => `<div class="rule ${ruleOf(e, a)}"><b>${LABEL[a]}</b><span>${esc(displayVal(ruleOf(e, a)))}</span></div>`).join('');
   const checkUrl = L.lat != null ? `../../check.html?lat=${L.lat}&lng=${L.lng}&a=${top || 'recording'}` : null;
   const embed = `<a href="${url}"><img src="${url}badge.svg" alt="${esc(e.name)} — ${esc(ans)} (OpenPlaceRules)"></a>`;
-  const zones = (e.zones || []).length ? `<div class="box"><b>Zones</b><ul>${e.zones.map((z) => `<li>${esc(z.zone || z.name || z.id || 'zone')}: ${esc(Object.entries(z.rules || z).filter(([k]) => ACTS.includes(k)).map(([k, v]) => sourceStates(k, v)).join('; '))}</li>`).join('')}</ul></div>` : '';
+  const zones = (e.zones || []).length ? `<div class="box"><b>Zones</b><ul>${e.zones.map((z) => `<li>${esc(z.zone || z.name || z.id || 'zone')}: ${esc(Object.entries(z.rules || z).filter(([k]) => FORM_ACTS.includes(k)).map(([k, v]) => sourceStates(k, v)).join('; '))}</li>`).join('')}</ul></div>` : '';
   const sitesList = core.sitesOf(e);
   const siteLi = (x) => `<li>${esc(x.name)}${x.address ? ', ' + esc(x.address) : ''}${x.address_source ? ` (<a href="${esc(x.address_source)}" rel="nofollow noopener">source</a>)` : ''}${x.geometry ? ' · matched inside its mapped outline' : ''}</li>`;
   const siteUl = sitesList.length > 12 ? `<details><summary>${sitesList.length} listed sites</summary><ul>${sitesList.map(siteLi).join('')}</ul></details>` : `<ul>${sitesList.map(siteLi).join('')}</ul>`;
@@ -275,7 +278,7 @@ ${widgetBox(e)}`;
 }
 
 // ---------- country pages + index ----------
-const row = (e, up) => `<tr><td><a href="${up}p/${e.id}/">${esc(e.name)}</a><br><span class="muted">${esc(e.summary)}</span></td><td>${ACTS.filter((a) => e.rules[a]).map((a) => `<span class="pill ${e.rules[a]}">${SHORT[a]}: ${displayVal(e.rules[a])}</span>`).join('')}</td></tr>`;
+const row = (e, up) => `<tr><td><a href="${up}p/${e.id}/">${esc(e.name)}</a><br><span class="muted">${esc(e.summary)}</span></td><td>${FORM_ACTS.filter((a) => e.rules[a]).map((a) => `<span class="pill ${e.rules[a]}">${SHORT[a]}: ${displayVal(e.rules[a])}</span>`).join('')}</td></tr>`;
 const countries = siteStats.countriesOf(entries).countries;
 for (const cc of countries) {
   const list = byCountry[cc].slice().sort((a, b) => a.name.localeCompare(b.name));
@@ -388,7 +391,7 @@ write('new/index.html', page({ rel: 'new/index.html', depth: 1, title: 'Create y
 <label>Address (optional)<input id="addr"></label>
 <div class="step">2 · Where it applies</div><div class="g3"><label>Latitude<input id="lat" inputmode="decimal"></label><label>Longitude<input id="lng" inputmode="decimal"></label><label>Radius (m)<input id="rad" value="50" inputmode="numeric"></label></div>
 <button class="btn alt" id="me" type="button">Use my location</button> <span class="muted">Optional. Lets apps answer “can I record here?” for this exact spot.</span>
-<div class="step">3 · The rules</div><div class="g5">${ACTS.map((a) => sel('r_' + a, LABEL[a])).join('')}</div>
+<div class="step">3 · The rules</div><div class="g5">${FORM_ACTS.map((a) => sel('r_' + a, LABEL[a])).join('')}</div>
 <p class="muted">“Not stated” makes no claim, and readers never treat it as allowed.</p>
 <div class="step">4 · Conditions</div><label>What does “restricted” mean here? (any language)<textarea id="cond"></textarea></label>
 <div class="step">5 · Exceptions</div><label>e.g. accessibility devices (max 500 characters)<textarea id="exc"></textarea></label>
@@ -416,7 +419,7 @@ write('sign.html', page({ rel: 'sign.html', depth: 0, title: 'Free printable “
 .sn{font-size:17px;margin:12px 0 0}.sq{display:flex;gap:14px;align-items:center;margin-top:16px;font-size:13px;color:#333}</style>
 <h1 class="noprint">Free door sign</h1><p class="noprint">One sign people can read, one file machines can read, both saying the same thing. Print it, tape it by the door. Made from your <a href="new/">place-rules.json</a>, or start here.</p>
 <div class="f box noprint"><div class="g2"><label>Venue name<input id="name" value="Our venue"></label><label>Your website domain (QR points to your rules file)<input id="dom" placeholder="mycafe.co.th"></label></div>
-<div class="g5">${ACTS.map((a) => sel('r_' + a, LABEL[a], 'leave off sign')).join('')}</div>
+<div class="g5">${FORM_ACTS.map((a) => sel('r_' + a, LABEL[a], 'leave off sign')).join('')}</div>
 <label>Note on the sign (optional)<input id="note" placeholder="Accessibility devices: please ask staff."></label>
 <div class="g2"><label>Language<select id="lang"><option value="en">English</option><option value="th">English + ไทย (needs native review)</option><option value="nl">English + Nederlands (needs native review)</option></select></label>
 <label>Size<select id="size"><option value="a4">A4 poster</option><option value="a5">A5 / counter card</option><option value="sticker">Sticker / door label</option></select></label></div></div>
@@ -442,7 +445,7 @@ write('submit.html', page({ rel: 'submit.html', depth: 0, title: 'Report a rule 
   body: `${FORM_CSS}<h1>Report a rule</h1><p>Seen a sign, a policy or a new law? Every report needs a public source and is checked before it goes in the registry.</p>
 <div class="f box"><div class="g2"><label>Place or rule name<input id="name"></label><label>Country code<input id="country" maxlength="2" placeholder="TH"></label></div>
 <div class="g2"><label>Latitude<input id="lat"></label><label>Longitude<input id="lng"></label></div>
-<div class="g5">${ACTS.map((a) => sel('r_' + a, LABEL[a])).join('')}</div>
+<div class="g5">${FORM_ACTS.map((a) => sel('r_' + a, LABEL[a])).join('')}</div>
 <label>What does the rule say?<textarea id="summary"></textarea></label><label>Public source URL<input id="src" placeholder="https://…"></label><label>Your name or handle for credit (optional)<input id="by"></label></div>
 <div class="box"><span id="status"></span><div id="send" style="margin-top:8px"></div></div>
 ${scripts('', ['submit.js'])}` }));
