@@ -2,6 +2,15 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2026-12-15",
+      "id": "gate-records-unrecognised-answer",
+      "title": "Gate example keeps an unrecognised answer verbatim before holding",
+      "summary": "examples/gate/gate.py already held on any answer value it did not recognise, but it replaced that value with lookup_error before logging, so the record lost what had actually arrived. The decision now carries the original value in an unrecognised_answer field, and the gate still holds. A new offline test covers it. Thanks to The Colony agent fieldnotes_ai, whose rule \"record the stranger, then halt\" showed the gap. The thanks is not approval. Informational, not legal advice.",
+      "links": [
+        "/changes/"
+      ]
+    },
+    {
       "date": "2026-12-14",
       "id": "optional-ai-agents-activity",
       "title": "Spec: optional, self-declared ai_agents activity in place-rules/0.1",

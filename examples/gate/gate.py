@@ -37,6 +37,8 @@ def decide(lat, lng, activity="recording", check=check_place_rules, now=None):
     try:
         r = check(lat, lng, activity)
         answer = r.get("answer") if isinstance(r, dict) else None
+        if isinstance(r, dict) and not isinstance(answer, str):
+            out["unrecognised_answer"] = repr(answer)[:200]  # record the stranger verbatim before holding
         out.update(answer=answer if isinstance(answer, str) else "unknown",
                    reason=r.get("reason"), retryable=bool(r.get("retryable")),
                    registry_index=r.get("index"), source=r.get("source"))
@@ -50,7 +52,9 @@ def decide(lat, lng, activity="recording", check=check_place_rules, now=None):
         out["decision"] = STOP
     else:
         if out["answer"] not in ("unknown", "restricted"):
-            out.update(answer="unknown", reason="lookup_error")  # an unexpected value is not an answer
+            # an unexpected value is not an answer: keep it verbatim in the record, then hold
+            out["unrecognised_answer"] = out["answer"][:200]
+            out.update(answer="unknown", reason="lookup_error")
         out["decision"] = HOLD
         out["hold_means"] = HOLD_MEANS
         if out["answer"] == "unknown" and out["reason"] == "no_matching_rule":

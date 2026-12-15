@@ -62,6 +62,13 @@ class GateTests(unittest.TestCase):
             d, calls = self.run_gate(fake(answer=weird))
             self.assertEqual((d["decision"], calls), ("hold", []), repr(weird))
 
+    def test_unexpected_answer_is_recorded_verbatim_before_holding(self):
+        for weird, seen in (("maybe", "maybe"), ("ALLOWED", "ALLOWED"), (1, "1"), (None, "None")):
+            d, _ = self.run_gate(fake(answer=weird))
+            self.assertEqual((d["decision"], d["answer"], d["unrecognised_answer"]), ("hold", "unknown", seen), repr(weird))
+        d, _ = self.run_gate(fake(answer="allowed"))
+        self.assertNotIn("unrecognised_answer", d)
+
     def test_an_allowed_answer_that_arrives_with_garbage_is_still_checked_exactly(self):
         d, calls = self.run_gate(lambda a, b, c: ["allowed"])
         self.assertEqual((d["decision"], calls), ("hold", []))
