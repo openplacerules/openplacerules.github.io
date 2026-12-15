@@ -17,6 +17,15 @@ for (const f of ['terms-of-use.md', 'privacy-policy.md']) cp(`legal/${f}`, `lega
 cp('web/vendor', 'vendor');
 cp('lib/core.js', 'lib/core.js');
 cp('SPEC.md', 'spec/SPEC.md');
+// spec.html: render SPEC.md to readable HTML (headings with anchors, tables, code, lists) at build time.
+{
+  const { renderSpec } = require(path.join(root, 'lib/render_spec'));
+  const sp = path.join(out, 'spec.html');
+  const r = renderSpec(fs.readFileSync(path.join(root, 'SPEC.md'), 'utf8'));
+  const page = fs.readFileSync(sp, 'utf8');
+  if (!page.includes('<!--SPEC_HTML-->')) throw new Error('web/spec.html is missing the <!--SPEC_HTML--> placeholder');
+  fs.writeFileSync(sp, page.replace('<!--SPEC_TOC-->', () => r.tocHtml).replace('<!--SPEC_HTML-->', () => r.html));
+}
 cp('spec/place-rules.schema.json', 'spec/place-rules.schema.json');
 cp('spec/examples', 'spec/examples');
 cp('licenses', 'licenses');

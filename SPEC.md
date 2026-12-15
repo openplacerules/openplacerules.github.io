@@ -71,7 +71,7 @@ Formal schema: `spec/place-rules.schema.json` (JSON Schema 2020-12).
 
 ## 6. Contact, exceptions, source
 
-* `place.wikidata` (optional): the place`s Wikidata item, e.g. "Q421084". Many OpenStreetMap objects already carry a `wikidata` tag, so map tools can follow it to the rules. Set it only if you are sure it is the same place.
+* `place.wikidata` (optional): the place's Wikidata item, e.g. "Q421084". Many OpenStreetMap objects already carry a `wikidata` tag, so map tools can follow it to the rules. Set it only if you are sure it is the same place.
 
 * `contact.email` / `contact.url` — where to ask permission or report a problem.
 * `exceptions` — plain text (max 500 chars).
