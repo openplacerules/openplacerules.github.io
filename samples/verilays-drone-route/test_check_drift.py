@@ -16,6 +16,17 @@ def write_reversed(flown_file):
     return path
 
 
+def write_without_ids(track_file):
+    with open(track_file, encoding="utf-8") as f:
+        track = json.load(f)
+    track["properties"].pop("route_id", None)
+    track["properties"].pop("planned_route_id", None)
+    path = os.path.join(tempfile.mkdtemp(), os.path.basename(track_file))
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(track, f)
+    return path
+
+
 verdict, _ = check_drift("flights/route-compliant.json", "flights/flown-compliant.json")
 assert verdict == "PASS", verdict
 
@@ -33,5 +44,11 @@ assert verdict == "FAIL", verdict
 
 verdict, _ = check_drift("flights/route-crossing.json", "flights/flown-compliant.json")
 assert verdict == "UNKNOWN", verdict
+
+# Neither file has an id: None == None must not count as a match.
+verdict, problems = check_drift(write_without_ids("flights/route-compliant.json"),
+                                write_without_ids("flights/flown-compliant.json"))
+assert verdict == "UNKNOWN", verdict
+assert len(problems) == 2, problems
 
 print("ok")

@@ -80,9 +80,10 @@ A route can be planned correctly and still be flown wrong. `flights.py` checks t
 
 Flown tracks are GeoJSON `LineString` features with `[lng, lat, altitude_m]` coordinates. `properties` holds `flight_id`, `planned_route_id` (the plan's `route_id`) and `timestamps`, one per fix. Altitude and timestamps are not checked yet.
 
-Run everything from this folder:
+Run everything from this folder. `flights.py` needs [Verilays](https://github.com/yinoni/verilays) (Apache-2.0) and Docker; the checks themselves are standard library only.
 
 ```
+pip install verilays==0.3.0
 cp .env.example .env
 docker compose up -d --wait
 python3 flights.py

@@ -36,6 +36,14 @@ def check_drift(plan_file, flown_file, tolerance_m=50):
 
     route_id = plan.get("properties", {}).get("route_id")
     planned_route_id = flown.get("properties", {}).get("planned_route_id")
+    missing = []
+    if route_id is None:
+        missing.append("plan has no route_id")
+    if planned_route_id is None:
+        missing.append("flown track has no planned_route_id")
+    if missing:
+        return "UNKNOWN", missing
+
     if planned_route_id != route_id:
         return "UNKNOWN", [f"flown track is for plan {planned_route_id!r}, not {route_id!r}"]
 
