@@ -3,6 +3,21 @@
   "updates": [
     {
       "date": "2026-12-16",
+      "id": "delivery-robot-rules-chicago-alexandria-finland-estonia-barnsley-miami-dade",
+      "title": "Six delivery-robot entries: Chicago, Alexandria (VA), Finland, Estonia, Barnsley and a proposed Miami-Dade County ordinance (797 total)",
+      "summary": "Sidewalk delivery-robot rules added from official sources: Chicago's personal delivery device pilot, which runs under an Emerging Business Permit and whose pilot rules self-repeal on 31 May 2027; Alexandria, Virginia, where the city says state law governs and that robots will not operate on King Street or in certain areas of Old Town; Finland's national rules for delivery robots on sidewalks, including Traficom's size and mass limits; Estonia's national rules for self-driving delivery robots, including a 6 km/h speed limit; Barnsley delivery-robot trials that the council says it permitted; and Miami-Dade County's proposed delivery-device ordinance, listed as proposed because the agenda text shows no adoption. Summaries say only what each source says; no sourced rule found in this registry is not permission. Data is informational, not legal advice.",
+      "links": [
+        "/p/chicago-sidewalks-personal-delivery-device-pilot/",
+        "/p/alexandria-va-personal-delivery-devices/",
+        "/p/finland-sidewalks-delivery-robots/",
+        "/p/estonia-sidewalks-self-driving-delivery-robots/",
+        "/p/barnsley-delivery-robot-trials/",
+        "/p/miami-dade-county-personal-delivery-devices-ordinance-proposed/",
+        "/changes/"
+      ]
+    },
+    {
+      "date": "2026-12-16",
       "id": "entry-freshness-fields",
       "title": "Every entry shows when its source was last checked, until when that holds, and a fingerprint of the source page",
       "summary": "Each published entry now carries an optional freshness object: checked_at (when its source page was last fetched and found unchanged), valid_until (checked_at plus 30 days by default), source_hash (a sha256 fingerprint of the page text, with scripts, markup and whitespace removed so small noise does not change it) and needs_reread, which is set when the fingerprint changes so a person re-reads the source. The fields appear in /data/seed.json, the /api/v1 files, places.csv and the MCP tools, and the per-page records are in /data/source-freshness.json. Existing fields are unchanged. Idea from 0x4149 on The Colony. Informational, not legal advice.",

@@ -86,3 +86,24 @@ test('seed: Army-Navy Game day VIP restriction covers MetLife Stadium and Manhat
     assert.ok(hit.matches.some((m) => m.id === an.id), 'covered ' + lat + ',' + lng);
   }
 });
+
+test('seed: delivery-robot rules for Chicago, Alexandria, Finland, Estonia, Barnsley and proposed Miami-Dade (phase 32)', () => {
+  const ids = ['chicago-sidewalks-personal-delivery-device-pilot', 'alexandria-va-personal-delivery-devices', 'finland-sidewalks-delivery-robots',
+    'estonia-sidewalks-self-driving-delivery-robots', 'barnsley-delivery-robot-trials', 'miami-dade-county-personal-delivery-devices-ordinance-proposed'];
+  for (const id of ids) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.rules.robots, 'restricted', id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.ok(e.geometry && ['Polygon', 'MultiPolygon'].includes(e.geometry.type), id + ' boundary');
+  }
+  const chi = E.find((x) => x.id === 'chicago-sidewalks-personal-delivery-device-pilot');
+  assert.strictEqual(chi.expires, '2027-05-31');
+  assert.strictEqual(chi.temporary, true);
+  assert.strictEqual(E.find((x) => x.id === 'miami-dade-county-personal-delivery-devices-ordinance-proposed').status, 'proposed');
+  for (const [lat, lng, id] of [[41.8781, -87.6298, 'chicago-sidewalks-personal-delivery-device-pilot'], [60.1699, 24.9384, 'finland-sidewalks-delivery-robots'],
+    [59.437, 24.7536, 'estonia-sidewalks-self-driving-delivery-robots']]) {
+    const hit = core.check(E, { lat, lng, activity: 'robots' });
+    assert.ok(hit.matches.some((m) => m.id === id), 'covered ' + id);
+  }
+});
