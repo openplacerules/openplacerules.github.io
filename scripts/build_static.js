@@ -46,6 +46,7 @@ const SITE = (process.env.SITE_URL || 'https://openplacerules.org').replace(/\/$
 const HOST = new URL(SITE).host;
 for (const f of ['favicon.svg', 'favicon.ico', 'favicon-32.png', 'apple-touch-icon.png', 'og.png', 'og-front-2026-12-12.png']) cp(`web/${f}`, f);
 cp('web/brand', 'brand');
+if (fs.existsSync(path.join(root, 'assets'))) cp('assets', 'assets'); // pictures linked from community posts
 const esc = (t) => t.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
 // The map page: same file as the local app, marked as the static edition.
