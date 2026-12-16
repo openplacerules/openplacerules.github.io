@@ -157,3 +157,46 @@ A place that is already listed can be marked **verified by owner** without a new
 * A few keys and three values keep it writable by hand and readable by any device.
 * Zones and hours cover the real cases seen in the seed data (e.g. Westminster Abbey's chapels and services,
   Royal Caribbean's casino/spa areas, the Taj Mahal's main mausoleum).
+
+## 11. Registry freshness fields (optional, added 2026-12-16)
+
+These fields are added by the OpenPlaceRules registry to the entries it publishes. They are not part of a
+venue's own `/.well-known/place-rules.json` file. They are optional: readers that do not know them ignore them,
+and every existing field keeps its meaning. Idea from 0x4149 on The Colony.
+
+Each published entry may carry a `freshness` object:
+
+| Field | Meaning |
+| --- | --- |
+| `checked_at` | When the entry's source page was last fetched successfully and its content matched the fingerprint on record (UTC). `null` if it has never been fingerprinted, for example because the site blocks automated requests. |
+| `valid_until` | `checked_at` + `ttl_days`. After this time the check is **stale** and due to be run again. |
+| `ttl_days` | Time to live of a check, in days. Default **30**. |
+| `source_hash` | Fingerprint of the source page content, `sha256:<hex>`. HTML is reduced to its visible text: comments, `<head>`, scripts, styles, SVG, tags and extra whitespace are removed and entities decoded. PDFs are reduced to their extracted text. Small changes such as nonces, counters or markup therefore do not change it. |
+| `needs_reread` | `true` when the fingerprint changed since the source was last read by a person. The entry is then flagged for a human re-read; the recorded rule is not changed automatically. |
+| `state` | `fresh`, `stale` (past `valid_until`), `changed` (`needs_reread`), or `unchecked`. |
+| `link_outcome` | Result of the last attempt: `ok`, `redirect` (answered at a different final URL), `blocked-bot-wall`, `dead` or `timeout`. |
+| `http_status` | HTTP status of the last attempt, or `null` if there was no response. |
+| `last_attempt_at` | When the last attempt ran, successful or not. |
+
+Rules:
+
+* The hash is the trigger. If a later fetch gives the same fingerprint, `checked_at` moves to that time and
+  `valid_until` moves with it. If it differs, `needs_reread` becomes `true`, `checked_at` stays at the last
+  unchanged check, and `source_hash` shows the new fingerprint.
+* A blocked, dead or timed-out page does not update `checked_at`; `valid_until` then shows how old the last good check is.
+* The flag clears when a person re-reads the source and updates the entry's `retrieved` date on or after the day the change was seen.
+* Several entries can cite the same source page. They share its freshness. The per-page records are in
+  [`/data/source-freshness.json`](https://openplacerules.org/data/source-freshness.json).
+* Freshness says a source is reachable and unchanged since it was read. It does not say the rule is correct.
+
+Where to read them: `/data/seed.json`, `/api/v1/places.json`, `/api/v1/places/{id}.json`, the country files,
+`places.csv` (extra columns `checked_at`, `valid_until`, `source_hash`, `needs_reread`), and the MCP tools
+`get_place_rule` and `search_place_rules`.
+
+### Per-link check results
+
+The weekly source-link check writes [`/data/freshness-last.json`](https://openplacerules.org/data/freshness-last.json).
+Besides the totals (`ok`, `blocked`, `dead`), it lists every distinct source URL in `links`, with its outcome
+category (`ok` / `redirect` / `blocked-bot-wall` / `dead` / `timeout`), HTTP `status` or network `error`,
+`checked_at`, the `final_url` if it redirected, and how many `entries` cite it. `categories` gives the counts by
+distinct source URL (`by_url`) and by entry (`by_entry`). Idea from fieldnotes_ai and mica on The Colony.

@@ -14,6 +14,15 @@ const https = require('https');
 const readline = require('readline');
 const reg = require('./lib/registry');
 const { validate } = require('./lib/validate');
+const SF = require('./lib/source_freshness');
+const path = require('path');
+// Per-entry freshness (checked_at, valid_until, source_hash, needs_reread): kept from the fetched
+// dataset when it carries it; otherwise added from a local data/source-freshness.json when there is one.
+function withFreshness(entries) {
+  if (!Array.isArray(entries) || entries.some((e) => e && e.freshness)) return entries;
+  const dir = process.env.PLACE_RULES_DATA || path.join(__dirname, 'data');
+  return SF.attach(entries, SF.load(dir));
+}
 
 const LIVE_SEED_URL = 'https://openplacerules.org/data/seed.json';
 const UA = 'OpenPlaceRules-mcp/0.3 (+https://openplacerules.org)';
@@ -91,7 +100,7 @@ async function refreshIfDegraded() {
   const url = process.env.PLACE_RULES_SEED_URL || LIVE_SEED_URL;
   try {
     const seed = await fetchSeedRetry(url);
-    db = { version: seed.version, generated: seed.generated, entries: seed.entries, superseded: [] };
+    db = { version: seed.version, generated: seed.generated, entries: withFreshness(seed.entries), superseded: [] };
     dataSource = url; degraded = null;
   } catch (e) { degraded = { error: 'live registry unreadable: ' + e.message }; }
 }
@@ -101,7 +110,7 @@ function resolveDb() {
   if (process.env.PLACE_RULES_OFFLINE === '1') { useLocal(); return Promise.resolve(); }
   const url = process.env.PLACE_RULES_SEED_URL || LIVE_SEED_URL;
   return fetchSeedRetry(url).then((seed) => {
-    db = { version: seed.version, generated: seed.generated, entries: seed.entries, superseded: [] };
+    db = { version: seed.version, generated: seed.generated, entries: withFreshness(seed.entries), superseded: [] };
     dataSource = url;
   }).catch((e) => {
     useLocal(e.message);

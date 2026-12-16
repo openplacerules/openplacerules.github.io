@@ -690,6 +690,64 @@
             },
             "description": "Added in API 1.2.0. Listed sites for own_sites entries (often empty: the registry has no site locations for most chains). Always empty for area entries."
           },
+          "freshness": {
+      "type": "object",
+      "description": "How recently this entry's source page was checked. Added 2026-12-16. checked_at: when the source page was last fetched ok and its content matched the fingerprint on record (UTC). valid_until: checked_at + ttl_days (default 30); after that the check is stale and due to be re-run. source_hash: sha256 of the normalized page text (scripts, styles, comments, markup and whitespace removed; PDF text extracted). needs_reread: true when the fingerprint changed since the source was last read by a person, so the entry is flagged for a human re-read. state: fresh | stale | changed | unchecked. link_outcome: ok | redirect | blocked-bot-wall | dead | timeout at the last attempt. A blocked or timed-out page keeps its last good checked_at. Only present once a source check has been recorded. Freshness says the page is reachable and unchanged; it does not say the rule is correct. Informational, not legal advice.",
+      "properties": {
+        "checked_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "valid_until": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ttl_days": {
+          "type": "integer"
+        },
+        "source_hash": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "needs_reread": {
+          "type": "boolean"
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "fresh",
+            "stale",
+            "changed",
+            "unchecked"
+          ]
+        },
+        "link_outcome": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "http_status": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "last_attempt_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
           "wikidata": {
             "type": [
               "string",
@@ -983,6 +1041,64 @@
               "retrieved"
             ]
           },
+          "freshness": {
+      "type": "object",
+      "description": "How recently this entry's source page was checked. Added 2026-12-16. checked_at: when the source page was last fetched ok and its content matched the fingerprint on record (UTC). valid_until: checked_at + ttl_days (default 30); after that the check is stale and due to be re-run. source_hash: sha256 of the normalized page text (scripts, styles, comments, markup and whitespace removed; PDF text extracted). needs_reread: true when the fingerprint changed since the source was last read by a person, so the entry is flagged for a human re-read. state: fresh | stale | changed | unchecked. link_outcome: ok | redirect | blocked-bot-wall | dead | timeout at the last attempt. A blocked or timed-out page keeps its last good checked_at. Only present once a source check has been recorded. Freshness says the page is reachable and unchanged; it does not say the rule is correct. Informational, not legal advice.",
+      "properties": {
+        "checked_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "valid_until": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ttl_days": {
+          "type": "integer"
+        },
+        "source_hash": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "needs_reread": {
+          "type": "boolean"
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "fresh",
+            "stale",
+            "changed",
+            "unchecked"
+          ]
+        },
+        "link_outcome": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "http_status": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "last_attempt_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
           "wikidata": {
             "type": [
               "string",

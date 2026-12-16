@@ -251,7 +251,7 @@ ${proposedBox}<p style="font-size:18px">${esc(e.summary)}</p>${e.lifecycle_note 
 <div class="rules">${chips}</div>
 <p class="muted">${ownerLine(e, 2)} “Not stated” never means allowed: local law and on-site signs still apply.${life ? '<br>' + life : ''}</p>
 ${ownBox}${reachBox}${zones}
-<div class="box"><b>Source</b>: <a href="${esc(e.source && e.source.url)}" rel="nofollow noopener">${esc((e.source && e.source.publisher) || (e.source && e.source.url))}</a> (${esc((e.source && e.source.type) || 'source')}; source last read <time datetime="${esc(e.retrieved || '')}">${esc(e.retrieved || '')}</time>${e.retrieved ? ', ' + esc(freshSummary.ageWords(e.retrieved, TODAY)) : ''}). <span class="muted">Source links are checked weekly${FRESH.last_link_check ? ' (last run ' + esc(FRESH.last_link_check.date) + ')' : ''}; <a href="../../developers/#freshness">data freshness</a>.</span></div>
+<div class="box"><b>Source</b>: <a href="${esc(e.source && e.source.url)}" rel="nofollow noopener">${esc((e.source && e.source.publisher) || (e.source && e.source.url))}</a> (${esc((e.source && e.source.type) || 'source')}; source last read <time datetime="${esc(e.retrieved || '')}">${esc(e.retrieved || '')}</time>${e.retrieved ? ', ' + esc(freshSummary.ageWords(e.retrieved, TODAY)) : ''}). <span class="muted">Source links are checked weekly${FRESH.last_link_check ? ' (last run ' + esc(FRESH.last_link_check.date) + ')' : ''}; <a href="../../developers/#freshness">data freshness</a>.</span></div>${e.freshness && e.freshness.checked_at ? `<div class="box muted">Source check: last confirmed reachable and unchanged <time datetime="${esc(e.freshness.checked_at)}">${esc(e.freshness.checked_at.slice(0, 10))}</time>, good until <time datetime="${esc(e.freshness.valid_until || '')}">${esc((e.freshness.valid_until || '').slice(0, 10))}</time>${e.freshness.needs_reread ? '; <b>the source page has changed since it was read and is flagged for a re-read</b>' : ''}. <a href="../../developers/#freshness">What this means</a>.</div>` : ''}
 ${wdLine}<p class="muted"><a href="${esc(correctionHref(e, url))}">Report a correction</a> if this entry is wrong or out of date. It opens a prefilled GitHub issue. Work here? <a href="../../verify/?id=${encodeURIComponent(e.id)}">Verify this entry</a> instead (free, automatic, no account needed).</p>
 <div class="box"><b>Share this rule</b><br>${shareRow(url, pageCopy.shareText(e, TODAY))}
 ${checkUrl ? `<br><a class="btn" href="${checkUrl}">Check the exact spot</a>` : ''}${L.lat != null ? `<a class="btn" href="../../#${L.lat},${L.lng},14">See it on the map</a>` : ''}</div>
@@ -470,9 +470,9 @@ write('data/bundle-latest.json', JSON.stringify({ latest: `data/bundle-${stamp}.
 
 // R12: CSV + stats for journalists;  R9: adoption counter
 const csvq = (v) => { const t = v == null ? '' : String(v); return /[",\n]/.test(t) ? '"' + t.replace(/"/g, '""') + '"' : t; };
-write('data/places.csv', ['id,name,kind,country,region,lat,lng,' + ACTS.join(',') + ',status,expires,verification,source_type,source_url,retrieved']
+write('data/places.csv', ['id,name,kind,country,region,lat,lng,' + ACTS.join(',') + ',status,expires,verification,source_type,source_url,retrieved,checked_at,valid_until,source_hash,needs_reread']
   .concat(entries.map((e) => [e.id, e.name, e.kind, e.country, e.region, e.location && e.location.lat, e.location && e.location.lng, ...ACTS.map((a) => e.rules[a] || ''),
-    e.status, e.expires, e.verification, e.source && e.source.type, e.source && e.source.url, e.retrieved].map(csvq).join(','))).join('\n') + '\n');
+    e.status, e.expires, e.verification, e.source && e.source.type, e.source && e.source.url, e.retrieved, e.freshness && e.freshness.checked_at, e.freshness && e.freshness.valid_until, e.freshness && e.freshness.source_hash, e.freshness && e.freshness.needs_reread].map(csvq).join(','))).join('\n') + '\n');
 const ownerVerified = entries.filter((e) => /^verified/.test(e.verification || ''));
 const stats = siteStats.compute(seed);
 write('data/stats.json', JSON.stringify(stats, null, 2));
@@ -963,6 +963,7 @@ ${builder.freshnessHtml(FRESH, { up: '../' })}
   urls.push('/developers/');
 }
 // Builder pages: /integrations/ (tested snippets), /examples/ (real answers), /data/freshness.json
+for (const f of ['source-freshness.json', 'freshness-last.json']) { const src = path.join(root, 'data', f); if (fs.existsSync(src)) fs.copyFileSync(src, path.join(out, 'data', f)); }
 write('data/freshness.json', JSON.stringify({ about: 'Data freshness, computed from the registry\'s own dates and the weekly source-link check summary. Nothing is estimated. Informational, not legal advice.', ...FRESH }, null, 2) + '\n');
 write('integrations/index.html', page({ rel: 'integrations/index.html', depth: 1,
   title: 'Integrations: MCP, API, widget, GitHub Action and agent tools · OpenPlaceRules',

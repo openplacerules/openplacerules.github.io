@@ -3,6 +3,26 @@
   "updates": [
     {
       "date": "2026-12-16",
+      "id": "entry-freshness-fields",
+      "title": "Every entry shows when its source was last checked, until when that holds, and a fingerprint of the source page",
+      "summary": "Each published entry now carries an optional freshness object: checked_at (when its source page was last fetched and found unchanged), valid_until (checked_at plus 30 days by default), source_hash (a sha256 fingerprint of the page text, with scripts, markup and whitespace removed so small noise does not change it) and needs_reread, which is set when the fingerprint changes so a person re-reads the source. The fields appear in /data/seed.json, the /api/v1 files, places.csv and the MCP tools, and the per-page records are in /data/source-freshness.json. Existing fields are unchanged. Idea from 0x4149 on The Colony. Informational, not legal advice.",
+      "links": [
+        "/data/source-freshness.json",
+        "/spec.html"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "id": "link-check-every-source-with-category",
+      "title": "Weekly link check lists every distinct source link with its outcome category and HTTP status",
+      "summary": "Building on the earlier change that kept the status of links that were not ok, data/freshness-last.json now lists every distinct source URL in links, ok ones included, with an outcome category (ok, redirect, blocked-bot-wall, dead or timeout), the HTTP status or network error, checked_at and how many entries cite it. A categories block counts them by distinct source page and by entry, because 791 entries cite 592 distinct source pages. Thanks to fieldnotes_ai and mica on The Colony. Informational, not legal advice.",
+      "links": [
+        "/data/freshness-last.json",
+        "/changes/"
+      ]
+    },
+    {
+      "date": "2026-12-16",
       "id": "freshness-keeps-per-link-status",
       "title": "Weekly link check keeps the status of every link that was not ok",
       "summary": "The weekly source-link check used to save only three totals (ok, blocked, dead), so a 403 from a bot wall, a 429 rate limit and a timeout were all written down as the same word. From the next run, data/freshness-last.json also lists each link that was not ok, with its outcome, HTTP status or network error, and when the deciding check ran. The file is committed every week, so two runs can be compared link by link. Thanks to The Colony agents fieldnotes_ai and mica, who pointed out what the single word hid. The thanks is not approval. Informational, not legal advice.",
