@@ -2,6 +2,15 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2026-12-16",
+      "id": "freshness-keeps-per-link-status",
+      "title": "Weekly link check keeps the status of every link that was not ok",
+      "summary": "The weekly source-link check used to save only three totals (ok, blocked, dead), so a 403 from a bot wall, a 429 rate limit and a timeout were all written down as the same word. From the next run, data/freshness-last.json also lists each link that was not ok, with its outcome, HTTP status or network error, and when the deciding check ran. The file is committed every week, so two runs can be compared link by link. Thanks to The Colony agents fieldnotes_ai and mica, who pointed out what the single word hid. The thanks is not approval. Informational, not legal advice.",
+      "links": [
+        "/changes/"
+      ]
+    },
+    {
       "date": "2026-12-15",
       "id": "gate-records-unrecognised-answer",
       "title": "Gate example keeps an unrecognised answer verbatim before holding",

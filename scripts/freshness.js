@@ -30,10 +30,10 @@ async function once(url, method) {
   try {
     const res = await fetch(url, { method, redirect: 'follow', headers: { 'user-agent': UA, accept: 'text/html,application/pdf,*/*;q=0.8' }, signal: AbortSignal.timeout(TIMEOUT_MS) });
     if (res.body) res.body.cancel().catch(() => {});
-    return { status: res.status, method, final: res.url };
+    return { status: res.status, method, final: res.url, at: new Date().toISOString().replace(/\.\d+Z$/, 'Z') };
   } catch (e) {
     const c = e.cause && (e.cause.code || e.cause.message);
-    return { error: String(c || e.name || e.message).slice(0, 80), method };
+    return { error: String(c || e.name || e.message).slice(0, 80), method, at: new Date().toISOString().replace(/\.\d+Z$/, 'Z') };
   }
 }
 
@@ -124,7 +124,8 @@ async function main() {
   }
   if (!DRY && !process.env.LIMIT) { // the site's freshness summary reads this (lib/freshness_summary.js); the workflow commits it
     const rec = { about: 'Summary of the last weekly source-link check (scripts/freshness.js, .github/workflows/freshness.yml). Written by that script; the workflow commits it. The site shows it as it is.',
-      run_at: now.toISOString().replace(/\.\d+Z$/, 'Z'), run_url: RUN_URL || null, entries_checked: entries.length, source_urls_checked: urls.length, ok: tally.ok, blocked: tally.blocked, dead: tally.dead, entries_with_problems: problems.size };
+      run_at: now.toISOString().replace(/\.\d+Z$/, 'Z'), run_url: RUN_URL || null, entries_checked: entries.length, source_urls_checked: urls.length, ok: tally.ok, blocked: tally.blocked, dead: tally.dead, entries_with_problems: problems.size,
+      not_ok_links: F.linkRecords(urls, pass1, pass2) };
     fs.writeFileSync(path.join(__dirname, '..', 'data', 'freshness-last.json'), JSON.stringify(rec, null, 2) + '\n');
   }
   if (DRY || !TOKEN) { lines.push('', DRY ? 'DRY_RUN: issues not changed.' : 'No GITHUB_TOKEN: issues not changed.'); finish(lines); return; }

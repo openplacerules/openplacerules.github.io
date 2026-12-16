@@ -77,3 +77,23 @@ test('runner-side timeouts never raise an issue, so closed #14/#15-style issues 
   const pl = F.plan(new Map(), [], new Set(['casa']));
   assert.deepStrictEqual([pl.create.length, pl.update.length, pl.close.length], [0, 0, 0]);
 });
+
+test('linkRecords keeps status/error and check time per not-ok link, and agrees with the tally', () => {
+  const F = require('../lib/freshness');
+  const urls = ['https://c.example/', 'https://a.example/', 'https://b.example/', 'https://d.example/', 'https://e.example/'];
+  const pass1 = new Map([
+    ['https://a.example/', { status: 200, at: '2026-12-14T03:20:00Z' }],
+    ['https://b.example/', { status: 403, at: '2026-12-14T03:21:00Z' }],
+    ['https://c.example/', { error: 'UND_ERR_CONNECT_TIMEOUT', at: '2026-12-14T03:22:00Z' }],
+    ['https://d.example/', { status: 404, at: '2026-12-14T03:23:00Z' }],
+    ['https://e.example/', { status: 500, at: '2026-12-14T03:24:00Z' }],
+  ]);
+  const pass2 = new Map([['https://d.example/', { status: 404, at: '2026-12-14T03:30:00Z' }], ['https://e.example/', { status: 200, at: '2026-12-14T03:31:00Z' }]]);
+  const rows = F.linkRecords(urls, pass1, pass2);
+  assert.deepStrictEqual(rows.map((r) => [r.url, r.outcome, r.status, r.checked_at]), [
+    ['https://b.example/', 'blocked', 403, '2026-12-14T03:21:00Z'],
+    ['https://c.example/', F.classify(pass1.get('https://c.example/')), null, '2026-12-14T03:22:00Z'],
+    ['https://d.example/', 'dead', 404, '2026-12-14T03:30:00Z'],
+  ]);
+  assert.strictEqual(rows[1].error, 'UND_ERR_CONNECT_TIMEOUT');
+});
