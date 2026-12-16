@@ -1,11 +1,5371 @@
 {
   "about": "Summary of the last weekly source-link check (scripts/freshness.js, .github/workflows/freshness.yml). Written by that script; the workflow commits it. The site shows it as it is.",
-  "run_at": "2026-12-14T05:04:22Z",
-  "run_url": "https://github.com/openplacerules/openplacerules.github.io/actions/runs/49215819510",
+  "run_at": "2026-12-16T04:13:52Z",
+  "run_url": null,
   "entries_checked": 791,
   "source_urls_checked": 592,
-  "ok": 515,
-  "blocked": 73,
-  "dead": 4,
-  "entries_with_problems": 23
+  "ok": 508,
+  "blocked": 78,
+  "dead": 6,
+  "entries_with_problems": 29,
+  "not_ok_links": [
+    {
+      "url": "http://meetings.cityofsydney.nsw.gov.au/ieDecisionDetails.aspx?Id=6875",
+      "outcome": "blocked",
+      "status": null,
+      "error": "UND_ERR_SOCKET",
+      "checked_at": "2026-12-16T04:04:19Z"
+    },
+    {
+      "url": "http://visit.parl.ca/en/visit/debatesandcommittees",
+      "outcome": "blocked",
+      "status": null,
+      "error": "UND_ERR_SOCKET",
+      "checked_at": "2026-12-16T04:08:09Z"
+    },
+    {
+      "url": "https://academicintegrity.unimelb.edu.au/student-use-of-wearable-devices",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:24Z"
+    },
+    {
+      "url": "https://allianz-arena.com/en/arena/stadium-by-laws",
+      "outcome": "blocked",
+      "status": null,
+      "error": "TimeoutError",
+      "checked_at": "2026-12-16T04:08:10Z"
+    },
+    {
+      "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB422_EN.pdf",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:33Z"
+    },
+    {
+      "url": "https://balranald.nsw.gov.au/wp-content/uploads/2026/11/Policy-Smart-Glasses-and-Recording-Devices-2026.pdf",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:23Z"
+    },
+    {
+      "url": "https://california-support.legoland.com/hc/en-us/articles/360001343591-Can-I-use-my-drone-anywhere-at-LEGOLAND-California-Resort-including-the-Park-Water-Park-LEGOLAND-Hotel-and-Castle-Hotel",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:36Z"
+    },
+    {
+      "url": "https://cav.mdot.maryland.gov/personal-delivery-devices/",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:31Z"
+    },
+    {
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-4511.513",
+      "outcome": "blocked",
+      "status": null,
+      "error": "ECONNRESET",
+      "checked_at": "2026-12-16T04:05:10Z"
+    },
+    {
+      "url": "https://colosseo.it/sito/wp-content/uploads/2026/10/Regolamento-Visitatori-Parco-archeologico-del-Colosseo-approvato-dal-CDA-aggiornato-al-8-ottobre-2026.pdf",
+      "outcome": "blocked",
+      "status": null,
+      "error": "ECONNRESET",
+      "checked_at": "2026-12-16T04:06:28Z"
+    },
+    {
+      "url": "https://culver-city.legistar.com/LegislationDetail.aspx?FullText=1&GUID=8337FD20-515F-451D-84A9-3CBF19CE6C04&ID=8162872",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:01Z"
+    },
+    {
+      "url": "https://docs.legis.wisconsin.gov/2017/related/acts/13.pdf",
+      "outcome": "blocked",
+      "status": null,
+      "error": "ECONNRESET",
+      "checked_at": "2026-12-16T04:05:25Z"
+    },
+    {
+      "url": "https://eacnews.asia/home/details/18661",
+      "outcome": "dead",
+      "status": null,
+      "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+      "checked_at": "2026-12-16T04:10:29Z"
+    },
+    {
+      "url": "https://florida-support.legoland.com/hc/en-us/articles/115000557092-Can-I-fly-a-drone-around-LEGOLAND-Florida-Resort-hotels-or-Beach-Retreat",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:37Z"
+    },
+    {
+      "url": "https://galleriaborghese.cultura.gov.it/en/info/foto-e-video/",
+      "outcome": "blocked",
+      "status": null,
+      "error": "ECONNRESET",
+      "checked_at": "2026-12-16T04:06:32Z"
+    },
+    {
+      "url": "https://gem.eg/visit/plan-your-visit/visitor-tips/",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:58Z"
+    },
+    {
+      "url": "https://gionminami.jp/?page_id=578",
+      "outcome": "dead",
+      "status": null,
+      "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+      "checked_at": "2026-12-16T04:10:29Z"
+    },
+    {
+      "url": "https://help.atgtickets.com/hc/en-gb/articles/19504728735250-Can-I-take-a-camera-to-the-theatre",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:17Z"
+    },
+    {
+      "url": "https://help.southbankcentre.co.uk/hc/en-us/articles/36628295167389-Photography-and-Filming",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:18Z"
+    },
+    {
+      "url": "https://infoweb.bayside.nsw.gov.au/Open/2026/10/CO_28102026_MIN_5123.PDF",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:13Z"
+    },
+    {
+      "url": "https://ladot.lacity.gov/sites/default/files/documents/final-personal-delivery-devices-pdd-rules-and-guidelines.pdf",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:59Z"
+    },
+    {
+      "url": "https://le.utah.gov/~2020/bills/hbillenr/HB0277.htm",
+      "outcome": "blocked",
+      "status": null,
+      "error": "ECONNRESET",
+      "checked_at": "2026-12-16T04:05:19Z"
+    },
+    {
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title40/T40CH23/SECT40-2305",
+      "outcome": "blocked",
+      "status": null,
+      "error": "ECONNRESET",
+      "checked_at": "2026-12-16T04:04:59Z"
+    },
+    {
+      "url": "https://legistar.granicus.com/sanjose/attachments/114eb060-f159-4f5f-831b-a16ea912af9a.pdf",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:25Z"
+    },
+    {
+      "url": "https://mandalaybay.mgmresorts.com/en/entertainment/michelob-ultra-arena.html",
+      "outcome": "blocked",
+      "status": null,
+      "error": "TimeoutError",
+      "checked_at": "2026-12-16T04:08:48Z"
+    },
+    {
+      "url": "https://ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_20/GS_20-175.18.html",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:36Z"
+    },
+    {
+      "url": "https://parkmgm.mgmresorts.com/en/entertainment/dolby-live.html",
+      "outcome": "blocked",
+      "status": null,
+      "error": "TimeoutError",
+      "checked_at": "2026-12-16T04:08:49Z"
+    },
+    {
+      "url": "https://portal.dnp.go.th/Content/nationalpark?contentId=14786",
+      "outcome": "dead",
+      "status": 503,
+      "error": null,
+      "checked_at": "2026-12-16T04:12:06Z"
+    },
+    {
+      "url": "https://publications.tnsosfiles.com/acts/114/pub/pc0581.pdf",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:45Z"
+    },
+    {
+      "url": "https://support.madametussauds.co.uk/hc/en-us/articles/212061389-Can-I-bring-a-camera",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:41Z"
+    },
+    {
+      "url": "https://tc.canada.ca/en/aviation/drone-safety/learn-rules-you-fly-your-drone/where-fly-your-drone",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:27Z"
+    },
+    {
+      "url": "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=ACTS%2F2021R%2FPublic%2FSearchable%2FACT926.pdf",
+      "outcome": "blocked",
+      "status": null,
+      "error": "ECONNRESET",
+      "checked_at": "2026-12-16T04:04:59Z"
+    },
+    {
+      "url": "https://www.81.cn/yw_208727/10047304.html?big=fan",
+      "outcome": "blocked",
+      "status": null,
+      "error": "UND_ERR_SOCKET",
+      "checked_at": "2026-12-16T04:08:34Z"
+    },
+    {
+      "url": "https://www.acecqa.gov.au/national-quality-framework/child-safety/safe-use-devices-education-and-care-services",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:19Z"
+    },
+    {
+      "url": "https://www.anac.pt/vPT/Generico/drones/categoria_aberta/Paginas/CategoriaAberta.aspx",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:47Z"
+    },
+    {
+      "url": "https://www.aph.gov.au/Visit_Parliament/Plan_your_Visit/Rules_in_the_Chamber_Public_Galleries",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:50Z"
+    },
+    {
+      "url": "https://www.azcourts.gov/Portals/0/201/Press%20Releases/2026/News%20Release%20-%20New%20Rules%20for%20Phones%20and%20Recording%20in%20Arizona%20Courts%2012.04.26.pdf",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:20Z"
+    },
+    {
+      "url": "https://www.bridgeclimb.com/plan-your-visit/climber-health-and-safety",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:54Z"
+    },
+    {
+      "url": "https://www.britishmuseum.org/visit/visitor-guidelines-and-conditions-entry",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:30Z"
+    },
+    {
+      "url": "https://www.bvsd.org/about/news/news-article/~board/district-news/post/personal-technology-and-smart-glasses-in-our-classrooms",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:37Z"
+    },
+    {
+      "url": "https://www.casa.gov.au/about-us/news-media-releases-and-speeches/airspace-restrictions-bondi-beach-6-and-14-december",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:17Z"
+    },
+    {
+      "url": "https://www.casa.gov.au/drones/drone-rules/flying-near-airports",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:28Z"
+    },
+    {
+      "url": "https://www.casa.gov.au/knowyourdrone/drone-rules",
+      "outcome": "blocked",
+      "status": null,
+      "error": "TimeoutError",
+      "checked_at": "2026-12-16T04:07:45Z"
+    },
+    {
+      "url": "https://www.corvettemuseum.org/wp-content/uploads/2026/01/Visitor-Code-of-Conduct.pdf",
+      "outcome": "dead",
+      "status": 404,
+      "error": null,
+      "checked_at": "2026-12-16T04:10:33Z"
+    },
+    {
+      "url": "https://www.daytonainternationalspeedway.com/fanguide/",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:57Z"
+    },
+    {
+      "url": "https://www.defcon.org/html/links/dc-photo-policy.html",
+      "outcome": "blocked",
+      "status": null,
+      "error": "UND_ERR_SOCKET",
+      "checked_at": "2026-12-16T04:07:37Z"
+    },
+    {
+      "url": "https://www.faa.gov/uas/recreational_flyers",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:28Z"
+    },
+    {
+      "url": "https://www.faa.gov/uas/resources/community_engagement/no_drone_zone/dc",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:26Z"
+    },
+    {
+      "url": "https://www.fedcourt.gov.au/law-and-practice/communication-devices",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:40Z"
+    },
+    {
+      "url": "https://www.fremont.gov/government/departments/economic-development/business-assistance/doordash-delivery-robots",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:02Z"
+    },
+    {
+      "url": "https://www.gencourt.state.nh.us/rsa/html/XXI/259/259-75-a.htm",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:41Z"
+    },
+    {
+      "url": "https://www.hrp.org.uk/hampton-court-palace/visit/facilities/",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:15Z"
+    },
+    {
+      "url": "https://www.hrp.org.uk/kensington-palace/visit/facilities/",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:12Z"
+    },
+    {
+      "url": "https://www.hrp.org.uk/tower-of-london/visit/facilities/",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:56Z"
+    },
+    {
+      "url": "https://www.jcq.org.uk/knowledge-hub/written-exams/",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:17Z"
+    },
+    {
+      "url": "https://www.kew.org/kew-gardens/visit-kew-gardens/dos-and-donts",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:13Z"
+    },
+    {
+      "url": "https://www.leg.state.nv.us/NRS/NRS-493.html",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:10Z"
+    },
+    {
+      "url": "https://www.lejeune.marines.mil/Sections/G-3-5-Operations-Plans/Operations-Security-OPSEC/",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:15Z"
+    },
+    {
+      "url": "https://www.louvreabudhabi.ae/en/about-us/pressroom/photography-guidelines",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:58Z"
+    },
+    {
+      "url": "https://www.maine.gov/dacf/parks/docs/Drone-UAS-%20Policy.pdf",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:18Z"
+    },
+    {
+      "url": "https://www.metmuseum.org/policies/photo-and-video-policy",
+      "outcome": "blocked",
+      "status": 429,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:53Z"
+    },
+    {
+      "url": "https://www.moma.org/visit/visitor-guidelines-and-policies",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:54Z"
+    },
+    {
+      "url": "https://www.mta.info/doing-business-with-us/filming",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:35Z"
+    },
+    {
+      "url": "https://www.museodelprado.es/en/visit/regulations",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:37Z"
+    },
+    {
+      "url": "https://www.mycmh.org/patients-visitors/hospital-patients/visitor-information/",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:23Z"
+    },
+    {
+      "url": "https://www.nycourts.gov/press/court-policy-prohibition-against-smart-glasses",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:15Z"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/08/18/technology/ice-meta-smart-glasses.html",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:17Z"
+    },
+    {
+      "url": "https://www.parliament.uk/visiting/access/security/",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:00Z"
+    },
+    {
+      "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1757850&lang=2&reg=3",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:24Z"
+    },
+    {
+      "url": "https://www.premier.vic.gov.au/smart-glasses-be-banned-all-victorian-schools",
+      "outcome": "dead",
+      "status": 404,
+      "error": null,
+      "checked_at": "2026-12-16T04:10:33Z"
+    },
+    {
+      "url": "https://www.rct.uk/visit/buckingham-palace/practical-information-for-visiting-buckingham-palace",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:33Z"
+    },
+    {
+      "url": "https://www.rct.uk/visit/windsor-castle/practical-information",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:40Z"
+    },
+    {
+      "url": "https://www.robben-island.org.za/frequently-asked-questions/",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:53Z"
+    },
+    {
+      "url": "https://www.rom.on.ca/visit/visitor-information",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:45Z"
+    },
+    {
+      "url": "https://www.sanparks.org/travel/plan/useful-information/rules-regulations",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:00Z"
+    },
+    {
+      "url": "https://www.sfmoma.org/visit/visitor-guidelines/guidelines-for-visiting-sfmoma/",
+      "outcome": "dead",
+      "status": 404,
+      "error": null,
+      "checked_at": "2026-12-16T04:10:28Z"
+    },
+    {
+      "url": "https://www.si.edu/visit/guidelines",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:54Z"
+    },
+    {
+      "url": "https://www.sutherlandshire.nsw.gov.au/your-council/news-and-publications/council-news/sutherland-shire-council-unanimously-backs-new-privacy-measures-for-smart-glasses-and-wearable-devices",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:22Z"
+    },
+    {
+      "url": "https://www.theacropolismuseum.gr/en/photographyfilming",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:40Z"
+    },
+    {
+      "url": "https://www.tivolivredenburg.nl/huisregels/",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:04Z"
+    },
+    {
+      "url": "https://www.tokyodisneyresort.jp/en/theme_park_terms_of_use.html",
+      "outcome": "blocked",
+      "status": null,
+      "error": "TimeoutError",
+      "checked_at": "2026-12-16T04:08:08Z"
+    },
+    {
+      "url": "https://www.toureiffel.paris/modules/custom/sete_base/assets/reglement_visite_tour_eiffel_fr.pdf",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:57Z"
+    },
+    {
+      "url": "https://www.unitedcenter.com/venue/frequently-asked-questions/",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:47Z"
+    },
+    {
+      "url": "https://www.yarracity.vic.gov.au/sites/default/files/2026-09/ordinary_council_meeting_minutes_-_tuesday_8_september_2026.pdf",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:19Z"
+    }
+  ],
+  "categories": {
+    "about": "Per distinct source URL: ok, redirect (answered ok at a different final URL), blocked-bot-wall, dead, timeout. by_entry counts the entries that cite each URL.",
+    "distinct_urls": 592,
+    "entries": 791,
+    "by_url": {
+      "ok": 504,
+      "redirect": 4,
+      "blocked-bot-wall": 62,
+      "dead": 6,
+      "timeout": 16
+    },
+    "by_entry": {
+      "ok": 699,
+      "redirect": 4,
+      "blocked-bot-wall": 63,
+      "dead": 6,
+      "timeout": 19
+    }
+  },
+  "links": [
+    {
+      "url": "http://meetings.cityofsydney.nsw.gov.au/ieDecisionDetails.aspx?Id=6875",
+      "outcome": "timeout",
+      "status": null,
+      "error": "UND_ERR_SOCKET",
+      "checked_at": "2026-12-16T04:04:19Z",
+      "entries": 1
+    },
+    {
+      "url": "http://visit.parl.ca/en/visit/debatesandcommittees",
+      "outcome": "timeout",
+      "status": null,
+      "error": "UND_ERR_SOCKET",
+      "checked_at": "2026-12-16T04:08:09Z",
+      "entries": 1
+    },
+    {
+      "url": "https://academicintegrity.unimelb.edu.au/student-use-of-wearable-devices",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:24Z",
+      "entries": 1
+    },
+    {
+      "url": "https://allianz-arena.com/en/arena/stadium-by-laws",
+      "outcome": "timeout",
+      "status": null,
+      "error": "TimeoutError",
+      "checked_at": "2026-12-16T04:08:10Z",
+      "entries": 1
+    },
+    {
+      "url": "https://allianzstadiumtwickenham.com/faqs",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:54Z",
+      "entries": 1
+    },
+    {
+      "url": "https://anr.vermont.gov/sites/anr/files/documents/Drones_on_State_Lands_Procedure_REVISED_FINAL.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:11Z",
+      "entries": 1
+    },
+    {
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.75&full=true",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:50Z",
+      "entries": 1
+    },
+    {
+      "url": "https://apstudents.collegeboard.org/exam-policies-guidelines/what-to-bring-on-exam-day",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:26Z",
+      "entries": 1
+    },
+    {
+      "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB422_EN.pdf",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:33Z",
+      "entries": 1
+    },
+    {
+      "url": "https://assemblyfestival.com/terms-conditions",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:14Z",
+      "entries": 1
+    },
+    {
+      "url": "https://ateneum.fi/en/faq/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:48Z",
+      "entries": 1
+    },
+    {
+      "url": "https://atlanticfilmfestival.ca/recording-policy",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:41Z",
+      "entries": 1
+    },
+    {
+      "url": "https://atomium.be/atomium-tour_and_rules",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:32Z",
+      "entries": 1
+    },
+    {
+      "url": "https://ausopen.com/sites/default/files/2026-05/ao2027-ticket-conditions-of-sale-and-entry.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:26Z",
+      "entries": 1
+    },
+    {
+      "url": "https://balranald.nsw.gov.au/wp-content/uploads/2026/11/Policy-Smart-Glasses-and-Recording-Devices-2026.pdf",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:23Z",
+      "entries": 1
+    },
+    {
+      "url": "https://barcelona.igbaffiliate.com/news/worldgaming-week-announces-ban-meta-glasses-wearable-recording-devices-protect-exhibitor-ip",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:17Z",
+      "entries": 1
+    },
+    {
+      "url": "https://bdgyms.com/membership-terms-conditions-gym-rules/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:20Z",
+      "entries": 1
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2022/html/SB/2500-2599/SB2508SG.htm",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:30Z",
+      "entries": 1
+    },
+    {
+      "url": "https://blog.hkeaa.edu.hk/blog/DSE-2026-%E6%96%87%E6%86%91%E8%A9%A6-%E8%80%83%E8%A9%A6%E8%A6%8F%E5%89%87",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:33Z",
+      "entries": 1
+    },
+    {
+      "url": "https://boxoffice.middlesbrough.gov.uk/middlesbrough-theatre/your-visit-to-middlesbrough-theatre/faqs-about-middlesbrough-theatre/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:16Z",
+      "entries": 1
+    },
+    {
+      "url": "https://cadw.gov.wales/visit/venue-hire/filming-photography/cadw-drone-policy",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:11Z",
+      "entries": 1
+    },
+    {
+      "url": "https://california-support.legoland.com/hc/en-us/articles/360001343591-Can-I-use-my-drone-anywhere-at-LEGOLAND-California-Resort-including-the-Park-Water-Park-LEGOLAND-Hotel-and-Castle-Hotel",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:36Z",
+      "entries": 1
+    },
+    {
+      "url": "https://cand.uscourts.gov/sites/default/files/general-orders/GO-58-Revised-10-6-2026.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:10Z",
+      "entries": 1
+    },
+    {
+      "url": "https://capitol.texas.gov/tlodocs/86R/billtext/html/SB00969F.HTM",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:45Z",
+      "entries": 1
+    },
+    {
+      "url": "https://cav.mdot.maryland.gov/personal-delivery-devices/",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:31Z",
+      "entries": 1
+    },
+    {
+      "url": "https://cccs.edu/about/governance/policies-procedures/sp-19-50a-use-of-recording-devices/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:25Z",
+      "entries": 1
+    },
+    {
+      "url": "https://cdn.royalgrandpalace.th/images/visit/ระเบียบหน่วยราชการฯเข้าชมวัดวัง2567.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:01Z",
+      "entries": 5
+    },
+    {
+      "url": "https://cellar-c2.services.clever-cloud.com/s3.notredamedeparis.fr/uploads/2026/07/20260630_NDP_Reglement-interieur-des-espaces-ERP-VF.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:54Z",
+      "entries": 1
+    },
+    {
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-4511.513",
+      "outcome": "timeout",
+      "status": null,
+      "error": "ECONNRESET",
+      "checked_at": "2026-12-16T04:05:10Z",
+      "entries": 1
+    },
+    {
+      "url": "https://colosseo.it/sito/wp-content/uploads/2026/10/Regolamento-Visitatori-Parco-archeologico-del-Colosseo-approvato-dal-CDA-aggiornato-al-8-ottobre-2026.pdf",
+      "outcome": "timeout",
+      "status": null,
+      "error": "ECONNRESET",
+      "checked_at": "2026-12-16T04:06:28Z",
+      "entries": 4
+    },
+    {
+      "url": "https://courts.phila.gov/pdf/notices/2026/Smart-Glasses-Order.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:14Z",
+      "entries": 1
+    },
+    {
+      "url": "https://culver-city.legistar.com/LegislationDetail.aspx?FullText=1&GUID=8337FD20-515F-451D-84A9-3CBF19CE6C04&ID=8162872",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:01Z",
+      "entries": 1
+    },
+    {
+      "url": "https://curia.europa.eu/site/jcms/qua2_6314/en/security-rules-and-rules-of-conduct",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:08Z",
+      "entries": 1
+    },
+    {
+      "url": "https://ddot.dc.gov/page/personaldeliverydevices",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:25Z",
+      "entries": 1
+    },
+    {
+      "url": "https://delcode.delaware.gov/title11/c005/sc07/index.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:09Z",
+      "entries": 1
+    },
+    {
+      "url": "https://deliverytechwatch.com/states",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:50Z",
+      "entries": 1
+    },
+    {
+      "url": "https://disneyland.disney.go.com/park-rules/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:46Z",
+      "entries": 1
+    },
+    {
+      "url": "https://disneyworld.disney.go.com/park-rules/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:46Z",
+      "entries": 1
+    },
+    {
+      "url": "https://docs.legis.wisconsin.gov/2017/related/acts/13.pdf",
+      "outcome": "timeout",
+      "status": null,
+      "error": "ECONNRESET",
+      "checked_at": "2026-12-16T04:05:25Z",
+      "entries": 1
+    },
+    {
+      "url": "https://drone.onestop.go.kr/introduce/systemintro1",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:16Z",
+      "entries": 2
+    },
+    {
+      "url": "https://drone.onestop.go.kr/introduce/systemintro3/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:12Z",
+      "entries": 1
+    },
+    {
+      "url": "https://dronespace.at/jart/prj3/dronespace/main.jart?content-id=1726777315501&rel=en&reserve-mode=active",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:41Z",
+      "entries": 1
+    },
+    {
+      "url": "https://eacnews.asia/home/details/18661",
+      "outcome": "dead",
+      "status": null,
+      "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+      "checked_at": "2026-12-16T04:10:29Z",
+      "entries": 1
+    },
+    {
+      "url": "https://education.nsw.gov.au/news/latest-news/smart-glasses-to-be-banned-in-nsw-public-schools-from-2027",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:19Z",
+      "entries": 1
+    },
+    {
+      "url": "https://edwinterfest.com/hogmanay/street-party-information",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:40Z",
+      "entries": 1
+    },
+    {
+      "url": "https://en.chateauversailles.fr/rules-visit",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:34Z",
+      "entries": 1
+    },
+    {
+      "url": "https://en.tokyo-skytree.jp/inquiry/faq/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:13Z",
+      "entries": 1
+    },
+    {
+      "url": "https://esns.nl/en/esns/news/statement-from-the-cultural-sector-in-groningen/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:02Z",
+      "entries": 1
+    },
+    {
+      "url": "https://festival.sundance.org/how-to-fest/attend-in-person/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:58Z",
+      "entries": 1
+    },
+    {
+      "url": "https://file.go.gov.sg/seab-rulesandregulations-psle.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:34Z",
+      "entries": 1
+    },
+    {
+      "url": "https://florida-support.legoland.com/hc/en-us/articles/115000557092-Can-I-fly-a-drone-around-LEGOLAND-Florida-Resort-hotels-or-Beach-Retreat",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:37Z",
+      "entries": 1
+    },
+    {
+      "url": "https://flsenate.gov/Laws/Statutes/2025/0316.2071",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:25Z",
+      "entries": 1
+    },
+    {
+      "url": "https://forsyth.cc/assets/documents/Administrative_Order-Electronic_Devices.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:43Z",
+      "entries": 1
+    },
+    {
+      "url": "https://galleriaborghese.cultura.gov.it/en/info/foto-e-video/",
+      "outcome": "timeout",
+      "status": null,
+      "error": "ECONNRESET",
+      "checked_at": "2026-12-16T04:06:32Z",
+      "entries": 1
+    },
+    {
+      "url": "https://gem.eg/visit/plan-your-visit/visitor-tips/",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:58Z",
+      "entries": 1
+    },
+    {
+      "url": "https://gionminami.jp/?page_id=578",
+      "outcome": "dead",
+      "status": null,
+      "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+      "checked_at": "2026-12-16T04:10:29Z",
+      "entries": 1
+    },
+    {
+      "url": "https://glendaleca.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=cc2f6c9f-0eaa-4c02-93a5-2fb41544ac90",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:23Z",
+      "entries": 1
+    },
+    {
+      "url": "https://graham.uchicago.edu/student-resources/non-degree-seeking-students/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:12Z",
+      "entries": 1
+    },
+    {
+      "url": "https://hangang.seoul.go.kr/www/bbsPost/7/530/detail.do?mid=590",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:15Z",
+      "entries": 1
+    },
+    {
+      "url": "https://hangang.seoul.go.kr/www/contents/760.do?mid=512",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:13Z",
+      "entries": 1
+    },
+    {
+      "url": "https://harvardartmuseums.org/visit/policies/general-policies",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:00Z",
+      "entries": 1
+    },
+    {
+      "url": "https://help.atgtickets.com/hc/en-gb/articles/19504728735250-Can-I-take-a-camera-to-the-theatre",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:17Z",
+      "entries": 1
+    },
+    {
+      "url": "https://help.southbankcentre.co.uk/hc/en-us/articles/36628295167389-Photography-and-Filming",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:18Z",
+      "entries": 1
+    },
+    {
+      "url": "https://high.org/visiting-tips/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:10Z",
+      "entries": 1
+    },
+    {
+      "url": "https://hk.art.museum/en/web/ma/visit/visiting-rules.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:30Z",
+      "entries": 1
+    },
+    {
+      "url": "https://hk.history.museum/en/web/mh/about-us/faq.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:28Z",
+      "entries": 1
+    },
+    {
+      "url": "https://hpmmuseum.jp/modules/info/index.php?action=PageView&lang=eng&page_id=47",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:47Z",
+      "entries": 1
+    },
+    {
+      "url": "https://hubud.kemenhub.go.id/faq",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:45Z",
+      "entries": 1
+    },
+    {
+      "url": "https://huismarseille.nl/en/visitor-information/faq/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:46Z",
+      "entries": 1
+    },
+    {
+      "url": "https://ielts.idp.com/thailand/about/test-day/what-to-bring",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:04Z",
+      "entries": 1
+    },
+    {
+      "url": "https://iga.in.gov/ic/2026/Title_9/Article_21.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:28Z",
+      "entries": 1
+    },
+    {
+      "url": "https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/820255d5-f4d8-46bc-a1b6-7d93fb7be02d/Illinois%20Supreme%20Court%20Policy%20on%20Portable%20Electronic%20Devices.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:38Z",
+      "entries": 1
+    },
+    {
+      "url": "https://images.bo.dsaj.gov.mo/bo/i/2018/52/lei-17-2018.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:34Z",
+      "entries": 1
+    },
+    {
+      "url": "https://inari.jp/en/request/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:15Z",
+      "entries": 1
+    },
+    {
+      "url": "https://info.lse.ac.uk/current-students/Assets/Articles/use-of-smart-glasses-and-other-wearable-recording-devices-in-teaching-rooms",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:13Z",
+      "entries": 1
+    },
+    {
+      "url": "https://infoweb.bayside.nsw.gov.au/Open/2026/10/CO_28102026_MIN_5123.PDF",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:13Z",
+      "entries": 1
+    },
+    {
+      "url": "https://ladot.lacity.gov/sites/default/files/documents/final-personal-delivery-devices-pdd-rules-and-guidelines.pdf",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:59Z",
+      "entries": 1
+    },
+    {
+      "url": "https://larkinhealth.com/en/patients-visitors/visiting-hours/guidelines-for-visitors/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:24Z",
+      "entries": 1
+    },
+    {
+      "url": "https://law.lis.virginia.gov/vacode/title46.2/chapter8/section46.2-908.1:1/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:47Z",
+      "entries": 1
+    },
+    {
+      "url": "https://laws.e-gov.go.jp/law/428AC1000000009/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:05Z",
+      "entries": 6
+    },
+    {
+      "url": "https://le.utah.gov/~2020/bills/hbillenr/HB0277.htm",
+      "outcome": "timeout",
+      "status": null,
+      "error": "ECONNRESET",
+      "checked_at": "2026-12-16T04:05:19Z",
+      "entries": 1
+    },
+    {
+      "url": "https://legis.la.gov/legis/Law.aspx?d=1238765",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:56Z",
+      "entries": 1
+    },
+    {
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title40/T40CH23/SECT40-2305",
+      "outcome": "timeout",
+      "status": null,
+      "error": "ECONNRESET",
+      "checked_at": "2026-12-16T04:04:59Z",
+      "entries": 1
+    },
+    {
+      "url": "https://legistar.granicus.com/sanjose/attachments/114eb060-f159-4f5f-831b-a16ea912af9a.pdf",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:25Z",
+      "entries": 1
+    },
+    {
+      "url": "https://mandalaybay.mgmresorts.com/en/entertainment/michelob-ultra-arena.html",
+      "outcome": "timeout",
+      "status": null,
+      "error": "TimeoutError",
+      "checked_at": "2026-12-16T04:08:48Z",
+      "entries": 1
+    },
+    {
+      "url": "https://mcforms.mayo.edu/mc6100-mc6199/mc6184-95.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:39Z",
+      "entries": 1
+    },
+    {
+      "url": "https://mediation.centrepompidou.fr/informations_pratiques/reglement_visite.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:34Z",
+      "entries": 1
+    },
+    {
+      "url": "https://messe-berlinprod-media.e-spirit.cloud/e2026709-d681-4621-89e6-fa8d2bfbdbca/globale-medien/globale-pdfs/downloads-english/house-rules/house-rules-berlin-expocenter-city.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:58Z",
+      "entries": 1
+    },
+    {
+      "url": "https://mia.org.qa/en/visit/visitor-guidelines/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:49Z",
+      "entries": 1
+    },
+    {
+      "url": "https://museoreinasofia.es/en/visit/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:37Z",
+      "entries": 1
+    },
+    {
+      "url": "https://nation.cymru/news/smart-glasses-banned-in-senedd-until-further-notice/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:17Z",
+      "entries": 1
+    },
+    {
+      "url": "https://ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_20/GS_20-175.18.html",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:36Z",
+      "entries": 1
+    },
+    {
+      "url": "https://neuschwanstein.de/englisch/tourist/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:21Z",
+      "entries": 1
+    },
+    {
+      "url": "https://nga.gov.au/media/dd/documents/NGA5551_GalleryMap_Oct_25_FA.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:59Z",
+      "entries": 1
+    },
+    {
+      "url": "https://noorderlicht.com/en/updates/statement-van-de-cultuursector-in-groningen",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:01Z",
+      "entries": 1
+    },
+    {
+      "url": "https://npes.dnp.go.th/e-booking/filming-permit-info",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:05Z",
+      "entries": 4
+    },
+    {
+      "url": "https://nrfbigshow.nrf.com/register/rules-and-regulations",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:10Z",
+      "entries": 1
+    },
+    {
+      "url": "https://oklegislature.gov/cf_pdf/2021-22%20ENR/SB/SB706%20ENR.PDF",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:43Z",
+      "entries": 1
+    },
+    {
+      "url": "https://parkes.infocouncil.biz/Open/2026/11/OCM_20261117_MIN_355_WEB.htm",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:31Z",
+      "entries": 1
+    },
+    {
+      "url": "https://parkguell.barcelona/en/planning-your-visit/access-regulations",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:37Z",
+      "entries": 1
+    },
+    {
+      "url": "https://parkmgm.mgmresorts.com/en/entertainment/dolby-live.html",
+      "outcome": "timeout",
+      "status": null,
+      "error": "TimeoutError",
+      "checked_at": "2026-12-16T04:08:49Z",
+      "entries": 1
+    },
+    {
+      "url": "https://parks.canada.ca/pn-np/ab/banff/info/permis-permit/drone",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:24Z",
+      "entries": 1
+    },
+    {
+      "url": "https://parks.canada.ca/voyage-travel/regles-rules/drones",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:24Z",
+      "entries": 1
+    },
+    {
+      "url": "https://parks.ny.gov/sites/default/files/2025-11/OPRHPRegulations9NYCRRSubtitleI.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:11Z",
+      "entries": 1
+    },
+    {
+      "url": "https://petrapass.pdtra.gov.jo/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:58Z",
+      "entries": 1
+    },
+    {
+      "url": "https://policies.uq.edu.au/document/view-current.php?id=240",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:21Z",
+      "entries": 1
+    },
+    {
+      "url": "https://policy.sva.edu/policy/personal-wearable-technology-and-ai-enabled-devices",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:25Z",
+      "entries": 1
+    },
+    {
+      "url": "https://policy.tulane.edu/sites/default/files/policies/Drone%20Policy%20Final%2004202026_0.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:12Z",
+      "entries": 1
+    },
+    {
+      "url": "https://pompeiisites.org/en/visiting-info/regulations-for-visitors/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:39Z",
+      "entries": 1
+    },
+    {
+      "url": "https://portal.dnp.go.th/Content/nationalpark?contentId=14786",
+      "outcome": "dead",
+      "status": 503,
+      "error": null,
+      "checked_at": "2026-12-16T04:12:06Z",
+      "entries": 1
+    },
+    {
+      "url": "https://publications.tnsosfiles.com/acts/114/pub/pc0581.pdf",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:45Z",
+      "entries": 1
+    },
+    {
+      "url": "https://radarlive.dk/blog/2026/september/derfor-forbyder-vi-meta-brillen/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:43Z",
+      "entries": 1
+    },
+    {
+      "url": "https://randwick.infocouncil.biz/Open/2026/09/OC_22092026_MIN_4129_AT.PDF",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:58Z",
+      "entries": 1
+    },
+    {
+      "url": "https://riverbend.org/venue-info/rules-and-prohibited-items",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:46Z",
+      "entries": 1
+    },
+    {
+      "url": "https://rodlaverarena.com.au/plan-your-visit/conditions-of-entry/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:26Z",
+      "entries": 1
+    },
+    {
+      "url": "https://royal.khs.go.kr/ROYAL/contents/R704000000.do",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:58Z",
+      "entries": 6
+    },
+    {
+      "url": "https://sagradafamilia.org/en/rules-and-regulations",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:35Z",
+      "entries": 1
+    },
+    {
+      "url": "https://satsuite.collegeboard.org/testing-rules/psat-nmsqt",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:28Z",
+      "entries": 1
+    },
+    {
+      "url": "https://satsuite.collegeboard.org/testing-rules/sat",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:15Z",
+      "entries": 1
+    },
+    {
+      "url": "https://satsuite.collegeboard.org/testing-rules/sat-school-day",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:28Z",
+      "entries": 1
+    },
+    {
+      "url": "https://sfpublicworks.org/sites/default/files/Autonomous%20Delivery%20Devices%20Legislation.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:23Z",
+      "entries": 1
+    },
+    {
+      "url": "https://sohoplace.org/faqs/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:15Z",
+      "entries": 1
+    },
+    {
+      "url": "https://south.npm.gov.tw/english/VisitEn/VisitInforEn.htm",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:01Z",
+      "entries": 2
+    },
+    {
+      "url": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=97",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:11Z",
+      "entries": 1
+    },
+    {
+      "url": "https://storage-aso.lequipe.fr/ASO/motorSports_ccr/dk27-service-team-regulations.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:58Z",
+      "entries": 1
+    },
+    {
+      "url": "https://support.madametussauds.co.uk/hc/en-us/articles/212061389-Can-I-bring-a-camera",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:41Z",
+      "entries": 1
+    },
+    {
+      "url": "https://supremecourt.uk/visit-the-court/plan-your-visit",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:09Z",
+      "entries": 1
+    },
+    {
+      "url": "https://szgmc.gov.ae/en/worshippers/en-to-faqs",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:49Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tc.canada.ca/en/aviation/drone-safety/learn-rules-you-fly-your-drone/where-fly-your-drone",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:27Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_4_3634",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:21Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_4_3635",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:22Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_0495",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:16Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1205",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:39Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1206",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:39Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1207",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:40Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1219",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:38Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1302",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:16Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1371",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:17Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1430",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:38Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1448",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:15Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1488",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:15Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1671",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:59Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_1677",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:17Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_2175",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:35Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_2225",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:36Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_2436",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:37Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_2592",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:36Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_2593",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:36Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_2761",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:37Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_2800",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:37Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_2803",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:38Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_2809",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:38Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_9800",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:17Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfr3/?page=detail_6_9873",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:16Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=5/3678",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:36Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=5/3679",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:35Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=5/6914",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:36Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=6/0100",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:30Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=6/0543",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:35Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=6/0708",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:31Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=6/2478",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:28Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=6/2481",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:28Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=6/2520",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:34Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=6/2547",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:27Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=6/2652",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:33Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=6/2656",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:33Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=6/2657",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:32Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=6/2670",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:27Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=6/4116",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:26Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=6/4143",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:34Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=6/4812",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:32Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=6/5945",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:30Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=6/6924",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:25Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=6/6925",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:25Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tickets.masters.com/patron/ticketsPolicies",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:51Z",
+      "entries": 1
+    },
+    {
+      "url": "https://tickets.patrimonionacional.es/es/preguntas-frecuentes",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:38Z",
+      "entries": 1
+    },
+    {
+      "url": "https://uitinwageningen.nl/uitgelicht/ook-wageningen-zegt-nee-tegen-de-gluurbril/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:41Z",
+      "entries": 10
+    },
+    {
+      "url": "https://uluru.gov.au/about/frequently-asked-questions/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:23Z",
+      "entries": 1
+    },
+    {
+      "url": "https://vestreaker.osloskolen.no/nyhetsarkiv/bruk-av-ki-briller-i-skolen/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:19Z",
+      "entries": 1
+    },
+    {
+      "url": "https://visit.archives.gov/visit/tips-guidelines",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:54Z",
+      "entries": 1
+    },
+    {
+      "url": "https://visiting.europarl.europa.eu/en/visitor-offer/brussels/hemicycle",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:03Z",
+      "entries": 1
+    },
+    {
+      "url": "https://waverley.infocouncil.biz/Open/2026/11/CM_20261117_MIN_881.PDF",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:10Z",
+      "entries": 1
+    },
+    {
+      "url": "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=ACTS%2F2021R%2FPublic%2FSearchable%2FACT926.pdf",
+      "outcome": "timeout",
+      "status": null,
+      "error": "ECONNRESET",
+      "checked_at": "2026-12-16T04:04:59Z",
+      "entries": 1
+    },
+    {
+      "url": "https://weho.granicusideas.com/meetings/1693-regular-city-council-meeting/agenda_items/6939ad52f395e79db90002c6-b-dot-7-adopt-ordinance-no-25-29-2nd-reading-an-o",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:24Z",
+      "entries": 1
+    },
+    {
+      "url": "https://westwood.ie/about-us/member-code-of-conduct-policy",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:21Z",
+      "entries": 1
+    },
+    {
+      "url": "https://whitney.org/visit/policies",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:41Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.81.cn/yw_208727/10047304.html?big=fan",
+      "outcome": "timeout",
+      "status": null,
+      "error": "UND_ERR_SOCKET",
+      "checked_at": "2026-12-16T04:08:34Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.911memorial.org/visit/about/visitor-guidelines",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:43Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.abdn.ac.uk/staffnet/working-here/health-safety/vehicles-and-equipment/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:14Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.accorstadium.com.au/venue_entry_conditions",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:03Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.acecqa.gov.au/national-quality-framework/child-safety/safe-use-devices-education-and-care-services",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:19Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.act.org/content/dam/act/unsecured/documents/AdministrationManual-PreACT.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:33Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.alhambra-patronato.es/en/visit/organize-your-visit/time-of-the-visit",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:36Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.allegiantstadium.com/stadium-info/a-z-guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:52Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.allianzstadium.com.au/venue_entry_conditions",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:02Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.altontowers.com/about-alton-towers/security/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:38Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.anac.pt/vPT/Generico/drones/categoria_aberta/Paginas/CategoriaAberta.aspx",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:47Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.annefrank.org/en/museum/practical-information/terms-and-conditions-visiting/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:20Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.anytimefitness.com/en-za/facilities-regulation",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:28Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.aph.gov.au/Visit_Parliament/Plan_your_Visit/Rules_in_the_Chamber_Public_Galleries",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:50Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.armageddonexpo.com/code-of-conduct/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:33Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.artic.edu/visit/visitor-policies",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:53Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.artis.nl/media/idml31os/bezoekersreglement-artis-27082026.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:30Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.asklepios.com/konzern/unternehmen/aktuelles/meldungen/meldung/20261127-schutz-der-privatsphaere-im-krankenhaus-asklepios-verbietet-smart-glasses-per-hausordnung",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:39Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.assemblee-nationale.fr/dyn/assister-aux-debats/obligations",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:02Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.auschwitz.org/gfx/auschwitz/userfiles/_public/visit/65_en.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:51Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.aviation.govt.nz/drones/flying-your-drone-safely/check-the-airspace/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:43Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.awm.gov.au/visit/conditions",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:46Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.azcourts.gov/Portals/0/201/Press%20Releases/2026/News%20Release%20-%20New%20Rules%20for%20Phones%20and%20Recording%20in%20Arizona%20Courts%2012.04.26.pdf",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:20Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.azd.uscourts.gov/sites/azd/files/general-orders/25-08.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:18Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.azleg.gov/ars/13/03729.htm",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:10Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.azleg.gov/legtext/54leg/2R/laws/0078.htm",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:26Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.bazl.admin.ch/en/faq-drones-en",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:41Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c204le0nvn3o",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:16Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.belvedere.at/en/house-rules",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:40Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.berliner-philharmoniker.de/en/terms-of-use/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:27Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.bg-kliniken.de/klinikum-hamburg/patienten/hausordnung/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:29Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.bmy.com.cn/jingtai/bmyweb/ticketing.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:27Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.bridgeclimb.com/plan-your-visit/climber-health-and-safety",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:54Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.brisbane.qld.gov.au/parks-and-recreation/sports-and-leisure/find-pools-and-water-parks/pool-and-water-park-conditions-of-entry",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:17Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.britishmuseum.org/visit/visitor-guidelines-and-conditions-entry",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:30Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.bvsd.org/about/news/news-article/~board/district-news/post/personal-technology-and-smart-glasses-in-our-classrooms",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:37Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.ca4.uscourts.gov/oral-argument/visiting-the-court/electronic-device-policy",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:26Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.caa.co.uk/drones/open-category/drone-code/where-you-can-fly-points-3-to-9/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:00Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.caa.co.uk/drones/open-category/moving-on-to-more-advanced-flying/airspace/aerodromes-heliports-and-spaceports/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:21Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.caa.gov.tw/Article.aspx?a=2429&lang=1",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:32Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.caac.gov.cn/XXGK/XXGK/FLFG/202401/t20240115_222642.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:48Z",
+      "entries": 4
+    },
+    {
+      "url": "https://www.caac.gov.cn/ZWFWQJD/ZCJD/202604/t20260421_230620.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:26Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.caam.gov.my/public/unmanned-aircraft-system-uas/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:19Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.caas.gov.sg/unmanned-aircraft/requirements-for-flying-ua/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:10Z",
+      "entries": 6
+    },
+    {
+      "url": "https://www.cacd.uscourts.gov/sites/default/files/documents/GO-26-14.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:24Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.cad.gov.hk/english/sua_tipsforvisitors.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:13Z",
+      "entries": 6
+    },
+    {
+      "url": "https://www.cambridgeinternational.org/images/86457-information-for-candidates.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:35Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2026/07/artificial-intelligence-glasses.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:21Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.capitalmuseum.org.cn/visit",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:27Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.casa.gov.au/about-us/news-media-releases-and-speeches/airspace-restrictions-bondi-beach-6-and-14-december",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:17Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.casa.gov.au/drones/drone-rules/flying-near-airports",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:28Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.casa.gov.au/knowyourdrone/drone-rules",
+      "outcome": "timeout",
+      "status": null,
+      "error": "TimeoutError",
+      "checked_at": "2026-12-16T04:07:45Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.cbcity.nsw.gov.au/sites/default/files/2026-09/minutes_-_ordinary_meeting_of_council_-_15_september_2026.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:18Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.ces.tech/attendee-guides/on-site-services/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:16Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.ces.tech/media/c13pdttk/revised-ces-2027-vdara-hs-exhibitor-guide.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:17Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.ces.tech/media/njmjwuwb/revised-928-ces-2027-wynn_encore-hosp-suites-exhibitor-guide.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:51Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.ces.tech/media/vy4ndm1q/revised-ces-2027-bellagio-hs-exhibitor-guide.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:16Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.cfainstitute.org/about/governance/policies/cfa-personal-belongings-policy",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:34Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.chesterzoo.org/footer/corporate-information/terms-and-conditions",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:38Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.chillon.ch/wp-content/uploads/2026/01/reglement-tournages-prises-de-vues-drones-en.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:55Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.chnmuseum.cn/gbgg/202307/t20230721_258934.shtml",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:26Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.cityofconcord.org/AgendaCenter/ViewFile/Agenda/_08132019-483",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:00Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.clevelandart.org/plan-your-visit/museum-visitor-policies",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:10Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.cntower.ca/plan-your-visit/at-the-tower/common-questions",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:53Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.cod.uscourts.gov/Portals/0/Documents/LocalRules/2025_Final_Local_Rules.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:27Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.columbusmuseum.org/plan-your-visit",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:54Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.commbankstadium.com.au/venue_entry_conditions",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:04Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.concertgebouw.nl/en/welcome-to-the-concertgebouw",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:27Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.congreso.es/es/cem/tit4",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:04Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.corvettemuseum.org/wp-content/uploads/2026/01/Visitor-Code-of-Conduct.pdf",
+      "outcome": "dead",
+      "status": 404,
+      "error": null,
+      "checked_at": "2026-12-16T04:10:33Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.courts.ie/practice-directions/full-practice-direction?url=use-of-cameras-and-electronic-devices-in-court-sc",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:20Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.csd.gov.hk/emuseum/en/contact_us.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:32Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.daytonainternationalspeedway.com/fanguide/",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:57Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.dcfc.co.uk/media/get/2026-2027_-_Ground_Regulations.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:40Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.defcon.org/html/links/dc-photo-policy.html",
+      "outcome": "timeout",
+      "status": null,
+      "error": "UND_ERR_SOCKET",
+      "checked_at": "2026-12-16T04:07:37Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.dgft.nhs.uk/patients-and-visitors/photography-filming-and-audio-recording-on-nhs-trust-premises/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:18Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.dha.ac.cn/info/1020/7498.htm",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:34Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.dnc.ac.jp/albums/2115/abm00017504.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:35Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:23Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.dunyanews.tv/en/Pakistan/983738-punjab-extends-ban-on-use-sale-of-cameraenabled-smart-glasses-other",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:20Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.duomomilano.it/wp-content/uploads/2025/07/Norme-di-comportamento-e-Regolamento-di-Accesso-al-Complesso-%E2%80%A2-Luglio-2025-1.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:55Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.easa.europa.eu/en/domains/drones-air-mobility/operating-drone/open-category-low-risk-civil-drones",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:25Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.echr.coe.int/documents/d/echr/Hearing_Rules_security_conduct_ENG",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:09Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.edinburghzoo.org.uk/entry-terms",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:37Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.education.wa.edu.au/web/policies/-/ceo-instruction-ban-on-smart-glasses-school-premises-and-residential-facilities",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:17Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.efteling.com/en/-/media/files/conditions/28-02-2025/20250228-parkreglement-en.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:29Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.elbphilharmonie.de/en/faq",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:28Z",
+      "entries": 2
+    },
+    {
+      "url": "https://www.enac.gov.it/sicurezza-aerea/droni/zone-geografiche-space/voli-con-droni-uas-limitazioni-riserve-dello/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:45Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.english-heritage.org.uk/about/our-policies-and-reports/drone-guidance/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:22Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/things-to-do/solstice/winter-solstice-2026",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:22Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.equinox.com/member-policies",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:27Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.esbnyc.com/visit/faq",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:53Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.ets.org/pdfs/gre/gre-info-bulletin.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:33Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.etsu.edu/policies/documents/etsu-uas-drone-operations-policy.pdf",
+      "outcome": "ok",
+      "status": 202,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:12Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.europapark.de/en/rulantica/info/safety/swimming-and-car-park-rules-and-regulations",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:31Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.europapark.de/en/theme-park/park-and-parking-rules-and-regulations",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:29Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.faa.gov/uas/recreational_flyers",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:28Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.faa.gov/uas/resources/community_engagement/no_drone_zone/dc",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:26Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.faasafety.gov/files/notices/2014/Oct/NEW_Sporting_Event_4-3621.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:07Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.fcstpauli.com/millerntor/stadion/stadionordnung",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:18Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.fedcourt.gov.au/law-and-practice/communication-devices",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:40Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.fintraffic.fi/en/ans/ans-services/flying-drones-near-airports-and-controlled-airspace",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:42Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.flmd.uscourts.gov/security",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:16Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/330.41",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:07Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.flyefit.ie/flyefit-rules/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:20Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.frankston.vic.gov.au/Council/News-and-media/Latest-News/Council-moves-early-on-privacy-risks-from-smart-glasses",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:13Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.freemanco.com/store/show/ces/template-a?article=ShowRulesRegulations&showID=543082",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:03Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.freemanco.com/store/show/ces/template-a?article=ShowRulesRegulations&showID=543085",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:55Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.freemanco.com/store/show/ces/template-a?article=ShowRulesRegulations&showID=543097",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:59Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.freemanco.com/store/show/ces/template-a?article=ShowRulesRegulations&showID=543098",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:02Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.freemanco.com/store/show/ces/template-a?article=ShowRulesRegulations&showID=543100",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:06Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.freemanco.com/store/show/ces/template-a?article=ShowRulesRegulations&showID=543104",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:07Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.fremont.gov/government/departments/economic-development/business-assistance/doordash-delivery-robots",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:02Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.gamd.uscourts.gov/sites/gamd/files/ELECTRONIC_DEVICE_POLICY-rev_11-21-25.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:07Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.gardensbythebay.com.sg/en/plan-your-visit/visiting-guidelines.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:51Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.gatwickairport.com/business/permits/drones.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:35Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.geleisure.com.au/media/emygi3n1/glen-eira-leisure-centre-rules-updated-dec2025.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:13Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.gencourt.state.nh.us/rsa/html/XXI/259/259-75-a.htm",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:41Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/bthauso_2025/__5.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:00Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/luftvo_2015/__21h.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:41Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.getty.edu/visit/photo-and-video-policy/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:41Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.ghibli-museum.jp/en/info/",
+      "outcome": "redirect",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:03Z",
+      "final_url": "https://www.ghibli-museum.jp/en/accessibility/",
+      "entries": 1
+    },
+    {
+      "url": "https://www.gla.ac.uk/myglasgow/policy/recording-teaching/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:14Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.goldengate.org/bridge/bridge-operations/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:54Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&s=B385391FB0CCA1A4&sms=78D644F2755ACCAA",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:14Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.gov.uk/entering-court-or-tribunal-building",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:15Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.government.nl/documents/question-and-answer/aviation/where-can-i-fly-a-drone",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:42Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.guggenheim-bilbao.eus/en/useful-information/tips",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:37Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.guide.tepapa.govt.nz/info/services/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:45Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.hardrockstadium.com/faq-items/prohibited-items/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:53Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.hartpury.ac.uk/media/sz4dejke/teaching-recording-policy.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:15Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.heathrow.com/company/local-community/noise/drone-operations",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:57Z",
+      "entries": 2
+    },
+    {
+      "url": "https://www.heritagemuseum.gov.hk/en/others/faqs.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:30Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.himejicastle.jp/en/faq.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:15Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.historicenvironment.scot/visit/visitor-faqs/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:32Z",
+      "entries": 2
+    },
+    {
+      "url": "https://www.hkpm.org.hk/en/faqs",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:29Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.hobartaquaticcentre.com.au/About-us/Conditions-of-Entry",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:30Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.hongkongairport.com/en/airport-authority/filming-surveys/visits.page",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:32Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.hongkongdisneyland.com/park-rules/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:46Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.hrad.cz/en/prague-castle-for-visitors",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:02Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.hrp.org.uk/hampton-court-palace/visit/facilities/",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:15Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.hrp.org.uk/kensington-palace/visit/facilities/",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:12Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.hrp.org.uk/tower-of-london/visit/facilities/",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:56Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.hushcon.com/policy/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:16Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.iasd.uscourts.gov/sites/iasd/files/general-orders/25-AO-8%20-%20Prohibited%20Items%20Order.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:05Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.icc-cpi.int/visit/rules-of-decorum",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:08Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.icj-cij.org/attending-a-hearing",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:09Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.ilnd.uscourts.gov/_assets/_documents/Joint%20Courthouse%20Security%20Order.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:04Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.inah.gob.mx/boletines/falso-que-el-inah-prohiba-el-uso-de-dispositivos-moviles-en-zonas-arqueologicas-y-museos",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:53Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.innerwest.nsw.gov.au/aquatics/frequently-asked-questions",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:58Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.innerwest.nsw.gov.au/sites/default/files/2026-01/Events%20in%20parks%20policy_1.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:01Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.innerwest.nsw.gov.au/venues-hire/filming-and-photography",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:59Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.jcq.org.uk/knowledge-hub/written-exams/",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:17Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.jesus.cam.ac.uk/sites/default/files/inline-files/Filming%2C%20photography%20and%20audio%20recording%20policy.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:26Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.johancruijffarena.nl/huisregels/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:41Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.judiciary.gov.sg/attending-court/guide-to-attending-court",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:37Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.judiciary.hk/en/court_services_facilities/cs_house_rule.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:37Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.kennedyspacecenter.com/info/plan-your-visit/security/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:36Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/rules/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:07Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.kensetsu.metro.tokyo.lg.jp/park/kouenannai/qanda",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:06Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.keukenhof.nl/en/park-rules",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:30Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.kew.org/kew-gardens/visit-kew-gardens/dos-and-donts",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:13Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.khm.at/en/visit",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:39Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.kiyomizudera.or.jp/en/faq/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:46Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.knotsprings.com/faqs",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:14Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.koelner-dom.de/besuchen/wichtige-hinweise",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:56Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148975290",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:20Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.krabitouristpolice.go.th/select_news.php?news_id=57",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:04Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.kunsthaus.ch/en/besuch-planen/besucherinfos/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:48Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.kyohaku.go.jp/eng/visit/requests/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:13Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.lacma.org/faq",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:42Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.leg.state.nv.us/NRS/NRS-493.html",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:10Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/246698",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:30Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.legis.iowa.gov/docs/code/2026/321O.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:28Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2023/1101/made",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:20Z",
+      "entries": 98
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2026/1221/made",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:01Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2026/1223/made",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:15Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.legoland.dk/en/security-and-regulations/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:33Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.lejeune.marines.mil/Sections/G-3-5-Operations-Plans/Operations-Security-OPSEC/",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:15Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.liverpoolfc.com/legal/terms-and-conditions/ground-regulations",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:49Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.loc.gov/visit/rules-of-behavior/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:35Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.london.gov.uk/events/london-new-years-eve-2026/london-new-years-eve-terms-and-conditions",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:00Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.lords.org/lords/match-day/security",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:14Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.louvre.fr/en/visit/museum-rules",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:20Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.louvreabudhabi.ae/en/about-us/pressroom/photography-guidelines",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:58Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.lsac.org/lsat/frequently-asked-questions-about-lsat",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:33Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.luftfartstilsynet.no/en/drones/no-drone-zones/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:43Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.machupicchu.gob.pe/normas-de-conducta/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:25Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.madurodam.nl/en/park-rules",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:30Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.maine.gov/dacf/parks/docs/Drone-UAS-%20Policy.pdf",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:18Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mandsbankarena.com/visiting-us/security/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:45Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.manutd.com/en/club/visit-old-trafford/prohibited-items-at-old-trafford",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:14Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.marvelstadium.com.au/conditions-of-entry",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:19Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mba.com/-/media/files/mba2/the-gmat-exam/files/register/gmat-policies-and-procedures-final-20oct26.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:34Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mcg.org.au/plan-a-visit/conditions-of-entry",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:40Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mdd.uscourts.gov/news/electronic-devices-courthouse-2026-10-27t000000",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:14Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.meijijingu.or.jp/en/etiquette/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:47Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.metmuseum.org/policies/photo-and-video-policy",
+      "outcome": "blocked-bot-wall",
+      "status": 429,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:53Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mfa.org/collections/mfa-images/web-use-and-gallery-photography",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:42Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/angels/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:26Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/astros/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:27Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/bluejays/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:43Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/braves/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:28Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/cardinals/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:32Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/cubs/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:17Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/dbacks/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:31Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/dodgers/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:18Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/giants/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:22Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/guardians/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:35Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/mariners/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:29Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/marlins/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:41Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/mets/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:21Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/nationals/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:40Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/orioles/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:19Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/padres/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:24Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/pirates/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:39Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/rays/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:42Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/reds/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:34Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/redsox/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:15Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/rockies/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:30Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/royals/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:24Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/tigers/ballpark/information/guide",
+      "outcome": "redirect",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:37Z",
+      "final_url": "https://www.mlb.com/tigers/ballpark/guide",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/twins/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:38Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/whitesox/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:42Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlb.com/yankees/ballpark/information/guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:16Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlit.go.jp/en/koku/uas.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:07Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mlit.go.jp/koku/koku_tk2_000023.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:09Z",
+      "entries": 8
+    },
+    {
+      "url": "https://www.mnd.uscourts.gov/electronics-device-policy",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:09Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.moma.org/visit/visitor-guidelines-and-policies",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:54Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mplus.org.hk/en/frequently-asked-questions/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:52Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.msg.com/madison-square-garden/faqs",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:50Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mskcc.org/locations/planning-visit-travel-to-msk/policy-visitors-patients",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:20Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.msnd.uscourts.gov/sites/msnd/files/forms/MSND%20Policy%20on%20Possession%20of%20Electronic%20Devices_11.19.2026.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:06Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mssd.uscourts.gov/sites/mssd/files/ElectronicDevicesOrderAndPolicy.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:07Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mta.info/doing-business-with-us/filming",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:35Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mumbaipolice.gov.in/files/PressRelease/4166.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:20Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.musee-orsay.fr/sites/default/files/2025-12/2brochure%20Re%CC%80glement%20visite%20O-O%202021%20AN_0.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:55Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/consigli-utili.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:21Z",
+      "entries": 2
+    },
+    {
+      "url": "https://www.museodelprado.es/en/visit/regulations",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:37Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.museofridakahlo.org.mx/visit/?lang=en",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:52Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.musisenstadstheater.nl/nl/jouw-bezoek/huisregels",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:02Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.mycmh.org/patients-visitors/hospital-patients/visitor-information/",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:23Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.nationalgallery.org.uk/visiting/visitor-photography",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:29Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.nationalgallery.sg/sg/en/visit/visitor-information.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:51Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.nationalparks.nsw.gov.au/conservation-and-heritage/care-for-parks/drones-in-parks",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:22Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.nationaltrust.org.uk/who-we-are/about-us/flying-drones-at-our-places",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:22Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.nationaltrust.org.uk/who-we-are/about-us/photography-and-filming-at-the-places-we-care-for",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:11Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.ncbex.org/sites/default/files/2026-06/NCBE%20Candidate%20Rules%20Agreement.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:25Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202611/t20261117_263927.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:23Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.nga.gov/sites/default/files/2025-06/nga-map-french.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:53Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.ngv.vic.gov.au/about/reports-and-documents/19357-2/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:45Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:30Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.nps.gov/articles/uncrewed-aircraft-in-the-national-parks.htm",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:21Z",
+      "entries": 2
+    },
+    {
+      "url": "https://www.nps.gov/stli/learn/management/superintendents-compendium.htm",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:42Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.nps.gov/yell/learn/management/lawsandpolicies.htm",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:21Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.nps.gov/yose/planyourvisit/safety.htm",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:21Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.nps.gov/zion/learn/management/superintendents-compendium.htm",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:21Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.nsw.gov.au/education-and-training/nesa/hsc/2027-rules-and-procedures/exam-equipment-list",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:34Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.nuh.nhs.uk/visitors/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:20Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.nycgovparks.org/rules/section-1-04",
+      "outcome": "ok",
+      "status": 202,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:24Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.nycourts.gov/press/court-policy-prohibition-against-smart-glasses",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:15Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.nytimes.com/2026/08/18/technology/ice-meta-smart-glasses.html",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:17Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.oceanpark.com.hk/en/park-rules-and-regulations",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:48Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.oireachtas.ie/en/procedure-guide-dail/rules-and-decorum/parliamentary-decorum/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:05Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.ontariocourts.ca/scj/guides-and-service-resources/rules-about-use-of-electronic-devices-in-court/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:39Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.opapisa.it/en/informations/faq/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:57Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.operadeparis.fr/en/terms-of-use/paris-opera-visitor-regulations",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:34Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.ou.edu/content/dam/campussafety/documents/Unmanned%20Aircraft%20Systems%20Policy%20-%202026.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:12Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.pa.gov/services/penndot/apply-to-operate-a-personal-delivery-device",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:42Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.packers.com/lambeau-field/gameday-information",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:49Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-19/651.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:40Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-29/1006.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:26Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-37/1315.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:42Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.pairidaiza.eu/en/pairi-daiza-regulations/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:30Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.palaumusica.cat/ca/normativa_1629173",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:29Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.pansa.pl/strefy-geograficzne/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:44Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.paradiso.nl/en/info/about-us/huisregels",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:27Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.paris.fr/pages/tourner-avec-un-drone-35519",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:21Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.parks.ca.gov/?page_id=29229",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:12Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.parlament.ch/de/services/besuch-im-bundeshaus/wichtige-informationen-besuche-waehrend-sessionen",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:07Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.parlament.gv.at/en/explore/making-laws/legal-bases/internal-rules-for-the-parliament-buildings/index.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:10Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.parliament.scot/visit/plan-your-visit?tab=Visitor+behaviour+policy",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:06Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.parliament.uk/visiting/access/security/",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:00Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.phantasialand.de/de/eintrittsbedingungen/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:29Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1757850&lang=2&reg=3",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:24Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.police.gov.hk/museum/tc/rules.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:31Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.polkschoolsfl.com/news/important_notice_regarding_smart_glasses",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:14Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.portland.gov/code/34/10",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:25Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.premier.vic.gov.au/smart-glasses-be-banned-all-victorian-schools",
+      "outcome": "dead",
+      "status": 404,
+      "error": null,
+      "checked_at": "2026-12-16T04:10:33Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.puregym.com/media/1gyj1bog/filming-photography-policy-uk.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:10Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.pwcs.edu/news/2026/03/pwcs_ai_enabled_glasses_guidance",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:35Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.rbo.org.uk/visit/attending-a-performance",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:33Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.rct.uk/visit/buckingham-palace/practical-information-for-visiting-buckingham-palace",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:33Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.rct.uk/visit/windsor-castle/practical-information",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:40Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.rijksmuseum.nl/en/press/filming-and-photographing",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:20Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/foreskrifter-i-riksdagsforvaltningens-forfattningssamling/foreskrift-om-fotografering-m-m-i-riksdagens_gud45f294/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:05Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.robben-island.org.za/frequently-asked-questions/",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:53Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.rom.on.ca/visit/visitor-information",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:45Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.royalalberthall.com/site/terms-and-conditions",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:38Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.royalcaribbean.com/faq/questions/prohibited-items-onboard-policy",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:15Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.royalparks.org.uk/sites/default/files/2024-12/Drone%20Policy%202024.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:22Z",
+      "entries": 2
+    },
+    {
+      "url": "https://www.sanparks.org/travel/plan/useful-information/rules-regulations",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:00Z",
+      "entries": 2
+    },
+    {
+      "url": "https://www.santamonica.gov/programs/personal-delivery-devices",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:24Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.santuariocristoredentor.com.br/uso-de-drones",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:55Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.scd.uscourts.gov/StandingOrders/Electronic_Devices_in_Courthouses/3-25-mc-235_Prohibition_of_Wireless_Communications_Devices_in_Courtroom_Facilities.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:09Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.schoenbrunn.at/fileadmin/content_schoenbrunn/Downloads/Schoss_Schoenbrunn_Hausordnung_ENG_Smejkal.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:39Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sciencemuseum.org.uk/visit/visit-faqs",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:16Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.scotcourts.gov.uk/coming-to-court/general-information-for-attending-court/guidance-on-coming-to-court/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:38Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sdcourt.ca.gov/sites/default/files/2026-11/go_010126-03a.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:24Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.semperoper.de/en/terms-and-conditions.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:29Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.senate.mo.gov/21info/pdf-bill/tat/SB176.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:41Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sfmoma.org/visit/visitor-guidelines/guidelines-for-visiting-sfmoma/",
+      "outcome": "dead",
+      "status": 404,
+      "error": null,
+      "checked_at": "2026-12-16T04:10:28Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.shakespearesglobe.com/policies/visitor-guidelines/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:36Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.shanghai.gov.cn/202618zfwj/20260923/3563787dc3b547fb82e459ed74fef1e2.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:24Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.shanghaidisneyresort.com/en/legal/park-rules/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:55Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.shanghaimuseum.net/mu/frontend/pg/service/admission",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:25Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.si.edu/visit/guidelines",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:54Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sixflags.com/darienlake/code-of-conduct",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:07Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sixflags.com/discoverykingdom/code-of-conduct",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:07Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sixflags.com/fiestatexas/code-of-conduct",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:05Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sixflags.com/greatadventure/code-of-conduct",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:05Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sixflags.com/greatamerica/code-of-conduct",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:06Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sixflags.com/magicmountain/code-of-conduct",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:05Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sixflags.com/newengland/code-of-conduct",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:06Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sixflags.com/overgeorgia/code-of-conduct",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:06Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sixflags.com/overtexas/code-of-conduct",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:07Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.smb.museum/en/plan-your-visit/museum-regulations/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:41Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sofistadium.com/stadium-policies",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:51Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sohohouse.com/terms-and-policies/house-rules",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:16Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.spaceneedle.com/faq",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:53Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.spotgroningen.nl/stories/statement-van-de-cultuursector-in-groningen/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:00Z",
+      "entries": 29
+    },
+    {
+      "url": "https://www.sqa.org.uk/sqa/files_ccc/your-exams-2026-school-edition.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:32Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.st-andrews.ac.uk/policy/academic-policies-learning-and-teaching/ai-teaching.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:13Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.statefarmarena.com/prohibited-items",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:44Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.stpauls.co.uk/filming-and-photography",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:43Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.supremecourt.gov/visiting/visitorguidelines.aspx",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:09Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sutherlandshire.nsw.gov.au/your-council/news-and-publications/council-news/sutherland-shire-council-unanimously-backs-new-privacy-measures-for-smart-glasses-and-wearable-devices",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:22Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.swbh.nhs.uk/patients-visitors/photography-filming-and-audio-recording-on-nhs-trust-premises/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:19Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.swp-potsdam.de/content/baeder/pdf_2/blp_blu_hausordnung.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:42Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sydneycricketground.com.au/venue_entry_conditions",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:10Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sydneynewyearseve.com/vantage-points/barangaroo",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:02Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sydneynewyearseve.com/vantage-points/blues-point-reserve",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:06Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sydneynewyearseve.com/vantage-points/bradleys-head",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:04Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sydneynewyearseve.com/vantage-points/cockatoo-island",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:05Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sydneynewyearseve.com/vantage-points/cremorne-point",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:06Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sydneynewyearseve.com/vantage-points/darling-harbour",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:03Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sydneynewyearseve.com/vantage-points/dawes-point-tar-ra-park-the-rocks",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:04Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sydneynewyearseve.com/vantage-points/east-circular-quay",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:01Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sydneynewyearseve.com/vantage-points/luna-park",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:05Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sydneynewyearseve.com/vantage-points/mrs-macquaries-point",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:00Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sydneynewyearseve.com/vantage-points/north-head",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:06Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sydneynewyearseve.com/vantage-points/observatory-hill",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:03Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sydneynewyearseve.com/vantage-points/sydney-opera-house",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:01Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sydneynewyearseve.com/vantage-points/taronga-zoo",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:04Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sydneynewyearseve.com/vantage-points/west-circular-quay",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:02Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sydneyoperahouse.com/visit/safety-and-security",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:51Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.t-mobilearena.com/plan-your-visit/a-z-guide",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:27Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.tablemountain.net/about-us/media-and-permits",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:55Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.tajmahal.gov.in/dos-and-donts.aspx",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:23Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.tate.org.uk/visit/tate-gallery-rules",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:29Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.teamlab.art/e/planets/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:48Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.teatroallascala.org/en/visit/information/during-the-performance.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:38Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.tekniskmuseum.no/images/Dokumenter/fotografering-og-filming-teknisk-museum-26.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:00Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.thailand.go.th/issue-focus-detail/updated-guide-for-tourists-regarding-flying-a-drone-in-thailand",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:03Z",
+      "entries": 16
+    },
+    {
+      "url": "https://www.theacropolismuseum.gr/en/photographyfilming",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:40Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.thebroad.org/visit/know-you-go-faq",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:42Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.theparkrestaurant.com/visit-us/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:16Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.timessquarenyc.org/nye/nye-faq",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:00Z",
+      "entries": 2
+    },
+    {
+      "url": "https://www.tivoli.dk/en/practical-information/regulations-of-tivoli-gardens",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:30Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.tivolivredenburg.nl/huisregels/",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:04Z",
+      "final_url": "https://www.tivolivredenburg.nl/bezoek/huisregels/",
+      "entries": 1
+    },
+    {
+      "url": "https://www.tj.gov.cn/sy/tzgg/202609/t20260930_7386087.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:24Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.tnm.jp/modules/r_free_page/?id=127&lang=en",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:46Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.tokyo-dome.co.jp/guest/caution",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:40Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.tokyodisneyresort.jp/en/theme_park_terms_of_use.html",
+      "outcome": "timeout",
+      "status": null,
+      "error": "TimeoutError",
+      "checked_at": "2026-12-16T04:08:08Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.toronto.ca/legdocs/bylaws/2021/law1075.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:22Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.toureiffel.paris/modules/custom/sete_base/assets/reglement_visite_tour_eiffel_fr.pdf",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:57Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.trafikstyrelsen.dk/nyheder/2025/jul/aendringer-til-dronereglerne-er-traadt-i-kraft",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:42Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.transportstyrelsen.se/sv/luftfart/luftfartyg-och-luftvardighet/dronare/flyga-dronare-i-luftrummet/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:43Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.tweedekamer.nl/huisregels",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:03Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.uffizi.it/en/pages/rules-to-visit-the-uffizi-galleries",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:38Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.uhliverpool.nhs.uk/patients-and-visitors/taking-photographs-filming-and-recording-our-hospitals",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:40Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.uiw.edu/policy/public-safety/unmanned-aircraft-policy/unmanned-aircraft-systems-policy.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:12Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.unitedcenter.com/venue/frequently-asked-questions/",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:47Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.ushmm.org/information/press/filming-photography-and-media-usage",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:11Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.usj.co.jp/web/en/us/service-guide/park-entry",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:47Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.utmb.edu/oldredmedicalmuseum/visitor---event-policies",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:47Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.vam.ac.uk/info/guidelines-for-using-the-galleries",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:30Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.vangoghmuseum.nl/en/visit/house-rules",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:21Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.veltins-arena.de/service/agb-hausordnung/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:02Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.visitthecapitol.gov/visit/know-before-you-go/prohibited-items",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:43Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.vtg.admin.ch/en/wef-en",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:59Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.wbstudiotour.co.uk/faqs/tour-experience/",
+      "outcome": "redirect",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:38Z",
+      "final_url": "https://www.wbstudiotour.co.uk/faqs/tour-experience-faqs/",
+      "entries": 1
+    },
+    {
+      "url": "https://www.wembleystadium.com/plan-your-visit/stadium-guide/prohibited-items",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:11Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.westminster-abbey.org/about/photography-in-the-abbey",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:21Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.wiener-staatsoper.at/en/practical-info/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:28Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.wimbledon.com/en_GB/visit/prohibited_items",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:50Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.wiwd.uscourts.gov/news/updated-list-prohibited-items",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:14Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.yarracity.vic.gov.au/sites/default/files/2026-09/ordinary_council_meeting_minutes_-_tuesday_8_september_2026.pdf",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:19Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.yu.edu/sites/default/files/inline-files/University%20Recording%20Policy%20%28January%202026%29.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:26Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www2.education.vic.gov.au/pal/smart-glasses-covert-filming-devices/policy",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:04:19Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www3.parliament.nz/en/pb/parliamentary-rules/gallery-chamber-and-lobby-rules/gallery-rules-2025/",
+      "outcome": "redirect",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:07:51Z",
+      "final_url": "https://www.parliament.nz/en/pb/parliamentary-rules/gallery-chamber-and-lobby-rules/gallery-rules-2025/",
+      "entries": 1
+    },
+    {
+      "url": "https://wynactive.com.au/general-terms-and-conditions/conditions-of-entry/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:14Z",
+      "entries": 1
+    },
+    {
+      "url": "https://x.com/AmerantArena/status/2130814754314740145",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:37Z",
+      "entries": 1
+    },
+    {
+      "url": "https://young.dpm.org.cn/en/node/277",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:05:49Z",
+      "entries": 1
+    },
+    {
+      "url": "https://yoursay.innerwest.nsw.gov.au/recording-and-filming-council-premises-policy",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:06:46Z",
+      "entries": 1
+    },
+    {
+      "url": "https://zfgb.hangzhou.gov.cn/15/107220263/t121220263074/530601.shtml",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-16T04:08:23Z",
+      "entries": 1
+    }
+  ],
+  "source_fingerprints": {
+    "fingerprinted": 485,
+    "no_content": 23,
+    "changed": 0,
+    "fresh": 487,
+    "stale": 0,
+    "unchecked": 105
+  }
 }
