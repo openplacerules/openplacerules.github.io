@@ -23,7 +23,8 @@ python3 check_route.py flights/rule-suvarnabhumi-airport-9-km-drone-zone.json fl
 ```
 
 ```
-FAIL  route bkk-sample-crossing-001: 1 of 3 legs cross Suvarnabhumi Airport 9 km drone zone [suvarnabhumi-airport-9-km-drone-zone]: leg 2 (waypoint 2 -> 3)
+FAIL  route bkk-sample-crossing-001: inside Suvarnabhumi Airport 9 km drone zone [suvarnabhumi-airport-9-km-drone-zone] for 18.0 km of 28.0 km
+      1 of 3 legs: leg 2 (waypoint 2 -> 3)
       source: https://www.thailand.go.th/issue-focus-detail/updated-guide-for-tourists-regarding-flying-a-drone-in-thailand
 PASS  route bkk-sample-detour-002: 0 of 4 legs cross Suvarnabhumi Airport 9 km drone zone [suvarnabhumi-airport-9-km-drone-zone]
       source: https://www.thailand.go.th/issue-focus-detail/updated-guide-for-tourists-regarding-flying-a-drone-in-thailand
@@ -31,7 +32,7 @@ PASS  route bkk-sample-detour-002: 0 of 4 legs cross Suvarnabhumi Airport 9 km d
 
 Exit code: `0` if every route is PASS, `1` if any is FAIL, `2` if none fail but at least one is UNKNOWN.
 
-The check tests each leg (the straight line between two waypoints), not just the waypoints. It reads OpenPlaceRules circles (centre `[lat, lng]` plus `radius_m`) and GeoJSON Polygon/MultiPolygon areas. Route coordinates are GeoJSON order, `[lng, lat]`. Distances use a local flat projection around the zone, which is fine for zones of a few tens of kilometres.
+The check tests each leg (the straight line between two waypoints), not just the waypoints. On a circle zone, a FAIL leads with how far the path ran inside the zone, and for a flown track with timestamps, when it entered and left. The leg count is printed underneath as detail, because it changes with how often positions were logged: the same flight logged every 2 s or every 60 s gives very different leg counts but the same distance inside. A flown track is named by its `flight_id` and `planned_route_id`. It reads OpenPlaceRules circles (centre `[lat, lng]` plus `radius_m`) and GeoJSON Polygon/MultiPolygon areas. Route coordinates are GeoJSON order, `[lng, lat]`. Distances use a local flat projection around the zone, which is fine for zones of a few tens of kilometres.
 
 ## How Verilays could call it
 
@@ -78,7 +79,7 @@ A route can be planned correctly and still be flown wrong. `flights.py` checks t
 | `flights.py` | `fly_route`, a fake drone tool decorated with `@verilays.action.custom(verify=flight_followed_plan)`, and `flight_followed_plan`, the Verilays check that runs both checks on the saved track. |
 | `test_check_drift.py`, `test_flights.py` | Self-checks, no database needed. |
 
-Flown tracks are GeoJSON `LineString` features with `[lng, lat, altitude_m]` coordinates. `properties` holds `flight_id`, `planned_route_id` (the plan's `route_id`) and `timestamps`, one per fix. Altitude and timestamps are not checked yet.
+Flown tracks are GeoJSON `LineString` features with `[lng, lat, altitude_m]` coordinates. `properties` holds `flight_id`, `planned_route_id` (the plan's `route_id`) and `timestamps`, one per fix. Altitude and timestamps are not checked yet; timestamps are only used to say when a track entered and left a zone.
 
 Run everything from this folder. `flights.py` needs [Verilays](https://github.com/yinoni/verilays) (Apache-2.0) and Docker; the checks themselves are standard library only.
 
@@ -94,7 +95,7 @@ The worker's verdicts:
 ```
 fly_route → verified   flown-compliant: stayed with the plan, outside the zone
 fly_route → mismatch   flown-drift:     diff.drift: fix 109 is 58 m off leg 2, ...
-fly_route → mismatch   flown-crossing:  diff.no_drone_zone: 121 of 187 legs cross the zone
+fly_route → mismatch   flown-crossing:  diff.no_drone_zone: flight bkk-flight-0003 (plan bkk-sample-crossing-001) inside the zone for 18.0 km of 28.0 km, entering 19:05:36Z, exiting 19:25:33Z
 ```
 
 The crossing flight shows why the checks are separate: it stayed with its plan exactly and still broke the rule, because the plan was bad.

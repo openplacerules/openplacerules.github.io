@@ -2,6 +2,15 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2026-12-17",
+      "id": "drone-sample-distance-inside-and-flight-ids",
+      "title": "Drone route sample: a zone FAIL now says how far and when the track was inside, and names the flight",
+      "summary": "In the Verilays drone-route sample, a FAIL on a circle no-drones zone used to lead with a leg count (121 of 187 legs), which changes with how often the drone logged its position. It now leads with the distance inside the zone against the whole path (18.0 km of 28.0 km for the crossing sample) and, for a flown track with timestamps, when it entered and left; the leg count is kept underneath as detail. Flown tracks are now named by flight_id and planned_route_id instead of printing \"route (no route_id)\". Thanks to miaojiang on The Colony, who reproduced the sample and found both. The thanks is not approval. Informational, not legal advice.",
+      "links": [
+        "https://github.com/openplacerules/openplacerules.github.io/tree/main/samples/verilays-drone-route"
+      ]
+    },
+    {
       "date": "2026-12-16",
       "id": "delivery-robot-rules-chicago-alexandria-finland-estonia-barnsley-miami-dade",
       "title": "Six delivery-robot entries: Chicago, Alexandria (VA), Finland, Estonia, Barnsley and a proposed Miami-Dade County ordinance (797 total)",

@@ -5,8 +5,10 @@ Standard library only.
 
     python3 check_route.py <rule.json> <route.json> [<route.json> ...]
 
-Prints PASS, FAIL or UNKNOWN for each route, and which leg(s) cross the
-no-drones area. Exit code: 0 if every route is PASS, 1 if any is FAIL,
+Prints PASS, FAIL or UNKNOWN for each route or flown track. A FAIL on a
+circle zone says how far the path ran inside it (and, for a flown track with
+timestamps, when it entered and left); the leg count is printed as detail,
+because it changes with the logging interval. Exit code: 0 if every route is PASS, 1 if any is FAIL,
 2 if none fail but at least one is UNKNOWN.
 
 Unknown never means allowed: a missing rule, a rule that does not say
@@ -130,18 +132,87 @@ def route_coords(route):
     return [(c[0], c[1]) for c in geom["coordinates"]]
 
 
+def seg_inside_circle(a, b, r):
+    """Length of segment a-b (local x/y, metres) inside a circle of radius r at the origin,
+    and the fractions t0..t1 of the segment where it is inside (None if it never is)."""
+    dx, dy = b[0] - a[0], b[1] - a[1]
+    L = math.hypot(dx, dy)
+    A = dx * dx + dy * dy
+    B = 2 * (a[0] * dx + a[1] * dy)
+    C = a[0] * a[0] + a[1] * a[1] - r * r
+    if A == 0:
+        return 0.0, None
+    disc = B * B - 4 * A * C
+    if disc <= 0:
+        return 0.0, None
+    sq = math.sqrt(disc)
+    t0 = max(0.0, (-B - sq) / (2 * A))
+    t1 = min(1.0, (-B + sq) / (2 * A))
+    if t1 <= t0:
+        return 0.0, None
+    return (t1 - t0) * L, (t0, t1)
+
+
+def iso_at(timestamps, i, t):
+    """Time at fraction t of the leg from fix i to fix i+1 (ISO 8601 UTC, Z)."""
+    from datetime import datetime, timezone
+    def parse(x):
+        return datetime.fromisoformat(x.replace("Z", "+00:00"))
+    a, b = parse(timestamps[i]), parse(timestamps[i + 1])
+    when = a + (b - a) * t
+    return when.astimezone(timezone.utc).strftime("%H:%M:%SZ")
+
+
+def label(route):
+    """Name a planned route by route_id; a flown track by flight_id and its planned_route_id."""
+    props = route.get("properties") or {}
+    if props.get("route_id"):
+        return "route " + str(props["route_id"])
+    if props.get("flight_id") or props.get("planned_route_id"):
+        return "flight %s (plan %s)" % (props.get("flight_id") or "(no flight_id)",
+                                       props.get("planned_route_id") or "(no planned_route_id)")
+    return "route (no route_id)"
+
+
+def inside_summary(zone, coords, timestamps):
+    """For circle zones: distance inside vs total, and entry/exit times when every fix has one.
+    These do not change with the logging interval, unlike the leg count."""
+    if zone[0] != "circle":
+        return None
+    lat0, lng0 = zone[1]
+    r = zone[2]
+    pts = [to_xy(c[0], c[1], lng0, lat0) for c in coords]
+    total = inside = 0.0
+    first = last = None
+    for i in range(len(pts) - 1):
+        total += math.hypot(pts[i + 1][0] - pts[i][0], pts[i + 1][1] - pts[i][1])
+        d, span = seg_inside_circle(pts[i], pts[i + 1], r)
+        if span:
+            inside += d
+            if first is None:
+                first = (i, span[0])
+            last = (i, span[1])
+    text = "for %.1f km of %.1f km" % (inside / 1000, total / 1000)
+    if first and timestamps and len(timestamps) == len(coords):
+        try:
+            text += ", entering %s, exiting %s" % (iso_at(timestamps, *first), iso_at(timestamps, *last))
+        except (ValueError, TypeError):
+            pass
+    return text
+
+
 def check(rule, route):
-    rid = (route.get("properties") or {}).get("route_id", "(no route_id)")
+    rid = label(route)
     lines = []
     drones = (rule.get("rules") or {}).get("drones")
     zone = load_zone(rule)
     if drones != "prohibited" or zone is None:
-        lines.append(f"UNKNOWN  route {rid}: rule {rule.get('id')} does not give a readable "
+        lines.append(f"UNKNOWN  {rid}: rule {rule.get('id')} does not give a readable "
                      f"no-drones area (drones={drones!r}). Unknown never means allowed.")
         return "UNKNOWN", lines
     coords = route_coords(route)
     if len(coords) < 2:
-        lines.append(f"UNKNOWN  route {rid}: fewer than two waypoints.")
+        lines.append(f"UNKNOWN  {rid}: fewer than two waypoints.")
         return "UNKNOWN", lines
     hit = zone[3]
     bad = []
@@ -150,12 +221,23 @@ def check(rule, route):
             bad.append(i + 1)  # legs numbered from 1
     legs = len(coords) - 1
     if bad:
-        which = ", ".join(f"leg {n} (waypoint {n} -> {n + 1})" for n in bad)
-        lines.append(f"FAIL  route {rid}: {len(bad)} of {legs} legs cross "
-                     f"{rule.get('name')} [{rule.get('id')}]: {which}")
+        timestamps = (route.get("properties") or {}).get("timestamps")
+        summary = inside_summary(zone, coords, timestamps)
+        head = f"FAIL  {rid}: "
+        if summary:
+            head += f"inside {rule.get('name')} [{rule.get('id')}] {summary}"
+        else:
+            head += f"crosses {rule.get('name')} [{rule.get('id')}]"
+        lines.append(head)
+        if len(bad) <= 10:
+            which = ", ".join(f"leg {n} (waypoint {n} -> {n + 1})" for n in bad)
+        else:
+            which = f"legs {bad[0]}-{bad[-1]}"
+        # The leg count depends on how often positions were logged, so it is detail, not the verdict.
+        lines.append(f"      {len(bad)} of {legs} legs: {which}")
         verdict = "FAIL"
     else:
-        lines.append(f"PASS  route {rid}: 0 of {legs} legs cross "
+        lines.append(f"PASS  {rid}: 0 of {legs} legs cross "
                      f"{rule.get('name')} [{rule.get('id')}]")
         verdict = "PASS"
     src = (rule.get("source") or {}).get("url")
