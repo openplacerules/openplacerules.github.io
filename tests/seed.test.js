@@ -107,3 +107,27 @@ test('seed: delivery-robot rules for Chicago, Alexandria, Finland, Estonia, Barn
     assert.ok(hit.matches.some((m) => m.id === id), 'covered ' + id);
   }
 });
+
+test('seed: phase 33 batch (Taiwan New Year drone prohibitions, Hoboken robots, Delhi IGI drones, NTNU and Radboud smart glasses)', () => {
+  const drones = ['hsinchu-county-2027-new-years-eve-party-drone-prohibition', 'taichung-2027-new-years-eve-party-central-park-drone-prohibition',
+    'taichung-2027-new-years-day-flag-raising-drone-prohibition', 'miaoli-county-2027-new-years-day-flag-raising-drone-prohibition',
+    'new-taipei-christmasland-2026-drone-prohibition', 'new-taipei-2027-1314-cross-river-fireworks-drone-control-zone'];
+  for (const id of drones) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.rules.drones, 'prohibited', id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.ok(e.geometry && e.geometry.type === 'Polygon', id + ' polygon');
+    assert.strictEqual(e.temporary, true, id);
+  }
+  const hob = E.find((x) => x.id === 'hoboken-delivery-robot-pilot-personal-delivery-devices');
+  assert.ok(hob && hob.rules.robots === 'restricted');
+  const igi = E.find((x) => x.id === 'delhi-igi-airport-sub-division-drone-ban-nov-2026-jan-2027');
+  assert.ok(igi && igi.expires === '2027-01-16');
+  for (const id of ['ntnu-campuses-smart-glasses-guideline', 'radboud-university-campus-camera-glasses-ban']) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e && e.rules.camera_glasses === 'prohibited', id);
+  }
+  const hit = core.check(E, { lat: 24.826653, lng: 121.012722, activity: 'drones' });
+  assert.ok(hit.matches.some((m) => m.id === 'hsinchu-county-2027-new-years-eve-party-drone-prohibition'), 'hsinchu covered');
+});

@@ -2,6 +2,25 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2026-12-19",
+      "id": "new-year-drone-prohibitions-taiwan-hoboken-robots-delhi-igi-drones-ntnu-radboud-smart-glasses",
+      "title": "Ten new entries: six New Year drone prohibitions in Taiwan, Hoboken delivery-robot pilot, Delhi IGI Airport drone ban, and smart-glasses rules at NTNU and Radboud University (807 total)",
+      "summary": "Added from official sources: drone prohibitions announced for the Hsinchu County and Taichung 2027 New Year's Eve parties, the Taichung and Miaoli County 2027 New Year's Day flag-raising ceremonies, New Taipei Christmasland 2026 (to 27 December) and the New Taipei 2027 '1314' cross-river fireworks on 31 December, each with the area printed in the official attachment; Hoboken's 12-month delivery-robot pilot with designated areas and no-go zones such as parks; the Delhi Police order banning drones and other unmanned aircraft in the IGI Airport police sub-division from 18 November 2026 to 16 January 2027; NTNU's guideline that wearing and using smart glasses is not permitted on its campuses; and Radboud University's statement that camera glasses are prohibited on its campus. Summaries say only what each source says. Data is informational, not legal advice.",
+      "links": [
+        "/p/hsinchu-county-2027-new-years-eve-party-drone-prohibition/",
+        "/p/taichung-2027-new-years-eve-party-central-park-drone-prohibition/",
+        "/p/taichung-2027-new-years-day-flag-raising-drone-prohibition/",
+        "/p/miaoli-county-2027-new-years-day-flag-raising-drone-prohibition/",
+        "/p/new-taipei-christmasland-2026-drone-prohibition/",
+        "/p/new-taipei-2027-1314-cross-river-fireworks-drone-control-zone/",
+        "/p/hoboken-delivery-robot-pilot-personal-delivery-devices/",
+        "/p/delhi-igi-airport-sub-division-drone-ban-nov-2026-jan-2027/",
+        "/p/ntnu-campuses-smart-glasses-guideline/",
+        "/p/radboud-university-campus-camera-glasses-ban/",
+        "/changes/"
+      ]
+    },
+    {
       "date": "2026-12-17",
       "id": "drone-sample-distance-inside-and-flight-ids",
       "title": "Drone route sample: a zone FAIL now says how far and when the track was inside, and names the flight",

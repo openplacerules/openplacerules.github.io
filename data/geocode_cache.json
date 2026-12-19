@@ -2604,5 +2604,20 @@
   "lat": 51.52292,
   "lng": -0.15485,
   "osm_name": "Madame Tussauds, 8-10, Marylebone Road, East Marylebone, Marylebone, City of Westminster, Greater London, England, NW1 5LR, United Kingdom"
+ },
+ "Indira Gandhi International Airport, New Delhi, India": {
+  "lat": 28.55636,
+  "lng": 77.08741,
+  "osm_name": "Indira Gandhi International Airport Arrival Road, Najafgarh, Delhi Cantonment, New Delhi, Delhi, 110097, India"
+ },
+ "NTNU, Trondheim, Norway": {
+  "lat": 63.42333,
+  "lng": 10.46553,
+  "osm_name": "Norges teknisk-naturvitenskapelige universitet, Tunga campus, Tungasletta, Bromstad, Tunga, \u00d8stbyen, Trondheim, Tr\u00f8ndelag, 7061, Norge"
+ },
+ "Radboud University, Nijmegen, Netherlands": {
+  "lat": 51.82152,
+  "lng": 5.86343,
+  "osm_name": "Radboud Universiteit, Sint Annastraat, Heijendaal, Nijmegen-Midden, Nijmegen, Gelderland, Nederland, 6525 ZP, Nederland"
  }
 }
