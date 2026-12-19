@@ -482,6 +482,8 @@ require(path.join(root, 'scripts/build_og.js')).renderAll(out, entries);
 // Static versioned API: /api/v1/ (lib/api_v1.js), described by the hand-written web/api/v1/openapi.json
 const apiV1 = require(path.join(root, 'lib/api_v1.js')).build(out, seed, { site: SITE });
 fs.copyFileSync(path.join(root, 'web/api/v1/openapi.json'), path.join(out, 'api/v1/openapi.json'));
+// City packs: /api/packs/<corridor>.json (sf-bay-area, london, nyc) and /api/packs/index.json (lib/corridors.js)
+require(path.join(root, 'lib/corridors.js')).buildPacks(out, seed, { site: SITE });
 write('stats/index.html', page({ rel: 'stats/index.html', depth: 1, title: `Smart-glasses, recording & drone rules: ${entries.length} places, ${countries.length} jurisdictions · OpenPlaceRules`,
   desc: `Open statistics: ${entries.length} source-linked rules in ${countries.length} jurisdictions; ${ownerVerified.length} places publish their own verified file.`,
   body: `<h1>The numbers</h1><div class="rules"><div class="rule prohibited"><b>Places publishing their own file</b><span>${ownerVerified.length}</span></div>

@@ -27,3 +27,5 @@ legal/legal-memo.md
 legal/token-design-checklist.md
 .wanted/
 data/.wikidata_cache.json
+data/source-snapshots/report.json
+data/source-snapshots/report.md

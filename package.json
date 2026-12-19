@@ -19,7 +19,9 @@
     "growth": "node scripts/build_growth.js",
     "cards": "node scripts/render_share_cards.js",
     "site": "node scripts/build_static.js && node scripts/build_growth.js && node scripts/render_share_cards.js",
-    "readme-stats": "node scripts/update_readme_stats.js"
+    "readme-stats": "node scripts/update_readme_stats.js",
+    "watch-sources": "node scripts/watch-sources.js",
+    "corridors": "node scripts/corridor-coverage.js"
   },
   "license": "SEE LICENSE IN LICENSE (code MIT, spec CC-BY-4.0, data ODbL-1.0)",
   "bin": {

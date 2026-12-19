@@ -67,6 +67,9 @@ node scripts/crawl.js [--domains file] [--no-links] [--today YYYY-MM-DD]
 node scripts/moderate.js list pending
 python3 scripts/build_seed.py        # rebuild data/seed.json (Nominatim geocodes + boundaries, cached)
 node scripts/build_static.js [outdir]
+node scripts/watch-sources.js --init # baseline of policy text on each official source URL (data/source-snapshots/baseline.json)
+node scripts/watch-sources.js        # compare sources with the baseline -> data/source-snapshots/report.md and report.json
+node scripts/corridor-coverage.js    # coverage and gaps for the SF Bay Area, London and NYC corridors (city packs: /api/packs/)
 npm run site                         # static + growth pages + share cards into dist/
 node scripts/build_worker.js         # read-only API bundle for a serverless host (not deployed)
 node scripts/mcp_demo.js --out mcp-demo-transcript.md               # scripted agent ↔ MCP session
