@@ -131,3 +131,39 @@ test('seed: phase 33 batch (Taiwan New Year drone prohibitions, Hoboken robots, 
   const hit = core.check(E, { lat: 24.826653, lng: 121.012722, activity: 'drones' });
   assert.ok(hit.matches.some((m) => m.id === 'hsinchu-county-2027-new-years-eve-party-drone-prohibition'), 'hsinchu covered');
 });
+
+test('seed: phase 34 batch (Taiwan revised drone-area lists, QPAC, Ensemble Arts Philly, theatres, Glenstone, university smart-glasses rules)', () => {
+  const lists = ['taipei-city-prohibited-or-restricted-drone-areas-dec-2026', 'new-taipei-city-prohibited-or-restricted-drone-areas-dec-2026',
+    'taoyuan-city-prohibited-or-restricted-drone-areas-dec-2026', 'taichung-city-prohibited-or-restricted-drone-areas-dec-2026',
+    'tainan-city-prohibited-or-restricted-drone-areas-dec-2026', 'kaohsiung-city-prohibited-or-restricted-drone-areas-dec-2026',
+    'keelung-city-prohibited-or-restricted-drone-areas-dec-2026', 'hsinchu-city-prohibited-or-restricted-drone-areas-dec-2026',
+    'taitung-county-prohibited-or-restricted-drone-areas-dec-2026', 'hualien-county-prohibited-or-restricted-drone-areas-dec-2026'];
+  for (const id of lists) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.rules.drones, 'restricted', id);
+    assert.strictEqual(e.effective_from, '2026-12-22', id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.ok(e.geometry && ['Polygon', 'MultiPolygon'].includes(e.geometry.type), id + ' boundary');
+    const polys = e.geometry.type === 'MultiPolygon' ? e.geometry.coordinates : [e.geometry.coordinates];
+    const pts = polys.flatMap((p) => p[0]);
+    const lons = pts.map((p) => p[0]);
+    assert.ok(Math.max(...lons) - Math.min(...lons) > 0.05, id + ' boundary is an area, not a building');
+  }
+  for (const id of ['stanford-university-assessments-smart-glasses-guidance', 'university-of-chicago-sds-testing-center-smart-glasses',
+    'university-of-helsinki-examinations-smart-glasses', 'sakarya-university-examinations-smart-glasses',
+    'wolverhampton-grand-theatre-smart-glasses-and-recording', 'charing-cross-theatre-london-recording-and-smart-glasses']) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e && e.rules.camera_glasses === 'prohibited', id);
+    assert.strictEqual(e.source.type, 'official', id);
+  }
+  for (const id of ['queensland-performing-arts-centre-qpac-conditions-of-entry', 'ensemble-arts-philly-venues-audience-guidelines',
+    'university-of-galway-examination-venues-smart-glasses', 'glenstone-museum-potomac-photography-policy']) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e && e.rules.camera_glasses === 'restricted', id);
+  }
+  const sak = E.find((x) => x.id === 'sakarya-university-examinations-smart-glasses');
+  assert.strictEqual(sak.country, 'TR');
+  const hit = core.check(E, { lat: 25.13172, lng: 121.74465, activity: 'drones' });
+  assert.ok(hit.matches.some((m) => m.id === 'keelung-city-prohibited-or-restricted-drone-areas-dec-2026'), 'keelung covered');
+});

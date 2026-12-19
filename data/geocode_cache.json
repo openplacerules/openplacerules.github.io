@@ -2619,5 +2619,55 @@
   "lat": 51.82152,
   "lng": 5.86343,
   "osm_name": "Radboud Universiteit, Sint Annastraat, Heijendaal, Nijmegen-Midden, Nijmegen, Gelderland, Nederland, 6525 ZP, Nederland"
+ },
+ "Queensland Performing Arts Centre, Brisbane, Australia": {
+  "lat": -27.47464,
+  "lng": 153.01949,
+  "osm_name": "Queensland Performing Arts Centre, Melbourne Street, South Brisbane, Brisbane, Queensland, 4101, Australia"
+ },
+ "Kimmel Center for the Performing Arts, Philadelphia, Pennsylvania, United States": {
+  "lat": 39.94675,
+  "lng": -75.16574,
+  "osm_name": "Kimmel Center for the Performing Arts, 300, South Broad Street, Gayborhood, Center City, Philadelphia, Philadelphia County, Pennsylvania, 19102, United States"
+ },
+ "Stanford University, Stanford, California, United States": {
+  "lat": 37.43131,
+  "lng": -122.16937,
+  "osm_name": "Stanford University, 450, Jane Stanford Way, Escondido Village, Stanford, Santa Clara County, California, 94305, United States"
+ },
+ "University of Chicago, Chicago, Illinois, United States": {
+  "lat": 41.78659,
+  "lng": -87.60586,
+  "osm_name": "University of Chicago, East Midway Plaisance, Hyde Park, Chicago, Hyde Park Township, Cook County, Illinois, 60637, United States"
+ },
+ "University of Helsinki, Helsinki, Finland": {
+  "lat": 60.22672,
+  "lng": 25.01767,
+  "osm_name": "Helsingin yliopisto, Vallila, Keskinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00790, Suomi / Finland"
+ },
+ "University of Galway, Galway, Ireland": {
+  "lat": 53.29363,
+  "lng": -9.07506,
+  "osm_name": "Ollscoil na Gaillimhe - University of Galway, University Road, Nun's Island, Cathair na Gaillimhe, County Galway, Connacht, H91 TK33, \u00c9ire / Ireland"
+ },
+ "Sakarya University, Serdivan, Sakarya, Turkey": {
+  "lat": 40.74213,
+  "lng": 30.33101,
+  "osm_name": "Sakarya \u00dcniversitesi, 182. Sokak, Be\u015fk\u00f6pr\u00fc Mahallesi, Kemalpa\u015fa Mahallesi, Serdivan, Sakarya, Marmara B\u00f6lgesi, 54050, T\u00fcrkiye"
+ },
+ "Grand Theatre, Lichfield Street, Wolverhampton, England": {
+  "lat": 52.58643,
+  "lng": -2.1242,
+  "osm_name": "Grand Theatre, Lichfield Street, All Saints, Old Heath, Rough Hills, Wolverhampton, West Midlands, England, WV1 1DE, United Kingdom"
+ },
+ "Charing Cross Theatre, Villiers Street, London, England": {
+  "lat": 51.50766,
+  "lng": -0.12437,
+  "osm_name": "Charing Cross Theatre, Villiers Street, Westminster, Covent Garden, City of Westminster, Greater London, England, WC2N 6NL, United Kingdom"
+ },
+ "Glenstone, Glen Road, Potomac, Maryland, United States": {
+  "lat": 39.05721,
+  "lng": -77.25047,
+  "osm_name": "The Cafe in Glenstone, 12002, Glen Road, Potomac, Montgomery County, Maryland, 20854, United States"
  }
 }

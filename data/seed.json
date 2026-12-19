@@ -1,9 +1,9 @@
 {
  "dataset": "OpenPlaceRules seed",
  "version": "0.2.0",
- "generated": "2026-12-19T03:15:16+0000",
+ "generated": "2026-12-19T04:19:25+0000",
  "notice": "Every entry is reported from a public source and is UNVERIFIED BY THE OWNER of the place. Not legal advice. Coordinates for multi-site entries are a representative point only; admin boundaries are simplified OpenStreetMap polygons.",
- "count": 807,
+ "count": 827,
  "entries": [
   {
    "id": "u-s-district-court-for-the-district-of-maryland",
@@ -141397,6 +141397,6086 @@
    "source": {
     "url": "https://www.ru.nl/en/about-us/news/radboud-university-clarifies-ban-on-camera-glasses-on-campus",
     "publisher": "Radboud University",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "taipei-city-prohibited-or-restricted-drone-areas-dec-2026",
+   "name": "Taipei City prohibited or restricted drone areas (revised list effective 22 December 2026)",
+   "kind": "jurisdiction",
+   "scope": "jurisdiction",
+   "country": "TW",
+   "region": "Taipei City",
+   "location": {
+    "lat": 25.03752,
+    "lng": 121.56368,
+    "precision": "admin_boundary",
+    "geocode_query": "Taipei City, Taiwan",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.4571,
+       25.108
+      ],
+      [
+       121.489,
+       25.097
+      ],
+      [
+       121.5059,
+       25.0753
+      ],
+      [
+       121.5049,
+       25.0497
+      ],
+      [
+       121.4837,
+       25.0369
+      ],
+      [
+       121.4905,
+       25.0111
+      ],
+      [
+       121.5191,
+       25.0198
+      ],
+      [
+       121.5324,
+       25.0078
+      ],
+      [
+       121.5317,
+       24.9905
+      ],
+      [
+       121.5352,
+       24.9951
+      ],
+      [
+       121.5454,
+       24.9836
+      ],
+      [
+       121.5523,
+       24.9869
+      ],
+      [
+       121.5613,
+       24.9647
+      ],
+      [
+       121.5972,
+       24.9605
+      ],
+      [
+       121.6196,
+       24.9672
+      ],
+      [
+       121.5995,
+       24.9782
+      ],
+      [
+       121.5974,
+       25.0147
+      ],
+      [
+       121.6093,
+       25.021
+      ],
+      [
+       121.6233,
+       25.0173
+      ],
+      [
+       121.6324,
+       25.0256
+      ],
+      [
+       121.6649,
+       25.0247
+      ],
+      [
+       121.6659,
+       25.0299
+      ],
+      [
+       121.6302,
+       25.0351
+      ],
+      [
+       121.6165,
+       25.048
+      ],
+      [
+       121.6243,
+       25.0555
+      ],
+      [
+       121.6161,
+       25.0639
+      ],
+      [
+       121.628,
+       25.0833
+      ],
+      [
+       121.6262,
+       25.0961
+      ],
+      [
+       121.5975,
+       25.1095
+      ],
+      [
+       121.6057,
+       25.1367
+      ],
+      [
+       121.5894,
+       25.1524
+      ],
+      [
+       121.5899,
+       25.1637
+      ],
+      [
+       121.577,
+       25.1672
+      ],
+      [
+       121.5838,
+       25.1946
+      ],
+      [
+       121.5717,
+       25.1954
+      ],
+      [
+       121.5627,
+       25.2095
+      ],
+      [
+       121.5219,
+       25.1793
+      ],
+      [
+       121.5199,
+       25.1693
+      ],
+      [
+       121.5026,
+       25.1733
+      ],
+      [
+       121.4588,
+       25.1229
+      ],
+      [
+       121.4571,
+       25.108
+      ]
+     ]
+    ],
+    "source": "OpenStreetMap relation/1293250 (simplified)"
+   },
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "The Taipei City Government announced on 30 November 2026 (document no. 11501557482, under Article 99-13(2) of the Civil Aviation Act) a revised version of Taipei's 'areas, times and other management matters for remote-controlled drone flying activities', taking effect on 22 December 2026. Outside prohibited and restricted areas and the areas around airports and airfields, the listed areas up to 400 feet above the ground are prohibited or restricted for remote-controlled drone flying. Government bodies, schools and legal persons doing official work in those areas must apply to the city government for consent. The announcement is in Chinese. The attached list names areas such as weather stations, and the areas in the list say drone flying is prohibited there.",
+   "effective_or_reported_date": "2026-11-30",
+   "status": "starts_soon",
+   "effective_from": "2026-12-22",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Taipei City Government announcement, 30 November 2026, PDF linked from gov.taipei news, read 2026-12-19): '修正臺北市遙控無人機飛航活動之區域、時間及其他管理事項，並自115年12月22日起生效' (revises Taipei City's areas, times and other management matters for drone flying, taking effect 22 December 2026). The attached area list marks its rows '本區禁止遙控無人機飛航活動' (drone flying is prohibited in this area). Earlier Taipei lists are replaced by this one from that date.",
+   "source": {
+    "url": "https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&s=F0EE78B37A76D079&sms=78D644F2755ACCAA",
+    "publisher": "Taipei City Government",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "new-taipei-city-prohibited-or-restricted-drone-areas-dec-2026",
+   "name": "New Taipei City prohibited or restricted drone areas (revised list effective 22 December 2026)",
+   "kind": "jurisdiction",
+   "scope": "jurisdiction",
+   "country": "TW",
+   "region": "New Taipei City",
+   "location": {
+    "lat": 25.012,
+    "lng": 121.46566,
+    "precision": "admin_boundary",
+    "geocode_query": "New Taipei City, Taiwan",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        121.2826,
+        25.11
+       ],
+       [
+        121.3492,
+        25.0824
+       ],
+       [
+        121.3406,
+        25.0737
+       ],
+       [
+        121.3499,
+        25.0767
+       ],
+       [
+        121.3464,
+        25.0703
+       ],
+       [
+        121.3549,
+        25.0651
+       ],
+       [
+        121.3882,
+        25.0631
+       ],
+       [
+        121.3844,
+        25.0525
+       ],
+       [
+        121.4006,
+        25.0514
+       ],
+       [
+        121.3943,
+        25.0477
+       ],
+       [
+        121.403,
+        25.0455
+       ],
+       [
+        121.3906,
+        25.0419
+       ],
+       [
+        121.4122,
+        25.0193
+       ],
+       [
+        121.3912,
+        25.0121
+       ],
+       [
+        121.4028,
+        24.9988
+       ],
+       [
+        121.3841,
+        24.9956
+       ],
+       [
+        121.3855,
+        24.9861
+       ],
+       [
+        121.3691,
+        24.9768
+       ],
+       [
+        121.3427,
+        24.9823
+       ],
+       [
+        121.3237,
+        24.9728
+       ],
+       [
+        121.3316,
+        24.9458
+       ],
+       [
+        121.3158,
+        24.9385
+       ],
+       [
+        121.322,
+        24.928
+       ],
+       [
+        121.3398,
+        24.9285
+       ],
+       [
+        121.3175,
+        24.9164
+       ],
+       [
+        121.3262,
+        24.9092
+       ],
+       [
+        121.3203,
+        24.9002
+       ],
+       [
+        121.3422,
+        24.8926
+       ],
+       [
+        121.3544,
+        24.8735
+       ],
+       [
+        121.3451,
+        24.8669
+       ],
+       [
+        121.358,
+        24.8532
+       ],
+       [
+        121.3361,
+        24.8438
+       ],
+       [
+        121.3548,
+        24.844
+       ],
+       [
+        121.3736,
+        24.8333
+       ],
+       [
+        121.4027,
+        24.8435
+       ],
+       [
+        121.4365,
+        24.812
+       ],
+       [
+        121.4376,
+        24.7963
+       ],
+       [
+        121.4496,
+        24.7861
+       ],
+       [
+        121.4233,
+        24.7619
+       ],
+       [
+        121.4342,
+        24.7301
+       ],
+       [
+        121.4502,
+        24.7057
+       ],
+       [
+        121.4742,
+        24.6961
+       ],
+       [
+        121.4799,
+        24.6738
+       ],
+       [
+        121.5368,
+        24.6884
+       ],
+       [
+        121.5433,
+        24.7057
+       ],
+       [
+        121.5747,
+        24.7101
+       ],
+       [
+        121.5782,
+        24.7223
+       ],
+       [
+        121.5974,
+        24.7275
+       ],
+       [
+        121.589,
+        24.7551
+       ],
+       [
+        121.5976,
+        24.7722
+       ],
+       [
+        121.5921,
+        24.7877
+       ],
+       [
+        121.6256,
+        24.7951
+       ],
+       [
+        121.6258,
+        24.8088
+       ],
+       [
+        121.6884,
+        24.8162
+       ],
+       [
+        121.6964,
+        24.8346
+       ],
+       [
+        121.7304,
+        24.8553
+       ],
+       [
+        121.7457,
+        24.8528
+       ],
+       [
+        121.7755,
+        24.8651
+       ],
+       [
+        121.792,
+        24.8999
+       ],
+       [
+        121.836,
+        24.908
+       ],
+       [
+        121.8539,
+        24.9256
+       ],
+       [
+        121.839,
+        24.9446
+       ],
+       [
+        121.8469,
+        24.9603
+       ],
+       [
+        121.8886,
+        24.9632
+       ],
+       [
+        121.9447,
+        24.9882
+       ],
+       [
+        121.9668,
+        24.9828
+       ],
+       [
+        122.0048,
+        25.0027
+       ],
+       [
+        122.007,
+        25.0108
+       ],
+       [
+        121.9977,
+        25.0207
+       ],
+       [
+        121.9905,
+        25.0121
+       ],
+       [
+        121.9897,
+        25.0207
+       ],
+       [
+        121.9764,
+        25.026
+       ],
+       [
+        121.9473,
+        25.0199
+       ],
+       [
+        121.933,
+        25.0327
+       ],
+       [
+        121.9319,
+        25.0631
+       ],
+       [
+        121.9136,
+        25.0851
+       ],
+       [
+        121.9242,
+        25.1038
+       ],
+       [
+        121.9219,
+        25.1137
+       ],
+       [
+        121.9127,
+        25.1139
+       ],
+       [
+        121.9239,
+        25.1294
+       ],
+       [
+        121.8982,
+        25.1194
+       ],
+       [
+        121.8422,
+        25.1293
+       ],
+       [
+        121.8248,
+        25.1211
+       ],
+       [
+        121.8185,
+        25.1282
+       ],
+       [
+        121.8241,
+        25.132
+       ],
+       [
+        121.8233,
+        25.1336
+       ],
+       [
+        121.8265,
+        25.1356
+       ],
+       [
+        121.8263,
+        25.1361
+       ],
+       [
+        121.817,
+        25.1332
+       ],
+       [
+        121.8107,
+        25.1328
+       ],
+       [
+        121.8031,
+        25.1356
+       ],
+       [
+        121.805,
+        25.1253
+       ],
+       [
+        121.7946,
+        25.1264
+       ],
+       [
+        121.7947,
+        25.1126
+       ],
+       [
+        121.7735,
+        25.1203
+       ],
+       [
+        121.75,
+        25.1097
+       ],
+       [
+        121.7599,
+        25.1006
+       ],
+       [
+        121.7612,
+        25.0789
+       ],
+       [
+        121.7757,
+        25.07
+       ],
+       [
+        121.764,
+        25.0574
+       ],
+       [
+        121.7431,
+        25.0525
+       ],
+       [
+        121.6884,
+        25.0717
+       ],
+       [
+        121.6791,
+        25.0788
+       ],
+       [
+        121.6809,
+        25.0882
+       ],
+       [
+        121.674,
+        25.0829
+       ],
+       [
+        121.6583,
+        25.0916
+       ],
+       [
+        121.6432,
+        25.1277
+       ],
+       [
+        121.6268,
+        25.1397
+       ],
+       [
+        121.6776,
+        25.1557
+       ],
+       [
+        121.7085,
+        25.1752
+       ],
+       [
+        121.6858,
+        25.19
+       ],
+       [
+        121.7019,
+        25.217
+       ],
+       [
+        121.6794,
+        25.2025
+       ],
+       [
+        121.6628,
+        25.2073
+       ],
+       [
+        121.6499,
+        25.2226
+       ],
+       [
+        121.6517,
+        25.2332
+       ],
+       [
+        121.6342,
+        25.2392
+       ],
+       [
+        121.6276,
+        25.2687
+       ],
+       [
+        121.5776,
+        25.2985
+       ],
+       [
+        121.5505,
+        25.2909
+       ],
+       [
+        121.537,
+        25.2997
+       ],
+       [
+        121.5331,
+        25.2886
+       ],
+       [
+        121.5192,
+        25.2841
+       ],
+       [
+        121.5106,
+        25.291
+       ],
+       [
+        121.5096,
+        25.2823
+       ],
+       [
+        121.4825,
+        25.2706
+       ],
+       [
+        121.473,
+        25.2541
+       ],
+       [
+        121.4519,
+        25.2494
+       ],
+       [
+        121.4391,
+        25.2176
+       ],
+       [
+        121.4043,
+        25.1831
+       ],
+       [
+        121.4188,
+        25.1774
+       ],
+       [
+        121.4055,
+        25.1604
+       ],
+       [
+        121.3916,
+        25.168
+       ],
+       [
+        121.3888,
+        25.1474
+       ],
+       [
+        121.3338,
+        25.1248
+       ],
+       [
+        121.3016,
+        25.1236
+       ],
+       [
+        121.3015,
+        25.1343
+       ],
+       [
+        121.2868,
+        25.1361
+       ],
+       [
+        121.3003,
+        25.134
+       ],
+       [
+        121.3002,
+        25.1237
+       ],
+       [
+        121.2914,
+        25.1255
+       ],
+       [
+        121.2959,
+        25.1216
+       ],
+       [
+        121.2834,
+        25.1178
+       ],
+       [
+        121.2826,
+        25.11
+       ]
+      ],
+      [
+       [
+        121.4571,
+        25.108
+       ],
+       [
+        121.4588,
+        25.1229
+       ],
+       [
+        121.5026,
+        25.1733
+       ],
+       [
+        121.5199,
+        25.1693
+       ],
+       [
+        121.5219,
+        25.1793
+       ],
+       [
+        121.5627,
+        25.2095
+       ],
+       [
+        121.5717,
+        25.1954
+       ],
+       [
+        121.5838,
+        25.1946
+       ],
+       [
+        121.577,
+        25.1672
+       ],
+       [
+        121.5899,
+        25.1637
+       ],
+       [
+        121.5894,
+        25.1524
+       ],
+       [
+        121.6057,
+        25.1367
+       ],
+       [
+        121.5975,
+        25.1095
+       ],
+       [
+        121.6262,
+        25.0961
+       ],
+       [
+        121.628,
+        25.0833
+       ],
+       [
+        121.6161,
+        25.0639
+       ],
+       [
+        121.6243,
+        25.0555
+       ],
+       [
+        121.6165,
+        25.048
+       ],
+       [
+        121.6302,
+        25.0351
+       ],
+       [
+        121.6659,
+        25.0299
+       ],
+       [
+        121.6649,
+        25.0247
+       ],
+       [
+        121.6324,
+        25.0256
+       ],
+       [
+        121.6233,
+        25.0173
+       ],
+       [
+        121.6093,
+        25.021
+       ],
+       [
+        121.5974,
+        25.0147
+       ],
+       [
+        121.5995,
+        24.9782
+       ],
+       [
+        121.6196,
+        24.9672
+       ],
+       [
+        121.5972,
+        24.9605
+       ],
+       [
+        121.5613,
+        24.9647
+       ],
+       [
+        121.5523,
+        24.9869
+       ],
+       [
+        121.5454,
+        24.9836
+       ],
+       [
+        121.5352,
+        24.9951
+       ],
+       [
+        121.5317,
+        24.9905
+       ],
+       [
+        121.5324,
+        25.0078
+       ],
+       [
+        121.5191,
+        25.0198
+       ],
+       [
+        121.4905,
+        25.0111
+       ],
+       [
+        121.4837,
+        25.0369
+       ],
+       [
+        121.5049,
+        25.0497
+       ],
+       [
+        121.5059,
+        25.0753
+       ],
+       [
+        121.489,
+        25.097
+       ],
+       [
+        121.4571,
+        25.108
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.3609,
+        25.15
+       ],
+       [
+        121.3662,
+        25.1389
+       ],
+       [
+        121.3826,
+        25.1466
+       ],
+       [
+        121.3793,
+        25.1531
+       ],
+       [
+        121.3609,
+        25.15
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.6547,
+        25.2329
+       ],
+       [
+        121.6546,
+        25.2326
+       ],
+       [
+        121.655,
+        25.2327
+       ],
+       [
+        121.6547,
+        25.2329
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.6953,
+        25.2033
+       ],
+       [
+        121.6953,
+        25.2029
+       ],
+       [
+        121.6959,
+        25.2034
+       ],
+       [
+        121.6953,
+        25.2033
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.6985,
+        25.2058
+       ],
+       [
+        121.6984,
+        25.2053
+       ],
+       [
+        121.6987,
+        25.2056
+       ],
+       [
+        121.6985,
+        25.2058
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.6992,
+        25.2064
+       ],
+       [
+        121.6994,
+        25.206
+       ],
+       [
+        121.6996,
+        25.2062
+       ],
+       [
+        121.6992,
+        25.2064
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.702,
+        25.2161
+       ],
+       [
+        121.7016,
+        25.215
+       ],
+       [
+        121.7024,
+        25.2157
+       ],
+       [
+        121.702,
+        25.2161
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.7031,
+        25.217
+       ],
+       [
+        121.7034,
+        25.2163
+       ],
+       [
+        121.7037,
+        25.2171
+       ],
+       [
+        121.7031,
+        25.217
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.7091,
+        25.176
+       ],
+       [
+        121.7091,
+        25.1757
+       ],
+       [
+        121.7093,
+        25.1759
+       ],
+       [
+        121.7091,
+        25.176
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.8188,
+        25.1346
+       ],
+       [
+        121.8192,
+        25.1348
+       ],
+       [
+        121.8193,
+        25.1351
+       ],
+       [
+        121.8188,
+        25.1346
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.8218,
+        25.136
+       ],
+       [
+        121.821,
+        25.1348
+       ],
+       [
+        121.823,
+        25.1363
+       ],
+       [
+        121.8218,
+        25.136
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.8744,
+        25.126
+       ],
+       [
+        121.8742,
+        25.1259
+       ],
+       [
+        121.8743,
+        25.1258
+       ],
+       [
+        121.8744,
+        25.126
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.9155,
+        25.1274
+       ],
+       [
+        121.9141,
+        25.1264
+       ],
+       [
+        121.9168,
+        25.1281
+       ],
+       [
+        121.9155,
+        25.1274
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.9183,
+        25.1176
+       ],
+       [
+        121.9185,
+        25.1175
+       ],
+       [
+        121.9187,
+        25.1177
+       ],
+       [
+        121.9183,
+        25.1176
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.92,
+        25.1189
+       ],
+       [
+        121.919,
+        25.1185
+       ],
+       [
+        121.9203,
+        25.119
+       ],
+       [
+        121.92,
+        25.1189
+       ]
+      ]
+     ]
+    ],
+    "source": "OpenStreetMap relation/1527220 (simplified)"
+   },
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "The New Taipei City Government announced on 8 December 2026 (document no. 1152357175, under Article 99-13(2) of the Civil Aviation Act) revised 'areas, times and other management matters for remote-controlled drone flying activities', taking effect on 22 December 2026. Outside prohibited and restricted areas and the areas around airports and airfields, the listed areas up to 400 feet above the ground are prohibited or restricted for remote-controlled drone flying. Government bodies, schools and legal persons doing official work in those areas must apply to the city government for consent. The announcement is in Chinese. The attached spreadsheet lists areas such as universities, radar stations and telecom sites; some rows prohibit drone activity, and others allow it only with the consent of the managing body.",
+   "effective_or_reported_date": "2026-12-08",
+   "status": "starts_soon",
+   "effective_from": "2026-12-22",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (New Taipei City Government announcement, 8 December 2026, PDF on newtaipei.travel, New Taipei City Government Tourism and Travel Department, read 2026-12-19): '修正遙控無人機飛航活動之區域、時間及其他管理事項，並自115年12月22日起生效' (revises the areas, times and other management matters for drone flying, taking effect 22 December 2026). The attached spreadsheet '縣市政府限制使用範圍' lists the areas with coordinates.",
+   "source": {
+    "url": "https://newtaipei.travel/administration/zh-tw/event/newsdetail/822",
+    "publisher": "New Taipei City Government (posted by the New Taipei City Government Tourism and Travel Department)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "taoyuan-city-prohibited-or-restricted-drone-areas-dec-2026",
+   "name": "Taoyuan City prohibited or restricted drone areas (revised list effective 22 December 2026)",
+   "kind": "jurisdiction",
+   "scope": "jurisdiction",
+   "country": "TW",
+   "region": "Taoyuan City",
+   "location": {
+    "lat": 24.993,
+    "lng": 121.301,
+    "precision": "admin_boundary",
+    "geocode_query": "Taoyuan City, Taiwan",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       120.9858,
+       24.9397
+      ],
+      [
+       120.9931,
+       24.9351
+      ],
+      [
+       121.0077,
+       24.9463
+      ],
+      [
+       121.0194,
+       24.9404
+      ],
+      [
+       121.0462,
+       24.9436
+      ],
+      [
+       121.0583,
+       24.9367
+      ],
+      [
+       121.0581,
+       24.9054
+      ],
+      [
+       121.0912,
+       24.8934
+      ],
+      [
+       121.1091,
+       24.8978
+      ],
+      [
+       121.1079,
+       24.886
+      ],
+      [
+       121.122,
+       24.8802
+      ],
+      [
+       121.1557,
+       24.8807
+      ],
+      [
+       121.1614,
+       24.8596
+      ],
+      [
+       121.1499,
+       24.8443
+      ],
+      [
+       121.2033,
+       24.8173
+      ],
+      [
+       121.2047,
+       24.8073
+      ],
+      [
+       121.2195,
+       24.8119
+      ],
+      [
+       121.2216,
+       24.7994
+      ],
+      [
+       121.2436,
+       24.8086
+      ],
+      [
+       121.2476,
+       24.7969
+      ],
+      [
+       121.2605,
+       24.7928
+      ],
+      [
+       121.2598,
+       24.7821
+      ],
+      [
+       121.3009,
+       24.7636
+      ],
+      [
+       121.3077,
+       24.7552
+      ],
+      [
+       121.2981,
+       24.7333
+      ],
+      [
+       121.3076,
+       24.7203
+      ],
+      [
+       121.2996,
+       24.6952
+      ],
+      [
+       121.3238,
+       24.6952
+      ],
+      [
+       121.3389,
+       24.6791
+      ],
+      [
+       121.3392,
+       24.6666
+      ],
+      [
+       121.3533,
+       24.6678
+      ],
+      [
+       121.3524,
+       24.6434
+      ],
+      [
+       121.3664,
+       24.6318
+      ],
+      [
+       121.3595,
+       24.6138
+      ],
+      [
+       121.3727,
+       24.5938
+      ],
+      [
+       121.3914,
+       24.5865
+      ],
+      [
+       121.4127,
+       24.6036
+      ],
+      [
+       121.4246,
+       24.6031
+      ],
+      [
+       121.4513,
+       24.651
+      ],
+      [
+       121.4495,
+       24.6622
+      ],
+      [
+       121.4597,
+       24.6733
+      ],
+      [
+       121.4799,
+       24.6738
+      ],
+      [
+       121.4742,
+       24.6961
+      ],
+      [
+       121.4502,
+       24.7057
+      ],
+      [
+       121.4342,
+       24.7301
+      ],
+      [
+       121.4233,
+       24.7619
+      ],
+      [
+       121.4496,
+       24.7861
+      ],
+      [
+       121.4376,
+       24.7963
+      ],
+      [
+       121.4365,
+       24.812
+      ],
+      [
+       121.4027,
+       24.8435
+      ],
+      [
+       121.3736,
+       24.8333
+      ],
+      [
+       121.3548,
+       24.844
+      ],
+      [
+       121.3361,
+       24.8438
+      ],
+      [
+       121.358,
+       24.8532
+      ],
+      [
+       121.3451,
+       24.8669
+      ],
+      [
+       121.3544,
+       24.8735
+      ],
+      [
+       121.3422,
+       24.8926
+      ],
+      [
+       121.3203,
+       24.9002
+      ],
+      [
+       121.3262,
+       24.9092
+      ],
+      [
+       121.3175,
+       24.9164
+      ],
+      [
+       121.3398,
+       24.9285
+      ],
+      [
+       121.322,
+       24.928
+      ],
+      [
+       121.3158,
+       24.9385
+      ],
+      [
+       121.3316,
+       24.9458
+      ],
+      [
+       121.3272,
+       24.9783
+      ],
+      [
+       121.3697,
+       24.977
+      ],
+      [
+       121.3855,
+       24.9861
+      ],
+      [
+       121.3841,
+       24.9956
+      ],
+      [
+       121.4032,
+       24.9991
+      ],
+      [
+       121.3925,
+       25.0156
+      ],
+      [
+       121.4121,
+       25.019
+      ],
+      [
+       121.3906,
+       25.0419
+      ],
+      [
+       121.403,
+       25.0455
+      ],
+      [
+       121.3943,
+       25.0477
+      ],
+      [
+       121.4006,
+       25.0514
+      ],
+      [
+       121.3844,
+       25.0525
+      ],
+      [
+       121.3883,
+       25.063
+      ],
+      [
+       121.3549,
+       25.0651
+      ],
+      [
+       121.3464,
+       25.0703
+      ],
+      [
+       121.3534,
+       25.0733
+      ],
+      [
+       121.3499,
+       25.0767
+      ],
+      [
+       121.3406,
+       25.0737
+      ],
+      [
+       121.3492,
+       25.0824
+      ],
+      [
+       121.2917,
+       25.1026
+      ],
+      [
+       121.2834,
+       25.1178
+      ],
+      [
+       121.2416,
+       25.1211
+      ],
+      [
+       121.1724,
+       25.0856
+      ],
+      [
+       121.0513,
+       25.043
+      ],
+      [
+       121.0502,
+       25.0364
+      ],
+      [
+       121.0424,
+       25.0383
+      ],
+      [
+       121.0431,
+       25.03
+      ],
+      [
+       121.0319,
+       25.0324
+      ],
+      [
+       121.0371,
+       25.0239
+      ],
+      [
+       121.0086,
+       24.9902
+      ],
+      [
+       121.0163,
+       24.9872
+      ],
+      [
+       121.0141,
+       24.9725
+      ],
+      [
+       120.9858,
+       24.9397
+      ]
+     ]
+    ],
+    "source": "OpenStreetMap relation/2770986 (simplified)"
+   },
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "The Taoyuan City Government announced on 2 December 2026 (document no. 11503389842, under Article 99-13(2) of the Civil Aviation Act) a revised version of Taoyuan's 'prohibited or restricted areas, times and other management matters for remote-controlled drone flying activities', taking effect on 22 December 2026. Outside prohibited and restricted areas and the areas around airports and airfields, the listed areas up to 400 feet above the ground are prohibited or restricted for remote-controlled drone flying. Government bodies, schools and legal persons doing official work in those areas must apply to the city government for consent. The announcement is in Chinese. The announcement also sets out how drone activity can be approved in emergencies such as disaster relief and search and rescue.",
+   "effective_or_reported_date": "2026-12-02",
+   "status": "starts_soon",
+   "effective_from": "2026-12-22",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Taoyuan City Government announcement, 2 December 2026, PDF attached to the Taoyuan scenic area administration news page, read 2026-12-19): '修正本市禁止或限制遙控無人機飛航活動之區域、時間及其他管理事項，並自115年12月22日起生效' (revises the city's prohibited or restricted drone areas, times and other management matters, taking effect 22 December 2026). The zone list itself is referred to as an attachment and was not counted here.",
+   "source": {
+    "url": "https://www.scenic.tycg.gov.tw/News_Content.aspx?n=9476&s=2017000",
+    "publisher": "Taoyuan City Government (posted by the Taoyuan City Government Scenic Area Administration)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "taichung-city-prohibited-or-restricted-drone-areas-dec-2026",
+   "name": "Taichung City prohibited or restricted drone areas (revised list effective 22 December 2026)",
+   "kind": "jurisdiction",
+   "scope": "jurisdiction",
+   "country": "TW",
+   "region": "Taichung City",
+   "location": {
+    "lat": 24.16316,
+    "lng": 120.64783,
+    "precision": "admin_boundary",
+    "geocode_query": "Taichung City, Taiwan",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       120.4566,
+       24.2072
+      ],
+      [
+       120.5044,
+       24.1911
+      ],
+      [
+       120.5255,
+       24.1499
+      ],
+      [
+       120.5236,
+       24.1397
+      ],
+      [
+       120.5454,
+       24.1165
+      ],
+      [
+       120.6125,
+       24.1026
+      ],
+      [
+       120.6254,
+       24.0687
+      ],
+      [
+       120.6253,
+       24.0301
+      ],
+      [
+       120.6447,
+       24.0258
+      ],
+      [
+       120.6464,
+       24.034
+      ],
+      [
+       120.6919,
+       24.0082
+      ],
+      [
+       120.7317,
+       24.009
+      ],
+      [
+       120.746,
+       23.9986
+      ],
+      [
+       120.7707,
+       24.0091
+      ],
+      [
+       120.7915,
+       24.0307
+      ],
+      [
+       120.808,
+       24.0654
+      ],
+      [
+       120.8293,
+       24.0715
+      ],
+      [
+       120.8304,
+       24.1028
+      ],
+      [
+       120.8448,
+       24.1245
+      ],
+      [
+       120.8791,
+       24.1093
+      ],
+      [
+       120.878,
+       24.085
+      ],
+      [
+       120.8913,
+       24.0977
+      ],
+      [
+       120.8915,
+       24.1159
+      ],
+      [
+       120.9199,
+       24.1074
+      ],
+      [
+       120.9501,
+       24.1279
+      ],
+      [
+       120.9891,
+       24.1188
+      ],
+      [
+       121.0195,
+       24.1587
+      ],
+      [
+       121.0277,
+       24.1596
+      ],
+      [
+       121.0334,
+       24.1486
+      ],
+      [
+       121.038,
+       24.1582
+      ],
+      [
+       121.0527,
+       24.1548
+      ],
+      [
+       121.1017,
+       24.1956
+      ],
+      [
+       121.1363,
+       24.1963
+      ],
+      [
+       121.1676,
+       24.2254
+      ],
+      [
+       121.1814,
+       24.212
+      ],
+      [
+       121.2194,
+       24.2292
+      ],
+      [
+       121.2379,
+       24.2197
+      ],
+      [
+       121.2646,
+       24.2459
+      ],
+      [
+       121.28,
+       24.2298
+      ],
+      [
+       121.3012,
+       24.2367
+      ],
+      [
+       121.3427,
+       24.2236
+      ],
+      [
+       121.352,
+       24.2444
+      ],
+      [
+       121.3847,
+       24.2556
+      ],
+      [
+       121.38,
+       24.2802
+      ],
+      [
+       121.396,
+       24.2892
+      ],
+      [
+       121.4045,
+       24.3088
+      ],
+      [
+       121.4215,
+       24.3082
+      ],
+      [
+       121.434,
+       24.3226
+      ],
+      [
+       121.4347,
+       24.3482
+      ],
+      [
+       121.451,
+       24.3655
+      ],
+      [
+       121.4327,
+       24.3839
+      ],
+      [
+       121.3731,
+       24.3685
+      ],
+      [
+       121.364,
+       24.3895
+      ],
+      [
+       121.3383,
+       24.3899
+      ],
+      [
+       121.3257,
+       24.4001
+      ],
+      [
+       121.3275,
+       24.4327
+      ],
+      [
+       121.32,
+       24.4411
+      ],
+      [
+       121.2699,
+       24.4274
+      ],
+      [
+       121.26,
+       24.4291
+      ],
+      [
+       121.2589,
+       24.438
+      ],
+      [
+       121.2578,
+       24.4252
+      ],
+      [
+       121.2434,
+       24.4191
+      ],
+      [
+       121.2319,
+       24.3838
+      ],
+      [
+       121.2159,
+       24.3795
+      ],
+      [
+       121.2103,
+       24.3961
+      ],
+      [
+       121.1972,
+       24.3966
+      ],
+      [
+       121.1684,
+       24.3609
+      ],
+      [
+       121.1409,
+       24.3596
+      ],
+      [
+       121.1216,
+       24.3307
+      ],
+      [
+       121.1085,
+       24.331
+      ],
+      [
+       121.0919,
+       24.3186
+      ],
+      [
+       121.0731,
+       24.3228
+      ],
+      [
+       121.0554,
+       24.3104
+      ],
+      [
+       121.0493,
+       24.2961
+      ],
+      [
+       121.0341,
+       24.2978
+      ],
+      [
+       121.0036,
+       24.3325
+      ],
+      [
+       120.9356,
+       24.3429
+      ],
+      [
+       120.9166,
+       24.3351
+      ],
+      [
+       120.9225,
+       24.304
+      ],
+      [
+       120.9119,
+       24.2941
+      ],
+      [
+       120.8381,
+       24.2893
+      ],
+      [
+       120.8065,
+       24.3157
+      ],
+      [
+       120.763,
+       24.326
+      ],
+      [
+       120.7304,
+       24.3518
+      ],
+      [
+       120.6931,
+       24.3669
+      ],
+      [
+       120.6224,
+       24.4401
+      ],
+      [
+       120.5592,
+       24.3498
+      ],
+      [
+       120.5313,
+       24.3196
+      ],
+      [
+       120.5169,
+       24.3141
+      ],
+      [
+       120.5169,
+       24.2996
+      ],
+      [
+       120.5051,
+       24.2944
+      ],
+      [
+       120.4864,
+       24.2999
+      ],
+      [
+       120.5069,
+       24.2809
+      ],
+      [
+       120.4849,
+       24.2579
+      ],
+      [
+       120.4827,
+       24.2371
+      ],
+      [
+       120.4722,
+       24.2408
+      ],
+      [
+       120.4566,
+       24.2072
+      ]
+     ]
+    ],
+    "source": "OpenStreetMap relation/2921154 (simplified)"
+   },
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "The Taichung City Government announced on 3 December 2026 (document no. 1150415916, under Article 99-13(2) of the Civil Aviation Act) revised 'areas, times and other management matters for remote-controlled drone flying activities', taking effect on 22 December 2026, and issued a correction to the announcement and its attachment on 18 December 2026 (document no. 1150437069). Outside prohibited and restricted areas and the areas around airports and airfields, the listed areas up to 400 feet above the ground are prohibited or restricted for remote-controlled drone flying. Government bodies, schools and legal persons doing official work in those areas must apply to the city government for consent. The announcement is in Chinese. The attachment lists areas such as highways, railways, high-speed rail, the metro and wetlands, with coordinates.",
+   "effective_or_reported_date": "2026-12-03",
+   "status": "starts_soon",
+   "effective_from": "2026-12-22",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Taichung City Government announcements of 3 December and 18 December 2026, PDFs on the Taichung City Government Transportation Bureau drone page, read 2026-12-19): '公告修正遙控無人機飛航活動之區域、時間及其他管理事項，並自115年12月22日起生效' and '更正本府115年12月3日公告之遙控無人機飛航活動之區域、時間及其他管理事項附件，並自115年12月22日起生效'. Owners or operators who break the rules face a ban on the activity and a fine of up to NT$300,000; in serious cases the drone may be confiscated.",
+   "source": {
+    "url": "https://www.traffic.taichung.gov.tw/form/index-1.asp?Parser=2,7,523,52,,,6891",
+    "publisher": "Taichung City Government (Transportation Bureau drone page)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "tainan-city-prohibited-or-restricted-drone-areas-dec-2026",
+   "name": "Tainan City prohibited or restricted drone areas (revised list effective 22 December 2026)",
+   "kind": "jurisdiction",
+   "scope": "jurisdiction",
+   "country": "TW",
+   "region": "Tainan City",
+   "location": {
+    "lat": 22.99123,
+    "lng": 120.18498,
+    "precision": "admin_boundary",
+    "geocode_query": "Tainan City, Taiwan",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       120.0348,
+       23.0936
+      ],
+      [
+       120.0426,
+       23.0524
+      ],
+      [
+       120.0581,
+       23.055
+      ],
+      [
+       120.1545,
+       22.9805
+      ],
+      [
+       120.1554,
+       22.9647
+      ],
+      [
+       120.1622,
+       22.9648
+      ],
+      [
+       120.1744,
+       22.9377
+      ],
+      [
+       120.1754,
+       22.9119
+      ],
+      [
+       120.192,
+       22.9212
+      ],
+      [
+       120.2181,
+       22.9096
+      ],
+      [
+       120.2296,
+       22.9169
+      ],
+      [
+       120.2329,
+       22.9056
+      ],
+      [
+       120.2542,
+       22.8943
+      ],
+      [
+       120.2589,
+       22.9019
+      ],
+      [
+       120.2795,
+       22.8963
+      ],
+      [
+       120.278,
+       22.9044
+      ],
+      [
+       120.2846,
+       22.9047
+      ],
+      [
+       120.3197,
+       22.895
+      ],
+      [
+       120.3249,
+       22.9005
+      ],
+      [
+       120.3323,
+       22.8893
+      ],
+      [
+       120.352,
+       22.8875
+      ],
+      [
+       120.3817,
+       22.9212
+      ],
+      [
+       120.3986,
+       22.9224
+      ],
+      [
+       120.4087,
+       22.9123
+      ],
+      [
+       120.4165,
+       22.9164
+      ],
+      [
+       120.4427,
+       22.9774
+      ],
+      [
+       120.453,
+       22.9777
+      ],
+      [
+       120.4547,
+       22.9906
+      ],
+      [
+       120.4611,
+       22.9908
+      ],
+      [
+       120.4604,
+       23.0034
+      ],
+      [
+       120.48,
+       23.0027
+      ],
+      [
+       120.4841,
+       23.017
+      ],
+      [
+       120.5702,
+       23.0855
+      ],
+      [
+       120.6011,
+       23.1441
+      ],
+      [
+       120.6362,
+       23.1751
+      ],
+      [
+       120.6369,
+       23.1913
+      ],
+      [
+       120.6559,
+       23.2215
+      ],
+      [
+       120.6312,
+       23.2295
+      ],
+      [
+       120.6098,
+       23.2226
+      ],
+      [
+       120.5925,
+       23.2399
+      ],
+      [
+       120.5782,
+       23.2148
+      ],
+      [
+       120.526,
+       23.2313
+      ],
+      [
+       120.519,
+       23.2392
+      ],
+      [
+       120.5323,
+       23.2552
+      ],
+      [
+       120.5205,
+       23.2717
+      ],
+      [
+       120.5225,
+       23.3118
+      ],
+      [
+       120.54,
+       23.3278
+      ],
+      [
+       120.5368,
+       23.3333
+      ],
+      [
+       120.5051,
+       23.3448
+      ],
+      [
+       120.5048,
+       23.3548
+      ],
+      [
+       120.5125,
+       23.3561
+      ],
+      [
+       120.5048,
+       23.3689
+      ],
+      [
+       120.484,
+       23.3696
+      ],
+      [
+       120.4846,
+       23.3797
+      ],
+      [
+       120.499,
+       23.3872
+      ],
+      [
+       120.4949,
+       23.3943
+      ],
+      [
+       120.4794,
+       23.3876
+      ],
+      [
+       120.4733,
+       23.3981
+      ],
+      [
+       120.44,
+       23.4137
+      ],
+      [
+       120.42,
+       23.4034
+      ],
+      [
+       120.4081,
+       23.4134
+      ],
+      [
+       120.3464,
+       23.4004
+      ],
+      [
+       120.3337,
+       23.386
+      ],
+      [
+       120.3148,
+       23.3885
+      ],
+      [
+       120.311,
+       23.3754
+      ],
+      [
+       120.2927,
+       23.3753
+      ],
+      [
+       120.2838,
+       23.362
+      ],
+      [
+       120.2862,
+       23.3503
+      ],
+      [
+       120.2661,
+       23.3526
+      ],
+      [
+       120.2607,
+       23.3445
+      ],
+      [
+       120.267,
+       23.3406
+      ],
+      [
+       120.2379,
+       23.3269
+      ],
+      [
+       120.2123,
+       23.2917
+      ],
+      [
+       120.1884,
+       23.3012
+      ],
+      [
+       120.1891,
+       23.2902
+      ],
+      [
+       120.1786,
+       23.2917
+      ],
+      [
+       120.1686,
+       23.3068
+      ],
+      [
+       120.1173,
+       23.3399
+      ],
+      [
+       120.0859,
+       23.2392
+      ],
+      [
+       120.0983,
+       23.2712
+      ],
+      [
+       120.1192,
+       23.2767
+      ],
+      [
+       120.1158,
+       23.2723
+      ],
+      [
+       120.1242,
+       23.2702
+      ],
+      [
+       120.1083,
+       23.2666
+      ],
+      [
+       120.1082,
+       23.252
+      ],
+      [
+       120.0942,
+       23.2351
+      ],
+      [
+       120.1061,
+       23.224
+      ],
+      [
+       120.0917,
+       23.2184
+      ],
+      [
+       120.0833,
+       23.2347
+      ],
+      [
+       120.0833,
+       23.2207
+      ],
+      [
+       120.0738,
+       23.2115
+      ],
+      [
+       120.0792,
+       23.2016
+      ],
+      [
+       120.0649,
+       23.1826
+      ],
+      [
+       120.0643,
+       23.1485
+      ],
+      [
+       120.0348,
+       23.0936
+      ]
+     ]
+    ],
+    "source": "OpenStreetMap relation/2418506 (simplified)"
+   },
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "The Tainan City Government announced on 17 December 2026 (document no. 1151753991A, under Article 99-13(2) of the Civil Aviation Act) revised 'areas, times and other management matters for remote-controlled drone flying activities', taking effect on 22 December 2026. The announcement says this revision adds 14 areas, deletes 2 and amends 18 compared with the previous list, bringing the total to 304 prohibited or restricted drone areas. Outside prohibited and restricted areas and the areas around airports and airfields, the listed areas up to 400 feet above the ground are prohibited or restricted for remote-controlled drone flying. Government bodies, schools and legal persons doing official work in those areas must apply to the city government for consent. The announcement is in Chinese.",
+   "effective_or_reported_date": "2026-12-17",
+   "status": "starts_soon",
+   "effective_from": "2026-12-22",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Tainan City Government announcement, 17 December 2026, PDF on tainan.gov.tw, read 2026-12-19): '公告修正本市「遙控無人機飛航活動之區域、時間及其他管理事項」，並自115年12月22日起生效'; '修正後共計304筆（原本府115年6月11日府交經字第1150907411A號公告292筆，本次新增14筆、刪除2筆，另有18筆修正部分資訊）'.",
+   "source": {
+    "url": "https://www.tainan.gov.tw/News_Content.aspx?n=4977&s=8852072",
+    "publisher": "Tainan City Government",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "kaohsiung-city-prohibited-or-restricted-drone-areas-dec-2026",
+   "name": "Kaohsiung City prohibited or restricted drone areas (revised list effective 22 December 2026)",
+   "kind": "jurisdiction",
+   "scope": "jurisdiction",
+   "country": "TW",
+   "region": "Kaohsiung City",
+   "location": {
+    "lat": 22.62033,
+    "lng": 120.31204,
+    "precision": "admin_boundary",
+    "geocode_query": "Kaohsiung City, Taiwan",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        114.3072,
+        10.3586
+       ],
+       [
+        114.3397,
+        10.3447
+       ],
+       [
+        114.3808,
+        10.3472
+       ],
+       [
+        114.4058,
+        10.3603
+       ],
+       [
+        114.4081,
+        10.3939
+       ],
+       [
+        114.3889,
+        10.4219
+       ],
+       [
+        114.3353,
+        10.4189
+       ],
+       [
+        114.3108,
+        10.4047
+       ],
+       [
+        114.3072,
+        10.3586
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        116.4829,
+        20.7024
+       ],
+       [
+        116.4871,
+        20.6588
+       ],
+       [
+        116.5016,
+        20.6165
+       ],
+       [
+        116.5706,
+        20.4932
+       ],
+       [
+        116.5971,
+        20.4594
+       ],
+       [
+        116.6702,
+        20.4103
+       ],
+       [
+        116.7808,
+        20.3874
+       ],
+       [
+        116.9171,
+        20.4059
+       ],
+       [
+        116.9673,
+        20.4267
+       ],
+       [
+        117.0188,
+        20.4603
+       ],
+       [
+        117.069,
+        20.5094
+       ],
+       [
+        117.0991,
+        20.5526
+       ],
+       [
+        117.1256,
+        20.6133
+       ],
+       [
+        117.1359,
+        20.6727
+       ],
+       [
+        117.1217,
+        20.779
+       ],
+       [
+        117.0954,
+        20.8429
+       ],
+       [
+        117.0652,
+        20.8889
+       ],
+       [
+        117.0291,
+        20.925
+       ],
+       [
+        116.9865,
+        20.9526
+       ],
+       [
+        116.9367,
+        20.9715
+       ],
+       [
+        116.8825,
+        20.98
+       ],
+       [
+        116.7873,
+        20.9777
+       ],
+       [
+        116.7193,
+        20.9653
+       ],
+       [
+        116.664,
+        20.9445
+       ],
+       [
+        116.5856,
+        20.8976
+       ],
+       [
+        116.5483,
+        20.8655
+       ],
+       [
+        116.5181,
+        20.8224
+       ],
+       [
+        116.4905,
+        20.7521
+       ],
+       [
+        116.4829,
+        20.7024
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        120.1754,
+        22.9119
+       ],
+       [
+        120.1933,
+        22.8626
+       ],
+       [
+        120.1892,
+        22.8582
+       ],
+       [
+        120.2095,
+        22.817
+       ],
+       [
+        120.2037,
+        22.8062
+       ],
+       [
+        120.2145,
+        22.8046
+       ],
+       [
+        120.2292,
+        22.7608
+       ],
+       [
+        120.2561,
+        22.7183
+       ],
+       [
+        120.2611,
+        22.7029
+       ],
+       [
+        120.2544,
+        22.6989
+       ],
+       [
+        120.2657,
+        22.6966
+       ],
+       [
+        120.2642,
+        22.708
+       ],
+       [
+        120.2749,
+        22.7068
+       ],
+       [
+        120.2704,
+        22.6801
+       ],
+       [
+        120.2659,
+        22.6906
+       ],
+       [
+        120.2561,
+        22.6913
+       ],
+       [
+        120.2632,
+        22.689
+       ],
+       [
+        120.2641,
+        22.676
+       ],
+       [
+        120.2509,
+        22.6641
+       ],
+       [
+        120.2502,
+        22.6508
+       ],
+       [
+        120.2629,
+        22.6274
+       ],
+       [
+        120.2552,
+        22.6189
+       ],
+       [
+        120.3073,
+        22.5529
+       ],
+       [
+        120.3168,
+        22.5514
+       ],
+       [
+        120.3073,
+        22.5452
+       ],
+       [
+        120.3218,
+        22.5278
+       ],
+       [
+        120.3168,
+        22.5242
+       ],
+       [
+        120.2932,
+        22.5383
+       ],
+       [
+        120.3125,
+        22.5148
+       ],
+       [
+        120.3242,
+        22.5228
+       ],
+       [
+        120.325,
+        22.5299
+       ],
+       [
+        120.3295,
+        22.5337
+       ],
+       [
+        120.3306,
+        22.5331
+       ],
+       [
+        120.3253,
+        22.5235
+       ],
+       [
+        120.3334,
+        22.5288
+       ],
+       [
+        120.3513,
+        22.5082
+       ],
+       [
+        120.4007,
+        22.48
+       ],
+       [
+        120.3971,
+        22.4755
+       ],
+       [
+        120.424,
+        22.4779
+       ],
+       [
+        120.4229,
+        22.5187
+       ],
+       [
+        120.447,
+        22.586
+       ],
+       [
+        120.4337,
+        22.6177
+       ],
+       [
+        120.4362,
+        22.6623
+       ],
+       [
+        120.4528,
+        22.704
+       ],
+       [
+        120.4541,
+        22.7711
+       ],
+       [
+        120.4741,
+        22.8368
+       ],
+       [
+        120.5532,
+        22.8284
+       ],
+       [
+        120.6054,
+        22.873
+       ],
+       [
+        120.645,
+        22.8851
+       ],
+       [
+        120.6485,
+        22.8771
+       ],
+       [
+        120.658,
+        22.8798
+       ],
+       [
+        120.6606,
+        22.86
+       ],
+       [
+        120.6722,
+        22.8564
+       ],
+       [
+        120.7043,
+        22.8805
+       ],
+       [
+        120.725,
+        22.8808
+       ],
+       [
+        120.7551,
+        22.8646
+       ],
+       [
+        120.7788,
+        22.8352
+       ],
+       [
+        120.7928,
+        22.8412
+       ],
+       [
+        120.7934,
+        22.852
+       ],
+       [
+        120.8253,
+        22.8664
+       ],
+       [
+        120.8474,
+        22.8519
+       ],
+       [
+        120.8532,
+        22.8576
+       ],
+       [
+        120.8647,
+        22.8431
+       ],
+       [
+        120.8695,
+        22.8578
+       ],
+       [
+        120.8592,
+        22.8634
+       ],
+       [
+        120.8649,
+        22.8725
+       ],
+       [
+        120.8404,
+        22.882
+       ],
+       [
+        120.8287,
+        22.9041
+       ],
+       [
+        120.8333,
+        22.9123
+       ],
+       [
+        120.8218,
+        22.9352
+       ],
+       [
+        120.8209,
+        22.9622
+       ],
+       [
+        120.8511,
+        23.0051
+       ],
+       [
+        120.8606,
+        23.008
+       ],
+       [
+        120.8619,
+        23.0311
+       ],
+       [
+        120.8798,
+        23.0352
+       ],
+       [
+        120.8692,
+        23.0597
+       ],
+       [
+        120.8894,
+        23.1101
+       ],
+       [
+        120.8857,
+        23.1444
+       ],
+       [
+        120.8764,
+        23.1513
+       ],
+       [
+        120.895,
+        23.1607
+       ],
+       [
+        120.8985,
+        23.1765
+       ],
+       [
+        120.9111,
+        23.1823
+       ],
+       [
+        120.9059,
+        23.1994
+       ],
+       [
+        120.9158,
+        23.238
+       ],
+       [
+        120.9377,
+        23.2448
+       ],
+       [
+        120.9721,
+        23.2819
+       ],
+       [
+        121.0239,
+        23.2937
+       ],
+       [
+        121.0464,
+        23.3091
+       ],
+       [
+        121.0488,
+        23.3253
+       ],
+       [
+        121.0268,
+        23.3377
+       ],
+       [
+        121.02,
+        23.3505
+       ],
+       [
+        121.0103,
+        23.3458
+       ],
+       [
+        120.987,
+        23.3589
+       ],
+       [
+        120.988,
+        23.3706
+       ],
+       [
+        121.0077,
+        23.3847
+       ],
+       [
+        121.0032,
+        23.3948
+       ],
+       [
+        121.0284,
+        23.4039
+       ],
+       [
+        121.0294,
+        23.4223
+       ],
+       [
+        121.0105,
+        23.4411
+       ],
+       [
+        121.0149,
+        23.4543
+       ],
+       [
+        121.0077,
+        23.4627
+       ],
+       [
+        120.9672,
+        23.4717
+       ],
+       [
+        120.9285,
+        23.4555
+       ],
+       [
+        120.9007,
+        23.4542
+       ],
+       [
+        120.8868,
+        23.4348
+       ],
+       [
+        120.8495,
+        23.4201
+       ],
+       [
+        120.8254,
+        23.3716
+       ],
+       [
+        120.8039,
+        23.3704
+       ],
+       [
+        120.7833,
+        23.3422
+       ],
+       [
+        120.7579,
+        23.3442
+       ],
+       [
+        120.7529,
+        23.327
+       ],
+       [
+        120.7306,
+        23.3056
+       ],
+       [
+        120.7067,
+        23.3046
+       ],
+       [
+        120.6996,
+        23.2845
+       ],
+       [
+        120.6437,
+        23.296
+       ],
+       [
+        120.6383,
+        23.2693
+       ],
+       [
+        120.6563,
+        23.2178
+       ],
+       [
+        120.6369,
+        23.1913
+       ],
+       [
+        120.6411,
+        23.1829
+       ],
+       [
+        120.6011,
+        23.1441
+       ],
+       [
+        120.5745,
+        23.0908
+       ],
+       [
+        120.5546,
+        23.0689
+       ],
+       [
+        120.4841,
+        23.017
+       ],
+       [
+        120.48,
+        23.0027
+       ],
+       [
+        120.4604,
+        23.0034
+       ],
+       [
+        120.4611,
+        22.9908
+       ],
+       [
+        120.4547,
+        22.9906
+       ],
+       [
+        120.453,
+        22.9777
+       ],
+       [
+        120.4427,
+        22.9774
+       ],
+       [
+        120.4162,
+        22.9161
+       ],
+       [
+        120.3817,
+        22.9212
+       ],
+       [
+        120.352,
+        22.8875
+       ],
+       [
+        120.3323,
+        22.8893
+       ],
+       [
+        120.3249,
+        22.9005
+       ],
+       [
+        120.3197,
+        22.895
+       ],
+       [
+        120.2846,
+        22.9047
+       ],
+       [
+        120.278,
+        22.9044
+       ],
+       [
+        120.2795,
+        22.8963
+       ],
+       [
+        120.2589,
+        22.9019
+       ],
+       [
+        120.2542,
+        22.8943
+       ],
+       [
+        120.2329,
+        22.9056
+       ],
+       [
+        120.2296,
+        22.9169
+       ],
+       [
+        120.2181,
+        22.9096
+       ],
+       [
+        120.192,
+        22.9212
+       ],
+       [
+        120.1754,
+        22.9119
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        120.2515,
+        22.697
+       ],
+       [
+        120.2535,
+        22.6951
+       ],
+       [
+        120.2536,
+        22.6951
+       ],
+       [
+        120.2515,
+        22.697
+       ]
+      ]
+     ]
+    ],
+    "source": "OpenStreetMap relation/2127079 (simplified)"
+   },
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "The Kaohsiung City Government announced on 3 December 2026 (document no. 11551970601, under Article 99-13(2) of the Civil Aviation Act) a revised version of Kaohsiung's 'prohibited or restricted areas for remote-controlled drone flying activities', taking effect on 22 December 2026. Outside prohibited and restricted areas and the areas around airports and airfields, the listed areas up to 400 feet above the ground are prohibited or restricted for remote-controlled drone flying. Government bodies, schools and legal persons doing official work in those areas must apply to the city government for consent. The announcement is in Chinese. The attached list includes highways, railways, high-speed rail, refineries and sports venues; some rows prohibit drone activity, and others allow it only with the consent of the managing agency. Drone flying for emergency medical response or drills may be exempt from the prohibitions or restrictions.",
+   "effective_or_reported_date": "2026-12-03",
+   "status": "starts_soon",
+   "effective_from": "2026-12-22",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Kaohsiung City Government announcement, 3 December 2026, PDF on the Kaohsiung Transportation Bureau drone page, read 2026-12-19): '公告修正本市「禁止或限制遙控無人機飛航活動區域」，並自115年12月22日起生效'. The transportation bureau lists the announcement as published 3 December 2026 and effective 22 December 2026. A district office notice says the earlier 25 June 2026 announcement is repealed.",
+   "source": {
+    "url": "https://www.tbkc.gov.tw/Service/TrafficPlan/Drone?id=abd4ffe6-8711-4a43-80bb-87278a13b196",
+    "publisher": "Kaohsiung City Government (Transportation Bureau drone page)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "queensland-performing-arts-centre-qpac-conditions-of-entry",
+   "name": "Queensland Performing Arts Centre (QPAC), Brisbane: conditions of entry",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "AU",
+   "region": "Queensland",
+   "location": {
+    "lat": -27.47464,
+    "lng": 153.01949,
+    "precision": "landmark",
+    "geocode_query": "Queensland Performing Arts Centre, Brisbane, Australia",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "restricted",
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "QPAC's Terms and Conditions of Entry say that, unless the device is used as an accessibility aid, visitors must turn off and keep turned off all electronic devices while in any performance location. Electronic devices include mobile telephones and watches, cameras and video recorders, tape recorders, smart glasses, paging devices and any other digital or audio recording, broadcast or communications device. Visitors may not photograph, record, livestream or otherwise capture material in the performance location unless QPAC expressly permits it; anyone who does not follow staff directions to stop and delete unauthorised material will be required to leave.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (QPAC Terms and Conditions of Entry, paragraphs 27 to 29, read 2026-12-19): 'Unless an Electronic Device is being used as an Accessibility Aid ... you must turn off, and keep turned off, all Electronic Devices while in any Performance Location.' 'Electronic Devices include: (a) mobile telephones and watches; (b) cameras and video recorders; (c) tape recorders; (d) smart glasses ...' 'You are not permitted to photograph, record, livestream or otherwise capture material in the Performance Location, unless expressly permitted by QPAC.'",
+   "source": {
+    "url": "https://qpac.com.au/about/corporate-information/conditions-of-entry",
+    "publisher": "Queensland Performing Arts Centre (QPAC)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "ensemble-arts-philly-venues-audience-guidelines",
+   "name": "Ensemble Arts Philly venues, Philadelphia: audience guidelines",
+   "kind": "venue",
+   "scope": "organization",
+   "country": "US",
+   "region": "Pennsylvania",
+   "location": {
+    "lat": 39.94675,
+    "lng": -75.16574,
+    "precision": "representative_point",
+    "geocode_query": "Kimmel Center for the Performing Arts, Philadelphia, Pennsylvania, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "restricted",
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Ensemble Arts Philly's guidelines and policies for audience members ask them to comply with all performance-specific regulations, including the use of photography, the use of audio or video recording equipment, and silencing cell phones. They say prohibited use of audio or video recording equipment includes wearable devices such as smart watches and smart glasses (for example Apple Watches and Ray-Ban Meta glasses). Audience members are also asked to follow staff directions and not bring prohibited items.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Ensemble Arts Philly, Guidelines & Policies, read 2026-12-19): 'Comply with all performance-specific regulations, including, but not limited to, the use of photography, the use of audio and/or video recording equipment, and the silencing of cell phones. Prohibited use of audio and/or video recording equipment is inclusive of wearable devices such as smart watches and smart glasses (i.e., Apple watches, Ray Bans Meta glasses, etc.).' The rules are described as performance-specific.",
+   "source": {
+    "url": "https://www.ensembleartsphilly.org/plan-your-visit/guidelines-and-policies",
+    "publisher": "Ensemble Arts Philly",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19",
+   "applies_at": "own_sites",
+   "sites": []
+  },
+  {
+   "id": "stanford-university-assessments-smart-glasses-guidance",
+   "name": "Stanford University assessments: smart devices and smart glasses guidance",
+   "kind": "university",
+   "scope": "venue",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.43131,
+    "lng": -122.16937,
+    "precision": "landmark",
+    "geocode_query": "Stanford University, Stanford, California, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "prohibited"
+   },
+   "zones": [],
+   "summary": "Stanford's Academic Integrity Working Group guidance on smart devices and generative AI says smart devices, including cell phones, tablets, smart watches, smart glasses and other internet-capable devices, are not permitted during quizzes, exams or other assessments unless explicitly authorized by the instructor. Devices should be turned completely off and stored away in a backpack or bag, not kept on a person's body, before assessments begin. People who wear prescription smart glasses must have regular, non-technology-enabled glasses for quizzes, exams and similar academic activities, as smart glasses are not permitted to be worn during assessments.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Stanford University Student Affairs, AIWG guidance, read 2026-12-19): 'Smart devices, including but not limited to cell phones, tablets, smart watches, smart glasses, and other internet-capable devices, are not permitted during quizzes, exams, or other assessments unless explicitly authorized by the instructor.' The page presents this as guidance from the Academic Integrity Working Group.",
+   "source": {
+    "url": "https://studentaffairs.stanford.edu/AIWG",
+    "publisher": "Stanford University (Student Affairs, Academic Integrity Working Group)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "university-of-chicago-sds-testing-center-smart-glasses",
+   "name": "University of Chicago SDS Testing Center: exam proctoring policy",
+   "kind": "university",
+   "scope": "venue",
+   "country": "US",
+   "region": "Illinois",
+   "location": {
+    "lat": 41.78659,
+    "lng": -87.60586,
+    "precision": "landmark",
+    "geocode_query": "University of Chicago, Chicago, Illinois, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "prohibited"
+   },
+   "zones": [],
+   "summary": "The University of Chicago Student Disability Services exam proctoring policies say AI-enabled smart glasses and other wearable devices capable of recording, transmitting, receiving, storing or displaying information are not permitted in the SDS Testing Center. The prohibition includes prescription smart glasses; students who need prescription eyewear must bring non-smart prescription glasses. Students wearing AI-enabled smart glasses will be required to remove them before entering the testing room, and failure to comply may mean the student cannot test with SDS.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (University of Chicago SDS Exam Proctoring Policies, read 2026-12-19): 'AI-enabled smart glasses and other wearable devices capable of recording, transmitting, receiving, storing, or displaying information are not permitted in the SDS Testing Center. This prohibition includes prescription smart glasses.' The map point is the university campus as a representative point.",
+   "source": {
+    "url": "https://disabilities.uchicago.edu/students-2/policies/exam-proctoring-policies/",
+    "publisher": "University of Chicago Student Disability Services",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "keelung-city-prohibited-or-restricted-drone-areas-dec-2026",
+   "name": "Keelung City prohibited or restricted drone areas (revised list effective 22 December 2026)",
+   "kind": "jurisdiction",
+   "scope": "jurisdiction",
+   "country": "TW",
+   "region": "Keelung City",
+   "location": {
+    "lat": 25.13172,
+    "lng": 121.74465,
+    "precision": "admin_boundary",
+    "geocode_query": "Keelung City, Taiwan",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        121.6268,
+        25.1397
+       ],
+       [
+        121.6432,
+        25.1277
+       ],
+       [
+        121.6557,
+        25.0935
+       ],
+       [
+        121.674,
+        25.0829
+       ],
+       [
+        121.6809,
+        25.0882
+       ],
+       [
+        121.6791,
+        25.0788
+       ],
+       [
+        121.6884,
+        25.0717
+       ],
+       [
+        121.7431,
+        25.0525
+       ],
+       [
+        121.764,
+        25.0574
+       ],
+       [
+        121.7757,
+        25.07
+       ],
+       [
+        121.7612,
+        25.0789
+       ],
+       [
+        121.7599,
+        25.1006
+       ],
+       [
+        121.75,
+        25.1097
+       ],
+       [
+        121.7735,
+        25.1203
+       ],
+       [
+        121.7978,
+        25.1143
+       ],
+       [
+        121.7946,
+        25.1263
+       ],
+       [
+        121.8031,
+        25.1222
+       ],
+       [
+        121.8019,
+        25.1413
+       ],
+       [
+        121.8085,
+        25.1467
+       ],
+       [
+        121.7743,
+        25.1561
+       ],
+       [
+        121.7421,
+        25.1304
+       ],
+       [
+        121.7397,
+        25.143
+       ],
+       [
+        121.7536,
+        25.1451
+       ],
+       [
+        121.7516,
+        25.1524
+       ],
+       [
+        121.7444,
+        25.1509
+       ],
+       [
+        121.7529,
+        25.1554
+       ],
+       [
+        121.7073,
+        25.1647
+       ],
+       [
+        121.7093,
+        25.1759
+       ],
+       [
+        121.6776,
+        25.1557
+       ],
+       [
+        121.6268,
+        25.1397
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.7562,
+        25.1596
+       ],
+       [
+        121.7629,
+        25.1513
+       ],
+       [
+        121.7797,
+        25.159
+       ],
+       [
+        121.7635,
+        25.1638
+       ],
+       [
+        121.7562,
+        25.1596
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.7821,
+        25.1897
+       ],
+       [
+        121.7884,
+        25.1915
+       ],
+       [
+        121.7879,
+        25.1914
+       ],
+       [
+        121.7875,
+        25.1917
+       ],
+       [
+        121.7889,
+        25.1946
+       ],
+       [
+        121.7821,
+        25.1897
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.7831,
+        25.1926
+       ],
+       [
+        121.7828,
+        25.1925
+       ],
+       [
+        121.7832,
+        25.1923
+       ],
+       [
+        121.7831,
+        25.1926
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.7832,
+        25.1954
+       ],
+       [
+        121.7838,
+        25.1951
+       ],
+       [
+        121.7838,
+        25.1955
+       ],
+       [
+        121.7832,
+        25.1954
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.7846,
+        25.19
+       ],
+       [
+        121.7845,
+        25.1899
+       ],
+       [
+        121.7846,
+        25.1899
+       ],
+       [
+        121.7846,
+        25.19
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.7866,
+        25.1951
+       ],
+       [
+        121.7867,
+        25.195
+       ],
+       [
+        121.787,
+        25.1955
+       ],
+       [
+        121.7866,
+        25.1951
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.788,
+        25.1916
+       ],
+       [
+        121.788,
+        25.1916
+       ],
+       [
+        121.7881,
+        25.1917
+       ],
+       [
+        121.788,
+        25.1916
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.7885,
+        25.1933
+       ],
+       [
+        121.7886,
+        25.1933
+       ],
+       [
+        121.7886,
+        25.1934
+       ],
+       [
+        121.7885,
+        25.1933
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.7888,
+        25.1951
+       ],
+       [
+        121.7889,
+        25.195
+       ],
+       [
+        121.789,
+        25.1952
+       ],
+       [
+        121.7888,
+        25.1951
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.7889,
+        25.1936
+       ],
+       [
+        121.7888,
+        25.1934
+       ],
+       [
+        121.789,
+        25.1936
+       ],
+       [
+        121.7889,
+        25.1936
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.789,
+        25.1945
+       ],
+       [
+        121.789,
+        25.1945
+       ],
+       [
+        121.789,
+        25.1945
+       ],
+       [
+        121.789,
+        25.1945
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.7892,
+        25.193
+       ],
+       [
+        121.789,
+        25.1925
+       ],
+       [
+        121.7893,
+        25.1926
+       ],
+       [
+        121.7892,
+        25.193
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.7891,
+        25.1937
+       ],
+       [
+        121.7891,
+        25.1936
+       ],
+       [
+        121.7891,
+        25.1936
+       ],
+       [
+        121.7891,
+        25.1937
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.7891,
+        25.1946
+       ],
+       [
+        121.7891,
+        25.1946
+       ],
+       [
+        121.7891,
+        25.1946
+       ],
+       [
+        121.7891,
+        25.1946
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.7892,
+        25.1956
+       ],
+       [
+        121.7893,
+        25.1954
+       ],
+       [
+        121.7894,
+        25.1956
+       ],
+       [
+        121.7892,
+        25.1956
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.7892,
+        25.1947
+       ],
+       [
+        121.7893,
+        25.1946
+       ],
+       [
+        121.7893,
+        25.1948
+       ],
+       [
+        121.7892,
+        25.1947
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.7894,
+        25.193
+       ],
+       [
+        121.7894,
+        25.1929
+       ],
+       [
+        121.7894,
+        25.1929
+       ],
+       [
+        121.7894,
+        25.193
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.7896,
+        25.1928
+       ],
+       [
+        121.7897,
+        25.1926
+       ],
+       [
+        121.7899,
+        25.1931
+       ],
+       [
+        121.7896,
+        25.1928
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.9467,
+        25.4246
+       ],
+       [
+        121.9462,
+        25.4237
+       ],
+       [
+        121.9464,
+        25.4237
+       ],
+       [
+        121.9467,
+        25.4246
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.947,
+        25.4242
+       ],
+       [
+        121.947,
+        25.424
+       ],
+       [
+        121.9471,
+        25.4241
+       ],
+       [
+        121.947,
+        25.4242
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.9469,
+        25.4238
+       ],
+       [
+        121.9469,
+        25.4238
+       ],
+       [
+        121.9469,
+        25.4238
+       ],
+       [
+        121.9469,
+        25.4238
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.9471,
+        25.4234
+       ],
+       [
+        121.9472,
+        25.4235
+       ],
+       [
+        121.9472,
+        25.4236
+       ],
+       [
+        121.9471,
+        25.4234
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.9472,
+        25.4232
+       ],
+       [
+        121.9472,
+        25.4232
+       ],
+       [
+        121.9472,
+        25.4232
+       ],
+       [
+        121.9472,
+        25.4232
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        122.072,
+        25.6285
+       ],
+       [
+        122.0792,
+        25.623
+       ],
+       [
+        122.0851,
+        25.6303
+       ],
+       [
+        122.0782,
+        25.6334
+       ],
+       [
+        122.072,
+        25.6285
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        122.1052,
+        25.4878
+       ],
+       [
+        122.1056,
+        25.482
+       ],
+       [
+        122.1082,
+        25.4868
+       ],
+       [
+        122.1052,
+        25.4878
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        122.109,
+        25.4841
+       ],
+       [
+        122.1089,
+        25.4839
+       ],
+       [
+        122.1092,
+        25.4838
+       ],
+       [
+        122.109,
+        25.4841
+       ]
+      ]
+     ]
+    ],
+    "source": "OpenStreetMap relation/1296154 (simplified)"
+   },
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "The Keelung City Government announced on 1 December 2026 (document no. 1150152935B, under Article 99-13(2) of the Civil Aviation Act) Keelung's 'areas, times and other management matters for remote-controlled drone flying activities', the matters drone operators must follow, and other management matters, taking effect on 22 December 2026. Outside prohibited and restricted areas and the areas around airports and airfields, the listed areas up to 400 feet above the ground are prohibited or restricted for remote-controlled drone flying. Government bodies, schools and legal persons doing official work in those areas must apply to the local government for consent. The announcement is in Chinese. The announcement says the earlier Keelung announcement of 8 June 2026 (document no. 1150228483B) stops applying from 22 December 2026.",
+   "effective_or_reported_date": "2026-12-01",
+   "status": "starts_soon",
+   "effective_from": "2026-12-22",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Keelung City Government announcement, 1 December 2026, PDF posted by the Nuannuan District Office, read 2026-12-19): '公告115年第2次本市遙控無人機飛航活動之區域、時間、無人機操作人遵守事項及其他管理事項，並自115年12月22日起生效' (announces the second 2026 revision of the city's drone flying areas, times, operator duties and other management matters, taking effect 22 December 2026); '另本府前於115年6月8日...公告自115年12月22日起廢止'. Owners or operators who break the announcement face a ban on the activity and a fine of up to NT$300,000; in serious cases the drone may be confiscated.",
+   "source": {
+    "url": "https://www.klnn.klcg.gov.tw/tw/klnn/848-325294.html",
+    "publisher": "Keelung City Government (posted by the Keelung City Nuannuan District Office)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "hsinchu-city-prohibited-or-restricted-drone-areas-dec-2026",
+   "name": "Hsinchu City prohibited or restricted drone areas (revised list effective 22 December 2026)",
+   "kind": "jurisdiction",
+   "scope": "jurisdiction",
+   "country": "TW",
+   "region": "Hsinchu City",
+   "location": {
+    "lat": 24.80663,
+    "lng": 120.96868,
+    "precision": "admin_boundary",
+    "geocode_query": "Hsinchu City, Taiwan",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       120.8794,
+       24.7346
+      ],
+      [
+       120.8953,
+       24.7327
+      ],
+      [
+       120.9078,
+       24.7411
+      ],
+      [
+       120.9137,
+       24.7173
+      ],
+      [
+       120.9354,
+       24.7126
+      ],
+      [
+       120.9443,
+       24.7444
+      ],
+      [
+       120.9575,
+       24.7453
+      ],
+      [
+       120.9699,
+       24.7652
+      ],
+      [
+       120.9884,
+       24.7681
+      ],
+      [
+       120.9848,
+       24.7759
+      ],
+      [
+       120.9931,
+       24.7806
+      ],
+      [
+       121.0136,
+       24.7709
+      ],
+      [
+       121.0204,
+       24.7567
+      ],
+      [
+       121.0326,
+       24.7619
+      ],
+      [
+       121.0207,
+       24.7938
+      ],
+      [
+       121.0257,
+       24.7991
+      ],
+      [
+       120.9839,
+       24.8306
+      ],
+      [
+       120.9571,
+       24.8336
+      ],
+      [
+       120.9401,
+       24.8502
+      ],
+      [
+       120.9155,
+       24.8532
+      ],
+      [
+       120.9212,
+       24.8499
+      ],
+      [
+       120.9067,
+       24.8157
+      ],
+      [
+       120.9188,
+       24.81
+      ],
+      [
+       120.9107,
+       24.8071
+      ],
+      [
+       120.9126,
+       24.7675
+      ],
+      [
+       120.901,
+       24.7645
+      ],
+      [
+       120.9026,
+       24.7475
+      ],
+      [
+       120.8794,
+       24.7346
+      ]
+     ]
+    ],
+    "source": "OpenStreetMap relation/2849488 (simplified)"
+   },
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "The Hsinchu City Government announced on 7 December 2026 (document no. 11502092251, under Article 99-13(2) of the Civil Aviation Act) a revised version of Hsinchu City's 'prohibited or restricted areas for remote-controlled drone flying activities', taking effect on 22 December 2026. Outside prohibited and restricted areas and the areas around airports and airfields, the listed areas up to 400 feet above the ground are prohibited or restricted for remote-controlled drone flying. Government bodies, schools and legal persons doing official work in those areas must apply to the local government for consent. The announcement is in Chinese. The attached list has 194 numbered areas, such as substations, telecom sites, prisons, universities and the Hsinchu Science Park, and its rows say drone flying is prohibited in those areas. The announcement says the earlier announcement of 17 June 2026 stops applying from 22 December 2026.",
+   "effective_or_reported_date": "2026-12-07",
+   "status": "starts_soon",
+   "effective_from": "2026-12-22",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Hsinchu City Government announcement, 7 December 2026, PDF posted by the Hsinchu City East District Health Center, read 2026-12-19): '公告本市修正「禁止或限制遙控無人機飛航活動區域」，並自115年12月22日起生效'; '原本府115年6月17日...公告，自115年12月22日起停止適用'. The attached area list '禁止或限制遙控無人機飛航活動區域' has 194 numbered rows.",
+   "source": {
+    "url": "https://e-health.hcchb.gov.tw/ch/home.jsp?aplistdn=ou%3Dmunicipalnews%2Cou%3Dmessage%2Cou%3Dap_root%2Co%3Dhccg%2Cc%3Dtw&dataserno=202612120001&id=9&mcustomize=municipalnews_view.jsp&mserno=201603180002&parentpath=0%2C1&toolsflag=Y",
+    "publisher": "Hsinchu City Government (posted by the Hsinchu City East District Health Center)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "taitung-county-prohibited-or-restricted-drone-areas-dec-2026",
+   "name": "Taitung County prohibited or restricted drone areas (revised list effective 22 December 2026)",
+   "kind": "jurisdiction",
+   "scope": "jurisdiction",
+   "country": "TW",
+   "region": "Taitung County",
+   "location": {
+    "lat": 22.75537,
+    "lng": 121.1506,
+    "precision": "admin_boundary",
+    "geocode_query": "Taitung County, Taiwan",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        120.7391,
+        22.5532
+       ],
+       [
+        120.7643,
+        22.4952
+       ],
+       [
+        120.7508,
+        22.4792
+       ],
+       [
+        120.751,
+        22.459
+       ],
+       [
+        120.7762,
+        22.4502
+       ],
+       [
+        120.7896,
+        22.4177
+       ],
+       [
+        120.7535,
+        22.405
+       ],
+       [
+        120.7565,
+        22.3884
+       ],
+       [
+        120.7435,
+        22.3673
+       ],
+       [
+        120.7926,
+        22.3355
+       ],
+       [
+        120.7967,
+        22.3174
+       ],
+       [
+        120.7769,
+        22.3028
+       ],
+       [
+        120.7931,
+        22.2859
+       ],
+       [
+        120.8056,
+        22.284
+       ],
+       [
+        120.8067,
+        22.2772
+       ],
+       [
+        120.7979,
+        22.2763
+       ],
+       [
+        120.7979,
+        22.2578
+       ],
+       [
+        120.8152,
+        22.2632
+       ],
+       [
+        120.8346,
+        22.2453
+       ],
+       [
+        120.8587,
+        22.2408
+       ],
+       [
+        120.8622,
+        22.2306
+       ],
+       [
+        120.8805,
+        22.2345
+       ],
+       [
+        120.8955,
+        22.2462
+       ],
+       [
+        120.8944,
+        22.3329
+       ],
+       [
+        120.9466,
+        22.4558
+       ],
+       [
+        120.9776,
+        22.5561
+       ],
+       [
+        121.0099,
+        22.5917
+       ],
+       [
+        121.0266,
+        22.6577
+       ],
+       [
+        121.0812,
+        22.6987
+       ],
+       [
+        121.1242,
+        22.7173
+       ],
+       [
+        121.1765,
+        22.7607
+       ],
+       [
+        121.1832,
+        22.788
+       ],
+       [
+        121.2004,
+        22.7969
+       ],
+       [
+        121.1859,
+        22.8324
+       ],
+       [
+        121.1899,
+        22.8486
+       ],
+       [
+        121.2085,
+        22.865
+       ],
+       [
+        121.2332,
+        22.8656
+       ],
+       [
+        121.2508,
+        22.886
+       ],
+       [
+        121.2831,
+        22.9485
+       ],
+       [
+        121.3165,
+        22.9821
+       ],
+       [
+        121.3612,
+        23.0914
+       ],
+       [
+        121.3833,
+        23.0959
+       ],
+       [
+        121.3961,
+        23.1173
+       ],
+       [
+        121.4116,
+        23.1223
+       ],
+       [
+        121.3986,
+        23.137
+       ],
+       [
+        121.4071,
+        23.166
+       ],
+       [
+        121.3963,
+        23.2048
+       ],
+       [
+        121.4201,
+        23.226
+       ],
+       [
+        121.4143,
+        23.2337
+       ],
+       [
+        121.43,
+        23.2857
+       ],
+       [
+        121.4476,
+        23.3103
+       ],
+       [
+        121.4626,
+        23.3146
+       ],
+       [
+        121.4746,
+        23.3875
+       ],
+       [
+        121.4958,
+        23.4347
+       ],
+       [
+        121.4826,
+        23.4301
+       ],
+       [
+        121.4733,
+        23.4406
+       ],
+       [
+        121.4468,
+        23.4437
+       ],
+       [
+        121.4202,
+        23.4206
+       ],
+       [
+        121.4003,
+        23.3871
+       ],
+       [
+        121.4043,
+        23.3673
+       ],
+       [
+        121.4222,
+        23.3552
+       ],
+       [
+        121.3778,
+        23.3009
+       ],
+       [
+        121.3779,
+        23.2696
+       ],
+       [
+        121.3594,
+        23.2526
+       ],
+       [
+        121.3526,
+        23.2313
+       ],
+       [
+        121.3572,
+        23.2237
+       ],
+       [
+        121.3465,
+        23.2171
+       ],
+       [
+        121.3349,
+        23.1779
+       ],
+       [
+        121.3233,
+        23.1787
+       ],
+       [
+        121.3186,
+        23.1681
+       ],
+       [
+        121.3272,
+        23.1522
+       ],
+       [
+        121.3158,
+        23.1097
+       ],
+       [
+        121.2915,
+        23.1094
+       ],
+       [
+        121.2724,
+        23.0979
+       ],
+       [
+        121.2577,
+        23.1261
+       ],
+       [
+        121.212,
+        23.1442
+       ],
+       [
+        121.1894,
+        23.2038
+       ],
+       [
+        121.1758,
+        23.2101
+       ],
+       [
+        121.1467,
+        23.1992
+       ],
+       [
+        121.1293,
+        23.2233
+       ],
+       [
+        121.0792,
+        23.2327
+       ],
+       [
+        121.0595,
+        23.2862
+       ],
+       [
+        121.0389,
+        23.3006
+       ],
+       [
+        120.9866,
+        23.2803
+       ],
+       [
+        120.9721,
+        23.2819
+       ],
+       [
+        120.9377,
+        23.2448
+       ],
+       [
+        120.9158,
+        23.238
+       ],
+       [
+        120.9059,
+        23.1994
+       ],
+       [
+        120.9111,
+        23.1823
+       ],
+       [
+        120.8985,
+        23.1765
+       ],
+       [
+        120.895,
+        23.1607
+       ],
+       [
+        120.8764,
+        23.1513
+       ],
+       [
+        120.8857,
+        23.1444
+       ],
+       [
+        120.8894,
+        23.1101
+       ],
+       [
+        120.8692,
+        23.0597
+       ],
+       [
+        120.8798,
+        23.0352
+       ],
+       [
+        120.8619,
+        23.0311
+       ],
+       [
+        120.8606,
+        23.008
+       ],
+       [
+        120.8511,
+        23.0051
+       ],
+       [
+        120.8208,
+        22.9619
+       ],
+       [
+        120.8218,
+        22.9352
+       ],
+       [
+        120.8333,
+        22.9123
+       ],
+       [
+        120.8289,
+        22.9036
+       ],
+       [
+        120.8404,
+        22.882
+       ],
+       [
+        120.8597,
+        22.8784
+       ],
+       [
+        120.8656,
+        22.8698
+       ],
+       [
+        120.8592,
+        22.8632
+       ],
+       [
+        120.8695,
+        22.8578
+       ],
+       [
+        120.8616,
+        22.8264
+       ],
+       [
+        120.9034,
+        22.7998
+       ],
+       [
+        120.9038,
+        22.7757
+       ],
+       [
+        120.8919,
+        22.7636
+       ],
+       [
+        120.895,
+        22.7387
+       ],
+       [
+        120.8833,
+        22.7169
+       ],
+       [
+        120.8486,
+        22.717
+       ],
+       [
+        120.8368,
+        22.6971
+       ],
+       [
+        120.8091,
+        22.6882
+       ],
+       [
+        120.7869,
+        22.6931
+       ],
+       [
+        120.7916,
+        22.6793
+       ],
+       [
+        120.7858,
+        22.6614
+       ],
+       [
+        120.7545,
+        22.616
+       ],
+       [
+        120.7391,
+        22.5532
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.4173,
+        23.1267
+       ],
+       [
+        121.4184,
+        23.1234
+       ],
+       [
+        121.4241,
+        23.127
+       ],
+       [
+        121.4173,
+        23.1267
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.4628,
+        22.6743
+       ],
+       [
+        121.4742,
+        22.6591
+       ],
+       [
+        121.473,
+        22.6463
+       ],
+       [
+        121.4958,
+        22.633
+       ],
+       [
+        121.5086,
+        22.6345
+       ],
+       [
+        121.4996,
+        22.6458
+       ],
+       [
+        121.5128,
+        22.6669
+       ],
+       [
+        121.5093,
+        22.6787
+       ],
+       [
+        121.4628,
+        22.6743
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.4995,
+        22.0807
+       ],
+       [
+        121.511,
+        22.0659
+       ],
+       [
+        121.5089,
+        22.046
+       ],
+       [
+        121.5358,
+        22.025
+       ],
+       [
+        121.5575,
+        22.023
+       ],
+       [
+        121.5705,
+        22.003
+       ],
+       [
+        121.5934,
+        22.0033
+       ],
+       [
+        121.5996,
+        22.0228
+       ],
+       [
+        121.5677,
+        22.0398
+       ],
+       [
+        121.5638,
+        22.0498
+       ],
+       [
+        121.5761,
+        22.0603
+       ],
+       [
+        121.5687,
+        22.0672
+       ],
+       [
+        121.5678,
+        22.0867
+       ],
+       [
+        121.5598,
+        22.0801
+       ],
+       [
+        121.5054,
+        22.086
+       ],
+       [
+        121.4995,
+        22.0807
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.5704,
+        22.086
+       ],
+       [
+        121.5704,
+        22.0857
+       ],
+       [
+        121.5706,
+        22.0858
+       ],
+       [
+        121.5704,
+        22.086
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.5705,
+        22.0862
+       ],
+       [
+        121.5705,
+        22.0861
+       ],
+       [
+        121.5706,
+        22.0861
+       ],
+       [
+        121.5705,
+        22.0862
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.5743,
+        22.0796
+       ],
+       [
+        121.5743,
+        22.0795
+       ],
+       [
+        121.5744,
+        22.0795
+       ],
+       [
+        121.5743,
+        22.0796
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.5746,
+        22.0787
+       ],
+       [
+        121.5746,
+        22.0785
+       ],
+       [
+        121.5748,
+        22.0787
+       ],
+       [
+        121.5746,
+        22.0787
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.5748,
+        22.079
+       ],
+       [
+        121.575,
+        22.0787
+       ],
+       [
+        121.575,
+        22.079
+       ],
+       [
+        121.5748,
+        22.079
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.5755,
+        22.0783
+       ],
+       [
+        121.5754,
+        22.0782
+       ],
+       [
+        121.5754,
+        22.0782
+       ],
+       [
+        121.5755,
+        22.0783
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.5762,
+        22.0808
+       ],
+       [
+        121.5761,
+        22.0807
+       ],
+       [
+        121.5762,
+        22.0807
+       ],
+       [
+        121.5762,
+        22.0808
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.5786,
+        22.0808
+       ],
+       [
+        121.581,
+        22.078
+       ],
+       [
+        121.5828,
+        22.08
+       ],
+       [
+        121.5786,
+        22.0808
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.5773,
+        22.0788
+       ],
+       [
+        121.5773,
+        22.0786
+       ],
+       [
+        121.5775,
+        22.0786
+       ],
+       [
+        121.5773,
+        22.0788
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.5779,
+        22.0812
+       ],
+       [
+        121.5781,
+        22.0809
+       ],
+       [
+        121.5784,
+        22.0811
+       ],
+       [
+        121.5779,
+        22.0812
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.6016,
+        21.9534
+       ],
+       [
+        121.6017,
+        21.953
+       ],
+       [
+        121.6017,
+        21.9534
+       ],
+       [
+        121.6016,
+        21.9534
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        121.6034,
+        21.9521
+       ],
+       [
+        121.6074,
+        21.9446
+       ],
+       [
+        121.6143,
+        21.9462
+       ],
+       [
+        121.614,
+        21.9547
+       ],
+       [
+        121.6034,
+        21.9521
+       ]
+      ]
+     ]
+    ],
+    "source": "OpenStreetMap relation/2921155 (simplified)"
+   },
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "The Taitung County Government announced on 3 December 2026 (document no. 1150274980, under Article 99-13(2) of the Civil Aviation Act) the county's 'areas, times and other management matters for remote-controlled drone flying activities', taking effect on 22 December 2026. Outside prohibited and restricted areas and the areas around airports and airfields, the listed areas up to 400 feet above the ground are prohibited or restricted for remote-controlled drone flying. Government bodies, schools and legal persons doing official work in those areas must apply to the local government for consent. The announcement is in Chinese. The attached list has 149 numbered areas, such as transmitter stations, water treatment plants, substations, prisons and Luye paragliding sites; most rows prohibit drone activity, and some allow it only with consent. The township notice says the earlier county announcement of 24 June 2026 is repealed.",
+   "effective_or_reported_date": "2026-12-03",
+   "status": "starts_soon",
+   "effective_from": "2026-12-22",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Taitung County Government announcement, 3 December 2026, PDFs posted by the Guanshan Township Office, read 2026-12-19): '公告遙控無人機飛航活動之區域、時間及其他管理事項，並自115年12月22日起生效'. The township notice says: '旨案公告自115年12月22日起生效，原本府115年6月24日府交管字第1150132958號公告廢止'. The attached area list has 149 numbered rows.",
+   "source": {
+    "url": "https://www.guanshan.gov.tw/news/detail/3667",
+    "publisher": "Taitung County Government (posted by the Guanshan Township Office)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "hualien-county-prohibited-or-restricted-drone-areas-dec-2026",
+   "name": "Hualien County prohibited or restricted drone areas (revised list effective 22 December 2026)",
+   "kind": "jurisdiction",
+   "scope": "jurisdiction",
+   "country": "TW",
+   "region": "Hualien County",
+   "location": {
+    "lat": 23.99134,
+    "lng": 121.61973,
+    "precision": "admin_boundary",
+    "geocode_query": "Hualien County, Taiwan",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       120.9866,
+       23.3632
+      ],
+      [
+       121.0103,
+       23.3458
+      ],
+      [
+       121.02,
+       23.3505
+      ],
+      [
+       121.0268,
+       23.3377
+      ],
+      [
+       121.0488,
+       23.3253
+      ],
+      [
+       121.0463,
+       23.3087
+      ],
+      [
+       121.0283,
+       23.2971
+      ],
+      [
+       121.0389,
+       23.3006
+      ],
+      [
+       121.0562,
+       23.2904
+      ],
+      [
+       121.079,
+       23.2328
+      ],
+      [
+       121.1293,
+       23.2233
+      ],
+      [
+       121.1467,
+       23.1992
+      ],
+      [
+       121.1758,
+       23.2101
+      ],
+      [
+       121.1894,
+       23.2038
+      ],
+      [
+       121.212,
+       23.1442
+      ],
+      [
+       121.2577,
+       23.1261
+      ],
+      [
+       121.2724,
+       23.0979
+      ],
+      [
+       121.3196,
+       23.1135
+      ],
+      [
+       121.3272,
+       23.1522
+      ],
+      [
+       121.3186,
+       23.1681
+      ],
+      [
+       121.3233,
+       23.1787
+      ],
+      [
+       121.3349,
+       23.1779
+      ],
+      [
+       121.3465,
+       23.2171
+      ],
+      [
+       121.3572,
+       23.2237
+      ],
+      [
+       121.3526,
+       23.2313
+      ],
+      [
+       121.3594,
+       23.2526
+      ],
+      [
+       121.3779,
+       23.2696
+      ],
+      [
+       121.3778,
+       23.3009
+      ],
+      [
+       121.4222,
+       23.3552
+      ],
+      [
+       121.4043,
+       23.3673
+      ],
+      [
+       121.4003,
+       23.3871
+      ],
+      [
+       121.4202,
+       23.4206
+      ],
+      [
+       121.4468,
+       23.4437
+      ],
+      [
+       121.4733,
+       23.4406
+      ],
+      [
+       121.4826,
+       23.4301
+      ],
+      [
+       121.4958,
+       23.4347
+      ],
+      [
+       121.5128,
+       23.4824
+      ],
+      [
+       121.5025,
+       23.5196
+      ],
+      [
+       121.526,
+       23.5778
+      ],
+      [
+       121.5307,
+       23.6307
+      ],
+      [
+       121.553,
+       23.6985
+      ],
+      [
+       121.5496,
+       23.7183
+      ],
+      [
+       121.5729,
+       23.7604
+      ],
+      [
+       121.5721,
+       23.8023
+      ],
+      [
+       121.5974,
+       23.858
+      ],
+      [
+       121.6112,
+       23.933
+      ],
+      [
+       121.607,
+       23.9585
+      ],
+      [
+       121.6207,
+       23.9779
+      ],
+      [
+       121.6283,
+       23.9695
+      ],
+      [
+       121.6479,
+       24.0089
+      ],
+      [
+       121.6199,
+       24.0502
+      ],
+      [
+       121.6189,
+       24.0873
+      ],
+      [
+       121.6621,
+       24.1343
+      ],
+      [
+       121.6583,
+       24.1745
+      ],
+      [
+       121.6655,
+       24.1966
+      ],
+      [
+       121.7438,
+       24.2608
+      ],
+      [
+       121.7588,
+       24.306
+      ],
+      [
+       121.7668,
+       24.3036
+      ],
+      [
+       121.7619,
+       24.2955
+      ],
+      [
+       121.7738,
+       24.3145
+      ],
+      [
+       121.6886,
+       24.3336
+      ],
+      [
+       121.6854,
+       24.3408
+      ],
+      [
+       121.6751,
+       24.3377
+      ],
+      [
+       121.6503,
+       24.3599
+      ],
+      [
+       121.6486,
+       24.3496
+      ],
+      [
+       121.6311,
+       24.3705
+      ],
+      [
+       121.6204,
+       24.3633
+      ],
+      [
+       121.6354,
+       24.3476
+      ],
+      [
+       121.6327,
+       24.3347
+      ],
+      [
+       121.6188,
+       24.3454
+      ],
+      [
+       121.6175,
+       24.3336
+      ],
+      [
+       121.5957,
+       24.3316
+      ],
+      [
+       121.6057,
+       24.3095
+      ],
+      [
+       121.5665,
+       24.3192
+      ],
+      [
+       121.5452,
+       24.3377
+      ],
+      [
+       121.4981,
+       24.3393
+      ],
+      [
+       121.451,
+       24.3655
+      ],
+      [
+       121.4347,
+       24.3482
+      ],
+      [
+       121.434,
+       24.3226
+      ],
+      [
+       121.4215,
+       24.3082
+      ],
+      [
+       121.4045,
+       24.3088
+      ],
+      [
+       121.396,
+       24.2892
+      ],
+      [
+       121.38,
+       24.2802
+      ],
+      [
+       121.3847,
+       24.2556
+      ],
+      [
+       121.352,
+       24.2444
+      ],
+      [
+       121.3427,
+       24.2241
+      ],
+      [
+       121.3492,
+       24.2003
+      ],
+      [
+       121.2861,
+       24.1774
+      ],
+      [
+       121.2814,
+       24.1359
+      ],
+      [
+       121.3282,
+       24.1118
+      ],
+      [
+       121.3189,
+       24.0949
+      ],
+      [
+       121.3232,
+       24.0849
+      ],
+      [
+       121.2833,
+       24.0545
+      ],
+      [
+       121.2857,
+       24.0397
+      ],
+      [
+       121.2602,
+       23.9925
+      ],
+      [
+       121.2641,
+       23.9761
+      ],
+      [
+       121.2779,
+       23.9658
+      ],
+      [
+       121.2717,
+       23.9484
+      ],
+      [
+       121.2761,
+       23.9097
+      ],
+      [
+       121.2611,
+       23.9027
+      ],
+      [
+       121.2685,
+       23.8838
+      ],
+      [
+       121.2394,
+       23.8403
+      ],
+      [
+       121.2391,
+       23.8218
+      ],
+      [
+       121.226,
+       23.8022
+      ],
+      [
+       121.2305,
+       23.7881
+      ],
+      [
+       121.2046,
+       23.7723
+      ],
+      [
+       121.2065,
+       23.7626
+      ],
+      [
+       121.2325,
+       23.7506
+      ],
+      [
+       121.2296,
+       23.7301
+      ],
+      [
+       121.2395,
+       23.7241
+      ],
+      [
+       121.2358,
+       23.6627
+      ],
+      [
+       121.2236,
+       23.623
+      ],
+      [
+       121.2064,
+       23.5958
+      ],
+      [
+       121.1941,
+       23.6006
+      ],
+      [
+       121.1782,
+       23.5826
+      ],
+      [
+       121.1534,
+       23.5868
+      ],
+      [
+       121.1521,
+       23.5731
+      ],
+      [
+       121.1605,
+       23.5665
+      ],
+      [
+       121.1462,
+       23.5547
+      ],
+      [
+       121.1511,
+       23.527
+      ],
+      [
+       121.1353,
+       23.515
+      ],
+      [
+       121.1176,
+       23.5217
+      ],
+      [
+       121.0974,
+       23.5217
+      ],
+      [
+       121.088,
+       23.514
+      ],
+      [
+       121.0684,
+       23.5184
+      ],
+      [
+       121.0623,
+       23.4997
+      ],
+      [
+       121.0391,
+       23.4742
+      ],
+      [
+       121.0591,
+       23.4614
+      ],
+      [
+       121.0517,
+       23.4508
+      ],
+      [
+       121.013,
+       23.4332
+      ],
+      [
+       121.0294,
+       23.4223
+      ],
+      [
+       121.0284,
+       23.4039
+      ],
+      [
+       121.0034,
+       23.395
+      ],
+      [
+       121.0077,
+       23.3847
+      ],
+      [
+       120.9866,
+       23.3632
+      ]
+     ]
+    ],
+    "source": "OpenStreetMap relation/2921156 (simplified)"
+   },
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "The Hualien County Government announced on 1 December 2026 (document no. 1150236959B, under Article 99-13(2) of the Civil Aviation Act) the county's 'areas, times and other management matters for remote-controlled drone flying activities', taking effect on 22 December 2026. Outside prohibited and restricted areas and the areas around airports and airfields, the listed areas up to 400 feet above the ground are prohibited or restricted for remote-controlled drone flying. Government bodies, schools and legal persons doing official work in those areas must apply to the local government for consent. The announcement is in Chinese. The attached list dated for 22 December 2026 has 150 numbered areas, such as transmitter stations, military camps, detention centres, prisons and substations; most rows prohibit drone activity, and some allow it only with consent.",
+   "effective_or_reported_date": "2026-12-01",
+   "status": "starts_soon",
+   "effective_from": "2026-12-22",
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Hualien County Government announcement, 1 December 2026, PDF on the Hualien County Public Works Department traffic section page, read 2026-12-19): '公告遙控無人機飛航活動之區域、時間及其他管理事項，並自115年12月22日起生效'. The page also offers the matching area list '20261222公告-花蓮縣政府遙控無人機限制使用範圍', which has 150 numbered rows, alongside the earlier June 2026 list.",
+   "source": {
+    "url": "https://pw.hl.gov.tw/Detail/ac5e88c38ce1442dbc47f31ebcaebb1b",
+    "publisher": "Hualien County Government (Public Works Department, traffic section)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "university-of-helsinki-examinations-smart-glasses",
+   "name": "University of Helsinki examinations: smart glasses",
+   "kind": "university",
+   "scope": "venue",
+   "country": "FI",
+   "region": "Uusimaa",
+   "location": {
+    "lat": 60.22672,
+    "lng": 25.01767,
+    "precision": "landmark",
+    "geocode_query": "University of Helsinki, Helsinki, Finland",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "prohibited"
+   },
+   "zones": [],
+   "summary": "A University of Helsinki Studies Service bulletin of 26 August 2026 says wearing smart glasses during examinations is comparable to having a phone with you, which is considered academic misconduct, and notes that smart glasses can be used to take photos and translate content. Misconduct leads to a failing grade, and disciplinary measures are assessed case by case. The bulletin says the use of smart glasses is already prohibited and that a section on it will be added to the university guidelines on academic misconduct. It also says students must check with the teacher that there are no obstacles to recording lectures with smart glasses.",
+   "effective_or_reported_date": "2026-08-26",
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (University of Helsinki Studies Service bulletin, 26 August 2026, updated 2 September 2026, read 2026-12-19): 'Wearing smart glasses during examinations is comparable to having a phone with you, which is considered academic misconduct.' 'Although the use of smart glasses is already prohibited, we will add a section on this to the University guidelines on academic misconduct'. The map point is the university as a representative point.",
+   "source": {
+    "url": "https://studies.helsinki.fi/instructions/news/same-rules-apply-smart-glasses-other-technical-devices",
+    "publisher": "University of Helsinki (Studies Service)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "university-of-galway-examination-venues-smart-glasses",
+   "name": "University of Galway examination venues: examination regulations on smart glasses",
+   "kind": "university",
+   "scope": "venue",
+   "country": "IE",
+   "region": "County Galway",
+   "location": {
+    "lat": 53.29363,
+    "lng": -9.07506,
+    "precision": "landmark",
+    "geocode_query": "University of Galway, Galway, Ireland",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "restricted"
+   },
+   "zones": [],
+   "summary": "The University of Galway Examination Regulations (QA229, dated 6 May 2026) say students are not allowed to bring personal valuables into the examination venue, including wearable technology such as smart watches, smart rings and smart glasses, recording devices or other electronic devices (medical devices excluded). If a student has a smart watch, smart glasses or other wearable technology during the examination, they will be asked to turn it off and follow the Lead Invigilator's instructions. No items, including wearable technology such as smart glasses, may be taken to the toilet during an examination.",
+   "effective_or_reported_date": "2026-05-06",
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (University of Galway, Examination Regulations QA229, 6 May 2026, approved by the Academic Council Standing Committee, read 2026-12-19): 'Students are not allowed to bring personal valuables into the examination venue including wearable technology (such as smart watches, smart rings and smart glasses), recording devices, or other electronic devices (excludes medical devices). If you are in procession of a smart watch, smart glasses or other wearable technology during your examination you will be asked to turn it off and follow any instructions given by the Lead Invigilator.'",
+   "source": {
+    "url": "https://www.ugal.ie/media/registry/exams/policiesprocedures/QA229-Exam-Regulations---May-2026.pdf",
+    "publisher": "University of Galway (Academic Council Standing Committee)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "sakarya-university-examinations-smart-glasses",
+   "name": "Sakarya University examinations: exam security rules on smart glasses",
+   "kind": "university",
+   "scope": "venue",
+   "country": "TR",
+   "region": "Sakarya",
+   "location": {
+    "lat": 40.74213,
+    "lng": 30.33101,
+    "precision": "landmark",
+    "geocode_query": "Sakarya University, Serdivan, Sakarya, Turkey",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "prohibited"
+   },
+   "zones": [],
+   "summary": "A Sakarya University exam security announcement published on 7 June 2026 says that, because of a recent increase in cheating during examinations, additional examination security rules have been introduced, and all students must comply with them during examinations. Devices prohibited in examination halls include mobile phones, smartwatches and all wearable technological and electronic devices, wireless earphones, and smart glasses and accessories with camera functionality such as button cameras and pen cameras. Taking photos or copies of exam questions or answers, and possessing concealed electronic devices, count as cheating attempts and lead to disciplinary proceedings.",
+   "effective_or_reported_date": "2026-06-07",
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Sakarya University announcement 'Exam Security', published 7 June 2026, read 2026-12-19): 'The following devices are prohibited in examination halls: Mobile phones, Smartwatches and all types of wearable technological and electronic devices, Wireless earphones and nano earpieces, Smart glasses and accessories with camera functionality (button cameras, pen cameras, etc.)'.",
+   "source": {
+    "url": "https://seng.sakarya.edu.tr/en/duyuru/goster/158687/exam-security",
+    "publisher": "Sakarya University",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "wolverhampton-grand-theatre-smart-glasses-and-recording",
+   "name": "Wolverhampton Grand Theatre: terms and conditions on smart glasses and recording",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 52.58643,
+    "lng": -2.1242,
+    "precision": "landmark",
+    "geocode_query": "Grand Theatre, Lichfield Street, Wolverhampton, England",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "prohibited",
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "Wolverhampton Grand Theatre's terms and conditions of sale say cameras and any form of audio or visual recording equipment are forbidden within the auditorium. They say smart glasses and all other wearable recording technology, including AI-enabled devices, are strictly forbidden in all areas of the building. Management reserves the right to refuse admission or ask a ticket holder to leave.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Wolverhampton Grand Theatre, Terms & Conditions of Sale, read 2026-12-19): 'Cameras and any form of audio or visual recording equipment are forbidden within the auditorium. Smart glasses and all other wearable recording technology including AI-enabled devices are strictly forbidden in all areas of the building.'",
+   "source": {
+    "url": "https://www.grandtheatre.co.uk/terms-conditions-of-sale/",
+    "publisher": "Wolverhampton Grand Theatre",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "charing-cross-theatre-london-recording-and-smart-glasses",
+   "name": "Charing Cross Theatre, London: terms and conditions on recording and smart glasses",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.50766,
+    "lng": -0.12437,
+    "precision": "landmark",
+    "geocode_query": "Charing Cross Theatre, Villiers Street, London, England",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "prohibited",
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "Charing Cross Theatre's terms and conditions say the use of recording equipment of any kind, including smart glasses, is strictly prohibited, and that unauthorised recordings will be confiscated and cancelled.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Charing Cross Theatre terms and conditions, read 2026-12-19): 'The use of recording equipment of any kind, including Smart Glasses is strictly prohibited. Unauthorised recordings will be confiscated and cancelled.'",
+   "source": {
+    "url": "https://charingcrosstheatre.co.uk/about-us/terms-and-conditions",
+    "publisher": "Charing Cross Theatre",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "glenstone-museum-potomac-photography-policy",
+   "name": "Glenstone museum, Potomac: photography policy on smart glasses and drones",
+   "kind": "museum",
+   "scope": "venue",
+   "country": "US",
+   "region": "Maryland",
+   "location": {
+    "lat": 39.05721,
+    "lng": -77.25047,
+    "precision": "landmark",
+    "geocode_query": "Glenstone, Glen Road, Potomac, Maryland, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "camera_glasses": "restricted",
+    "recording": "restricted",
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "Glenstone's photography policy says photography is not allowed indoors but is allowed in the landscape, and asks visitors not to use auxiliary lighting, selfie sticks, drones, smart glasses or tripods at Glenstone. It says smart glasses are not excepted from the photography policy: they may not be used to capture any indoor photos or videos, and may not be used to film videos of staff or other visitors without informed consent.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Glenstone Photography Policy, read 2026-12-19): 'We don't allow photography indoors ... but feel free to snap away in the landscape. We just ask that you watch the art, and your step, when taking any pictures-and please don't use auxiliary lighting, selfie sticks, drones, smart glasses, or tripods at Glenstone. Please note: smart glasses are not excepted from the photography policy - they may not be used to capture any indoor photos or videos, and they may not be used to film videos of staff or other visitors without informed consent.'",
+   "source": {
+    "url": "https://www.glenstone.org/visit/guides/photography-policy",
+    "publisher": "Glenstone",
     "found_via": null,
     "type": "official"
    },
