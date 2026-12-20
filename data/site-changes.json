@@ -2,6 +2,33 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2026-12-20",
+      "id": "corridor-depth-sf-bay-area-london-nyc-airports-transit-hospitals-courts",
+      "title": "Eighteen new corridor entries across San Francisco Bay Area, London and New York City: airports, transit, hospitals, courts, stadium, university and parks (845 total)",
+      "summary": "Depth-first corridor additions from live-verified official sources. San Francisco Bay Area (+10, now 21): SFO, OAK and SJC airport filming/drone rules, BART and SFMTA (Muni) photography/videography policies, SF Department of Public Health (Zuckerberg SF General and DPH facilities) recording policy C.13.1, Levi's Stadium camera and UAV rules, San Francisco Superior Court courtroom conduct, UC Berkeley drone policy and East Bay Regional Park District drone prohibition. London (+4, now 52): Network Rail managed stations photography guidelines and filming/photography policies at Guy's and St Thomas' NHS Foundation Trust, King's College Hospital NHS Foundation Trust and Barts Health NHS Trust. New York City (+4, now 21): SDNY and EDNY Joint Local Civil Rule 1.8 (effective 2 January 2026) and recording prohibitions at NewYork-Presbyterian Hospital and NYU Langone Health. Summaries say only what each source says. Data is informational, not legal advice.",
+      "links": [
+        "/p/san-francisco-international-airport-sfo-filming-policy/",
+        "/p/oakland-international-airport-oak-filming-requirements/",
+        "/p/san-jose-mineta-international-airport-sjc-drone-policy/",
+        "/p/bart-san-francisco-bay-area-photography-and-videography-policy/",
+        "/p/sfmta-muni-san-francisco-filming-and-photography-guidelines/",
+        "/p/sf-dph-zuckerberg-sfgh-personal-and-care-related-recording-policy/",
+        "/p/levis-stadium-santa-clara-cameras-and-drones/",
+        "/p/san-francisco-superior-court-courtroom-conduct-recording/",
+        "/p/uc-berkeley-unmanned-aircraft-system-drone-policy/",
+        "/p/east-bay-regional-park-district-drone-prohibition/",
+        "/p/network-rail-london-stations-photography-and-filming-guidelines/",
+        "/p/guys-and-st-thomas-nhs-london-filming-and-photography-guidance/",
+        "/p/kings-college-hospital-nhs-london-filming-and-photography/",
+        "/p/barts-health-nhs-trust-london-filming-and-photography/",
+        "/p/us-district-court-sdny-local-civil-rule-1-8-recording/",
+        "/p/us-district-court-edny-brooklyn-local-civil-rule-1-8-recording/",
+        "/p/newyork-presbyterian-hospital-new-york-filming-and-recording/",
+        "/p/nyu-langone-health-new-york-photography-and-recording/",
+        "/changes/"
+      ]
+    },
+    {
       "date": "2026-12-19",
       "id": "taiwan-revised-drone-area-lists-qpac-ensemble-theatres-glenstone-university-smart-glasses",
       "title": "Twenty new entries: ten Taiwan revised drone-area lists effective 22 December 2026, venue rules at QPAC, Ensemble Arts Philly, two UK theatres and Glenstone, and university smart-glasses exam rules (827 total)",

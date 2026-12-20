@@ -167,3 +167,35 @@ test('seed: phase 34 batch (Taiwan revised drone-area lists, QPAC, Ensemble Arts
   const hit = core.check(E, { lat: 25.13172, lng: 121.74465, activity: 'drones' });
   assert.ok(hit.matches.some((m) => m.id === 'keelung-city-prohibited-or-restricted-drone-areas-dec-2026'), 'keelung covered');
 });
+
+test('seed: phase 35 corridor batch (SF Bay Area, London, NYC airports, transit, hospitals, courts, stadium, university, parks)', () => {
+  const ids = [
+    'san-francisco-international-airport-sfo-filming-policy',
+    'oakland-international-airport-oak-filming-requirements',
+    'san-jose-mineta-international-airport-sjc-drone-policy',
+    'bart-san-francisco-bay-area-photography-and-videography-policy',
+    'sfmta-muni-san-francisco-filming-and-photography-guidelines',
+    'sf-dph-zuckerberg-sfgh-personal-and-care-related-recording-policy',
+    'levis-stadium-santa-clara-cameras-and-drones',
+    'san-francisco-superior-court-courtroom-conduct-recording',
+    'uc-berkeley-unmanned-aircraft-system-drone-policy',
+    'east-bay-regional-park-district-drone-prohibition',
+    'network-rail-london-stations-photography-and-filming-guidelines',
+    'guys-and-st-thomas-nhs-london-filming-and-photography-guidance',
+    'kings-college-hospital-nhs-london-filming-and-photography',
+    'barts-health-nhs-trust-london-filming-and-photography',
+    'us-district-court-sdny-local-civil-rule-1-8-recording',
+    'us-district-court-edny-brooklyn-local-civil-rule-1-8-recording',
+    'newyork-presbyterian-hospital-new-york-filming-and-recording',
+    'nyu-langone-health-new-york-photography-and-recording',
+  ];
+  for (const id of ids) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.ok(e.location && typeof e.location.lat === 'number' && typeof e.location.lng === 'number', id + ' coords');
+  }
+  assert.strictEqual(E.find((x) => x.id === 'levis-stadium-santa-clara-cameras-and-drones').rules.drones, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'east-bay-regional-park-district-drone-prohibition').rules.drones, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'us-district-court-sdny-local-civil-rule-1-8-recording').rules.recording, 'prohibited');
+});

@@ -2669,5 +2669,100 @@
   "lat": 39.05721,
   "lng": -77.25047,
   "osm_name": "The Cafe in Glenstone, 12002, Glen Road, Potomac, Montgomery County, Maryland, 20854, United States"
+ },
+ "San Francisco International Airport, San Mateo County, California, United States": {
+  "lat": 37.62245,
+  "lng": -122.38399,
+  "osm_name": "San Francisco International Airport, 780, South Airport Boulevard, San Francisco, San Mateo County, California, 94128, United States"
+ },
+ "Oakland International Airport, Oakland, California, United States": {
+  "lat": 37.72226,
+  "lng": -122.21702,
+  "osm_name": "Oakland International Airport, Airport Drive, Oakland, Alameda County, California, 94614, United States"
+ },
+ "San Jose Mineta International Airport, San Jose, California, United States": {
+  "lat": 37.36333,
+  "lng": -121.92934,
+  "osm_name": "San Jos\u00e9 Mineta International Airport, 1701, Airport Boulevard, North San Jose, San Jose, Santa Clara County, California, 95110, United States"
+ },
+ "Embarcadero BART Station, San Francisco, California, United States": null,
+ "SFMTA, 1 South Van Ness Avenue, San Francisco, California, United States": null,
+ "Zuckerberg San Francisco General Hospital, San Francisco, California, United States": {
+  "lat": 37.75681,
+  "lng": -122.40525,
+  "osm_name": "San Francisco General Hospital, 1001, Potrero Avenue, Potrero Hill, Mission, San Francisco, California, 94110, United States"
+ },
+ "Levi's Stadium, Santa Clara, California, United States": {
+  "lat": 37.40299,
+  "lng": -121.96965,
+  "osm_name": "Levi\u2019s Stadium, 4900, Marie P. DeBartolo Way, Agnew, Santa Clara, Santa Clara County, California, 95054, United States"
+ },
+ "San Francisco Superior Court, 400 McAllister Street, San Francisco, California, United States": null,
+ "University of California, Berkeley, Berkeley, California, United States": {
+  "lat": 37.87078,
+  "lng": -122.26568,
+  "osm_name": "University of California, The Crescent, Downtown Berkeley, Berkeley, Alameda County, California, 94704, United States"
+ },
+ "East Bay Regional Park District, 2950 Peralta Oaks Court, Oakland, California, United States": null,
+ "London Waterloo station, London, England": {
+  "lat": 51.50196,
+  "lng": -0.11319,
+  "osm_name": "London Waterloo Station, Baylis Road, South Bank, Waterloo, London Borough of Lambeth, Greater London, England, SE1 8SW, United Kingdom"
+ },
+ "St Thomas' Hospital, Westminster Bridge Road, London, England": {
+  "lat": 51.49906,
+  "lng": -0.1187,
+  "osm_name": "St Thomas' Hospital, Westminster Bridge Road, South Bank, Waterloo, London Borough of Lambeth, Greater London, England, SE1 7EH, United Kingdom"
+ },
+ "King's College Hospital, Denmark Hill, London, England": {
+  "lat": 51.46813,
+  "lng": -0.09367,
+  "osm_name": "King's College Hospital, Denmark Hill, Camberwell, London Borough of Southwark, Greater London, England, SE5 9RS, United Kingdom"
+ },
+ "The Royal London Hospital, Whitechapel Road, London, England": {
+  "lat": 51.51835,
+  "lng": -0.06102,
+  "osm_name": "The Royal London Dental Hospital, Whitechapel Road, St. George in the East, Whitechapel, London Borough of Tower Hamlets, Greater London, England, E1 1FR, United Kingdom"
+ },
+ "Daniel Patrick Moynihan United States Courthouse, 500 Pearl Street, New York, New York, United States": {
+  "lat": 40.71374,
+  "lng": -74.0009,
+  "osm_name": "Daniel Patrick Moynihan United States Courthouse, 500, Pearl Street, Five Points, Manhattan Community Board 1, Manhattan, New York County, New York, 10007, United States"
+ },
+ "Theodore Roosevelt United States Courthouse, 225 Cadman Plaza East, Brooklyn, New York, United States": {
+  "lat": 40.69703,
+  "lng": -73.98951,
+  "osm_name": "Theodore Roosevelt United States Courthouse, 225, Cadman Plaza East, Dumbo, Brooklyn, Kings County, New York, 11201, United States"
+ },
+ "NewYork-Presbyterian / Weill Cornell Medical Center, 525 East 68th Street, New York, New York, United States": {
+  "lat": 40.7647,
+  "lng": -73.954,
+  "osm_name": "NewYork-Presbyterian / Weill Cornell Medical Center, 525, East 68th Street, Lenox Hill, Manhattan Community Board 8, Manhattan, New York County, New York, 10065, United States"
+ },
+ "NYU Langone Health, 550 First Avenue, New York, New York, United States": null,
+ "Embarcadero Station, Market Street, San Francisco, California, United States": {
+  "lat": 37.79285,
+  "lng": -122.39689,
+  "osm_name": "Embarcadero Station, 298, Market Street, Financial District, San Francisco, California, 94111, United States"
+ },
+ "1 South Van Ness Avenue, San Francisco, California, United States": {
+  "lat": 37.77536,
+  "lng": -122.41867,
+  "osm_name": "Bank of America, 1;11, South Van Ness Avenue, South of Market, Civic Center, Mission, San Francisco, California, 94102, United States"
+ },
+ "400 McAllister Street, San Francisco, California, United States": {
+  "lat": 37.7805,
+  "lng": -122.41926,
+  "osm_name": "San Francisco Civic Center Courthouse, 400, McAllister Street, Civic Center, San Francisco, California, 94102, United States"
+ },
+ "2950 Peralta Oaks Court, Oakland, California, United States": {
+  "lat": 37.74278,
+  "lng": -122.14421,
+  "osm_name": "2950, Peralta Oaks Court, Oakland, Alameda County, California, 94605, United States"
+ },
+ "550 First Avenue, Manhattan, New York, United States": {
+  "lat": 40.73258,
+  "lng": -73.97979,
+  "osm_name": "First Avenue Loop, Stuy Town, Manhattan Community Board 6, Manhattan, New York County, New York, 10009, United States"
  }
 }
