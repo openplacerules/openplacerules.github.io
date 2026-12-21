@@ -1,637 +1,609 @@
 {
   "about": "Summary of the last weekly source-link check (scripts/freshness.js, .github/workflows/freshness.yml). Written by that script; the workflow commits it. The site shows it as it is.",
-  "run_at": "2026-12-16T04:13:52Z",
-  "run_url": null,
-  "entries_checked": 791,
-  "source_urls_checked": 592,
-  "ok": 508,
-  "blocked": 78,
+  "run_at": "2026-12-21T04:08:56Z",
+  "run_url": "https://github.com/openplacerules/openplacerules.github.io/actions/runs/50724848611",
+  "entries_checked": 845,
+  "source_urls_checked": 645,
+  "ok": 565,
+  "blocked": 74,
   "dead": 6,
-  "entries_with_problems": 29,
+  "entries_with_problems": 31,
   "not_ok_links": [
-    {
-      "url": "http://meetings.cityofsydney.nsw.gov.au/ieDecisionDetails.aspx?Id=6875",
-      "outcome": "blocked",
-      "status": null,
-      "error": "UND_ERR_SOCKET",
-      "checked_at": "2026-12-16T04:04:19Z"
-    },
-    {
-      "url": "http://visit.parl.ca/en/visit/debatesandcommittees",
-      "outcome": "blocked",
-      "status": null,
-      "error": "UND_ERR_SOCKET",
-      "checked_at": "2026-12-16T04:08:09Z"
-    },
     {
       "url": "https://academicintegrity.unimelb.edu.au/student-use-of-wearable-devices",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:07:24Z"
+      "checked_at": "2026-12-21T04:02:15Z"
     },
     {
       "url": "https://allianz-arena.com/en/arena/stadium-by-laws",
       "outcome": "blocked",
       "status": null,
       "error": "TimeoutError",
-      "checked_at": "2026-12-16T04:08:10Z"
-    },
-    {
-      "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB422_EN.pdf",
-      "outcome": "blocked",
-      "status": 403,
-      "error": null,
-      "checked_at": "2026-12-16T04:04:33Z"
+      "checked_at": "2026-12-21T04:02:56Z"
     },
     {
       "url": "https://balranald.nsw.gov.au/wp-content/uploads/2026/11/Policy-Smart-Glasses-and-Recording-Devices-2026.pdf",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:07:23Z"
+      "checked_at": "2026-12-21T04:02:17Z"
     },
     {
       "url": "https://california-support.legoland.com/hc/en-us/articles/360001343591-Can-I-use-my-drone-anywhere-at-LEGOLAND-California-Resort-including-the-Park-Water-Park-LEGOLAND-Hotel-and-Castle-Hotel",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:36Z"
-    },
-    {
-      "url": "https://cav.mdot.maryland.gov/personal-delivery-devices/",
-      "outcome": "blocked",
-      "status": 403,
-      "error": null,
-      "checked_at": "2026-12-16T04:04:31Z"
-    },
-    {
-      "url": "https://codes.ohio.gov/ohio-revised-code/section-4511.513",
-      "outcome": "blocked",
-      "status": null,
-      "error": "ECONNRESET",
-      "checked_at": "2026-12-16T04:05:10Z"
+      "checked_at": "2026-12-21T04:03:31Z"
     },
     {
       "url": "https://colosseo.it/sito/wp-content/uploads/2026/10/Regolamento-Visitatori-Parco-archeologico-del-Colosseo-approvato-dal-CDA-aggiornato-al-8-ottobre-2026.pdf",
       "outcome": "blocked",
       "status": null,
-      "error": "ECONNRESET",
-      "checked_at": "2026-12-16T04:06:28Z"
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "checked_at": "2026-12-21T04:01:16Z"
     },
     {
       "url": "https://culver-city.legistar.com/LegislationDetail.aspx?FullText=1&GUID=8337FD20-515F-451D-84A9-3CBF19CE6C04&ID=8162872",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:01Z"
-    },
-    {
-      "url": "https://docs.legis.wisconsin.gov/2017/related/acts/13.pdf",
-      "outcome": "blocked",
-      "status": null,
-      "error": "ECONNRESET",
-      "checked_at": "2026-12-16T04:05:25Z"
+      "checked_at": "2026-12-21T03:59:47Z"
     },
     {
       "url": "https://eacnews.asia/home/details/18661",
       "outcome": "dead",
       "status": null,
       "error": "ERR_TLS_CERT_ALTNAME_INVALID",
-      "checked_at": "2026-12-16T04:10:29Z"
+      "checked_at": "2026-12-21T04:05:48Z"
     },
     {
       "url": "https://florida-support.legoland.com/hc/en-us/articles/115000557092-Can-I-fly-a-drone-around-LEGOLAND-Florida-Resort-hotels-or-Beach-Retreat",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:37Z"
+      "checked_at": "2026-12-21T04:03:32Z"
     },
     {
       "url": "https://galleriaborghese.cultura.gov.it/en/info/foto-e-video/",
       "outcome": "blocked",
       "status": null,
-      "error": "ECONNRESET",
-      "checked_at": "2026-12-16T04:06:32Z"
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "checked_at": "2026-12-21T04:01:20Z"
     },
     {
       "url": "https://gem.eg/visit/plan-your-visit/visitor-tips/",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:06:58Z"
-    },
-    {
-      "url": "https://gionminami.jp/?page_id=578",
-      "outcome": "dead",
-      "status": null,
-      "error": "ERR_TLS_CERT_ALTNAME_INVALID",
-      "checked_at": "2026-12-16T04:10:29Z"
+      "checked_at": "2026-12-21T04:01:52Z"
     },
     {
       "url": "https://help.atgtickets.com/hc/en-gb/articles/19504728735250-Can-I-take-a-camera-to-the-theatre",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:17Z"
+      "checked_at": "2026-12-21T03:59:31Z"
     },
     {
       "url": "https://help.southbankcentre.co.uk/hc/en-us/articles/36628295167389-Photography-and-Filming",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:18Z"
+      "checked_at": "2026-12-21T04:03:07Z"
     },
     {
       "url": "https://infoweb.bayside.nsw.gov.au/Open/2026/10/CO_28102026_MIN_5123.PDF",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:13Z"
+      "checked_at": "2026-12-21T04:03:02Z"
     },
     {
       "url": "https://ladot.lacity.gov/sites/default/files/documents/final-personal-delivery-devices-pdd-rules-and-guidelines.pdf",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:59Z"
-    },
-    {
-      "url": "https://le.utah.gov/~2020/bills/hbillenr/HB0277.htm",
-      "outcome": "blocked",
-      "status": null,
-      "error": "ECONNRESET",
-      "checked_at": "2026-12-16T04:05:19Z"
-    },
-    {
-      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title40/T40CH23/SECT40-2305",
-      "outcome": "blocked",
-      "status": null,
-      "error": "ECONNRESET",
-      "checked_at": "2026-12-16T04:04:59Z"
+      "checked_at": "2026-12-21T03:59:47Z"
     },
     {
       "url": "https://legistar.granicus.com/sanjose/attachments/114eb060-f159-4f5f-831b-a16ea912af9a.pdf",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:25Z"
+      "checked_at": "2026-12-21T03:59:42Z"
     },
     {
       "url": "https://mandalaybay.mgmresorts.com/en/entertainment/michelob-ultra-arena.html",
       "outcome": "blocked",
       "status": null,
       "error": "TimeoutError",
-      "checked_at": "2026-12-16T04:08:48Z"
-    },
-    {
-      "url": "https://ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_20/GS_20-175.18.html",
-      "outcome": "blocked",
-      "status": 403,
-      "error": null,
-      "checked_at": "2026-12-16T04:04:36Z"
+      "checked_at": "2026-12-21T04:03:40Z"
     },
     {
       "url": "https://parkmgm.mgmresorts.com/en/entertainment/dolby-live.html",
       "outcome": "blocked",
       "status": null,
       "error": "TimeoutError",
-      "checked_at": "2026-12-16T04:08:49Z"
+      "checked_at": "2026-12-21T04:03:40Z"
     },
     {
       "url": "https://portal.dnp.go.th/Content/nationalpark?contentId=14786",
       "outcome": "dead",
       "status": 503,
       "error": null,
-      "checked_at": "2026-12-16T04:12:06Z"
+      "checked_at": "2026-12-21T04:07:15Z"
     },
     {
       "url": "https://publications.tnsosfiles.com/acts/114/pub/pc0581.pdf",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:45Z"
+      "checked_at": "2026-12-21T03:59:45Z"
+    },
+    {
+      "url": "https://south.npm.gov.tw/english/VisitEn/VisitInforEn.htm",
+      "outcome": "blocked",
+      "status": null,
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "checked_at": "2026-12-21T04:01:20Z"
     },
     {
       "url": "https://support.madametussauds.co.uk/hc/en-us/articles/212061389-Can-I-bring-a-camera",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:41Z"
+      "checked_at": "2026-12-21T04:03:37Z"
     },
     {
       "url": "https://tc.canada.ca/en/aviation/drone-safety/learn-rules-you-fly-your-drone/where-fly-your-drone",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:27Z"
-    },
-    {
-      "url": "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=ACTS%2F2021R%2FPublic%2FSearchable%2FACT926.pdf",
-      "outcome": "blocked",
-      "status": null,
-      "error": "ECONNRESET",
-      "checked_at": "2026-12-16T04:04:59Z"
+      "checked_at": "2026-12-21T04:00:00Z"
     },
     {
       "url": "https://www.81.cn/yw_208727/10047304.html?big=fan",
       "outcome": "blocked",
       "status": null,
-      "error": "UND_ERR_SOCKET",
-      "checked_at": "2026-12-16T04:08:34Z"
+      "error": "ETIMEDOUT",
+      "checked_at": "2026-12-21T04:03:20Z"
     },
     {
       "url": "https://www.acecqa.gov.au/national-quality-framework/child-safety/safe-use-devices-education-and-care-services",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:19Z"
+      "checked_at": "2026-12-21T03:59:34Z"
     },
     {
       "url": "https://www.anac.pt/vPT/Generico/drones/categoria_aberta/Paginas/CategoriaAberta.aspx",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:06:47Z"
+      "checked_at": "2026-12-21T04:01:33Z"
     },
     {
       "url": "https://www.aph.gov.au/Visit_Parliament/Plan_your_Visit/Rules_in_the_Chamber_Public_Galleries",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:07:50Z"
+      "checked_at": "2026-12-21T04:02:32Z"
     },
     {
-      "url": "https://www.azcourts.gov/Portals/0/201/Press%20Releases/2026/News%20Release%20-%20New%20Rules%20for%20Phones%20and%20Recording%20in%20Arizona%20Courts%2012.04.26.pdf",
+      "url": "https://www.artic.edu/visit/visitor-policies",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:20Z"
+      "checked_at": "2026-12-21T04:00:33Z"
+    },
+    {
+      "url": "https://www.berliner-philharmoniker.de/en/terms-of-use/",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-21T04:01:19Z"
+    },
+    {
+      "url": "https://www.bmy.com.cn/jingtai/bmyweb/ticketing.html",
+      "outcome": "blocked",
+      "status": null,
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "checked_at": "2026-12-21T04:04:08Z"
     },
     {
       "url": "https://www.bridgeclimb.com/plan-your-visit/climber-health-and-safety",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:06:54Z"
+      "checked_at": "2026-12-21T04:01:44Z"
     },
     {
       "url": "https://www.britishmuseum.org/visit/visitor-guidelines-and-conditions-entry",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:30Z"
+      "checked_at": "2026-12-21T04:00:05Z"
     },
     {
       "url": "https://www.bvsd.org/about/news/news-article/~board/district-news/post/personal-technology-and-smart-glasses-in-our-classrooms",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:06:37Z"
+      "checked_at": "2026-12-21T04:01:27Z"
+    },
+    {
+      "url": "https://www.caac.gov.cn/XXGK/XXGK/FLFG/202401/t20240115_222642.html",
+      "outcome": "blocked",
+      "status": null,
+      "error": "ETIMEDOUT",
+      "checked_at": "2026-12-21T04:01:44Z"
+    },
+    {
+      "url": "https://www.caac.gov.cn/ZWFWQJD/ZCJD/202604/t20260421_230620.html",
+      "outcome": "dead",
+      "status": 404,
+      "error": null,
+      "checked_at": "2026-12-21T04:05:51Z"
     },
     {
       "url": "https://www.casa.gov.au/about-us/news-media-releases-and-speeches/airspace-restrictions-bondi-beach-6-and-14-december",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:17Z"
+      "checked_at": "2026-12-21T04:03:07Z"
     },
     {
       "url": "https://www.casa.gov.au/drones/drone-rules/flying-near-airports",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:28Z"
+      "checked_at": "2026-12-21T04:00:24Z"
     },
     {
       "url": "https://www.casa.gov.au/knowyourdrone/drone-rules",
       "outcome": "blocked",
-      "status": null,
-      "error": "TimeoutError",
-      "checked_at": "2026-12-16T04:07:45Z"
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-21T04:02:18Z"
     },
     {
       "url": "https://www.corvettemuseum.org/wp-content/uploads/2026/01/Visitor-Code-of-Conduct.pdf",
       "outcome": "dead",
       "status": 404,
       "error": null,
-      "checked_at": "2026-12-16T04:10:33Z"
+      "checked_at": "2026-12-21T04:05:53Z"
     },
     {
       "url": "https://www.daytonainternationalspeedway.com/fanguide/",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:07:57Z"
+      "checked_at": "2026-12-21T04:02:38Z"
     },
     {
       "url": "https://www.defcon.org/html/links/dc-photo-policy.html",
       "outcome": "blocked",
       "status": null,
-      "error": "UND_ERR_SOCKET",
-      "checked_at": "2026-12-16T04:07:37Z"
+      "error": "ECONNRESET",
+      "checked_at": "2026-12-21T04:02:24Z"
     },
     {
       "url": "https://www.faa.gov/uas/recreational_flyers",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:28Z"
+      "checked_at": "2026-12-21T04:00:02Z"
     },
     {
       "url": "https://www.faa.gov/uas/resources/community_engagement/no_drone_zone/dc",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:26Z"
+      "checked_at": "2026-12-21T04:00:00Z"
     },
     {
       "url": "https://www.fedcourt.gov.au/law-and-practice/communication-devices",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:06:40Z"
+      "checked_at": "2026-12-21T04:01:28Z"
     },
     {
       "url": "https://www.fremont.gov/government/departments/economic-development/business-assistance/doordash-delivery-robots",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:02Z"
+      "checked_at": "2026-12-21T03:59:49Z"
     },
     {
-      "url": "https://www.gencourt.state.nh.us/rsa/html/XXI/259/259-75-a.htm",
+      "url": "https://www.gesetze-im-internet.de/bthauso_2025/__5.html",
       "outcome": "blocked",
-      "status": 403,
-      "error": null,
-      "checked_at": "2026-12-16T04:04:41Z"
+      "status": null,
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "checked_at": "2026-12-21T04:03:25Z"
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/luftvo_2015/__21h.html",
+      "outcome": "blocked",
+      "status": null,
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "checked_at": "2026-12-21T04:02:11Z"
     },
     {
       "url": "https://www.hrp.org.uk/hampton-court-palace/visit/facilities/",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:15Z"
+      "checked_at": "2026-12-21T04:03:04Z"
     },
     {
       "url": "https://www.hrp.org.uk/kensington-palace/visit/facilities/",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:12Z"
+      "checked_at": "2026-12-21T04:03:00Z"
     },
     {
       "url": "https://www.hrp.org.uk/tower-of-london/visit/facilities/",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:56Z"
+      "checked_at": "2026-12-21T04:00:34Z"
     },
     {
       "url": "https://www.jcq.org.uk/knowledge-hub/written-exams/",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:17Z"
+      "checked_at": "2026-12-21T03:59:31Z"
     },
     {
       "url": "https://www.kew.org/kew-gardens/visit-kew-gardens/dos-and-donts",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:13Z"
-    },
-    {
-      "url": "https://www.leg.state.nv.us/NRS/NRS-493.html",
-      "outcome": "blocked",
-      "status": 403,
-      "error": null,
-      "checked_at": "2026-12-16T04:07:10Z"
+      "checked_at": "2026-12-21T04:03:00Z"
     },
     {
       "url": "https://www.lejeune.marines.mil/Sections/G-3-5-Operations-Plans/Operations-Security-OPSEC/",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:15Z"
+      "checked_at": "2026-12-21T03:59:31Z"
     },
     {
       "url": "https://www.louvreabudhabi.ae/en/about-us/pressroom/photography-guidelines",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:58Z"
+      "checked_at": "2026-12-21T04:00:37Z"
     },
     {
       "url": "https://www.maine.gov/dacf/parks/docs/Drone-UAS-%20Policy.pdf",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:07:18Z"
+      "checked_at": "2026-12-21T04:02:07Z"
+    },
+    {
+      "url": "https://www.manutd.com/en/club/visit-old-trafford/prohibited-items-at-old-trafford",
+      "outcome": "blocked",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-21T04:00:56Z"
     },
     {
       "url": "https://www.metmuseum.org/policies/photo-and-video-policy",
       "outcome": "blocked",
       "status": 429,
       "error": null,
-      "checked_at": "2026-12-16T04:05:53Z"
+      "checked_at": "2026-12-21T04:00:32Z"
     },
     {
       "url": "https://www.moma.org/visit/visitor-guidelines-and-policies",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:54Z"
+      "checked_at": "2026-12-21T04:00:32Z"
     },
     {
-      "url": "https://www.mta.info/doing-business-with-us/filming",
+      "url": "https://www.musee-orsay.fr/sites/default/files/2025-12/2brochure%20Re%CC%80glement%20visite%20O-O%202021%20AN_0.pdf",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:35Z"
+      "checked_at": "2026-12-21T04:00:35Z"
     },
     {
       "url": "https://www.museodelprado.es/en/visit/regulations",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:37Z"
+      "checked_at": "2026-12-21T04:00:13Z"
     },
     {
       "url": "https://www.mycmh.org/patients-visitors/hospital-patients/visitor-information/",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:06:23Z"
+      "checked_at": "2026-12-21T04:01:06Z"
+    },
+    {
+      "url": "https://www.nycgovparks.org/rules/section-1-04",
+      "outcome": "blocked",
+      "status": 405,
+      "error": null,
+      "checked_at": "2026-12-21T04:02:18Z"
     },
     {
       "url": "https://www.nycourts.gov/press/court-policy-prohibition-against-smart-glasses",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:15Z"
+      "checked_at": "2026-12-21T03:59:30Z"
     },
     {
       "url": "https://www.nytimes.com/2026/08/18/technology/ice-meta-smart-glasses.html",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:17Z"
+      "checked_at": "2026-12-21T03:59:31Z"
     },
     {
       "url": "https://www.parliament.uk/visiting/access/security/",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:07:00Z"
+      "checked_at": "2026-12-21T04:01:54Z"
     },
     {
       "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1757850&lang=2&reg=3",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:24Z"
+      "checked_at": "2026-12-21T03:59:55Z"
     },
     {
       "url": "https://www.premier.vic.gov.au/smart-glasses-be-banned-all-victorian-schools",
       "outcome": "dead",
       "status": 404,
       "error": null,
-      "checked_at": "2026-12-16T04:10:33Z"
+      "checked_at": "2026-12-21T04:05:50Z"
     },
     {
       "url": "https://www.rct.uk/visit/buckingham-palace/practical-information-for-visiting-buckingham-palace",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:33Z"
+      "checked_at": "2026-12-21T04:00:08Z"
     },
     {
       "url": "https://www.rct.uk/visit/windsor-castle/practical-information",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:40Z"
+      "checked_at": "2026-12-21T04:03:36Z"
     },
     {
       "url": "https://www.robben-island.org.za/frequently-asked-questions/",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:53Z"
+      "checked_at": "2026-12-21T04:00:29Z"
     },
     {
       "url": "https://www.rom.on.ca/visit/visitor-information",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:45Z"
+      "checked_at": "2026-12-21T04:00:23Z"
     },
     {
       "url": "https://www.sanparks.org/travel/plan/useful-information/rules-regulations",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:06:00Z"
+      "checked_at": "2026-12-21T04:00:38Z"
     },
     {
       "url": "https://www.sfmoma.org/visit/visitor-guidelines/guidelines-for-visiting-sfmoma/",
       "outcome": "dead",
       "status": 404,
       "error": null,
-      "checked_at": "2026-12-16T04:10:28Z"
+      "checked_at": "2026-12-21T04:05:48Z"
     },
     {
       "url": "https://www.si.edu/visit/guidelines",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:54Z"
+      "checked_at": "2026-12-21T04:00:32Z"
     },
     {
       "url": "https://www.sutherlandshire.nsw.gov.au/your-council/news-and-publications/council-news/sutherland-shire-council-unanimously-backs-new-privacy-measures-for-smart-glasses-and-wearable-devices",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:07:22Z"
+      "checked_at": "2026-12-21T04:02:16Z"
     },
     {
       "url": "https://www.theacropolismuseum.gr/en/photographyfilming",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:40Z"
+      "checked_at": "2026-12-21T04:00:19Z"
     },
     {
       "url": "https://www.tivolivredenburg.nl/huisregels/",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:06:04Z"
+      "checked_at": "2026-12-21T04:00:45Z"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/en/theme_park_terms_of_use.html",
       "outcome": "blocked",
       "status": null,
       "error": "TimeoutError",
-      "checked_at": "2026-12-16T04:08:08Z"
+      "checked_at": "2026-12-21T04:02:55Z"
     },
     {
       "url": "https://www.toureiffel.paris/modules/custom/sete_base/assets/reglement_visite_tour_eiffel_fr.pdf",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:57Z"
+      "checked_at": "2026-12-21T04:00:36Z"
     },
     {
       "url": "https://www.unitedcenter.com/venue/frequently-asked-questions/",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:07:47Z"
+      "checked_at": "2026-12-21T04:02:29Z"
     },
     {
       "url": "https://www.yarracity.vic.gov.au/sites/default/files/2026-09/ordinary_council_meeting_minutes_-_tuesday_8_september_2026.pdf",
       "outcome": "blocked",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:19Z"
+      "checked_at": "2026-12-21T03:59:34Z"
     }
   ],
   "categories": {
     "about": "Per distinct source URL: ok, redirect (answered ok at a different final URL), blocked-bot-wall, dead, timeout. by_entry counts the entries that cite each URL.",
-    "distinct_urls": 592,
-    "entries": 791,
+    "distinct_urls": 645,
+    "entries": 845,
     "by_url": {
-      "ok": 504,
-      "redirect": 4,
-      "blocked-bot-wall": 62,
+      "ok": 558,
+      "redirect": 7,
+      "blocked-bot-wall": 61,
       "dead": 6,
-      "timeout": 16
+      "timeout": 13
     },
     "by_entry": {
-      "ok": 699,
-      "redirect": 4,
-      "blocked-bot-wall": 63,
+      "ok": 750,
+      "redirect": 7,
+      "blocked-bot-wall": 62,
       "dead": 6,
-      "timeout": 19
+      "timeout": 20
     }
   },
   "links": [
     {
       "url": "http://meetings.cityofsydney.nsw.gov.au/ieDecisionDetails.aspx?Id=6875",
-      "outcome": "timeout",
-      "status": null,
-      "error": "UND_ERR_SOCKET",
-      "checked_at": "2026-12-16T04:04:19Z",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T03:59:34Z",
       "entries": 1
     },
     {
       "url": "http://visit.parl.ca/en/visit/debatesandcommittees",
-      "outcome": "timeout",
-      "status": null,
-      "error": "UND_ERR_SOCKET",
-      "checked_at": "2026-12-16T04:08:09Z",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:02:54Z",
       "entries": 1
     },
     {
@@ -639,7 +611,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:07:24Z",
+      "checked_at": "2026-12-21T04:02:15Z",
       "entries": 1
     },
     {
@@ -647,7 +619,7 @@
       "outcome": "timeout",
       "status": null,
       "error": "TimeoutError",
-      "checked_at": "2026-12-16T04:08:10Z",
+      "checked_at": "2026-12-21T04:02:56Z",
       "entries": 1
     },
     {
@@ -655,7 +627,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:54Z",
+      "checked_at": "2026-12-21T04:02:36Z",
       "entries": 1
     },
     {
@@ -663,7 +635,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:11Z",
+      "checked_at": "2026-12-21T04:02:05Z",
       "entries": 1
     },
     {
@@ -671,7 +643,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:50Z",
+      "checked_at": "2026-12-21T03:59:44Z",
       "entries": 1
     },
     {
@@ -679,15 +651,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:26Z",
+      "checked_at": "2026-12-21T04:00:02Z",
       "entries": 1
     },
     {
       "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/SB/SB422_EN.pdf",
-      "outcome": "blocked-bot-wall",
-      "status": 403,
+      "outcome": "ok",
+      "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:33Z",
+      "checked_at": "2026-12-21T03:59:43Z",
       "entries": 1
     },
     {
@@ -695,7 +667,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:14Z",
+      "checked_at": "2026-12-21T04:02:10Z",
       "entries": 1
     },
     {
@@ -703,7 +675,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:48Z",
+      "checked_at": "2026-12-21T04:02:30Z",
       "entries": 1
     },
     {
@@ -711,7 +683,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:41Z",
+      "checked_at": "2026-12-21T04:02:25Z",
       "entries": 1
     },
     {
@@ -719,7 +691,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:32Z",
+      "checked_at": "2026-12-21T04:01:24Z",
       "entries": 1
     },
     {
@@ -727,7 +699,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:26Z",
+      "checked_at": "2026-12-21T04:02:17Z",
       "entries": 1
     },
     {
@@ -735,7 +707,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:07:23Z",
+      "checked_at": "2026-12-21T04:02:17Z",
       "entries": 1
     },
     {
@@ -743,7 +715,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:17Z",
+      "checked_at": "2026-12-21T04:03:07Z",
       "entries": 1
     },
     {
@@ -751,7 +723,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:20Z",
+      "checked_at": "2026-12-21T03:59:35Z",
       "entries": 1
     },
     {
@@ -759,7 +731,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:30Z",
+      "checked_at": "2026-12-21T03:59:42Z",
       "entries": 1
     },
     {
@@ -767,7 +739,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:33Z",
+      "checked_at": "2026-12-21T04:01:24Z",
       "entries": 1
     },
     {
@@ -775,7 +747,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:16Z",
+      "checked_at": "2026-12-21T04:02:11Z",
       "entries": 1
     },
     {
@@ -783,7 +755,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:11Z",
+      "checked_at": "2026-12-21T04:02:59Z",
       "entries": 1
     },
     {
@@ -791,7 +763,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:36Z",
+      "checked_at": "2026-12-21T04:03:31Z",
       "entries": 1
     },
     {
@@ -799,7 +771,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:10Z",
+      "checked_at": "2026-12-21T04:00:45Z",
       "entries": 1
     },
     {
@@ -807,15 +779,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:45Z",
+      "checked_at": "2026-12-21T03:59:44Z",
       "entries": 1
     },
     {
       "url": "https://cav.mdot.maryland.gov/personal-delivery-devices/",
-      "outcome": "blocked-bot-wall",
-      "status": 403,
+      "outcome": "ok",
+      "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:31Z",
+      "checked_at": "2026-12-21T04:00:02Z",
       "entries": 1
     },
     {
@@ -823,7 +795,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:25Z",
+      "checked_at": "2026-12-21T04:01:11Z",
       "entries": 1
     },
     {
@@ -831,7 +803,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:01Z",
+      "checked_at": "2026-12-21T03:59:46Z",
       "entries": 5
     },
     {
@@ -839,23 +811,39 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:54Z",
+      "checked_at": "2026-12-21T04:00:33Z",
+      "entries": 1
+    },
+    {
+      "url": "https://charingcrosstheatre.co.uk/about-us/terms-and-conditions",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:47Z",
+      "entries": 1
+    },
+    {
+      "url": "https://chicityclerk.s3.us-west-2.amazonaws.com/s3fs-public-1/reports/2025_05_21%20Journal%20of%20the%20Proceedings%20Vol.%20II.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:35Z",
       "entries": 1
     },
     {
       "url": "https://codes.ohio.gov/ohio-revised-code/section-4511.513",
-      "outcome": "timeout",
-      "status": null,
-      "error": "ECONNRESET",
-      "checked_at": "2026-12-16T04:05:10Z",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T03:59:43Z",
       "entries": 1
     },
     {
       "url": "https://colosseo.it/sito/wp-content/uploads/2026/10/Regolamento-Visitatori-Parco-archeologico-del-Colosseo-approvato-dal-CDA-aggiornato-al-8-ottobre-2026.pdf",
       "outcome": "timeout",
       "status": null,
-      "error": "ECONNRESET",
-      "checked_at": "2026-12-16T04:06:28Z",
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "checked_at": "2026-12-21T04:01:16Z",
       "entries": 4
     },
     {
@@ -863,7 +851,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:14Z",
+      "checked_at": "2026-12-21T03:59:28Z",
       "entries": 1
     },
     {
@@ -871,7 +859,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:01Z",
+      "checked_at": "2026-12-21T03:59:47Z",
       "entries": 1
     },
     {
@@ -879,7 +867,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:08Z",
+      "checked_at": "2026-12-21T04:02:55Z",
       "entries": 1
     },
     {
@@ -887,7 +875,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:25Z",
+      "checked_at": "2026-12-21T03:59:40Z",
       "entries": 1
     },
     {
@@ -895,7 +883,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:09Z",
+      "checked_at": "2026-12-21T04:02:03Z",
+      "entries": 1
+    },
+    {
+      "url": "https://delhipolice.gov.in/images/notification/16478_Order%20163%20BNSS%20%20Sub%20Div%20Palam%20IGIA.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:40Z",
       "entries": 1
     },
     {
@@ -903,7 +899,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:50Z",
+      "checked_at": "2026-12-21T03:59:44Z",
+      "entries": 1
+    },
+    {
+      "url": "https://disabilities.uchicago.edu/students-2/policies/exam-proctoring-policies/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:44Z",
       "entries": 1
     },
     {
@@ -911,7 +915,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:46Z",
+      "checked_at": "2026-12-21T04:01:32Z",
       "entries": 1
     },
     {
@@ -919,15 +923,63 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:46Z",
+      "checked_at": "2026-12-21T04:01:32Z",
       "entries": 1
     },
     {
       "url": "https://docs.legis.wisconsin.gov/2017/related/acts/13.pdf",
-      "outcome": "timeout",
-      "status": null,
-      "error": "ECONNRESET",
-      "checked_at": "2026-12-16T04:05:25Z",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T03:59:44Z",
+      "entries": 1
+    },
+    {
+      "url": "https://drone.caa.gov.tw/Default/DataDetail1/10260",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:43Z",
+      "entries": 1
+    },
+    {
+      "url": "https://drone.caa.gov.tw/Default/DataDetail1/10261",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:45Z",
+      "entries": 1
+    },
+    {
+      "url": "https://drone.caa.gov.tw/Default/DataDetail1/10266",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:41Z",
+      "entries": 1
+    },
+    {
+      "url": "https://drone.caa.gov.tw/Default/DataDetail1/10267",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:40Z",
+      "entries": 1
+    },
+    {
+      "url": "https://drone.caa.gov.tw/Default/DataDetail1/10268",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:42Z",
+      "entries": 1
+    },
+    {
+      "url": "https://drone.caa.gov.tw/Default/DataDetail1/10269",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:38Z",
       "entries": 1
     },
     {
@@ -935,7 +987,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:16Z",
+      "checked_at": "2026-12-21T03:59:53Z",
       "entries": 2
     },
     {
@@ -943,7 +995,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:12Z",
+      "checked_at": "2026-12-21T03:59:51Z",
       "entries": 1
     },
     {
@@ -951,7 +1003,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:41Z",
+      "checked_at": "2026-12-21T04:01:28Z",
+      "entries": 1
+    },
+    {
+      "url": "https://e-health.hcchb.gov.tw/ch/home.jsp?aplistdn=ou%3Dmunicipalnews%2Cou%3Dmessage%2Cou%3Dap_root%2Co%3Dhccg%2Cc%3Dtw&dataserno=202612120001&id=9&mcustomize=municipalnews_view.jsp&mserno=201603180002&parentpath=0%2C1&toolsflag=Y",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:46Z",
       "entries": 1
     },
     {
@@ -959,7 +1019,7 @@
       "outcome": "dead",
       "status": null,
       "error": "ERR_TLS_CERT_ALTNAME_INVALID",
-      "checked_at": "2026-12-16T04:10:29Z",
+      "checked_at": "2026-12-21T04:05:48Z",
       "entries": 1
     },
     {
@@ -967,7 +1027,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:19Z",
+      "checked_at": "2026-12-21T04:03:08Z",
       "entries": 1
     },
     {
@@ -975,7 +1035,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:40Z",
+      "checked_at": "2026-12-21T04:02:24Z",
       "entries": 1
     },
     {
@@ -983,7 +1043,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:34Z",
+      "checked_at": "2026-12-21T04:00:09Z",
       "entries": 1
     },
     {
@@ -991,7 +1051,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:13Z",
+      "checked_at": "2026-12-21T04:00:52Z",
       "entries": 1
     },
     {
@@ -999,7 +1059,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:02Z",
+      "checked_at": "2026-12-21T04:00:39Z",
       "entries": 1
     },
     {
@@ -1007,7 +1067,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:58Z",
+      "checked_at": "2026-12-21T04:02:39Z",
       "entries": 1
     },
     {
@@ -1015,7 +1075,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:34Z",
+      "checked_at": "2026-12-21T04:01:25Z",
       "entries": 1
     },
     {
@@ -1023,7 +1083,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:37Z",
+      "checked_at": "2026-12-21T04:03:32Z",
       "entries": 1
     },
     {
@@ -1031,7 +1091,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:25Z",
+      "checked_at": "2026-12-21T03:59:41Z",
       "entries": 1
     },
     {
@@ -1039,15 +1099,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:43Z",
+      "checked_at": "2026-12-21T04:02:26Z",
       "entries": 1
     },
     {
       "url": "https://galleriaborghese.cultura.gov.it/en/info/foto-e-video/",
       "outcome": "timeout",
       "status": null,
-      "error": "ECONNRESET",
-      "checked_at": "2026-12-16T04:06:32Z",
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "checked_at": "2026-12-21T04:01:20Z",
       "entries": 1
     },
     {
@@ -1055,15 +1115,15 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:06:58Z",
+      "checked_at": "2026-12-21T04:01:52Z",
       "entries": 1
     },
     {
       "url": "https://gionminami.jp/?page_id=578",
-      "outcome": "dead",
-      "status": null,
-      "error": "ERR_TLS_CERT_ALTNAME_INVALID",
-      "checked_at": "2026-12-16T04:10:29Z",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T03:59:51Z",
       "entries": 1
     },
     {
@@ -1071,7 +1131,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:23Z",
+      "checked_at": "2026-12-21T03:59:40Z",
       "entries": 1
     },
     {
@@ -1079,7 +1139,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:12Z",
+      "checked_at": "2026-12-21T04:02:08Z",
       "entries": 1
     },
     {
@@ -1087,7 +1147,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:15Z",
+      "checked_at": "2026-12-21T03:59:54Z",
       "entries": 1
     },
     {
@@ -1095,7 +1155,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:13Z",
+      "checked_at": "2026-12-21T03:59:53Z",
       "entries": 1
     },
     {
@@ -1103,7 +1163,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:00Z",
+      "checked_at": "2026-12-21T04:00:38Z",
       "entries": 1
     },
     {
@@ -1111,7 +1171,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:17Z",
+      "checked_at": "2026-12-21T03:59:31Z",
       "entries": 1
     },
     {
@@ -1119,7 +1179,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:18Z",
+      "checked_at": "2026-12-21T04:03:07Z",
       "entries": 1
     },
     {
@@ -1127,7 +1187,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:10Z",
+      "checked_at": "2026-12-21T04:00:46Z",
       "entries": 1
     },
     {
@@ -1135,7 +1195,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:30Z",
+      "checked_at": "2026-12-21T04:03:28Z",
       "entries": 1
     },
     {
@@ -1143,7 +1203,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:28Z",
+      "checked_at": "2026-12-21T04:03:27Z",
       "entries": 1
     },
     {
@@ -1151,7 +1211,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:47Z",
+      "checked_at": "2026-12-21T04:00:26Z",
       "entries": 1
     },
     {
@@ -1159,7 +1219,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:45Z",
+      "checked_at": "2026-12-21T04:01:31Z",
       "entries": 1
     },
     {
@@ -1167,7 +1227,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:46Z",
+      "checked_at": "2026-12-21T04:02:29Z",
+      "entries": 1
+    },
+    {
+      "url": "https://i.ntnu.no/wiki/-/wiki/Norsk/Bruk+av+skjulte+lyd-+bilde-+og+videoopptak+og+b%C3%A6ring+av+smartbriller+-+retningslinje",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:38Z",
       "entries": 1
     },
     {
@@ -1175,7 +1243,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:04Z",
+      "checked_at": "2026-12-21T03:59:48Z",
       "entries": 1
     },
     {
@@ -1183,7 +1251,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:28Z",
+      "checked_at": "2026-12-21T03:59:41Z",
       "entries": 1
     },
     {
@@ -1191,7 +1259,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:38Z",
+      "checked_at": "2026-12-21T04:01:26Z",
       "entries": 1
     },
     {
@@ -1199,7 +1267,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:34Z",
+      "checked_at": "2026-12-21T04:01:24Z",
       "entries": 1
     },
     {
@@ -1207,7 +1275,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:15Z",
+      "checked_at": "2026-12-21T04:00:57Z",
       "entries": 1
     },
     {
@@ -1215,7 +1283,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:13Z",
+      "checked_at": "2026-12-21T04:02:08Z",
       "entries": 1
     },
     {
@@ -1223,7 +1291,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:13Z",
+      "checked_at": "2026-12-21T04:03:02Z",
       "entries": 1
     },
     {
@@ -1231,7 +1299,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:59Z",
+      "checked_at": "2026-12-21T03:59:47Z",
       "entries": 1
     },
     {
@@ -1239,7 +1307,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:24Z",
+      "checked_at": "2026-12-21T04:01:07Z",
       "entries": 1
     },
     {
@@ -1247,7 +1315,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:47Z",
+      "checked_at": "2026-12-21T03:59:44Z",
       "entries": 1
     },
     {
@@ -1255,15 +1323,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:05Z",
+      "checked_at": "2026-12-21T03:59:49Z",
       "entries": 6
     },
     {
       "url": "https://le.utah.gov/~2020/bills/hbillenr/HB0277.htm",
-      "outcome": "timeout",
-      "status": null,
-      "error": "ECONNRESET",
-      "checked_at": "2026-12-16T04:05:19Z",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T03:59:44Z",
       "entries": 1
     },
     {
@@ -1271,15 +1339,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:56Z",
+      "checked_at": "2026-12-21T03:59:42Z",
       "entries": 1
     },
     {
       "url": "https://legislature.idaho.gov/statutesrules/idstat/Title40/T40CH23/SECT40-2305",
-      "outcome": "timeout",
-      "status": null,
-      "error": "ECONNRESET",
-      "checked_at": "2026-12-16T04:04:59Z",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T03:59:43Z",
       "entries": 1
     },
     {
@@ -1287,7 +1355,15 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:25Z",
+      "checked_at": "2026-12-21T03:59:42Z",
+      "entries": 1
+    },
+    {
+      "url": "https://levisstadium.com/guest-services/permitted-prohibited-list/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:48Z",
       "entries": 1
     },
     {
@@ -1295,7 +1371,7 @@
       "outcome": "timeout",
       "status": null,
       "error": "TimeoutError",
-      "checked_at": "2026-12-16T04:08:48Z",
+      "checked_at": "2026-12-21T04:03:40Z",
       "entries": 1
     },
     {
@@ -1303,7 +1379,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:39Z",
+      "checked_at": "2026-12-21T04:01:27Z",
+      "entries": 1
+    },
+    {
+      "url": "https://media.api.sf.gov/documents/C.13.1_Personal_and_Care-Related_Recording_at_DPH_Facilities_2026.01.30.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:48Z",
       "entries": 1
     },
     {
@@ -1311,7 +1395,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:34Z",
+      "checked_at": "2026-12-21T04:00:11Z",
       "entries": 1
     },
     {
@@ -1319,7 +1403,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:58Z",
+      "checked_at": "2026-12-21T04:02:39Z",
       "entries": 1
     },
     {
@@ -1327,7 +1411,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:49Z",
+      "checked_at": "2026-12-21T04:00:28Z",
       "entries": 1
     },
     {
@@ -1335,7 +1419,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:37Z",
+      "checked_at": "2026-12-21T04:00:14Z",
       "entries": 1
     },
     {
@@ -1343,15 +1427,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:17Z",
+      "checked_at": "2026-12-21T03:59:31Z",
       "entries": 1
     },
     {
       "url": "https://ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_20/GS_20-175.18.html",
-      "outcome": "blocked-bot-wall",
-      "status": 403,
+      "outcome": "ok",
+      "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:36Z",
+      "checked_at": "2026-12-21T03:59:43Z",
       "entries": 1
     },
     {
@@ -1359,7 +1443,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:21Z",
+      "checked_at": "2026-12-21T03:59:57Z",
+      "entries": 1
+    },
+    {
+      "url": "https://newtaipei.travel/administration/zh-tw/event/newsdetail/822",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:43Z",
       "entries": 1
     },
     {
@@ -1367,7 +1459,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:59Z",
+      "checked_at": "2026-12-21T04:00:36Z",
       "entries": 1
     },
     {
@@ -1375,7 +1467,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:01Z",
+      "checked_at": "2026-12-21T04:00:40Z",
       "entries": 1
     },
     {
@@ -1383,7 +1475,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:05Z",
+      "checked_at": "2026-12-21T03:59:49Z",
       "entries": 4
     },
     {
@@ -1391,7 +1483,23 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:10Z",
+      "checked_at": "2026-12-21T04:02:57Z",
+      "entries": 1
+    },
+    {
+      "url": "https://nyulangone.org/files/statement-of-patient-responsibilities.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:49Z",
+      "entries": 1
+    },
+    {
+      "url": "https://oercs.berkeley.edu/policies/campus-policy-library/unmanned-aircraft-system-drone-policy",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:49Z",
       "entries": 1
     },
     {
@@ -1399,7 +1507,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:43Z",
+      "checked_at": "2026-12-21T03:59:43Z",
       "entries": 1
     },
     {
@@ -1407,7 +1515,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:31Z",
+      "checked_at": "2026-12-21T04:02:21Z",
       "entries": 1
     },
     {
@@ -1415,7 +1523,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:37Z",
+      "checked_at": "2026-12-21T04:00:13Z",
       "entries": 1
     },
     {
@@ -1423,7 +1531,7 @@
       "outcome": "timeout",
       "status": null,
       "error": "TimeoutError",
-      "checked_at": "2026-12-16T04:08:49Z",
+      "checked_at": "2026-12-21T04:03:40Z",
       "entries": 1
     },
     {
@@ -1431,7 +1539,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:24Z",
+      "checked_at": "2026-12-21T03:59:58Z",
       "entries": 1
     },
     {
@@ -1439,7 +1547,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:24Z",
+      "checked_at": "2026-12-21T03:59:57Z",
       "entries": 1
     },
     {
@@ -1447,7 +1555,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:11Z",
+      "checked_at": "2026-12-21T04:02:06Z",
       "entries": 1
     },
     {
@@ -1455,7 +1563,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:58Z",
+      "checked_at": "2026-12-21T04:01:50Z",
       "entries": 1
     },
     {
@@ -1463,7 +1571,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:21Z",
+      "checked_at": "2026-12-21T04:02:14Z",
       "entries": 1
     },
     {
@@ -1471,7 +1579,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:25Z",
+      "checked_at": "2026-12-21T04:01:08Z",
       "entries": 1
     },
     {
@@ -1479,7 +1587,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:12Z",
+      "checked_at": "2026-12-21T04:02:07Z",
       "entries": 1
     },
     {
@@ -1487,7 +1595,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:39Z",
+      "checked_at": "2026-12-21T04:00:17Z",
       "entries": 1
     },
     {
@@ -1495,7 +1603,7 @@
       "outcome": "dead",
       "status": 503,
       "error": null,
-      "checked_at": "2026-12-16T04:12:06Z",
+      "checked_at": "2026-12-21T04:07:15Z",
       "entries": 1
     },
     {
@@ -1503,7 +1611,23 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:45Z",
+      "checked_at": "2026-12-21T03:59:45Z",
+      "entries": 1
+    },
+    {
+      "url": "https://pw.hl.gov.tw/Detail/ac5e88c38ce1442dbc47f31ebcaebb1b",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:46Z",
+      "entries": 1
+    },
+    {
+      "url": "https://qpac.com.au/about/corporate-information/conditions-of-entry",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:44Z",
       "entries": 1
     },
     {
@@ -1511,7 +1635,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:43Z",
+      "checked_at": "2026-12-21T04:02:26Z",
       "entries": 1
     },
     {
@@ -1519,7 +1643,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:58Z",
+      "checked_at": "2026-12-21T04:01:52Z",
       "entries": 1
     },
     {
@@ -1527,7 +1651,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:46Z",
+      "checked_at": "2026-12-21T04:02:28Z",
       "entries": 1
     },
     {
@@ -1535,7 +1659,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:26Z",
+      "checked_at": "2026-12-21T04:02:18Z",
       "entries": 1
     },
     {
@@ -1543,7 +1667,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:58Z",
+      "checked_at": "2026-12-21T04:00:35Z",
       "entries": 6
     },
     {
@@ -1551,7 +1675,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:35Z",
+      "checked_at": "2026-12-21T04:00:11Z",
       "entries": 1
     },
     {
@@ -1559,7 +1683,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:28Z",
+      "checked_at": "2026-12-21T04:00:03Z",
       "entries": 1
     },
     {
@@ -1567,7 +1691,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:15Z",
+      "checked_at": "2026-12-21T03:59:28Z",
       "entries": 1
     },
     {
@@ -1575,7 +1699,23 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:28Z",
+      "checked_at": "2026-12-21T04:00:03Z",
+      "entries": 1
+    },
+    {
+      "url": "https://seng.sakarya.edu.tr/en/duyuru/goster/158687/exam-security",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:47Z",
+      "entries": 1
+    },
+    {
+      "url": "https://sf.courts.ca.gov/system/files/courtroom-conduct.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:48Z",
       "entries": 1
     },
     {
@@ -1583,7 +1723,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:23Z",
+      "checked_at": "2026-12-21T03:59:39Z",
       "entries": 1
     },
     {
@@ -1591,15 +1731,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:15Z",
+      "checked_at": "2026-12-21T04:02:11Z",
       "entries": 1
     },
     {
       "url": "https://south.npm.gov.tw/english/VisitEn/VisitInforEn.htm",
-      "outcome": "ok",
-      "status": 200,
-      "error": null,
-      "checked_at": "2026-12-16T04:06:01Z",
+      "outcome": "timeout",
+      "status": null,
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "checked_at": "2026-12-21T04:01:20Z",
       "entries": 2
     },
     {
@@ -1607,7 +1747,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:11Z",
+      "checked_at": "2026-12-21T04:02:05Z",
       "entries": 1
     },
     {
@@ -1615,7 +1755,23 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:58Z",
+      "checked_at": "2026-12-21T04:02:40Z",
+      "entries": 1
+    },
+    {
+      "url": "https://studentaffairs.stanford.edu/AIWG",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:43Z",
+      "entries": 1
+    },
+    {
+      "url": "https://studies.helsinki.fi/instructions/news/same-rules-apply-smart-glasses-other-technical-devices",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:46Z",
       "entries": 1
     },
     {
@@ -1623,7 +1779,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:41Z",
+      "checked_at": "2026-12-21T04:03:37Z",
       "entries": 1
     },
     {
@@ -1631,7 +1787,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:09Z",
+      "checked_at": "2026-12-21T04:02:56Z",
       "entries": 1
     },
     {
@@ -1639,7 +1795,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:49Z",
+      "checked_at": "2026-12-21T04:00:26Z",
       "entries": 1
     },
     {
@@ -1647,7 +1803,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:27Z",
+      "checked_at": "2026-12-21T04:00:00Z",
       "entries": 1
     },
     {
@@ -1655,7 +1811,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:21Z",
+      "checked_at": "2026-12-21T03:59:37Z",
       "entries": 1
     },
     {
@@ -1663,7 +1819,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:22Z",
+      "checked_at": "2026-12-21T03:59:38Z",
       "entries": 1
     },
     {
@@ -1671,7 +1827,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:16Z",
+      "checked_at": "2026-12-21T04:02:11Z",
       "entries": 1
     },
     {
@@ -1679,7 +1835,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:39Z",
+      "checked_at": "2026-12-21T04:02:23Z",
       "entries": 1
     },
     {
@@ -1687,7 +1843,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:39Z",
+      "checked_at": "2026-12-21T04:02:23Z",
       "entries": 1
     },
     {
@@ -1695,7 +1851,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:40Z",
+      "checked_at": "2026-12-21T04:02:23Z",
       "entries": 1
     },
     {
@@ -1703,7 +1859,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:38Z",
+      "checked_at": "2026-12-21T04:02:22Z",
       "entries": 1
     },
     {
@@ -1711,7 +1867,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:16Z",
+      "checked_at": "2026-12-21T04:02:11Z",
       "entries": 1
     },
     {
@@ -1719,7 +1875,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:17Z",
+      "checked_at": "2026-12-21T04:03:08Z",
       "entries": 1
     },
     {
@@ -1727,7 +1883,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:38Z",
+      "checked_at": "2026-12-21T04:02:22Z",
       "entries": 1
     },
     {
@@ -1735,7 +1891,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:15Z",
+      "checked_at": "2026-12-21T04:03:05Z",
       "entries": 1
     },
     {
@@ -1743,7 +1899,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:15Z",
+      "checked_at": "2026-12-21T04:03:04Z",
       "entries": 1
     },
     {
@@ -1751,7 +1907,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:59Z",
+      "checked_at": "2026-12-21T04:01:53Z",
       "entries": 1
     },
     {
@@ -1759,7 +1915,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:17Z",
+      "checked_at": "2026-12-21T04:03:08Z",
       "entries": 1
     },
     {
@@ -1767,7 +1923,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:35Z",
+      "checked_at": "2026-12-21T04:03:31Z",
       "entries": 1
     },
     {
@@ -1775,7 +1931,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:36Z",
+      "checked_at": "2026-12-21T04:03:31Z",
       "entries": 1
     },
     {
@@ -1783,7 +1939,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:37Z",
+      "checked_at": "2026-12-21T04:03:33Z",
       "entries": 1
     },
     {
@@ -1791,7 +1947,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:36Z",
+      "checked_at": "2026-12-21T04:03:32Z",
       "entries": 1
     },
     {
@@ -1799,7 +1955,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:36Z",
+      "checked_at": "2026-12-21T04:03:31Z",
       "entries": 1
     },
     {
@@ -1807,7 +1963,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:37Z",
+      "checked_at": "2026-12-21T04:03:32Z",
       "entries": 1
     },
     {
@@ -1815,7 +1971,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:37Z",
+      "checked_at": "2026-12-21T04:03:32Z",
       "entries": 1
     },
     {
@@ -1823,7 +1979,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:38Z",
+      "checked_at": "2026-12-21T04:03:33Z",
       "entries": 1
     },
     {
@@ -1831,7 +1987,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:38Z",
+      "checked_at": "2026-12-21T04:03:34Z",
       "entries": 1
     },
     {
@@ -1839,7 +1995,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:17Z",
+      "checked_at": "2026-12-21T04:02:12Z",
       "entries": 1
     },
     {
@@ -1847,7 +2003,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:16Z",
+      "checked_at": "2026-12-21T04:02:11Z",
       "entries": 1
     },
     {
@@ -1855,7 +2011,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:36Z",
+      "checked_at": "2026-12-21T04:00:08Z",
       "entries": 1
     },
     {
@@ -1863,7 +2019,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:35Z",
+      "checked_at": "2026-12-21T04:00:07Z",
       "entries": 1
     },
     {
@@ -1871,7 +2027,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:36Z",
+      "checked_at": "2026-12-21T04:00:08Z",
       "entries": 1
     },
     {
@@ -1879,7 +2035,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:30Z",
+      "checked_at": "2026-12-21T04:00:02Z",
       "entries": 1
     },
     {
@@ -1887,7 +2043,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:35Z",
+      "checked_at": "2026-12-21T04:00:07Z",
       "entries": 1
     },
     {
@@ -1895,7 +2051,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:31Z",
+      "checked_at": "2026-12-21T04:00:03Z",
       "entries": 1
     },
     {
@@ -1903,7 +2059,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:28Z",
+      "checked_at": "2026-12-21T04:00:01Z",
       "entries": 1
     },
     {
@@ -1911,7 +2067,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:28Z",
+      "checked_at": "2026-12-21T04:00:01Z",
       "entries": 1
     },
     {
@@ -1919,7 +2075,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:34Z",
+      "checked_at": "2026-12-21T04:00:06Z",
       "entries": 1
     },
     {
@@ -1927,7 +2083,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:27Z",
+      "checked_at": "2026-12-21T04:00:00Z",
       "entries": 1
     },
     {
@@ -1935,7 +2091,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:33Z",
+      "checked_at": "2026-12-21T04:00:05Z",
       "entries": 1
     },
     {
@@ -1943,7 +2099,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:33Z",
+      "checked_at": "2026-12-21T04:00:05Z",
       "entries": 1
     },
     {
@@ -1951,7 +2107,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:32Z",
+      "checked_at": "2026-12-21T04:00:04Z",
       "entries": 1
     },
     {
@@ -1959,7 +2115,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:27Z",
+      "checked_at": "2026-12-21T04:00:00Z",
       "entries": 1
     },
     {
@@ -1967,7 +2123,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:26Z",
+      "checked_at": "2026-12-21T03:59:59Z",
       "entries": 1
     },
     {
@@ -1975,7 +2131,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:34Z",
+      "checked_at": "2026-12-21T04:00:06Z",
       "entries": 1
     },
     {
@@ -1983,7 +2139,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:32Z",
+      "checked_at": "2026-12-21T04:00:03Z",
       "entries": 1
     },
     {
@@ -1991,7 +2147,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:30Z",
+      "checked_at": "2026-12-21T04:00:03Z",
       "entries": 1
     },
     {
@@ -1999,7 +2155,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:25Z",
+      "checked_at": "2026-12-21T03:59:59Z",
       "entries": 1
     },
     {
@@ -2007,7 +2163,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:25Z",
+      "checked_at": "2026-12-21T03:59:58Z",
       "entries": 1
     },
     {
@@ -2015,7 +2171,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:51Z",
+      "checked_at": "2026-12-21T04:01:42Z",
       "entries": 1
     },
     {
@@ -2023,7 +2179,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:38Z",
+      "checked_at": "2026-12-21T04:00:14Z",
       "entries": 1
     },
     {
@@ -2031,7 +2187,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:41Z",
+      "checked_at": "2026-12-21T04:02:25Z",
       "entries": 10
     },
     {
@@ -2039,7 +2195,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:23Z",
+      "checked_at": "2026-12-21T03:59:56Z",
       "entries": 1
     },
     {
@@ -2047,7 +2203,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:19Z",
+      "checked_at": "2026-12-21T03:59:34Z",
       "entries": 1
     },
     {
@@ -2055,7 +2211,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:54Z",
+      "checked_at": "2026-12-21T04:00:32Z",
       "entries": 1
     },
     {
@@ -2063,7 +2219,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:03Z",
+      "checked_at": "2026-12-21T04:02:47Z",
       "entries": 1
     },
     {
@@ -2071,15 +2227,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:10Z",
+      "checked_at": "2026-12-21T04:02:57Z",
       "entries": 1
     },
     {
       "url": "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=ACTS%2F2021R%2FPublic%2FSearchable%2FACT926.pdf",
-      "outcome": "timeout",
-      "status": null,
-      "error": "ECONNRESET",
-      "checked_at": "2026-12-16T04:04:59Z",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T03:59:40Z",
       "entries": 1
     },
     {
@@ -2087,7 +2243,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:24Z",
+      "checked_at": "2026-12-21T03:59:40Z",
       "entries": 1
     },
     {
@@ -2095,7 +2251,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:21Z",
+      "checked_at": "2026-12-21T03:59:36Z",
       "entries": 1
     },
     {
@@ -2103,15 +2259,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:41Z",
+      "checked_at": "2026-12-21T04:00:20Z",
       "entries": 1
     },
     {
       "url": "https://www.81.cn/yw_208727/10047304.html?big=fan",
       "outcome": "timeout",
       "status": null,
-      "error": "UND_ERR_SOCKET",
-      "checked_at": "2026-12-16T04:08:34Z",
+      "error": "ETIMEDOUT",
+      "checked_at": "2026-12-21T04:03:20Z",
       "entries": 1
     },
     {
@@ -2119,7 +2275,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:43Z",
+      "checked_at": "2026-12-21T04:00:21Z",
       "entries": 1
     },
     {
@@ -2127,7 +2283,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:14Z",
+      "checked_at": "2026-12-21T04:02:10Z",
       "entries": 1
     },
     {
@@ -2135,7 +2291,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:03Z",
+      "checked_at": "2026-12-21T04:02:01Z",
       "entries": 1
     },
     {
@@ -2143,7 +2299,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:19Z",
+      "checked_at": "2026-12-21T03:59:34Z",
       "entries": 1
     },
     {
@@ -2151,7 +2307,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:33Z",
+      "checked_at": "2026-12-21T04:01:24Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.alexandriava.gov/mobility/personal-delivery-devices",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:35Z",
       "entries": 1
     },
     {
@@ -2159,7 +2323,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:36Z",
+      "checked_at": "2026-12-21T04:00:12Z",
       "entries": 1
     },
     {
@@ -2167,7 +2331,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:52Z",
+      "checked_at": "2026-12-21T04:02:34Z",
       "entries": 1
     },
     {
@@ -2175,7 +2339,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:02Z",
+      "checked_at": "2026-12-21T04:02:01Z",
       "entries": 1
     },
     {
@@ -2183,7 +2347,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:38Z",
+      "checked_at": "2026-12-21T04:03:34Z",
       "entries": 1
     },
     {
@@ -2191,7 +2355,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:06:47Z",
+      "checked_at": "2026-12-21T04:01:33Z",
       "entries": 1
     },
     {
@@ -2199,7 +2363,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:20Z",
+      "checked_at": "2026-12-21T03:59:55Z",
       "entries": 1
     },
     {
@@ -2207,7 +2371,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:28Z",
+      "checked_at": "2026-12-21T04:02:19Z",
       "entries": 1
     },
     {
@@ -2215,7 +2379,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:07:50Z",
+      "checked_at": "2026-12-21T04:02:32Z",
       "entries": 1
     },
     {
@@ -2223,15 +2387,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:33Z",
+      "checked_at": "2026-12-21T04:02:22Z",
       "entries": 1
     },
     {
       "url": "https://www.artic.edu/visit/visitor-policies",
-      "outcome": "ok",
-      "status": 200,
+      "outcome": "blocked-bot-wall",
+      "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:53Z",
+      "checked_at": "2026-12-21T04:00:33Z",
       "entries": 1
     },
     {
@@ -2239,7 +2403,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:30Z",
+      "checked_at": "2026-12-21T04:01:22Z",
       "entries": 1
     },
     {
@@ -2247,7 +2411,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:39Z",
+      "checked_at": "2026-12-21T04:01:27Z",
       "entries": 1
     },
     {
@@ -2255,7 +2419,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:02Z",
+      "checked_at": "2026-12-21T04:02:46Z",
       "entries": 1
     },
     {
@@ -2263,7 +2427,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:51Z",
+      "checked_at": "2026-12-21T04:00:29Z",
       "entries": 1
     },
     {
@@ -2271,7 +2435,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:43Z",
+      "checked_at": "2026-12-21T04:00:02Z",
       "entries": 1
     },
     {
@@ -2279,15 +2443,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:46Z",
+      "checked_at": "2026-12-21T04:00:23Z",
       "entries": 1
     },
     {
       "url": "https://www.azcourts.gov/Portals/0/201/Press%20Releases/2026/News%20Release%20-%20New%20Rules%20for%20Phones%20and%20Recording%20in%20Arizona%20Courts%2012.04.26.pdf",
-      "outcome": "blocked-bot-wall",
-      "status": 403,
+      "outcome": "ok",
+      "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:20Z",
+      "checked_at": "2026-12-21T04:03:09Z",
       "entries": 1
     },
     {
@@ -2295,7 +2459,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:18Z",
+      "checked_at": "2026-12-21T04:01:00Z",
       "entries": 1
     },
     {
@@ -2303,7 +2467,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:10Z",
+      "checked_at": "2026-12-21T04:02:03Z",
       "entries": 1
     },
     {
@@ -2311,7 +2475,31 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:26Z",
+      "checked_at": "2026-12-21T03:59:40Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.barnsley.gov.uk/media/hoan2vxi/foi6206-delivery-robots.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:37Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.bart.gov/about/business/permits/photopermits",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:47Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.bartshealth.nhs.uk/news/filming-and-photography-at-our-hospitals-8372/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:49Z",
       "entries": 1
     },
     {
@@ -2319,7 +2507,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:41Z",
+      "checked_at": "2026-12-21T04:01:29Z",
       "entries": 1
     },
     {
@@ -2327,7 +2515,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:16Z",
+      "checked_at": "2026-12-21T03:59:31Z",
       "entries": 1
     },
     {
@@ -2335,15 +2523,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:40Z",
+      "checked_at": "2026-12-21T04:00:19Z",
       "entries": 1
     },
     {
       "url": "https://www.berliner-philharmoniker.de/en/terms-of-use/",
-      "outcome": "ok",
-      "status": 200,
+      "outcome": "blocked-bot-wall",
+      "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:06:27Z",
+      "checked_at": "2026-12-21T04:01:19Z",
       "entries": 1
     },
     {
@@ -2351,15 +2539,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:29Z",
+      "checked_at": "2026-12-21T04:02:20Z",
       "entries": 1
     },
     {
       "url": "https://www.bmy.com.cn/jingtai/bmyweb/ticketing.html",
-      "outcome": "ok",
-      "status": 200,
-      "error": null,
-      "checked_at": "2026-12-16T04:08:27Z",
+      "outcome": "timeout",
+      "status": null,
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "checked_at": "2026-12-21T04:04:08Z",
       "entries": 1
     },
     {
@@ -2367,7 +2555,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:06:54Z",
+      "checked_at": "2026-12-21T04:01:44Z",
       "entries": 1
     },
     {
@@ -2375,7 +2563,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:17Z",
+      "checked_at": "2026-12-21T03:59:33Z",
       "entries": 1
     },
     {
@@ -2383,7 +2571,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:30Z",
+      "checked_at": "2026-12-21T04:00:05Z",
       "entries": 1
     },
     {
@@ -2391,7 +2579,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:06:37Z",
+      "checked_at": "2026-12-21T04:01:27Z",
       "entries": 1
     },
     {
@@ -2399,7 +2587,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:26Z",
+      "checked_at": "2026-12-21T04:02:17Z",
       "entries": 1
     },
     {
@@ -2407,7 +2595,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:00Z",
+      "checked_at": "2026-12-21T04:01:54Z",
       "entries": 1
     },
     {
@@ -2415,7 +2603,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:21Z",
+      "checked_at": "2026-12-21T03:59:56Z",
       "entries": 1
     },
     {
@@ -2423,23 +2611,23 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:32Z",
+      "checked_at": "2026-12-21T04:00:18Z",
       "entries": 1
     },
     {
       "url": "https://www.caac.gov.cn/XXGK/XXGK/FLFG/202401/t20240115_222642.html",
-      "outcome": "ok",
-      "status": 200,
-      "error": null,
-      "checked_at": "2026-12-16T04:06:48Z",
+      "outcome": "timeout",
+      "status": null,
+      "error": "ETIMEDOUT",
+      "checked_at": "2026-12-21T04:01:44Z",
       "entries": 4
     },
     {
       "url": "https://www.caac.gov.cn/ZWFWQJD/ZCJD/202604/t20260421_230620.html",
-      "outcome": "ok",
-      "status": 200,
+      "outcome": "dead",
+      "status": 404,
       "error": null,
-      "checked_at": "2026-12-16T04:08:26Z",
+      "checked_at": "2026-12-21T04:05:51Z",
       "entries": 1
     },
     {
@@ -2447,7 +2635,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:19Z",
+      "checked_at": "2026-12-21T03:59:54Z",
       "entries": 1
     },
     {
@@ -2455,7 +2643,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:10Z",
+      "checked_at": "2026-12-21T03:59:50Z",
       "entries": 6
     },
     {
@@ -2463,7 +2651,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:24Z",
+      "checked_at": "2026-12-21T04:02:16Z",
       "entries": 1
     },
     {
@@ -2471,7 +2659,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:13Z",
+      "checked_at": "2026-12-21T03:59:52Z",
       "entries": 6
     },
     {
@@ -2479,7 +2667,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:35Z",
+      "checked_at": "2026-12-21T04:01:24Z",
       "entries": 1
     },
     {
@@ -2487,7 +2675,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:21Z",
+      "checked_at": "2026-12-21T03:59:36Z",
       "entries": 1
     },
     {
@@ -2495,7 +2683,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:27Z",
+      "checked_at": "2026-12-21T04:03:24Z",
       "entries": 1
     },
     {
@@ -2503,7 +2691,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:17Z",
+      "checked_at": "2026-12-21T04:03:07Z",
       "entries": 1
     },
     {
@@ -2511,15 +2699,15 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:28Z",
+      "checked_at": "2026-12-21T04:00:24Z",
       "entries": 1
     },
     {
       "url": "https://www.casa.gov.au/knowyourdrone/drone-rules",
-      "outcome": "timeout",
-      "status": null,
-      "error": "TimeoutError",
-      "checked_at": "2026-12-16T04:07:45Z",
+      "outcome": "blocked-bot-wall",
+      "status": 403,
+      "error": null,
+      "checked_at": "2026-12-21T04:02:18Z",
       "entries": 1
     },
     {
@@ -2527,7 +2715,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:18Z",
+      "checked_at": "2026-12-21T03:59:34Z",
       "entries": 1
     },
     {
@@ -2535,7 +2723,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:16Z",
+      "checked_at": "2026-12-21T04:03:06Z",
       "entries": 1
     },
     {
@@ -2543,7 +2731,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:17Z",
+      "checked_at": "2026-12-21T04:03:07Z",
       "entries": 1
     },
     {
@@ -2551,7 +2739,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:51Z",
+      "checked_at": "2026-12-21T04:02:33Z",
       "entries": 1
     },
     {
@@ -2559,7 +2747,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:16Z",
+      "checked_at": "2026-12-21T04:03:05Z",
       "entries": 1
     },
     {
@@ -2567,7 +2755,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:34Z",
+      "checked_at": "2026-12-21T04:01:24Z",
       "entries": 1
     },
     {
@@ -2575,7 +2763,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:38Z",
+      "checked_at": "2026-12-21T04:03:34Z",
       "entries": 1
     },
     {
@@ -2583,7 +2771,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:55Z",
+      "checked_at": "2026-12-21T04:00:33Z",
       "entries": 1
     },
     {
@@ -2591,7 +2779,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:26Z",
+      "checked_at": "2026-12-21T04:03:25Z",
       "entries": 1
     },
     {
@@ -2599,7 +2787,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:00Z",
+      "checked_at": "2026-12-21T03:59:45Z",
       "entries": 1
     },
     {
@@ -2607,7 +2795,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:10Z",
+      "checked_at": "2026-12-21T04:00:46Z",
       "entries": 1
     },
     {
@@ -2615,7 +2803,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:53Z",
+      "checked_at": "2026-12-21T04:01:45Z",
       "entries": 1
     },
     {
@@ -2623,7 +2811,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:27Z",
+      "checked_at": "2026-12-21T04:02:17Z",
       "entries": 1
     },
     {
@@ -2631,7 +2819,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:54Z",
+      "checked_at": "2026-12-21T04:00:31Z",
       "entries": 1
     },
     {
@@ -2639,7 +2827,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:04Z",
+      "checked_at": "2026-12-21T04:02:01Z",
       "entries": 1
     },
     {
@@ -2647,7 +2835,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:27Z",
+      "checked_at": "2026-12-21T04:01:15Z",
       "entries": 1
     },
     {
@@ -2655,7 +2843,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:04Z",
+      "checked_at": "2026-12-21T04:02:49Z",
       "entries": 1
     },
     {
@@ -2663,7 +2851,7 @@
       "outcome": "dead",
       "status": 404,
       "error": null,
-      "checked_at": "2026-12-16T04:10:33Z",
+      "checked_at": "2026-12-21T04:05:53Z",
       "entries": 1
     },
     {
@@ -2671,7 +2859,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:20Z",
+      "checked_at": "2026-12-21T03:59:35Z",
       "entries": 1
     },
     {
@@ -2679,7 +2867,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:32Z",
+      "checked_at": "2026-12-21T04:03:29Z",
       "entries": 1
     },
     {
@@ -2687,7 +2875,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:07:57Z",
+      "checked_at": "2026-12-21T04:02:38Z",
       "entries": 1
     },
     {
@@ -2695,15 +2883,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:40Z",
+      "checked_at": "2026-12-21T04:01:28Z",
       "entries": 1
     },
     {
       "url": "https://www.defcon.org/html/links/dc-photo-policy.html",
       "outcome": "timeout",
       "status": null,
-      "error": "UND_ERR_SOCKET",
-      "checked_at": "2026-12-16T04:07:37Z",
+      "error": "ECONNRESET",
+      "checked_at": "2026-12-21T04:02:24Z",
       "entries": 1
     },
     {
@@ -2711,7 +2899,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:18Z",
+      "checked_at": "2026-12-21T04:01:01Z",
       "entries": 1
     },
     {
@@ -2719,7 +2907,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:34Z",
+      "checked_at": "2026-12-21T04:03:26Z",
       "entries": 1
     },
     {
@@ -2727,7 +2915,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:35Z",
+      "checked_at": "2026-12-21T04:01:25Z",
       "entries": 1
     },
     {
@@ -2735,7 +2923,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:23Z",
+      "checked_at": "2026-12-21T03:59:57Z",
       "entries": 1
     },
     {
@@ -2743,7 +2931,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:20Z",
+      "checked_at": "2026-12-21T03:59:35Z",
       "entries": 1
     },
     {
@@ -2751,7 +2939,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:55Z",
+      "checked_at": "2026-12-21T04:01:49Z",
       "entries": 1
     },
     {
@@ -2759,7 +2947,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:25Z",
+      "checked_at": "2026-12-21T04:00:01Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.ebparks.org/about-us/whats-new/news/enjoy-your-new-drones-just-not-parks-0",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:48Z",
       "entries": 1
     },
     {
@@ -2767,7 +2963,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:09Z",
+      "checked_at": "2026-12-21T04:02:55Z",
       "entries": 1
     },
     {
@@ -2775,7 +2971,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:37Z",
+      "checked_at": "2026-12-21T04:03:34Z",
       "entries": 1
     },
     {
@@ -2783,7 +2979,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:17Z",
+      "checked_at": "2026-12-21T03:59:32Z",
       "entries": 1
     },
     {
@@ -2791,7 +2987,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:29Z",
+      "checked_at": "2026-12-21T04:01:21Z",
       "entries": 1
     },
     {
@@ -2799,7 +2995,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:28Z",
+      "checked_at": "2026-12-21T04:01:18Z",
       "entries": 2
     },
     {
@@ -2807,7 +3003,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:45Z",
+      "checked_at": "2026-12-21T04:01:30Z",
       "entries": 1
     },
     {
@@ -2815,7 +3011,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:22Z",
+      "checked_at": "2026-12-21T03:59:38Z",
       "entries": 1
     },
     {
@@ -2823,7 +3019,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:22Z",
+      "checked_at": "2026-12-21T03:59:38Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.ensembleartsphilly.org/plan-your-visit/guidelines-and-policies",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:44Z",
       "entries": 1
     },
     {
@@ -2831,7 +3035,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:27Z",
+      "checked_at": "2026-12-21T04:02:19Z",
       "entries": 1
     },
     {
@@ -2839,7 +3043,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:53Z",
+      "checked_at": "2026-12-21T04:01:45Z",
       "entries": 1
     },
     {
@@ -2847,7 +3051,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:33Z",
+      "checked_at": "2026-12-21T04:01:23Z",
       "entries": 1
     },
     {
@@ -2855,7 +3059,7 @@
       "outcome": "ok",
       "status": 202,
       "error": null,
-      "checked_at": "2026-12-16T04:07:12Z",
+      "checked_at": "2026-12-21T04:02:07Z",
       "entries": 1
     },
     {
@@ -2863,7 +3067,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:31Z",
+      "checked_at": "2026-12-21T04:01:23Z",
       "entries": 1
     },
     {
@@ -2871,7 +3075,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:29Z",
+      "checked_at": "2026-12-21T04:01:21Z",
       "entries": 1
     },
     {
@@ -2879,7 +3083,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:28Z",
+      "checked_at": "2026-12-21T04:00:02Z",
       "entries": 1
     },
     {
@@ -2887,7 +3091,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:26Z",
+      "checked_at": "2026-12-21T04:00:00Z",
       "entries": 1
     },
     {
@@ -2895,7 +3099,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:07Z",
+      "checked_at": "2026-12-21T04:02:02Z",
       "entries": 1
     },
     {
@@ -2903,7 +3107,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:18Z",
+      "checked_at": "2026-12-21T04:02:13Z",
       "entries": 1
     },
     {
@@ -2911,7 +3115,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:06:40Z",
+      "checked_at": "2026-12-21T04:01:28Z",
       "entries": 1
     },
     {
@@ -2919,7 +3123,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:42Z",
+      "checked_at": "2026-12-21T04:01:29Z",
       "entries": 1
     },
     {
@@ -2927,7 +3131,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:16Z",
+      "checked_at": "2026-12-21T03:59:28Z",
       "entries": 1
     },
     {
@@ -2935,7 +3139,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:07Z",
+      "checked_at": "2026-12-21T04:02:02Z",
       "entries": 1
     },
     {
@@ -2943,7 +3147,23 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:20Z",
+      "checked_at": "2026-12-21T03:59:36Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.flysanjose.com/business/sjc-general-aviation/drone",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:47Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.flysfo.com/media/filming-at-sfo",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:50Z",
       "entries": 1
     },
     {
@@ -2951,7 +3171,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:13Z",
+      "checked_at": "2026-12-21T04:03:01Z",
       "entries": 1
     },
     {
@@ -2959,7 +3179,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:03Z",
+      "checked_at": "2026-12-21T04:01:58Z",
       "entries": 1
     },
     {
@@ -2967,7 +3187,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:55Z",
+      "checked_at": "2026-12-21T04:02:35Z",
       "entries": 1
     },
     {
@@ -2975,7 +3195,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:59Z",
+      "checked_at": "2026-12-21T04:02:38Z",
       "entries": 1
     },
     {
@@ -2983,7 +3203,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:02Z",
+      "checked_at": "2026-12-21T04:02:40Z",
       "entries": 1
     },
     {
@@ -2991,7 +3211,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:06Z",
+      "checked_at": "2026-12-21T04:02:00Z",
       "entries": 1
     },
     {
@@ -2999,7 +3219,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:07Z",
+      "checked_at": "2026-12-21T04:02:45Z",
       "entries": 1
     },
     {
@@ -3007,7 +3227,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:02Z",
+      "checked_at": "2026-12-21T03:59:49Z",
       "entries": 1
     },
     {
@@ -3015,7 +3235,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:07Z",
+      "checked_at": "2026-12-21T04:00:44Z",
       "entries": 1
     },
     {
@@ -3023,7 +3243,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:51Z",
+      "checked_at": "2026-12-21T04:00:29Z",
       "entries": 1
     },
     {
@@ -3031,7 +3251,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:35Z",
+      "checked_at": "2026-12-21T04:03:30Z",
       "entries": 1
     },
     {
@@ -3039,31 +3259,32 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:13Z",
+      "checked_at": "2026-12-21T04:03:01Z",
       "entries": 1
     },
     {
       "url": "https://www.gencourt.state.nh.us/rsa/html/XXI/259/259-75-a.htm",
-      "outcome": "blocked-bot-wall",
-      "status": 403,
+      "outcome": "redirect",
+      "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:41Z",
+      "checked_at": "2026-12-21T03:59:43Z",
+      "final_url": "https://gc.nh.gov/rsa/html/XXI/259/259-75-a.htm",
       "entries": 1
     },
     {
       "url": "https://www.gesetze-im-internet.de/bthauso_2025/__5.html",
-      "outcome": "ok",
-      "status": 200,
-      "error": null,
-      "checked_at": "2026-12-16T04:08:00Z",
+      "outcome": "timeout",
+      "status": null,
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "checked_at": "2026-12-21T04:03:25Z",
       "entries": 1
     },
     {
       "url": "https://www.gesetze-im-internet.de/luftvo_2015/__21h.html",
-      "outcome": "ok",
-      "status": 200,
-      "error": null,
-      "checked_at": "2026-12-16T04:06:41Z",
+      "outcome": "timeout",
+      "status": null,
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "checked_at": "2026-12-21T04:02:11Z",
       "entries": 1
     },
     {
@@ -3071,7 +3292,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:41Z",
+      "checked_at": "2026-12-21T04:00:19Z",
       "entries": 1
     },
     {
@@ -3079,7 +3300,7 @@
       "outcome": "redirect",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:03Z",
+      "checked_at": "2026-12-21T04:00:42Z",
       "final_url": "https://www.ghibli-museum.jp/en/accessibility/",
       "entries": 1
     },
@@ -3088,7 +3309,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:14Z",
+      "checked_at": "2026-12-21T04:02:09Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.glenstone.org/visit/guides/photography-policy",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:47Z",
       "entries": 1
     },
     {
@@ -3096,7 +3325,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:54Z",
+      "checked_at": "2026-12-21T04:01:46Z",
       "entries": 1
     },
     {
@@ -3104,7 +3333,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:14Z",
+      "checked_at": "2026-12-21T04:03:03Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&s=F0EE78B37A76D079&sms=78D644F2755ACCAA",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:40Z",
       "entries": 1
     },
     {
@@ -3112,7 +3349,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:15Z",
+      "checked_at": "2026-12-21T03:59:29Z",
       "entries": 1
     },
     {
@@ -3120,7 +3357,23 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:42Z",
+      "checked_at": "2026-12-21T04:01:29Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.grandtheatre.co.uk/terms-conditions-of-sale/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:47Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.guanshan.gov.tw/news/detail/3667",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:46Z",
       "entries": 1
     },
     {
@@ -3128,7 +3381,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:37Z",
+      "checked_at": "2026-12-21T04:00:15Z",
       "entries": 1
     },
     {
@@ -3136,7 +3389,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:45Z",
+      "checked_at": "2026-12-21T04:00:22Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.guysandstthomas.nhs.uk/news/filming-and-photography-guidance",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:49Z",
       "entries": 1
     },
     {
@@ -3144,7 +3405,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:53Z",
+      "checked_at": "2026-12-21T04:02:35Z",
       "entries": 1
     },
     {
@@ -3152,7 +3413,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:15Z",
+      "checked_at": "2026-12-21T04:02:11Z",
       "entries": 1
     },
     {
@@ -3160,7 +3421,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:57Z",
+      "checked_at": "2026-12-21T04:01:51Z",
       "entries": 2
     },
     {
@@ -3168,7 +3429,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:30Z",
+      "checked_at": "2026-12-21T04:03:27Z",
       "entries": 1
     },
     {
@@ -3176,7 +3437,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:15Z",
+      "checked_at": "2026-12-21T04:00:59Z",
       "entries": 1
     },
     {
@@ -3184,7 +3445,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:32Z",
+      "checked_at": "2026-12-21T04:00:08Z",
       "entries": 2
     },
     {
@@ -3192,7 +3453,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:29Z",
+      "checked_at": "2026-12-21T04:03:26Z",
       "entries": 1
     },
     {
@@ -3200,7 +3461,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:30Z",
+      "checked_at": "2026-12-21T04:02:20Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.hobokennj.gov/news/delivery-robots",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:37Z",
       "entries": 1
     },
     {
@@ -3208,7 +3477,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:32Z",
+      "checked_at": "2026-12-21T04:03:29Z",
       "entries": 1
     },
     {
@@ -3216,7 +3485,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:46Z",
+      "checked_at": "2026-12-21T04:01:33Z",
       "entries": 1
     },
     {
@@ -3224,7 +3493,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:02Z",
+      "checked_at": "2026-12-21T04:00:42Z",
       "entries": 1
     },
     {
@@ -3232,7 +3501,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:15Z",
+      "checked_at": "2026-12-21T04:03:04Z",
       "entries": 1
     },
     {
@@ -3240,7 +3509,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:12Z",
+      "checked_at": "2026-12-21T04:03:00Z",
       "entries": 1
     },
     {
@@ -3248,7 +3517,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:56Z",
+      "checked_at": "2026-12-21T04:00:34Z",
       "entries": 1
     },
     {
@@ -3256,7 +3525,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:16Z",
+      "checked_at": "2026-12-21T04:03:05Z",
       "entries": 1
     },
     {
@@ -3264,7 +3533,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:05Z",
+      "checked_at": "2026-12-21T04:00:43Z",
       "entries": 1
     },
     {
@@ -3272,7 +3541,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:08Z",
+      "checked_at": "2026-12-21T04:02:56Z",
       "entries": 1
     },
     {
@@ -3280,7 +3549,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:09Z",
+      "checked_at": "2026-12-21T04:02:56Z",
       "entries": 1
     },
     {
@@ -3288,7 +3557,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:04Z",
+      "checked_at": "2026-12-21T04:00:43Z",
       "entries": 1
     },
     {
@@ -3296,7 +3565,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:53Z",
+      "checked_at": "2026-12-21T04:00:30Z",
       "entries": 1
     },
     {
@@ -3304,7 +3573,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:58Z",
+      "checked_at": "2026-12-21T04:01:31Z",
       "entries": 1
     },
     {
@@ -3312,7 +3581,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:01Z",
+      "checked_at": "2026-12-21T04:01:33Z",
       "entries": 1
     },
     {
@@ -3320,7 +3589,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:59Z",
+      "checked_at": "2026-12-21T04:01:32Z",
       "entries": 1
     },
     {
@@ -3328,7 +3597,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:17Z",
+      "checked_at": "2026-12-21T03:59:31Z",
       "entries": 1
     },
     {
@@ -3336,7 +3605,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:26Z",
+      "checked_at": "2026-12-21T04:01:12Z",
       "entries": 1
     },
     {
@@ -3344,7 +3613,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:41Z",
+      "checked_at": "2026-12-21T04:01:28Z",
       "entries": 1
     },
     {
@@ -3352,7 +3621,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:37Z",
+      "checked_at": "2026-12-21T04:01:25Z",
       "entries": 1
     },
     {
@@ -3360,7 +3629,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:37Z",
+      "checked_at": "2026-12-21T04:01:26Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.kch.nhs.uk/news/filming-and-photography/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:50Z",
       "entries": 1
     },
     {
@@ -3368,7 +3645,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:36Z",
+      "checked_at": "2026-12-21T04:03:32Z",
       "entries": 1
     },
     {
@@ -3376,7 +3653,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:07Z",
+      "checked_at": "2026-12-21T03:59:50Z",
       "entries": 1
     },
     {
@@ -3384,7 +3661,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:06Z",
+      "checked_at": "2026-12-21T03:59:49Z",
       "entries": 1
     },
     {
@@ -3392,7 +3669,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:30Z",
+      "checked_at": "2026-12-21T04:01:21Z",
       "entries": 1
     },
     {
@@ -3400,7 +3677,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:13Z",
+      "checked_at": "2026-12-21T04:03:00Z",
       "entries": 1
     },
     {
@@ -3408,7 +3685,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:39Z",
+      "checked_at": "2026-12-21T04:00:19Z",
       "entries": 1
     },
     {
@@ -3416,7 +3693,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:46Z",
+      "checked_at": "2026-12-21T04:00:25Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.klnn.klcg.gov.tw/tw/klnn/848-325294.html",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:45Z",
       "entries": 1
     },
     {
@@ -3424,7 +3709,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:14Z",
+      "checked_at": "2026-12-21T04:02:10Z",
       "entries": 1
     },
     {
@@ -3432,7 +3717,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:56Z",
+      "checked_at": "2026-12-21T04:01:48Z",
       "entries": 1
     },
     {
@@ -3440,7 +3725,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:20Z",
+      "checked_at": "2026-12-21T03:59:35Z",
       "entries": 1
     },
     {
@@ -3448,7 +3733,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:04Z",
+      "checked_at": "2026-12-21T03:59:48Z",
       "entries": 1
     },
     {
@@ -3456,7 +3741,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:48Z",
+      "checked_at": "2026-12-21T04:02:30Z",
       "entries": 1
     },
     {
@@ -3464,7 +3749,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:13Z",
+      "checked_at": "2026-12-21T04:00:51Z",
       "entries": 1
     },
     {
@@ -3472,15 +3757,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:42Z",
+      "checked_at": "2026-12-21T04:00:20Z",
       "entries": 1
     },
     {
       "url": "https://www.leg.state.nv.us/NRS/NRS-493.html",
-      "outcome": "blocked-bot-wall",
-      "status": 403,
+      "outcome": "ok",
+      "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:10Z",
+      "checked_at": "2026-12-21T04:02:04Z",
       "entries": 1
     },
     {
@@ -3488,7 +3773,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:30Z",
+      "checked_at": "2026-12-21T03:59:41Z",
       "entries": 1
     },
     {
@@ -3496,7 +3781,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:28Z",
+      "checked_at": "2026-12-21T03:59:41Z",
       "entries": 1
     },
     {
@@ -3504,7 +3789,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:20Z",
+      "checked_at": "2026-12-21T04:02:12Z",
       "entries": 98
     },
     {
@@ -3512,7 +3797,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:01Z",
+      "checked_at": "2026-12-21T04:01:53Z",
       "entries": 1
     },
     {
@@ -3520,7 +3805,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:15Z",
+      "checked_at": "2026-12-21T04:03:04Z",
       "entries": 1
     },
     {
@@ -3528,7 +3813,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:33Z",
+      "checked_at": "2026-12-21T04:03:29Z",
       "entries": 1
     },
     {
@@ -3536,7 +3821,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:15Z",
+      "checked_at": "2026-12-21T03:59:31Z",
       "entries": 1
     },
     {
@@ -3544,7 +3829,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:49Z",
+      "checked_at": "2026-12-21T04:01:40Z",
       "entries": 1
     },
     {
@@ -3552,7 +3837,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:35Z",
+      "checked_at": "2026-12-21T04:03:32Z",
       "entries": 1
     },
     {
@@ -3560,7 +3845,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:00Z",
+      "checked_at": "2026-12-21T04:01:54Z",
       "entries": 1
     },
     {
@@ -3568,7 +3853,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:14Z",
+      "checked_at": "2026-12-21T04:00:53Z",
       "entries": 1
     },
     {
@@ -3576,7 +3861,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:20Z",
+      "checked_at": "2026-12-21T03:59:56Z",
       "entries": 1
     },
     {
@@ -3584,7 +3869,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:58Z",
+      "checked_at": "2026-12-21T04:00:37Z",
       "entries": 1
     },
     {
@@ -3592,7 +3877,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:33Z",
+      "checked_at": "2026-12-21T04:01:24Z",
       "entries": 1
     },
     {
@@ -3600,7 +3885,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:43Z",
+      "checked_at": "2026-12-21T04:01:29Z",
       "entries": 1
     },
     {
@@ -3608,7 +3893,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:25Z",
+      "checked_at": "2026-12-21T03:59:39Z",
       "entries": 1
     },
     {
@@ -3616,7 +3901,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:30Z",
+      "checked_at": "2026-12-21T04:01:22Z",
       "entries": 1
     },
     {
@@ -3624,7 +3909,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:07:18Z",
+      "checked_at": "2026-12-21T04:02:07Z",
       "entries": 1
     },
     {
@@ -3632,15 +3917,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:45Z",
+      "checked_at": "2026-12-21T04:02:27Z",
       "entries": 1
     },
     {
       "url": "https://www.manutd.com/en/club/visit-old-trafford/prohibited-items-at-old-trafford",
-      "outcome": "ok",
-      "status": 200,
+      "outcome": "blocked-bot-wall",
+      "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:06:14Z",
+      "checked_at": "2026-12-21T04:00:56Z",
       "entries": 1
     },
     {
@@ -3648,7 +3933,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:19Z",
+      "checked_at": "2026-12-21T04:02:13Z",
       "entries": 1
     },
     {
@@ -3656,7 +3941,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:34Z",
+      "checked_at": "2026-12-21T04:01:24Z",
       "entries": 1
     },
     {
@@ -3664,7 +3949,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:40Z",
+      "checked_at": "2026-12-21T04:01:27Z",
       "entries": 1
     },
     {
@@ -3672,7 +3957,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:14Z",
+      "checked_at": "2026-12-21T03:59:28Z",
       "entries": 1
     },
     {
@@ -3680,7 +3965,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:47Z",
+      "checked_at": "2026-12-21T04:00:25Z",
       "entries": 1
     },
     {
@@ -3688,7 +3973,7 @@
       "outcome": "blocked-bot-wall",
       "status": 429,
       "error": null,
-      "checked_at": "2026-12-16T04:05:53Z",
+      "checked_at": "2026-12-21T04:00:32Z",
       "entries": 1
     },
     {
@@ -3696,7 +3981,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:42Z",
+      "checked_at": "2026-12-21T04:00:19Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.miamidade.gov/apps/BOCC/GovAction/download/2026/261932.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:37Z",
       "entries": 1
     },
     {
@@ -3704,7 +3997,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:26Z",
+      "checked_at": "2026-12-21T04:01:08Z",
       "entries": 1
     },
     {
@@ -3712,7 +4005,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:27Z",
+      "checked_at": "2026-12-21T04:01:10Z",
       "entries": 1
     },
     {
@@ -3720,7 +4013,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:43Z",
+      "checked_at": "2026-12-21T04:01:23Z",
       "entries": 1
     },
     {
@@ -3728,7 +4021,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:28Z",
+      "checked_at": "2026-12-21T04:01:11Z",
       "entries": 1
     },
     {
@@ -3736,7 +4029,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:32Z",
+      "checked_at": "2026-12-21T04:01:14Z",
       "entries": 1
     },
     {
@@ -3744,7 +4037,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:17Z",
+      "checked_at": "2026-12-21T04:01:02Z",
       "entries": 1
     },
     {
@@ -3752,7 +4045,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:31Z",
+      "checked_at": "2026-12-21T04:01:13Z",
       "entries": 1
     },
     {
@@ -3760,7 +4053,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:18Z",
+      "checked_at": "2026-12-21T04:01:02Z",
       "entries": 1
     },
     {
@@ -3768,7 +4061,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:22Z",
+      "checked_at": "2026-12-21T04:01:04Z",
       "entries": 1
     },
     {
@@ -3776,7 +4069,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:35Z",
+      "checked_at": "2026-12-21T04:01:16Z",
       "entries": 1
     },
     {
@@ -3784,7 +4077,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:29Z",
+      "checked_at": "2026-12-21T04:01:11Z",
       "entries": 1
     },
     {
@@ -3792,7 +4085,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:41Z",
+      "checked_at": "2026-12-21T04:01:20Z",
       "entries": 1
     },
     {
@@ -3800,7 +4093,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:21Z",
+      "checked_at": "2026-12-21T04:01:04Z",
       "entries": 1
     },
     {
@@ -3808,7 +4101,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:40Z",
+      "checked_at": "2026-12-21T04:01:20Z",
       "entries": 1
     },
     {
@@ -3816,7 +4109,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:19Z",
+      "checked_at": "2026-12-21T04:01:03Z",
       "entries": 1
     },
     {
@@ -3824,7 +4117,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:24Z",
+      "checked_at": "2026-12-21T04:01:07Z",
       "entries": 1
     },
     {
@@ -3832,7 +4125,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:39Z",
+      "checked_at": "2026-12-21T04:01:19Z",
       "entries": 1
     },
     {
@@ -3840,7 +4133,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:42Z",
+      "checked_at": "2026-12-21T04:01:22Z",
       "entries": 1
     },
     {
@@ -3848,7 +4141,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:34Z",
+      "checked_at": "2026-12-21T04:01:14Z",
       "entries": 1
     },
     {
@@ -3856,7 +4149,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:15Z",
+      "checked_at": "2026-12-21T04:01:00Z",
       "entries": 1
     },
     {
@@ -3864,7 +4157,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:30Z",
+      "checked_at": "2026-12-21T04:01:12Z",
       "entries": 1
     },
     {
@@ -3872,7 +4165,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:24Z",
+      "checked_at": "2026-12-21T04:01:05Z",
       "entries": 1
     },
     {
@@ -3880,7 +4173,7 @@
       "outcome": "redirect",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:37Z",
+      "checked_at": "2026-12-21T04:01:17Z",
       "final_url": "https://www.mlb.com/tigers/ballpark/guide",
       "entries": 1
     },
@@ -3889,7 +4182,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:38Z",
+      "checked_at": "2026-12-21T04:01:18Z",
       "entries": 1
     },
     {
@@ -3897,7 +4190,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:42Z",
+      "checked_at": "2026-12-21T04:01:23Z",
       "entries": 1
     },
     {
@@ -3905,7 +4198,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:16Z",
+      "checked_at": "2026-12-21T04:01:01Z",
       "entries": 1
     },
     {
@@ -3913,7 +4206,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:07Z",
+      "checked_at": "2026-12-21T03:59:49Z",
       "entries": 1
     },
     {
@@ -3921,7 +4214,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:09Z",
+      "checked_at": "2026-12-21T03:59:49Z",
       "entries": 8
     },
     {
@@ -3929,7 +4222,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:09Z",
+      "checked_at": "2026-12-21T04:00:45Z",
       "entries": 1
     },
     {
@@ -3937,7 +4230,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:54Z",
+      "checked_at": "2026-12-21T04:00:32Z",
       "entries": 1
     },
     {
@@ -3945,7 +4238,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:52Z",
+      "checked_at": "2026-12-21T04:00:29Z",
       "entries": 1
     },
     {
@@ -3953,7 +4246,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:50Z",
+      "checked_at": "2026-12-21T04:01:41Z",
       "entries": 1
     },
     {
@@ -3961,7 +4254,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:20Z",
+      "checked_at": "2026-12-21T04:01:04Z",
       "entries": 1
     },
     {
@@ -3969,7 +4262,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:06Z",
+      "checked_at": "2026-12-21T04:00:44Z",
       "entries": 1
     },
     {
@@ -3977,15 +4270,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:07Z",
+      "checked_at": "2026-12-21T04:00:44Z",
       "entries": 1
     },
     {
       "url": "https://www.mta.info/doing-business-with-us/filming",
-      "outcome": "blocked-bot-wall",
-      "status": 403,
+      "outcome": "ok",
+      "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:35Z",
+      "checked_at": "2026-12-21T04:03:29Z",
       "entries": 1
     },
     {
@@ -3993,15 +4286,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:20Z",
+      "checked_at": "2026-12-21T04:03:10Z",
       "entries": 1
     },
     {
       "url": "https://www.musee-orsay.fr/sites/default/files/2025-12/2brochure%20Re%CC%80glement%20visite%20O-O%202021%20AN_0.pdf",
-      "outcome": "ok",
-      "status": 200,
+      "outcome": "blocked-bot-wall",
+      "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:55Z",
+      "checked_at": "2026-12-21T04:00:35Z",
       "entries": 1
     },
     {
@@ -4009,7 +4302,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:21Z",
+      "checked_at": "2026-12-21T03:59:42Z",
       "entries": 2
     },
     {
@@ -4017,7 +4310,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:37Z",
+      "checked_at": "2026-12-21T04:00:13Z",
       "entries": 1
     },
     {
@@ -4025,7 +4318,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:52Z",
+      "checked_at": "2026-12-21T04:00:30Z",
       "entries": 1
     },
     {
@@ -4033,7 +4326,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:02Z",
+      "checked_at": "2026-12-21T04:00:41Z",
       "entries": 1
     },
     {
@@ -4041,7 +4334,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:06:23Z",
+      "checked_at": "2026-12-21T04:01:06Z",
       "entries": 1
     },
     {
@@ -4049,7 +4342,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:29Z",
+      "checked_at": "2026-12-21T04:00:03Z",
       "entries": 1
     },
     {
@@ -4057,7 +4350,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:51Z",
+      "checked_at": "2026-12-21T04:00:28Z",
       "entries": 1
     },
     {
@@ -4065,7 +4358,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:22Z",
+      "checked_at": "2026-12-21T03:59:57Z",
       "entries": 1
     },
     {
@@ -4073,7 +4366,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:22Z",
+      "checked_at": "2026-12-21T03:59:38Z",
       "entries": 1
     },
     {
@@ -4081,7 +4374,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:11Z",
+      "checked_at": "2026-12-21T04:02:58Z",
       "entries": 1
     },
     {
@@ -4089,7 +4382,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:25Z",
+      "checked_at": "2026-12-21T03:59:58Z",
       "entries": 1
     },
     {
@@ -4097,7 +4390,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:23Z",
+      "checked_at": "2026-12-21T04:03:12Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.networkrail.co.uk/who-we-are/railway-enthusiasts/guidelines-for-taking-photos-at-stations/",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:48Z",
       "entries": 1
     },
     {
@@ -4105,7 +4406,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:53Z",
+      "checked_at": "2026-12-21T04:00:31Z",
       "entries": 1
     },
     {
@@ -4113,7 +4414,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:45Z",
+      "checked_at": "2026-12-21T04:00:22Z",
       "entries": 1
     },
     {
@@ -4121,7 +4422,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:30Z",
+      "checked_at": "2026-12-21T04:00:05Z",
       "entries": 1
     },
     {
@@ -4129,7 +4430,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:21Z",
+      "checked_at": "2026-12-21T03:59:38Z",
       "entries": 2
     },
     {
@@ -4137,7 +4438,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:42Z",
+      "checked_at": "2026-12-21T04:00:20Z",
       "entries": 1
     },
     {
@@ -4145,7 +4446,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:21Z",
+      "checked_at": "2026-12-21T03:59:37Z",
       "entries": 1
     },
     {
@@ -4153,7 +4454,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:21Z",
+      "checked_at": "2026-12-21T03:59:37Z",
       "entries": 1
     },
     {
@@ -4161,7 +4462,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:21Z",
+      "checked_at": "2026-12-21T03:59:37Z",
       "entries": 1
     },
     {
@@ -4169,7 +4470,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:34Z",
+      "checked_at": "2026-12-21T04:01:24Z",
       "entries": 1
     },
     {
@@ -4177,15 +4478,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:20Z",
+      "checked_at": "2026-12-21T04:01:03Z",
       "entries": 1
     },
     {
       "url": "https://www.nycgovparks.org/rules/section-1-04",
-      "outcome": "ok",
-      "status": 202,
+      "outcome": "blocked-bot-wall",
+      "status": 405,
       "error": null,
-      "checked_at": "2026-12-16T04:07:24Z",
+      "checked_at": "2026-12-21T04:02:18Z",
       "entries": 1
     },
     {
@@ -4193,15 +4494,40 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:15Z",
+      "checked_at": "2026-12-21T03:59:30Z",
       "entries": 1
+    },
+    {
+      "url": "https://www.nyp.org/patients-visitors/patient-protocol",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:49Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/local_rules/2026-01-02%20-%20EDNY%20and%20SDNY%20Joint%20Local%20Rules%20As%20Amended.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:49Z",
+      "entries": 2
     },
     {
       "url": "https://www.nytimes.com/2026/08/18/technology/ice-meta-smart-glasses.html",
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:17Z",
+      "checked_at": "2026-12-21T03:59:31Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.oaklandairport.com/wp-content/uploads/2024/02/filming_requirements-basic.pdf",
+      "outcome": "redirect",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:47Z",
+      "final_url": "https://www.iflyoak.com/wp-content/uploads/2024/02/filming_requirements-basic.pdf",
       "entries": 1
     },
     {
@@ -4209,7 +4535,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:48Z",
+      "checked_at": "2026-12-21T04:01:34Z",
       "entries": 1
     },
     {
@@ -4217,7 +4543,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:05Z",
+      "checked_at": "2026-12-21T04:02:51Z",
       "entries": 1
     },
     {
@@ -4225,7 +4551,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:39Z",
+      "checked_at": "2026-12-21T04:01:27Z",
       "entries": 1
     },
     {
@@ -4233,7 +4559,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:57Z",
+      "checked_at": "2026-12-21T04:01:51Z",
       "entries": 1
     },
     {
@@ -4241,7 +4567,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:34Z",
+      "checked_at": "2026-12-21T04:00:11Z",
       "entries": 1
     },
     {
@@ -4249,7 +4575,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:12Z",
+      "checked_at": "2026-12-21T04:02:06Z",
       "entries": 1
     },
     {
@@ -4257,7 +4583,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:42Z",
+      "checked_at": "2026-12-21T03:59:43Z",
       "entries": 1
     },
     {
@@ -4265,7 +4591,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:49Z",
+      "checked_at": "2026-12-21T04:01:40Z",
       "entries": 1
     },
     {
@@ -4273,7 +4599,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:40Z",
+      "checked_at": "2026-12-21T04:01:26Z",
       "entries": 1
     },
     {
@@ -4281,7 +4607,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:26Z",
+      "checked_at": "2026-12-21T04:02:17Z",
       "entries": 1
     },
     {
@@ -4289,7 +4615,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:42Z",
+      "checked_at": "2026-12-21T04:01:26Z",
       "entries": 1
     },
     {
@@ -4297,7 +4623,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:30Z",
+      "checked_at": "2026-12-21T04:01:22Z",
       "entries": 1
     },
     {
@@ -4305,7 +4631,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:29Z",
+      "checked_at": "2026-12-21T04:01:21Z",
       "entries": 1
     },
     {
@@ -4313,7 +4639,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:44Z",
+      "checked_at": "2026-12-21T04:01:30Z",
       "entries": 1
     },
     {
@@ -4321,7 +4647,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:27Z",
+      "checked_at": "2026-12-21T04:01:14Z",
       "entries": 1
     },
     {
@@ -4329,7 +4655,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:21Z",
+      "checked_at": "2026-12-21T03:59:56Z",
       "entries": 1
     },
     {
@@ -4337,7 +4663,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:12Z",
+      "checked_at": "2026-12-21T04:00:47Z",
       "entries": 1
     },
     {
@@ -4345,7 +4671,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:07Z",
+      "checked_at": "2026-12-21T04:02:53Z",
       "entries": 1
     },
     {
@@ -4353,7 +4679,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:10Z",
+      "checked_at": "2026-12-21T04:02:58Z",
       "entries": 1
     },
     {
@@ -4361,7 +4687,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:06Z",
+      "checked_at": "2026-12-21T04:02:52Z",
       "entries": 1
     },
     {
@@ -4369,7 +4695,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:07:00Z",
+      "checked_at": "2026-12-21T04:01:54Z",
       "entries": 1
     },
     {
@@ -4377,7 +4703,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:29Z",
+      "checked_at": "2026-12-21T04:01:21Z",
       "entries": 1
     },
     {
@@ -4385,7 +4711,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:24Z",
+      "checked_at": "2026-12-21T03:59:55Z",
       "entries": 1
     },
     {
@@ -4393,7 +4719,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:31Z",
+      "checked_at": "2026-12-21T04:03:29Z",
       "entries": 1
     },
     {
@@ -4401,7 +4727,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:14Z",
+      "checked_at": "2026-12-21T03:59:28Z",
       "entries": 1
     },
     {
@@ -4409,7 +4735,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:25Z",
+      "checked_at": "2026-12-21T03:59:58Z",
       "entries": 1
     },
     {
@@ -4417,7 +4743,7 @@
       "outcome": "dead",
       "status": 404,
       "error": null,
-      "checked_at": "2026-12-16T04:10:33Z",
+      "checked_at": "2026-12-21T04:05:50Z",
       "entries": 1
     },
     {
@@ -4425,7 +4751,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:10Z",
+      "checked_at": "2026-12-21T04:00:47Z",
       "entries": 1
     },
     {
@@ -4433,7 +4759,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:35Z",
+      "checked_at": "2026-12-21T04:01:24Z",
       "entries": 1
     },
     {
@@ -4441,7 +4767,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:33Z",
+      "checked_at": "2026-12-21T04:00:10Z",
       "entries": 1
     },
     {
@@ -4449,7 +4775,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:33Z",
+      "checked_at": "2026-12-21T04:00:08Z",
       "entries": 1
     },
     {
@@ -4457,7 +4783,15 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:08:40Z",
+      "checked_at": "2026-12-21T04:03:36Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.riigiteataja.ee/en/akt/527072026001",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:37Z",
       "entries": 1
     },
     {
@@ -4465,7 +4799,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:20Z",
+      "checked_at": "2026-12-21T03:59:55Z",
       "entries": 1
     },
     {
@@ -4473,7 +4807,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:05Z",
+      "checked_at": "2026-12-21T04:02:50Z",
       "entries": 1
     },
     {
@@ -4481,7 +4815,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:53Z",
+      "checked_at": "2026-12-21T04:00:29Z",
       "entries": 1
     },
     {
@@ -4489,7 +4823,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:45Z",
+      "checked_at": "2026-12-21T04:00:23Z",
       "entries": 1
     },
     {
@@ -4497,7 +4831,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:38Z",
+      "checked_at": "2026-12-21T04:03:34Z",
       "entries": 1
     },
     {
@@ -4505,7 +4839,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:15Z",
+      "checked_at": "2026-12-21T03:59:28Z",
       "entries": 1
     },
     {
@@ -4513,15 +4847,23 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:22Z",
+      "checked_at": "2026-12-21T03:59:38Z",
       "entries": 2
+    },
+    {
+      "url": "https://www.ru.nl/en/about-us/news/radboud-university-clarifies-ban-on-camera-glasses-on-campus",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:40Z",
+      "entries": 1
     },
     {
       "url": "https://www.sanparks.org/travel/plan/useful-information/rules-regulations",
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:06:00Z",
+      "checked_at": "2026-12-21T04:00:38Z",
       "entries": 2
     },
     {
@@ -4529,7 +4871,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:24Z",
+      "checked_at": "2026-12-21T03:59:40Z",
       "entries": 1
     },
     {
@@ -4537,7 +4879,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:55Z",
+      "checked_at": "2026-12-21T04:01:47Z",
       "entries": 1
     },
     {
@@ -4545,7 +4887,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:09Z",
+      "checked_at": "2026-12-21T04:00:45Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.scenic.tycg.gov.tw/News_Content.aspx?n=9476&s=2017000",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:42Z",
       "entries": 1
     },
     {
@@ -4553,7 +4903,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:39Z",
+      "checked_at": "2026-12-21T04:00:18Z",
       "entries": 1
     },
     {
@@ -4561,7 +4911,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:16Z",
+      "checked_at": "2026-12-21T04:01:01Z",
       "entries": 1
     },
     {
@@ -4569,7 +4919,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:38Z",
+      "checked_at": "2026-12-21T04:01:26Z",
       "entries": 1
     },
     {
@@ -4577,7 +4927,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:24Z",
+      "checked_at": "2026-12-21T04:02:16Z",
       "entries": 1
     },
     {
@@ -4585,7 +4935,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:29Z",
+      "checked_at": "2026-12-21T04:01:20Z",
       "entries": 1
     },
     {
@@ -4593,7 +4943,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:41Z",
+      "checked_at": "2026-12-21T03:59:42Z",
       "entries": 1
     },
     {
@@ -4601,7 +4951,15 @@
       "outcome": "dead",
       "status": 404,
       "error": null,
-      "checked_at": "2026-12-16T04:10:28Z",
+      "checked_at": "2026-12-21T04:05:48Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.sfmta.com/filming-photography",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:48Z",
       "entries": 1
     },
     {
@@ -4609,7 +4967,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:36Z",
+      "checked_at": "2026-12-21T04:03:32Z",
       "entries": 1
     },
     {
@@ -4617,7 +4975,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:24Z",
+      "checked_at": "2026-12-21T04:03:12Z",
       "entries": 1
     },
     {
@@ -4625,7 +4983,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:55Z",
+      "checked_at": "2026-12-21T04:01:52Z",
       "entries": 1
     },
     {
@@ -4633,7 +4991,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:25Z",
+      "checked_at": "2026-12-21T04:03:22Z",
       "entries": 1
     },
     {
@@ -4641,7 +4999,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:54Z",
+      "checked_at": "2026-12-21T04:00:32Z",
       "entries": 1
     },
     {
@@ -4649,7 +5007,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:07Z",
+      "checked_at": "2026-12-21T04:02:04Z",
       "entries": 1
     },
     {
@@ -4657,7 +5015,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:07Z",
+      "checked_at": "2026-12-21T04:02:03Z",
       "entries": 1
     },
     {
@@ -4665,7 +5023,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:05Z",
+      "checked_at": "2026-12-21T04:02:01Z",
       "entries": 1
     },
     {
@@ -4673,7 +5031,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:05Z",
+      "checked_at": "2026-12-21T04:02:02Z",
       "entries": 1
     },
     {
@@ -4681,7 +5039,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:06Z",
+      "checked_at": "2026-12-21T04:02:02Z",
       "entries": 1
     },
     {
@@ -4689,7 +5047,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:05Z",
+      "checked_at": "2026-12-21T04:02:02Z",
       "entries": 1
     },
     {
@@ -4697,7 +5055,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:06Z",
+      "checked_at": "2026-12-21T04:02:03Z",
       "entries": 1
     },
     {
@@ -4705,7 +5063,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:06Z",
+      "checked_at": "2026-12-21T04:02:03Z",
       "entries": 1
     },
     {
@@ -4713,7 +5071,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:07Z",
+      "checked_at": "2026-12-21T04:02:04Z",
       "entries": 1
     },
     {
@@ -4721,7 +5079,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:41Z",
+      "checked_at": "2026-12-21T04:00:20Z",
       "entries": 1
     },
     {
@@ -4729,7 +5087,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:51Z",
+      "checked_at": "2026-12-21T04:02:33Z",
       "entries": 1
     },
     {
@@ -4737,7 +5095,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:16Z",
+      "checked_at": "2026-12-21T03:59:30Z",
       "entries": 1
     },
     {
@@ -4745,7 +5103,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:53Z",
+      "checked_at": "2026-12-21T04:01:46Z",
       "entries": 1
     },
     {
@@ -4753,7 +5111,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:00Z",
+      "checked_at": "2026-12-21T04:00:39Z",
       "entries": 29
     },
     {
@@ -4761,7 +5119,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:32Z",
+      "checked_at": "2026-12-21T04:01:23Z",
       "entries": 1
     },
     {
@@ -4769,7 +5127,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:13Z",
+      "checked_at": "2026-12-21T04:02:09Z",
       "entries": 1
     },
     {
@@ -4777,7 +5135,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:44Z",
+      "checked_at": "2026-12-21T04:02:27Z",
       "entries": 1
     },
     {
@@ -4785,7 +5143,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:43Z",
+      "checked_at": "2026-12-21T04:00:18Z",
       "entries": 1
     },
     {
@@ -4793,7 +5151,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:09Z",
+      "checked_at": "2026-12-21T04:02:56Z",
       "entries": 1
     },
     {
@@ -4801,7 +5159,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:07:22Z",
+      "checked_at": "2026-12-21T04:02:16Z",
       "entries": 1
     },
     {
@@ -4809,7 +5167,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:19Z",
+      "checked_at": "2026-12-21T04:01:02Z",
       "entries": 1
     },
     {
@@ -4817,7 +5175,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:42Z",
+      "checked_at": "2026-12-21T04:02:25Z",
       "entries": 1
     },
     {
@@ -4825,7 +5183,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:10Z",
+      "checked_at": "2026-12-21T04:02:57Z",
       "entries": 1
     },
     {
@@ -4833,7 +5191,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:02Z",
+      "checked_at": "2026-12-21T04:01:55Z",
       "entries": 1
     },
     {
@@ -4841,7 +5199,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:06Z",
+      "checked_at": "2026-12-21T04:01:59Z",
       "entries": 1
     },
     {
@@ -4849,7 +5207,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:04Z",
+      "checked_at": "2026-12-21T04:01:57Z",
       "entries": 1
     },
     {
@@ -4857,7 +5215,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:05Z",
+      "checked_at": "2026-12-21T04:01:58Z",
       "entries": 1
     },
     {
@@ -4865,7 +5223,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:06Z",
+      "checked_at": "2026-12-21T04:01:59Z",
       "entries": 1
     },
     {
@@ -4873,7 +5231,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:03Z",
+      "checked_at": "2026-12-21T04:01:56Z",
       "entries": 1
     },
     {
@@ -4881,7 +5239,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:04Z",
+      "checked_at": "2026-12-21T04:01:56Z",
       "entries": 1
     },
     {
@@ -4889,7 +5247,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:01Z",
+      "checked_at": "2026-12-21T04:01:55Z",
       "entries": 1
     },
     {
@@ -4897,7 +5255,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:05Z",
+      "checked_at": "2026-12-21T04:01:58Z",
       "entries": 1
     },
     {
@@ -4905,7 +5263,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:00Z",
+      "checked_at": "2026-12-21T04:01:54Z",
       "entries": 1
     },
     {
@@ -4913,7 +5271,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:06Z",
+      "checked_at": "2026-12-21T04:01:59Z",
       "entries": 1
     },
     {
@@ -4921,7 +5279,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:03Z",
+      "checked_at": "2026-12-21T04:01:56Z",
       "entries": 1
     },
     {
@@ -4929,7 +5287,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:01Z",
+      "checked_at": "2026-12-21T04:01:54Z",
       "entries": 1
     },
     {
@@ -4937,7 +5295,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:04Z",
+      "checked_at": "2026-12-21T04:01:57Z",
       "entries": 1
     },
     {
@@ -4945,7 +5303,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:02Z",
+      "checked_at": "2026-12-21T04:01:55Z",
       "entries": 1
     },
     {
@@ -4953,7 +5311,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:51Z",
+      "checked_at": "2026-12-21T04:01:42Z",
       "entries": 1
     },
     {
@@ -4961,7 +5319,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:27Z",
+      "checked_at": "2026-12-21T04:02:18Z",
       "entries": 1
     },
     {
@@ -4969,7 +5327,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:55Z",
+      "checked_at": "2026-12-21T04:01:47Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.tainan.gov.tw/News_Content.aspx?n=4977&s=8852072",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:43Z",
       "entries": 1
     },
     {
@@ -4977,7 +5343,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:23Z",
+      "checked_at": "2026-12-21T03:59:38Z",
       "entries": 1
     },
     {
@@ -4985,7 +5351,15 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:29Z",
+      "checked_at": "2026-12-21T04:00:04Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.tbkc.gov.tw/Service/TrafficPlan/Drone?id=abd4ffe6-8711-4a43-80bb-87278a13b196",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:43Z",
       "entries": 1
     },
     {
@@ -4993,7 +5367,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:48Z",
+      "checked_at": "2026-12-21T04:01:34Z",
       "entries": 1
     },
     {
@@ -5001,7 +5375,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:38Z",
+      "checked_at": "2026-12-21T04:00:16Z",
       "entries": 1
     },
     {
@@ -5009,7 +5383,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:00Z",
+      "checked_at": "2026-12-21T04:00:38Z",
       "entries": 1
     },
     {
@@ -5017,7 +5391,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:03Z",
+      "checked_at": "2026-12-21T03:59:48Z",
       "entries": 16
     },
     {
@@ -5025,7 +5399,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:40Z",
+      "checked_at": "2026-12-21T04:00:19Z",
       "entries": 1
     },
     {
@@ -5033,7 +5407,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:42Z",
+      "checked_at": "2026-12-21T04:00:20Z",
       "entries": 1
     },
     {
@@ -5041,7 +5415,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:16Z",
+      "checked_at": "2026-12-21T03:59:31Z",
       "entries": 1
     },
     {
@@ -5049,7 +5423,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:00Z",
+      "checked_at": "2026-12-21T04:01:53Z",
       "entries": 2
     },
     {
@@ -5057,7 +5431,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:30Z",
+      "checked_at": "2026-12-21T04:01:21Z",
       "entries": 1
     },
     {
@@ -5065,7 +5439,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:06:04Z",
+      "checked_at": "2026-12-21T04:00:45Z",
       "final_url": "https://www.tivolivredenburg.nl/bezoek/huisregels/",
       "entries": 1
     },
@@ -5074,7 +5448,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:24Z",
+      "checked_at": "2026-12-21T04:03:20Z",
       "entries": 1
     },
     {
@@ -5082,7 +5456,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:46Z",
+      "checked_at": "2026-12-21T04:00:24Z",
       "entries": 1
     },
     {
@@ -5090,7 +5464,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:40Z",
+      "checked_at": "2026-12-21T04:01:27Z",
       "entries": 1
     },
     {
@@ -5098,7 +5472,7 @@
       "outcome": "timeout",
       "status": null,
       "error": "TimeoutError",
-      "checked_at": "2026-12-16T04:08:08Z",
+      "checked_at": "2026-12-21T04:02:55Z",
       "entries": 1
     },
     {
@@ -5106,7 +5480,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:22Z",
+      "checked_at": "2026-12-21T03:59:39Z",
       "entries": 1
     },
     {
@@ -5114,7 +5488,23 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:05:57Z",
+      "checked_at": "2026-12-21T04:00:36Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.traffic.taichung.gov.tw/form/index-1.asp?Parser=2,7,523,52,,,6891",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:42Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.traficom.fi/fi/autoilijat/vinkkeja-liikenteeseen/ajoneuvoluokat",
+      "outcome": "ok",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:36Z",
       "entries": 1
     },
     {
@@ -5122,7 +5512,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:42Z",
+      "checked_at": "2026-12-21T04:01:29Z",
       "entries": 1
     },
     {
@@ -5130,7 +5520,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:43Z",
+      "checked_at": "2026-12-21T04:01:29Z",
       "entries": 1
     },
     {
@@ -5138,7 +5528,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:03Z",
+      "checked_at": "2026-12-21T04:02:48Z",
       "entries": 1
     },
     {
@@ -5146,7 +5536,16 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:38Z",
+      "checked_at": "2026-12-21T04:00:15Z",
+      "entries": 1
+    },
+    {
+      "url": "https://www.ugal.ie/media/registry/exams/policiesprocedures/QA229-Exam-Regulations---May-2026.pdf",
+      "outcome": "redirect",
+      "status": 200,
+      "error": null,
+      "checked_at": "2026-12-21T04:03:46Z",
+      "final_url": "https://www.universityofgalway.ie/media/registry/exams/policiesprocedures/QA229-Exam-Regulations---May-2026.pdf",
       "entries": 1
     },
     {
@@ -5154,7 +5553,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:40Z",
+      "checked_at": "2026-12-21T04:01:28Z",
       "entries": 1
     },
     {
@@ -5162,7 +5561,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:12Z",
+      "checked_at": "2026-12-21T04:02:07Z",
       "entries": 1
     },
     {
@@ -5170,7 +5569,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:07:47Z",
+      "checked_at": "2026-12-21T04:02:29Z",
       "entries": 1
     },
     {
@@ -5178,7 +5577,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:11Z",
+      "checked_at": "2026-12-21T04:00:50Z",
       "entries": 1
     },
     {
@@ -5186,7 +5585,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:47Z",
+      "checked_at": "2026-12-21T04:01:34Z",
       "entries": 1
     },
     {
@@ -5194,7 +5593,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:47Z",
+      "checked_at": "2026-12-21T04:02:29Z",
       "entries": 1
     },
     {
@@ -5202,7 +5601,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:30Z",
+      "checked_at": "2026-12-21T04:00:05Z",
       "entries": 1
     },
     {
@@ -5210,7 +5609,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:21Z",
+      "checked_at": "2026-12-21T03:59:56Z",
       "entries": 1
     },
     {
@@ -5218,7 +5617,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:02Z",
+      "checked_at": "2026-12-21T04:02:00Z",
       "entries": 1
     },
     {
@@ -5226,7 +5625,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:43Z",
+      "checked_at": "2026-12-21T04:00:20Z",
       "entries": 1
     },
     {
@@ -5234,7 +5633,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:59Z",
+      "checked_at": "2026-12-21T04:02:41Z",
       "entries": 1
     },
     {
@@ -5242,7 +5641,7 @@
       "outcome": "redirect",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:38Z",
+      "checked_at": "2026-12-21T04:03:33Z",
       "final_url": "https://www.wbstudiotour.co.uk/faqs/tour-experience-faqs/",
       "entries": 1
     },
@@ -5251,7 +5650,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:11Z",
+      "checked_at": "2026-12-21T04:00:48Z",
       "entries": 1
     },
     {
@@ -5259,7 +5658,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:21Z",
+      "checked_at": "2026-12-21T03:59:36Z",
       "entries": 1
     },
     {
@@ -5267,7 +5666,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:28Z",
+      "checked_at": "2026-12-21T04:01:20Z",
       "entries": 1
     },
     {
@@ -5275,7 +5674,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:50Z",
+      "checked_at": "2026-12-21T04:01:41Z",
       "entries": 1
     },
     {
@@ -5283,7 +5682,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:14Z",
+      "checked_at": "2026-12-21T03:59:28Z",
       "entries": 1
     },
     {
@@ -5291,7 +5690,7 @@
       "outcome": "blocked-bot-wall",
       "status": 403,
       "error": null,
-      "checked_at": "2026-12-16T04:04:19Z",
+      "checked_at": "2026-12-21T03:59:34Z",
       "entries": 1
     },
     {
@@ -5299,7 +5698,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:26Z",
+      "checked_at": "2026-12-21T04:01:11Z",
       "entries": 1
     },
     {
@@ -5307,7 +5706,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:04:19Z",
+      "checked_at": "2026-12-21T03:59:33Z",
       "entries": 1
     },
     {
@@ -5315,7 +5714,7 @@
       "outcome": "redirect",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:07:51Z",
+      "checked_at": "2026-12-21T04:02:32Z",
       "final_url": "https://www.parliament.nz/en/pb/parliamentary-rules/gallery-chamber-and-lobby-rules/gallery-rules-2025/",
       "entries": 1
     },
@@ -5324,7 +5723,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:14Z",
+      "checked_at": "2026-12-21T04:03:04Z",
       "entries": 1
     },
     {
@@ -5332,7 +5731,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:37Z",
+      "checked_at": "2026-12-21T04:03:33Z",
       "entries": 1
     },
     {
@@ -5340,7 +5739,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:05:49Z",
+      "checked_at": "2026-12-21T04:00:27Z",
       "entries": 1
     },
     {
@@ -5348,7 +5747,7 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:06:46Z",
+      "checked_at": "2026-12-21T04:01:32Z",
       "entries": 1
     },
     {
@@ -5356,16 +5755,16 @@
       "outcome": "ok",
       "status": 200,
       "error": null,
-      "checked_at": "2026-12-16T04:08:23Z",
+      "checked_at": "2026-12-21T04:03:14Z",
       "entries": 1
     }
   ],
   "source_fingerprints": {
-    "fingerprinted": 485,
-    "no_content": 23,
-    "changed": 0,
-    "fresh": 487,
+    "fingerprinted": 458,
+    "no_content": 107,
+    "changed": 102,
+    "fresh": 439,
     "stale": 0,
-    "unchecked": 105
+    "unchecked": 104
   }
 }
