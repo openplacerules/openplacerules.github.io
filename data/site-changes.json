@@ -2,6 +2,37 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2026-12-21",
+      "id": "corridor-depth-nyc-airports-transit-drones-sf-bay-area-london-transit-universities",
+      "title": "Twenty-two new corridor entries across New York City, San Francisco Bay Area and London: airports, transit, drones, hospitals, stadium, museum, universities, courts and parks (867 total)",
+      "summary": "Depth-first corridor additions from live-verified official sources. New York City (+10, now 31): Port Authority media filming and photography rules for JFK, LaGuardia and Newark Liberty, PATH and NYC Ferry filming rules, NYPD unmanned aircraft take-off and landing permits, Brooklyn Bridge Park drone permits, Columbia and Fordham drone policies, and Second Circuit cameras in the courtroom guidelines. San Francisco Bay Area (+8, now 29): San Francisco VA Medical Center and UCSF Health camera/picture rules, Caltrain filming permits, Chase Center camera and video policy, Fine Arts Museums of San Francisco photography and drone policies, University of San Francisco drone policy, First District Court of Appeal electronic devices policy, and Golden Gate National Recreation Area no drone zone. London (+4, now 56): TfL Conditions of Carriage photography and filming rules, Uber Boat by Thames Clippers filming enquiries, UCL drone rules and King's College London filming policy. Summaries say only what each source says. Data is informational, not legal advice.",
+      "links": [
+        "/p/john-f-kennedy-international-airport-jfk-media-filming-and-photography/",
+        "/p/laguardia-airport-lga-media-filming-and-photography/",
+        "/p/newark-liberty-international-airport-ewr-media-filming-and-photography/",
+        "/p/path-train-port-authority-trans-hudson-photography-and-filming-rules/",
+        "/p/nyc-ferry-new-york-city-transit-onboard-filming-requests/",
+        "/p/new-york-city-drone-take-off-and-landing-permits-nypd/",
+        "/p/columbia-university-new-york-city-unmanned-aircraft-systems-policy/",
+        "/p/fordham-university-new-york-city-drones-unmanned-aircraft-systems/",
+        "/p/us-court-of-appeals-second-circuit-new-york-cameras-in-the-courtroom/",
+        "/p/brooklyn-bridge-park-new-york-city-drone-permits-not-issued/",
+        "/p/san-francisco-va-medical-center-visitation-policy-cameras/",
+        "/p/ucsf-health-hospitals-san-francisco-taking-pictures-policy/",
+        "/p/caltrain-san-francisco-bay-area-filming-permit-requirements/",
+        "/p/chase-center-san-francisco-camera-and-video-policy/",
+        "/p/fine-arts-museums-of-san-francisco-de-young-legion-of-honor-photography-and-drones/",
+        "/p/university-of-san-francisco-unmanned-aircraft-systems-drone-policy/",
+        "/p/california-court-of-appeal-first-appellate-district-san-francisco-electronic-devices/",
+        "/p/golden-gate-national-recreation-area-san-francisco-no-drone-zone/",
+        "/p/transport-for-london-tfl-conditions-of-carriage-photography-and-filming/",
+        "/p/uber-boat-by-thames-clippers-london-transit-filming-enquiries/",
+        "/p/university-college-london-ucl-drones-and-unmanned-aircraft-flying/",
+        "/p/kings-college-london-filming-policy-and-procedure/",
+        "/changes/"
+      ]
+    },
+    {
       "date": "2026-12-20",
       "id": "corridor-depth-sf-bay-area-london-nyc-airports-transit-hospitals-courts",
       "title": "Eighteen new corridor entries across San Francisco Bay Area, London and New York City: airports, transit, hospitals, courts, stadium, university and parks (845 total)",

@@ -199,3 +199,46 @@ test('seed: phase 35 corridor batch (SF Bay Area, London, NYC airports, transit,
   assert.strictEqual(E.find((x) => x.id === 'east-bay-regional-park-district-drone-prohibition').rules.drones, 'prohibited');
   assert.strictEqual(E.find((x) => x.id === 'us-district-court-sdny-local-civil-rule-1-8-recording').rules.recording, 'prohibited');
 });
+
+test('seed: phase 36 corridor batch (NYC airports, transit, drones, universities, court; SF Bay Area hospitals, transit, stadium, museum, university, court, park; London transit, universities)', () => {
+  const ids = [
+    'john-f-kennedy-international-airport-jfk-media-filming-and-photography',
+    'laguardia-airport-lga-media-filming-and-photography',
+    'newark-liberty-international-airport-ewr-media-filming-and-photography',
+    'path-train-port-authority-trans-hudson-photography-and-filming-rules',
+    'nyc-ferry-new-york-city-transit-onboard-filming-requests',
+    'new-york-city-drone-take-off-and-landing-permits-nypd',
+    'columbia-university-new-york-city-unmanned-aircraft-systems-policy',
+    'fordham-university-new-york-city-drones-unmanned-aircraft-systems',
+    'us-court-of-appeals-second-circuit-new-york-cameras-in-the-courtroom',
+    'brooklyn-bridge-park-new-york-city-drone-permits-not-issued',
+    'san-francisco-va-medical-center-visitation-policy-cameras',
+    'ucsf-health-hospitals-san-francisco-taking-pictures-policy',
+    'caltrain-san-francisco-bay-area-filming-permit-requirements',
+    'chase-center-san-francisco-camera-and-video-policy',
+    'fine-arts-museums-of-san-francisco-de-young-legion-of-honor-photography-and-drones',
+    'university-of-san-francisco-unmanned-aircraft-systems-drone-policy',
+    'california-court-of-appeal-first-appellate-district-san-francisco-electronic-devices',
+    'golden-gate-national-recreation-area-san-francisco-no-drone-zone',
+    'transport-for-london-tfl-conditions-of-carriage-photography-and-filming',
+    'uber-boat-by-thames-clippers-london-transit-filming-enquiries',
+    'university-college-london-ucl-drones-and-unmanned-aircraft-flying',
+    'kings-college-london-filming-policy-and-procedure',
+  ];
+  for (const id of ids) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.strictEqual(e.retrieved, '2026-12-21', id);
+    assert.ok(e.location && typeof e.location.lat === 'number' && typeof e.location.lng === 'number', id + ' coords');
+    assert.ok(!/[\u2014]/.test(e.summary), id + ' em dash');
+  }
+  const C = require('../lib/corridors');
+  const cov = Object.fromEntries(C.coverage(E).map((r) => [r.corridor.id, r]));
+  assert.deepStrictEqual(cov['sf-bay-area'].gaps, [], 'SF Bay Area gaps closed');
+  assert.ok(!cov['nyc'].gaps.some((g) => g.category !== 'delivery_robots_sidewalks'), 'NYC only delivery robots gap remains');
+  assert.ok(!cov['london'].gaps.some((g) => g.category !== 'delivery_robots_sidewalks'), 'London only delivery robots gap remains');
+  assert.strictEqual(E.find((x) => x.id === 'brooklyn-bridge-park-new-york-city-drone-permits-not-issued').rules.drones, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'fine-arts-museums-of-san-francisco-de-young-legion-of-honor-photography-and-drones').rules.drones, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'california-court-of-appeal-first-appellate-district-san-francisco-electronic-devices').rules.recording, 'prohibited');
+});

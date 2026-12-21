@@ -2764,5 +2764,115 @@
   "lat": 40.73258,
   "lng": -73.97979,
   "osm_name": "First Avenue Loop, Stuy Town, Manhattan Community Board 6, Manhattan, New York County, New York, 10009, United States"
+ },
+ "John F. Kennedy International Airport, Queens, New York, United States": {
+  "lat": 40.64295,
+  "lng": -73.77937,
+  "osm_name": "John F. Kennedy International Airport, Pan Am Road, Queens, Queens County, New York, 11430, United States"
+ },
+ "LaGuardia Airport, Queens, New York, United States": {
+  "lat": 40.77571,
+  "lng": -73.87336,
+  "osm_name": "LaGuardia Airport, 15th Avenue, Queens, Queens County, New York, 11371, United States"
+ },
+ "Newark Liberty International Airport, Newark, New Jersey, United States": {
+  "lat": 40.68906,
+  "lng": -74.17725,
+  "osm_name": "Newark Liberty International Airport, 3, Brewster Road, Newark, Essex County, New Jersey, 07114, United States"
+ },
+ "World Trade Center station, New York, United States": {
+  "lat": 40.7119,
+  "lng": -74.01253,
+  "osm_name": "World Trade Center, Fulton Street, Battery Park City, Manhattan Community Board 1, Manhattan, New York County, New York, 10048, United States"
+ },
+ "Pier 11/Wall Street, New York, United States": {
+  "lat": 40.70737,
+  "lng": -74.01104,
+  "osm_name": "Wall Street, Financial District, Manhattan Community Board 1, Manhattan, New York County, New York, 10271, United States"
+ },
+ "New York City Hall, Manhattan, New York, United States": {
+  "lat": 40.71274,
+  "lng": -74.00594,
+  "osm_name": "New York City Hall, 260, Broadway, Lower Manhattan, Manhattan Community Board 1, Manhattan, New York County, New York, 10000, United States"
+ },
+ "Columbia University, Manhattan, New York, United States": {
+  "lat": 40.80775,
+  "lng": -73.96249,
+  "osm_name": "Columbia University, Broadway, Morningside Heights, Manhattan Community Board 9, Manhattan, New York County, New York, 10027, United States"
+ },
+ "Fordham University, Bronx, New York, United States": {
+  "lat": 40.86173,
+  "lng": -73.88603,
+  "osm_name": "Fordham University, 441, East Fordham Road, Belmont, The Bronx, Bronx County, New York, 10458, United States"
+ },
+ "Thurgood Marshall United States Courthouse, 40 Centre Street, New York, New York, United States": {
+  "lat": 40.71367,
+  "lng": -74.00262,
+  "osm_name": "Thurgood Marshall United States Courthouse, 40, Centre Street, Civic Center, Manhattan Community Board 1, Manhattan, New York County, New York, 10007, United States"
+ },
+ "San Francisco VA Medical Center, San Francisco, California, United States": {
+  "lat": 37.78242,
+  "lng": -122.50541,
+  "osm_name": "San Francisco VA Medical Center, 4150, Clement Street, Outer Richmond, San Francisco, California, 94121, United States"
+ },
+ "UCSF Medical Center, San Francisco, California, United States": {
+  "lat": 37.76433,
+  "lng": -122.38887,
+  "osm_name": "UCSF Medical Center, Mariposa Street, Pier 70, Mission Bay, San Francisco, California, 94158, United States"
+ },
+ "San Francisco Caltrain Station, San Francisco, California, United States": {
+  "lat": 37.77662,
+  "lng": -122.39524,
+  "osm_name": "San Francisco Caltrain Station (Townsend Street at 4th Street), Townsend Street, South of Market, Mission Bay, San Francisco, California, 94158, United States"
+ },
+ "Chase Center, San Francisco, California, United States": {
+  "lat": 37.7679,
+  "lng": -122.38742,
+  "osm_name": "Chase Center, 1, Warriors Way, Mission Bay, San Francisco, California, 94158, United States"
+ },
+ "de Young Museum, San Francisco, California, United States": {
+  "lat": 37.7715,
+  "lng": -122.46909,
+  "osm_name": "de Young Museum, 50, Hagiwara Tea Garden Drive, Inner Richmond, Richmond District, San Francisco, California, 94118, United States"
+ },
+ "University of San Francisco, San Francisco, California, United States": {
+  "lat": 37.77936,
+  "lng": -122.45145,
+  "osm_name": "University of San Francisco, 2130, Fulton Street, Haight-Ashbury, San Francisco, California, 94117, United States"
+ },
+ "350 McAllister Street, San Francisco, California, United States": {
+  "lat": 37.78044,
+  "lng": -122.4178,
+  "osm_name": "350, McAllister Street, Civic Center, San Francisco, California, 94102, United States"
+ },
+ "Golden Gate National Recreation Area, San Francisco, California, United States": {
+  "lat": 37.85568,
+  "lng": -122.53372,
+  "osm_name": "Golden Gate National Recreation Area, Marin City, Marin County, California, United States"
+ },
+ "King's Cross St Pancras, London, United Kingdom": {
+  "lat": 51.53061,
+  "lng": -0.12395,
+  "osm_name": "King's Cross St Pancras, Pancras Road, King's Cross, London Borough of Camden, Greater London, England, N1C 4BS, United Kingdom"
+ },
+ "Tower Millennium Pier, London, England": {
+  "lat": 51.50752,
+  "lng": -0.07969,
+  "osm_name": "Tower Millennium Pier, Tower Wharf, East Smithfield, Tower Hill, Wapping, London Borough of Tower Hamlets, Greater London, England, EC3N 4AB, United Kingdom"
+ },
+ "University College London, London, United Kingdom": {
+  "lat": 51.5242,
+  "lng": -0.133,
+  "osm_name": "University College London, Whidborne Street, King's Cross, London Borough of Camden, Greater London, England, WC1H 8ET, United Kingdom"
+ },
+ "King's College London, Strand, London, England": {
+  "lat": 51.51148,
+  "lng": -0.11611,
+  "osm_name": "King's College London, Strand Campus, Strand, St Clement Danes, Covent Garden, City of Westminster, Greater London, England, WC2R 2LS, United Kingdom"
+ },
+ "Brooklyn Bridge Park, Brooklyn, New York, United States": {
+  "lat": 40.69829,
+  "lng": -73.99993,
+  "osm_name": "Brooklyn Bridge Park, 334, Brooklyn, Kings County, New York, 11201, United States"
  }
 }
