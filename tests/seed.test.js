@@ -242,3 +242,39 @@ test('seed: phase 36 corridor batch (NYC airports, transit, drones, universities
   assert.strictEqual(E.find((x) => x.id === 'fine-arts-museums-of-san-francisco-de-young-legion-of-honor-photography-and-drones').rules.drones, 'prohibited');
   assert.strictEqual(E.find((x) => x.id === 'california-court-of-appeal-first-appellate-district-san-francisco-electronic-devices').rules.recording, 'prohibited');
 });
+
+test('seed: phase 37 corridor batch (SF Bay Area SAP Center smart-glasses ban, Presidio, Ninth Circuit, Santa Clara court/univ, museums; NYC Barclays, AMNH, Guggenheim, Central Park, Hudson River Park; London Stansted, The O2, Tottenham, UCLH, Imperial)', () => {
+  const ids = [
+    'sap-center-at-san-jose-ai-smart-glasses-and-recording-policy',
+    'the-presidio-san-francisco-operating-drones-policy',
+    'us-court-of-appeals-ninth-circuit-san-francisco-photo-and-electronics',
+    'santa-clara-county-superior-court-recording-and-broadcasting',
+    'santa-clara-university-drone-use-and-procedures',
+    'asian-art-museum-san-francisco-photography-and-drones',
+    'exploratorium-san-francisco-photography-and-video-policy',
+    'california-academy-of-sciences-san-francisco-filming-and-photo-shoots',
+    'barclays-center-brooklyn-cameras-recording-and-drones',
+    'american-museum-of-natural-history-new-york-photography-and-drones',
+    'solomon-r-guggenheim-museum-new-york-visitor-photography',
+    'central-park-new-york-film-photo-and-drones',
+    'hudson-river-park-new-york-drones-prohibited',
+    'london-stansted-airport-location-filming-and-photography',
+    'the-o2-arena-london-cameras-and-recording-equipment',
+    'tottenham-hotspur-stadium-london-ground-regulations-recording',
+    'uclh-nhs-london-mobile-phones-photos-and-recording',
+    'imperial-college-london-library-filming-and-photography',
+  ];
+  for (const id of ids) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.strictEqual(e.retrieved, '2026-12-22', id);
+    assert.ok(e.location && typeof e.location.lat === 'number' && typeof e.location.lng === 'number', id + ' coords');
+    assert.ok(!/[\u2014]/.test(e.summary), id + ' em dash');
+  }
+  assert.strictEqual(E.find((x) => x.id === 'sap-center-at-san-jose-ai-smart-glasses-and-recording-policy').rules.camera_glasses, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'barclays-center-brooklyn-cameras-recording-and-drones').rules.drones, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'central-park-new-york-film-photo-and-drones').rules.drones, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'hudson-river-park-new-york-drones-prohibited').rules.drones, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'the-o2-arena-london-cameras-and-recording-equipment').rules.recording, 'prohibited');
+});

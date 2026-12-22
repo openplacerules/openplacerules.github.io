@@ -2874,5 +2874,95 @@
   "lat": 40.69829,
   "lng": -73.99993,
   "osm_name": "Brooklyn Bridge Park, 334, Brooklyn, Kings County, New York, 11201, United States"
+ },
+ "SAP Center at San Jose, San Jose, California, United States": {
+  "lat": 37.33286,
+  "lng": -121.90122,
+  "osm_name": "SAP Center, 525, West Santa Clara Street, Little Italy, Japantown, San Jose, Santa Clara County, California, 95113, United States"
+ },
+ "Presidio of San Francisco, San Francisco, California, United States": {
+  "lat": 37.79879,
+  "lng": -122.46458,
+  "osm_name": "Presidio of San Francisco, San Francisco, California, United States"
+ },
+ "95 7th Street, San Francisco, California": {
+  "lat": 37.77998,
+  "lng": -122.4105,
+  "osm_name": "US Court of Appeals 9 Circuit, 95, 7th Street, South of Market, Tenderloin, San Francisco, California, 94103, United States"
+ },
+ "191 North First Street, San Jose, California": {
+  "lat": 37.37745,
+  "lng": -121.92149,
+  "osm_name": "North 1st Street, North San Jose, San Jose, Santa Clara County, California, 95031, United States"
+ },
+ "Santa Clara University, Santa Clara, California, United States": {
+  "lat": 37.34862,
+  "lng": -121.93654,
+  "osm_name": "Santa Clara University, 500, El Camino Real, Santa Clara, Santa Clara County, California, 95053, United States"
+ },
+ "Asian Art Museum, 200 Larkin Street, San Francisco, California, United States": {
+  "lat": 37.78032,
+  "lng": -122.41599,
+  "osm_name": "Asian Art Museum of San Francisco, 200, Larkin Street, Civic Center, San Francisco, California, 94102, United States"
+ },
+ "Exploratorium, San Francisco, California": {
+  "lat": 37.8009,
+  "lng": -122.39853,
+  "osm_name": "Exploratorium, The Embarcadero, Telegraph Hill, Financial District, San Francisco, California, 94111, United States"
+ },
+ "California Academy of Sciences, San Francisco, California": {
+  "lat": 37.76982,
+  "lng": -122.4661,
+  "osm_name": "California Academy of Sciences, 55, Music Concourse Drive, Inner Richmond, Richmond District, San Francisco, California, 94118, United States"
+ },
+ "Barclays Center, 620 Atlantic Avenue, Brooklyn, New York, United States": {
+  "lat": 40.68251,
+  "lng": -73.97525,
+  "osm_name": "Barclays Center, 620, Atlantic Avenue, Fort Greene, Brooklyn, Kings County, New York, 11217, United States"
+ },
+ "American Museum of Natural History, 200 Central Park West, New York, New York, United States": {
+  "lat": 40.7811,
+  "lng": -73.97424,
+  "osm_name": "American Museum of Natural History, 200, Central Park West, Upper West Side, Manhattan Community Board 7, Manhattan, New York County, New York, 10024, United States"
+ },
+ "Solomon R. Guggenheim Museum, New York": {
+  "lat": 40.78299,
+  "lng": -73.95892,
+  "osm_name": "Guggenheim Museum, 1071, 5th Avenue, Carnegie Hill, Manhattan Community Board 8, Manhattan, New York County, New York, 10128, United States"
+ },
+ "Central Park, Manhattan, New York, United States": {
+  "lat": 40.78277,
+  "lng": -73.96536,
+  "osm_name": "Central Park, New York County, New York, 11025, United States"
+ },
+ "Hudson River Park, Manhattan, New York, United States": {
+  "lat": 40.74609,
+  "lng": -74.01001,
+  "osm_name": "Hudson River Park, Manhattan, New York County, New York, United States"
+ },
+ "London Stansted Airport, Essex, United Kingdom": {
+  "lat": 51.88696,
+  "lng": 0.24419,
+  "osm_name": "London Stansted Airport, M11, Burton End, Stansted Mountfitchet, Elsenham, Uttlesford, Essex, England, CM22 6UP, United Kingdom"
+ },
+ "The O2, London, United Kingdom": {
+  "lat": 51.50294,
+  "lng": 0.0032,
+  "osm_name": "The O2, Penrose Way, Greenwich Peninsula, Royal Borough of Greenwich, Greater London, England, SE10 0DX, United Kingdom"
+ },
+ "Tottenham Hotspur Stadium, London, United Kingdom": {
+  "lat": 51.60416,
+  "lng": -0.06626,
+  "osm_name": "Tottenham Hotspur Stadium, Paxton Terrace, London Borough of Haringey, Greater London, England, N17 0FH, United Kingdom"
+ },
+ "University College Hospital, 235 Euston Road, London, United Kingdom": {
+  "lat": 51.5249,
+  "lng": -0.1365,
+  "osm_name": "University College Hospital, 235, Euston Road, Fitzrovia, London Borough of Camden, Greater London, England, NW1 2BU, United Kingdom"
+ },
+ "Imperial College London, South Kensington, London, United Kingdom": {
+  "lat": 51.49795,
+  "lng": -0.17717,
+  "osm_name": "Imperial College Road, South Kensington, Royal Borough of Kensington and Chelsea, Greater London, England, SW7 2DD, United Kingdom"
  }
 }

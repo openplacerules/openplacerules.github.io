@@ -2,6 +2,33 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2026-12-22",
+      "id": "corridor-depth-sf-sap-center-smart-glasses-presidio-ninth-circuit-nyc-london",
+      "title": "Eighteen new corridor entries across San Francisco Bay Area, New York City and London: SAP Center AI smart-glasses ban, Presidio, Ninth Circuit, Barclays Center, Central Park, Stansted, The O2, Tottenham Hotspur Stadium, UCLH and Imperial College London (885 total)",
+      "summary": "Depth-first corridor additions from live-verified official sources. San Francisco Bay Area (+8, now 37): SAP Center at San Jose (explicit ban on wearing or using AI-enabled smart glasses and wearable recording devices during games or events, plus prohibited selfie sticks and action cameras), The Presidio drone rules, U.S. Court of Appeals for the Ninth Circuit photo and electronics policy (updated 17 December 2026), Santa Clara County Superior Court recording rules, Santa Clara University drone procedures, Asian Art Museum, Exploratorium and California Academy of Sciences. New York City (+5, now 36): Barclays Center prohibited items (cameras, recording devices, drones), American Museum of Natural History, Solomon R. Guggenheim Museum, Central Park Conservancy film/photo/drone rules and Hudson River Park drone prohibition. London (+5, now 61): London Stansted Airport filming permits, The O2 Arena camera/recording prohibition, Tottenham Hotspur Stadium ground regulations, University College London Hospitals NHS Foundation Trust (UCLH) recording policy and Imperial College London library filming/photography regulations. Summaries say only what each source says. Data is informational, not legal advice.",
+      "links": [
+        "/p/sap-center-at-san-jose-ai-smart-glasses-and-recording-policy/",
+        "/p/the-presidio-san-francisco-operating-drones-policy/",
+        "/p/us-court-of-appeals-ninth-circuit-san-francisco-photo-and-electronics/",
+        "/p/santa-clara-county-superior-court-recording-and-broadcasting/",
+        "/p/santa-clara-university-drone-use-and-procedures/",
+        "/p/asian-art-museum-san-francisco-photography-and-drones/",
+        "/p/exploratorium-san-francisco-photography-and-video-policy/",
+        "/p/california-academy-of-sciences-san-francisco-filming-and-photo-shoots/",
+        "/p/barclays-center-brooklyn-cameras-recording-and-drones/",
+        "/p/american-museum-of-natural-history-new-york-photography-and-drones/",
+        "/p/solomon-r-guggenheim-museum-new-york-visitor-photography/",
+        "/p/central-park-new-york-film-photo-and-drones/",
+        "/p/hudson-river-park-new-york-drones-prohibited/",
+        "/p/london-stansted-airport-location-filming-and-photography/",
+        "/p/the-o2-arena-london-cameras-and-recording-equipment/",
+        "/p/tottenham-hotspur-stadium-london-ground-regulations-recording/",
+        "/p/uclh-nhs-london-mobile-phones-photos-and-recording/",
+        "/p/imperial-college-london-library-filming-and-photography/",
+        "/changes/"
+      ]
+    },
+    {
       "date": "2026-12-21",
       "id": "corridor-depth-nyc-airports-transit-drones-sf-bay-area-london-transit-universities",
       "title": "Twenty-two new corridor entries across New York City, San Francisco Bay Area and London: airports, transit, drones, hospitals, stadium, museum, universities, courts and parks (867 total)",
