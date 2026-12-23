@@ -1,9 +1,9 @@
 {
  "dataset": "OpenPlaceRules seed",
  "version": "0.2.0",
- "generated": "2026-12-22T03:54:25+0000",
+ "generated": "2026-12-23T04:01:17+0000",
  "notice": "Every entry is reported from a public source and is UNVERIFIED BY THE OWNER of the place. Not legal advice. Coordinates for multi-site entries are a representative point only; admin boundaries are simplified OpenStreetMap polygons.",
- "count": 885,
+ "count": 906,
  "entries": [
   {
    "id": "u-s-district-court-for-the-district-of-maryland",
@@ -149622,6 +149622,801 @@
    },
    "verification": "reported, unverified by owner",
    "retrieved": "2026-12-22"
+  },
+  {
+   "id": "alameda-county-superior-court-media-and-recording-rules",
+   "name": "Superior Court of California, County of Alameda: media, photography and recording rules",
+   "kind": "court",
+   "scope": "venue",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.79983,
+    "lng": -122.26302,
+    "precision": "landmark",
+    "geocode_query": "1225 Fallon Street, Oakland, California, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The Superior Court of California, County of Alameda states that neither court facilities nor court proceedings may be photographed, recorded, or broadcast except as provided in California Rules of Court, rule 1.150, and Local Rule 1.7. To photograph or film inside a courtroom, visitors or media must obtain written permission from the judicial officer assigned to the proceeding by submitting Judicial Council forms MC-500 and MC-510 with the clerk in that courtroom. Requests to film empty courtrooms or any other location within a courthouse or court facility must be directed to the Supervising Judge of the proposed courthouse or Department 1 of the Rene C. Davidson Courthouse.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Superior Court of California, County of Alameda, Media Information, read 2026-12-23): 'Neither court facilities nor court proceedings may be photographed, recorded, or broadcast except as provided in California Rule of Court, rule 1.150, and Local Rule 1.7.' 'To photograph or film inside a courtroom, you must obtain written permission from the judicial officer assigned to the proceeding.'",
+   "source": {
+    "url": "https://www.alameda.courts.ca.gov/general-information/media-information",
+    "publisher": "Superior Court of California, County of Alameda",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "id": "san-jose-state-university-sjsu-drones-compliance",
+   "name": "San Jose State University (SJSU): drones and unmanned aircraft systems compliance",
+   "kind": "university",
+   "scope": "venue",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.33519,
+    "lng": -121.88123,
+    "precision": "landmark",
+    "geocode_query": "San Jose State University, San Jose, California, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "San Jose State University's Research Foundation compliance guidance states that all manned or unmanned aircraft are subject to Federal Aviation Administration (FAA) rules and regulations, and FAA approval is required for any use of an unmanned aircraft system (UAS). Use of drones in SJSU research projects requires prior approval from the Office of Research, and public universities intending to operate a UAS for non-commercial governmental research functions must apply for an FAA Certificate of Authorization (COA), whereas educational or training uses are treated as commercial and are not eligible for public-use COAs.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (San Jose State University Research Foundation, Drones Compliance, read 2026-12-23): 'FAA approval is required for any use of an unmanned aircraft system (UAS). Violations are subject to severe federal penalties. Use of drones in SJSU research projects require prior approval from the Office of Research.'",
+   "source": {
+    "url": "https://sjsu.edu/researchfoundation/about/osp/pre-award/submitting-proposals/compliance/drones.php",
+    "publisher": "San Jose State University Research Foundation",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "id": "san-francisco-film-sf-drone-filming-permit-requirements",
+   "name": "City and County of San Francisco (Film SF): filming with drones on, from, within and over city streets",
+   "kind": "airspace",
+   "scope": "jurisdiction",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.77929,
+    "lng": -122.41926,
+    "precision": "representative_point",
+    "geocode_query": "San Francisco City Hall, San Francisco, California, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "Film SF (San Francisco Film Commission) states that permits are required to shoot with a drone on, from, within, and over City of San Francisco streets, and all drone requests are reviewed on a case-by-case basis. Applicants must submit a detailed flight plan (including flight dates, times, and a 1 nautical mile location map), hold FAA Part 107 Remote Pilot certification and FAA drone registration, and carry separate Unmanned Aircraft Systems (UAS) insurance of at least $2,000,000 aggregate naming the City and County of San Francisco and the Port of San Francisco as additional insured.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Film SF / SF.gov, Use a drone for your film shoot and Requirements to film with a drone, read 2026-12-23): 'Permits are required to shoot with a drone on, from, within, and over City of San Francisco streets.' 'We review all drone requests on a case-by-case basis.' 'The UAS insurance must have at minimum: $2,000,000 aggregate with coverage for damage to person and property.'",
+   "source": {
+    "url": "https://www.sf.gov/use-drone-your-film-shoot",
+    "publisher": "City and County of San Francisco (Film SF)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "id": "city-of-oakland-filming-with-drones-permit-policy",
+   "name": "City of Oakland (Oakland Film Office): filming with drones on, from, within and over city property",
+   "kind": "airspace",
+   "scope": "jurisdiction",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.80532,
+    "lng": -122.27258,
+    "precision": "representative_point",
+    "geocode_query": "1 Frank H. Ogawa Plaza, Oakland, California, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "The City of Oakland Film Office requires permits for all drone flight on, from, within, and over City property. Unmanned Aircraft System (drone) film permitting is reviewed on a case-by-case basis, and applicants must submit a permit application along with a detailed flight plan, drone insurance, a Pilot's License or Remote Pilot Certificate, and a Drone Registration Certificate.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (City of Oakland Film Office, Filming with Drones in Oakland, read 2026-12-23): 'Unmanned Aircraft System (Drones) Film Permitting will be reviewed on a case-by-case basis. Permits are required for all drone flight on, from, within, and over City property.'",
+   "source": {
+    "url": "https://www.oaklandca.gov/Business/Oakland-Economic-Development/Film-Office/Film-Office-Production-Planner-Check-List/Filming-with-Drones-in-Oakland",
+    "publisher": "City of Oakland",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "id": "oakland-arena-and-coliseum-drones-and-cameras-policy",
+   "name": "Oakland Arena and Oakland-Alameda County Coliseum: drones, cameras and video recording policy",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.75027,
+    "lng": -122.20293,
+    "precision": "landmark",
+    "geocode_query": "Oakland Arena, Oakland, California, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "prohibited",
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Oakland Arena and Oakland-Alameda County Coliseum strictly prohibit the operation of drones, unmanned aircraft, and remote-controlled aircraft anywhere on, around, or over the premises without advance written consent, noting that violators may be subject to civil and criminal penalties. The prohibited items list also bans drones, video cameras, and still cameras with lenses longer than 3 inches (while extended); still cameras with lenses shorter than 3 inches are subject to event-specific camera policies.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Oakland Arena, Prohibited Items, read 2026-12-23): 'The operation of drones, unmanned aircraft and remote controlled aircraft anywhere on, around or over the premises is strictly prohibited without the advanced written consent of Oakland Arena & Oakland-Alameda County Coliseum. Violators may be subject to civil and criminal penalties.' Prohibited items include 'Drones', 'Video Cameras', and 'Still Cameras With Lenses Longer Than 3\" (While Extended)'.",
+   "source": {
+    "url": "https://www.theoaklandarena.com/plan/prohibited-items",
+    "publisher": "Oakland Arena & Oakland-Alameda County Coliseum",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "id": "paypal-park-san-jose-cameras-recording-and-drones",
+   "name": "PayPal Park stadium (San Jose): cameras, audio and video recording, and drones policy",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.35131,
+    "lng": -121.92467,
+    "precision": "landmark",
+    "geocode_query": "PayPal Park, San Jose, California, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "prohibited",
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "PayPal Park's A-Z Guide (published by Bay FC) permits personal photography inside the stadium provided guests do not stand in aisles or walkways or obstruct others, but states that any audio and/or video recording violates NWSL policies and is not permitted. Professional and commercial-grade cameras, tripods, photographic support tools, professional lenses longer than 8 inches, and remote-controlled and unmanned aircraft systems (drones) are prohibited at the stadium.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Bay FC, PayPal Park A-Z Guide, read 2026-12-23): 'Personal photography is permitted at PayPal Park. Professional and commercial-grade cameras are not allowed. Any audio and/or video recording violates NWSL policies and is not permitted.' Prohibited/Restricted Items include 'Remote-controlled and unmanned aircraft systems (drones)'.",
+   "source": {
+    "url": "https://bayfc.com/paypal-park/a-z/",
+    "publisher": "Bay FC (PayPal Park)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "id": "london-city-airport-lcy-5km-drone-flight-restriction-zone",
+   "name": "London City Airport (LCY): 5 km drone flight restriction zone and NATS approval",
+   "kind": "airport",
+   "scope": "radius",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.50427,
+    "lng": 0.0549,
+    "precision": "landmark",
+    "geocode_query": "London City Airport, London, United Kingdom",
+    "radius_m": 5000,
+    "coordinates_source": null
+   },
+   "geometry": {
+    "type": "circle",
+    "center": [
+     51.50427,
+     0.0549
+    ],
+    "radius_m": 5000
+   },
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "London City Airport states that a 5 km flight restriction zone (FRZ) surrounds the airport, stretching from Canary Wharf in the west to Thamesmead in the east and from Woolwich in the south to East Ham in the north. Any unmanned aerial vehicle (UAV) or UAS used within London City Airport aerodrome space, whether commercial or privately owned, must be documented and approved by LCY and NATS. Drone pilots inside the FRZ must apply for NATS Non-Standard Flight (NSF) approval at least 21 days before the flight (applications under 7 days may not be processed), including for flights outside LCY operating hours.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (London City Airport, Drone Safety, read 2026-12-23): 'Any unmanned aerial vehicle (UAV) or system (UAS) used within London City Airport aerodrome space - for commercial reasons or privately owned - must be documented and approved by LCY and NATS.' 'There is a 5km flight restriction zone (FRZ) around London City Airport.' 'Drone pilots within the flight restriction zone (FRZ) must apply for NATS Non-Standard Flight (NSF) approval a minimum of 21 days before the flight.'",
+   "source": {
+    "url": "https://www.londoncityairport.com/corporate/environment/safeguarding/drone-safety",
+    "publisher": "London City Airport",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "id": "london-luton-airport-lla-filming-and-photography-permits",
+   "name": "London Luton Airport (LLA): filming and photography permits",
+   "kind": "airport",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.8781,
+    "lng": -0.36643,
+    "precision": "landmark",
+    "geocode_query": "London Luton Airport, Luton, United Kingdom",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "London Luton Airport requires a filming and photography permit application through its Media Centre for filming or photography across airport areas such as the check-in hall, departures lounge, gate areas, runway views, retail units, or car parks. Filming permission is subject to airport operational requirements and approval of the permit, and filming on the airfield requires an additional permit from the Airside Safety Department.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (London Luton Airport Media Centre, Filming and Photography, read 2026-12-23): 'Filming on the airfield will take longer to arrange and requires an additional permit from the Airside Safety Department.' 'I understand that filming permission is subject to airport operational requirements and approval of this permit.'",
+   "source": {
+    "url": "https://mediahub.london-luton.co.uk/filming-and-photography",
+    "publisher": "London Luton Airport",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "id": "emirates-stadium-arsenal-ground-regulations-drones-and-recording",
+   "name": "Emirates Stadium (Arsenal FC, London): 2026-27 ground regulations on drones and mobile recording",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.55504,
+    "lng": -0.1084,
+    "precision": "landmark",
+    "geocode_query": "Emirates Stadium, London, United Kingdom",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "prohibited",
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Arsenal FC's 2026-27 Emirates Stadium Ground Regulations list drones and selfie sticks among prohibited items whose possession may result in refusal of entry or ejection. Under Condition 17, mobile telephones and other mobile devices are permitted only for personal and private use, excluding any commercial capture, recording, or transmission and prohibiting publishing or making captured material available to third parties including via social networking sites. Under Condition 18, bringing or using other equipment or technology capable of capturing, recording, or transmitting match or ground material is prohibited and subject to confiscation.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Arsenal FC, Ground Regulations 2026-27 PDF, read 2026-12-23): Prohibited items list includes 'selfie sticks' and 'drones'. Condition 17: 'Mobile telephones and other mobile devices are permitted within the Ground PROVIDED THAT (a) they are used for personal and private use only... and (b) no Material that is captured, logged, recorded, transmitted, played, issued, shown or otherwise communicated by a mobile telephone or other mobile device may be published or otherwise made available to any third parties including, without limitation, via social networking sites.'",
+   "source": {
+    "url": "https://assets.arsenal.com/prod/files/file/gm-af9d6ccd-6b99-4cf1-bbaa-4aeffcca3191-ground-regulations-26-27-clean.pdf",
+    "publisher": "The Arsenal Football Club Limited",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "id": "hampstead-heath-london-filming-photography-and-drones",
+   "name": "Hampstead Heath (City of London Corporation): filming, photography and recreational drone ban",
+   "kind": "park",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.56415,
+    "lng": -0.16714,
+    "precision": "landmark",
+    "geocode_query": "Hampstead Heath, London, United Kingdom",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "prohibited",
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The City of London Corporation states (updated 29 July 2026) that recreational drone flying is not permitted on Hampstead Heath in order to protect wildlife, visitors' privacy, and the tranquillity of the Heath. Commercial, student, wedding, engagement, and portrait filming or photography shoots require permission and a licence from the Hampstead Heath Team, with at least £5 million Public Liability Insurance and a 14-working-day response window.",
+   "effective_or_reported_date": "2026-07-29",
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (City of London Corporation, Filming and photography in Hampstead Heath, updated 2026-07-29, read 2026-12-23): 'To protect wildlife, visitors' privacy and the tranquillity of the Heath, recreational drone flying is not permitted on Hampstead Heath.' 'you need permission to film or take photos so please apply for a permit below.'",
+   "source": {
+    "url": "https://www.cityoflondon.gov.uk/things-to-do/green-spaces/hampstead-heath/filming-and-photography-at-hampstead-heath",
+    "publisher": "City of London Corporation",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "id": "great-ormond-street-hospital-gosh-london-filming-and-photography",
+   "name": "Great Ormond Street Hospital for Children NHS Foundation Trust (GOSH, London): filming and photography policy",
+   "kind": "hospital",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.52249,
+    "lng": -0.12037,
+    "precision": "landmark",
+    "geocode_query": "Great Ormond Street Hospital, London, United Kingdom",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Great Ormond Street Hospital for Children NHS Foundation Trust states that no filming or photography may take place within the hospital without the direct consent of the press office. Approved crews and photographers must be accompanied at all times by a member of the press team while on site, all patients and families must give written consent to be part of any filming or photography, and the hospital does not accommodate general location filming or student filming.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Great Ormond Street Hospital for Children NHS Foundation Trust, Press office, read 2026-12-23): 'No filming or photography can take place within the hospital without the direct consent of the press office. Crews and photographers must be accompanied at all times by a member of the press team whilst on site.' 'All patients and families must give written consent to be part of any filming or photography.'",
+   "source": {
+    "url": "https://www.gosh.nhs.uk/press-office/",
+    "publisher": "Great Ormond Street Hospital for Children NHS Foundation Trust",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "id": "imperial-college-healthcare-nhs-trust-london-filming-and-photography",
+   "name": "Imperial College Healthcare NHS Trust (London): filming and photography permission policy",
+   "kind": "hospital",
+   "scope": "organization",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.51743,
+    "lng": -0.17432,
+    "precision": "representative_point",
+    "geocode_query": "St Mary's Hospital, Praed Street, London, United Kingdom",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Imperial College Healthcare NHS Trust (operating London hospitals including St Mary's, Charing Cross, Hammersmith, Queen Charlotte's and Chelsea, and Western Eye) requires anyone wishing to film or take photographs at one of its hospitals to obtain prior permission from the press office in order to protect patient confidentiality. Filming and photography are subject to strict patient consent, confidentiality, and infection control protocols, general location or student filming is not accommodated, and anyone found filming or taking photographs without permission will be asked to leave immediately and footage or photographs may be confiscated.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Imperial College Healthcare NHS Trust, Press office, read 2026-12-23): 'If you would like to film or take photographs at one of our hospitals you must obtain permission from our press office. This is in order to protect patient confidentiality.' 'Anyone who is found filming or taking photographs at our hospitals without permission will be asked to leave immediately, and footage and photographs may be confiscated.'",
+   "source": {
+    "url": "https://www.imperial.nhs.uk/contact-and-find-us/press-office",
+    "publisher": "Imperial College Healthcare NHS Trust",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23",
+   "applies_at": "own_sites",
+   "sites": []
+  },
+  {
+   "id": "queen-mary-university-of-london-qmul-drones-guidance",
+   "name": "Queen Mary University of London (QMUL): drones and unmanned aircraft health and safety guidance",
+   "kind": "university",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.52474,
+    "lng": -0.03931,
+    "precision": "landmark",
+    "geocode_query": "Queen Mary University of London, Mile End Road, London, United Kingdom",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "Queen Mary University of London's Health and Safety Directorate governs the use of drones for Queen Mary activities, whether carried out directly by university staff or students or by external contractors acting on the university's behalf. Operations must follow the Queen Mary Guidance for the Use of Drones and complete a site-specific risk assessment adapted from the university's Drones Risk Assessment Template.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Queen Mary University of London, Health and Safety Directorate - Drones, read 2026-12-23): 'The following health and safety guidance has been developed for the use of drones in relation to Queen Mary activities. In addition, there is a generic risk assessment that can be used and adapted to suit the activity for which it is being used.'",
+   "source": {
+    "url": "https://www.qmul.ac.uk/hsd/a-z/drones/Drones",
+    "publisher": "Queen Mary University of London",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "id": "northwell-health-new-york-policy-800-22-audiovisual-recording",
+   "name": "Northwell Health (New York City and NY): Policy 800.22 audiovisual recording of patients and premises",
+   "kind": "hospital",
+   "scope": "zones",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.77364,
+    "lng": -73.96086,
+    "precision": "landmark",
+    "geocode_query": "Lenox Hill Hospital, New York, New York, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [
+    {
+     "name": "Clinical care settings",
+     "rules": {
+      "recording": "restricted"
+     }
+    },
+    {
+     "name": "Non-clinical care settings",
+     "rules": {
+      "recording": "restricted"
+     }
+    }
+   ],
+   "summary": "Northwell Health System Policy #800.22 (Audiovisual Recording of Patients and Premises for Non-Treatment Purposes, approved 19 March 2026 and implemented 6 May 2026, covering NYC facilities including Lenox Hill Hospital, Staten Island University Hospital, and Long Island Jewish Medical Center) permits still photography by a patient or a patient's family or visitor for personal use in clinical care settings only with provider permission, and prohibits all audiovisual recording or live streaming in any clinical care setting without written consent. In non-clinical care settings, still photography is permitted only if no other patients, employees, or visitors are captured. Recordings may never interfere with patient care or compromise patient privacy.",
+   "effective_or_reported_date": "2026-05-06",
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Northwell Health System Policy #800.22, approved 2026-03-19, implemented 2026-05-06, read 2026-12-23): 'Still photography by the patient, or patient's family/visitor, is permitted for their own personal use in clinical care settings upon provider permission; however, there shall be no audiovisual recording or live streaming in any clinical care setting without written consent. Still photography is permissible in non-clinical care settings so long as no other patients, employees or visitors are captured in the photograph.'",
+   "source": {
+    "url": "https://www.northwell.edu/sites/northwell.edu/files/2026-04/800.22-audiovisual-recording-of-patients-and-premises-04-30-2026.pdf",
+    "publisher": "Northwell Health",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "id": "montefiore-medical-center-bronx-nyc-media-photography-policy",
+   "name": "Montefiore Medical Center / Montefiore Einstein (Bronx, New York City): media photography and filming consent policy",
+   "kind": "hospital",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.88009,
+    "lng": -73.87984,
+    "precision": "landmark",
+    "geocode_query": "111 East 210th Street, Bronx, New York, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Montefiore Medical Center (Montefiore Einstein) in the Bronx requires permission on a Montefiore Legal Department-approved media consent form before any questions are asked or film, videotape, or still cameras are used with any patient. Media photography of a patient may be permitted by Montefiore PR only if the doctor considers that the patient's condition will not be jeopardized and the patient (or parent or legal guardian for a minor) gives written consent on a Montefiore consent form.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Montefiore Einstein, Media Policy, read 2026-12-23): 'For all patients, permission to interview or photograph must be given by using the Montefiore Legal Department-approved media consent form before any questions are asked or film, videotape or still cameras are used.'",
+   "source": {
+    "url": "https://www.montefiore.org/news/media-policy",
+    "publisher": "Montefiore Einstein",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "id": "new-york-university-nyu-campus-filming-and-photography",
+   "name": "New York University (NYU): campus filming, photography and residence halls policy",
+   "kind": "university",
+   "scope": "zones",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.72943,
+    "lng": -73.99722,
+    "precision": "landmark",
+    "geocode_query": "70 Washington Square South, New York, NY 10012, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [
+    {
+     "name": "University residence halls",
+     "rules": {
+      "recording": "prohibited"
+     }
+    },
+    {
+     "name": "Exterior and interior campus locations",
+     "rules": {
+      "recording": "restricted"
+     }
+    }
+   ],
+   "summary": "New York University's Locations and Licensing FAQ states that filming or still photography on NYU campus locations requires an NYU-issued location agreement and proof of insurance naming NYU as additional insured (including at least $3,000,000 per occurrence Commercial General Liability coverage) prior to filming. To protect student safety and privacy, filming is generally not permitted in any NYU residence hall unless express advance permission has been granted by the Office of Residential Life and Housing Services.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (New York University, Locations and Licensing: FAQ, read 2026-12-23): 'NYU requires that the University be named as an additional insured on your policy, and that proof of coverage be provided prior to filming.' 'To protect the safety and privacy of our students, filming is generally not permitted in any of our residence halls unless express permission from the Office of Residential Life and Housing Service has been granted in advance.'",
+   "source": {
+    "url": "https://www.nyu.edu/about/leadership-university-administration/organization-directory/public-affairs/locations-and-licensing/locations-and-licensing--frequently-asked-questions.html",
+    "publisher": "New York University",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "id": "staten-island-ferry-nyc-dot-filming-and-photography-permits",
+   "name": "Staten Island Ferry (NYC DOT transit): filming and photography permits on ferries and in terminals",
+   "kind": "transit",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.70055,
+    "lng": -74.01303,
+    "precision": "landmark",
+    "geocode_query": "Whitehall Ferry Terminal, New York, New York, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The New York City Department of Transportation (NYC DOT) requires permits for film or photo shoots on the Staten Island Ferry or inside the Whitehall and St. George Terminals. Permit applications take three to five business days to process, a select number of permits are issued on a first-come, first-served basis, and approval is not guaranteed.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (NYC DOT, Staten Island Ferry Advertising & Permits, read 2026-12-23): 'Permits are required for film or photo shoots in the terminals or on the ferry. Application processing takes three to five business days.' 'A select number of permits are issued on a first-come, first-served basis. Approval is not guaranteed.'",
+   "source": {
+    "url": "https://www.nyc.gov/html/dot/html/ferrybus/sif-advertise-permits.shtml",
+    "publisher": "New York City Department of Transportation",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "id": "nyc-mome-exterior-filming-and-photography-permit-rules",
+   "name": "New York City Mayor's Office of Media and Entertainment (MOME): exterior filming and photography permit rules",
+   "kind": "local_government",
+   "scope": "jurisdiction",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.71274,
+    "lng": -74.00594,
+    "precision": "representative_point",
+    "geocode_query": "New York City Hall, New York, New York, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Under Sections 9-01 and 9-02 of New York City's film permit rules administered by the Mayor's Office of Media and Entertainment (MOME), permits are generally not required for casual photographers, tourists, credentialed media, or shoots using only a hand-held camera, a camera on a tripod, and hand-held equipment on a City sidewalk, bridge walkway, or park without asserting exclusive use of City property, using prop weapons/vehicles/stunts/police uniforms, or requesting production parking. Productions exceeding those limits require a Film Office permit.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (NYC Mayor's Office of Media and Entertainment, When a Permit is Required, read 2026-12-23): 'Generally, permits are not required for casual photographers, tourists or credentialed members of the media.' 'Standing on a City sidewalk, walkway of a City bridge or within a City park while using a hand-held camera and not otherwise asserting exclusive use of City property is NOT an activity that requires a permit.'",
+   "source": {
+    "url": "https://www.nyc.gov/site/mome/permits/when-permit-required.page",
+    "publisher": "New York City Mayor's Office of Media and Entertainment",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "id": "brooklyn-museum-new-york-film-and-photo-shoots",
+   "name": "Brooklyn Museum (New York City): private film and photo shoots",
+   "kind": "museum",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.67095,
+    "lng": -73.96329,
+    "precision": "landmark",
+    "geocode_query": "Brooklyn Museum, Brooklyn, New York, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The Brooklyn Museum requires professional location managers and scouts to arrange on-site film and photo shoots in advance through the Museum (filmshoots@brooklynmuseum.org) with details of project scope, dates, locations, and crew size. Private on-site film and photo shoots may be scheduled only on days and times when the Museum is closed to the public.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Brooklyn Museum, Film and photo shoots, read 2026-12-23): 'Film and photo shoots can be held on days and times that the Museum is closed to the public.'",
+   "source": {
+    "url": "https://www.brooklynmuseum.org/film-photo-shoots",
+    "publisher": "Brooklyn Museum",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "id": "carnegie-hall-new-york-photography-and-recording-policy",
+   "name": "Carnegie Hall (New York City): concert photography and recording prohibition",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.76503,
+    "lng": -73.97989,
+    "precision": "landmark",
+    "geocode_query": "Carnegie Hall, New York, New York, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Carnegie Hall's visitor FAQs state that photos may only be taken with handheld devices when a performance is not in progress. Photographic, sound, or video recording of any performance without the written permission of Carnegie Hall is strictly prohibited, and unauthorized photographs, video, or other recordings may be deleted at Carnegie Hall's discretion.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Carnegie Hall, Carnegie Hall FAQs, read 2026-12-23): 'photos can only be taken with handheld devices when the performance isn't in progress. Photographic, sound, or video recording of any performance without the written permission of Carnegie Hall is strictly prohibited. Unauthorized photographs, video, or other recordings may be deleted at Carnegie Hall's discretion.'",
+   "source": {
+    "url": "https://www.carnegiehall.org/Visit/Carnegie-Hall-FAQs",
+    "publisher": "Carnegie Hall",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "id": "new-york-state-courts-22-nycrr-29-1-courthouse-recording",
+   "name": "New York State Unified Court System (22 NYCRR section 29.1): photographing, recording and broadcasting in courthouses",
+   "kind": "court",
+   "scope": "jurisdiction",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.71428,
+    "lng": -74.00149,
+    "precision": "representative_point",
+    "geocode_query": "60 Centre Street, New York, New York, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "Under New York's Rules of the Chief Judge (22 NYCRR section 29.1(a)), taking photographs, films, or videotapes, or audiotaping, broadcasting, or telecasting in any New York State courthouse (including any courtroom, office, or hallway), at any time or on any occasion, whether or not the court is in session, is forbidden unless prior permission is obtained from the Chief Administrator of the Courts (or designee), or from the Chief Judge of the Court of Appeals or the presiding justice of an Appellate Division for their respective courts.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official regulation (22 NYCRR section 29.1(a), read via Cornell LII 2026-12-23): 'Taking photographs, films or videotapes, or audiotaping, broadcasting or telecasting, in a courthouse including any courtroom, office or hallway thereof, at any time or on any occasion, whether or not the court is in session, is forbidden, unless permission of the Chief Administrator of the Courts or a designee of the Chief Administrator is first obtained'.",
+   "source": {
+    "url": "https://www.law.cornell.edu/regulations/new-york/22-NYCRR-29.1",
+    "publisher": "New York State Unified Court System (via Cornell LII)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-23"
   }
  ]
 }

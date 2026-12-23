@@ -278,3 +278,43 @@ test('seed: phase 37 corridor batch (SF Bay Area SAP Center smart-glasses ban, P
   assert.strictEqual(E.find((x) => x.id === 'hudson-river-park-new-york-drones-prohibited').rules.drones, 'prohibited');
   assert.strictEqual(E.find((x) => x.id === 'the-o2-arena-london-cameras-and-recording-equipment').rules.recording, 'prohibited');
 });
+
+test('seed: phase 38 corridor batch (SF Bay Area Alameda Court, SJSU, Film SF drones, Oakland drones, Oakland Arena, PayPal Park; London LCY 5km FRZ, Luton, Emirates Stadium, Hampstead Heath, GOSH, Imperial NHS, QMUL; NYC Northwell 800.22, Montefiore, NYU, Staten Island Ferry, MOME, Brooklyn Museum, Carnegie Hall, NY 22 NYCRR 29.1)', () => {
+  const ids = [
+    'alameda-county-superior-court-media-and-recording-rules',
+    'san-jose-state-university-sjsu-drones-compliance',
+    'san-francisco-film-sf-drone-filming-permit-requirements',
+    'city-of-oakland-filming-with-drones-permit-policy',
+    'oakland-arena-and-coliseum-drones-and-cameras-policy',
+    'paypal-park-san-jose-cameras-recording-and-drones',
+    'london-city-airport-lcy-5km-drone-flight-restriction-zone',
+    'london-luton-airport-lla-filming-and-photography-permits',
+    'emirates-stadium-arsenal-ground-regulations-drones-and-recording',
+    'hampstead-heath-london-filming-photography-and-drones',
+    'great-ormond-street-hospital-gosh-london-filming-and-photography',
+    'imperial-college-healthcare-nhs-trust-london-filming-and-photography',
+    'queen-mary-university-of-london-qmul-drones-guidance',
+    'northwell-health-new-york-policy-800-22-audiovisual-recording',
+    'montefiore-medical-center-bronx-nyc-media-photography-policy',
+    'new-york-university-nyu-campus-filming-and-photography',
+    'staten-island-ferry-nyc-dot-filming-and-photography-permits',
+    'nyc-mome-exterior-filming-and-photography-permit-rules',
+    'brooklyn-museum-new-york-film-and-photo-shoots',
+    'carnegie-hall-new-york-photography-and-recording-policy',
+    'new-york-state-courts-22-nycrr-29-1-courthouse-recording',
+  ];
+  for (const id of ids) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.strictEqual(e.retrieved, '2026-12-23', id);
+    assert.ok(e.location && typeof e.location.lat === 'number' && typeof e.location.lng === 'number', id + ' coords');
+    assert.ok(!/[\u2014]/.test(e.summary), id + ' em dash');
+  }
+  assert.strictEqual(E.find((x) => x.id === 'oakland-arena-and-coliseum-drones-and-cameras-policy').rules.drones, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'paypal-park-san-jose-cameras-recording-and-drones').rules.drones, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'london-city-airport-lcy-5km-drone-flight-restriction-zone').location.radius_m, 5000);
+  assert.strictEqual(E.find((x) => x.id === 'emirates-stadium-arsenal-ground-regulations-drones-and-recording').rules.drones, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'hampstead-heath-london-filming-photography-and-drones').rules.drones, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'new-york-state-courts-22-nycrr-29-1-courthouse-recording').rules.recording, 'prohibited');
+});

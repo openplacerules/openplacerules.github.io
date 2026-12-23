@@ -2964,5 +2964,115 @@
   "lat": 51.49795,
   "lng": -0.17717,
   "osm_name": "Imperial College Road, South Kensington, Royal Borough of Kensington and Chelsea, Greater London, England, SW7 2DD, United Kingdom"
+ },
+ "1225 Fallon Street, Oakland, California, United States": {
+  "lat": 37.79983,
+  "lng": -122.26302,
+  "osm_name": "Ren\u00e9 C. Davidson Courthouse, 1225, Fallon Street, Civic Center, Downtown Oakland, Oakland, Alameda County, California, 94612, United States"
+ },
+ "San Jose State University, San Jose, California, United States": {
+  "lat": 37.33519,
+  "lng": -121.88123,
+  "osm_name": "San Jos\u00e9 State University Main Campus, 1, South 10th Street, Naglee Park, Luna Park, San Jose, Santa Clara County, California, 95192, United States"
+ },
+ "San Francisco City Hall, San Francisco, California, United States": {
+  "lat": 37.77929,
+  "lng": -122.41926,
+  "osm_name": "San Francisco City Hall, 1, Dr. Carlton B. Goodlett Place, Civic Center, San Francisco, California, 94102, United States"
+ },
+ "1 Frank H. Ogawa Plaza, Oakland, California, United States": {
+  "lat": 37.80532,
+  "lng": -122.27258,
+  "osm_name": "Oakland City Hall, 1, Frank H. Ogawa Plaza, Downtown, Downtown Oakland, Oakland, Alameda County, California, 94612, United States"
+ },
+ "Oakland Arena, Oakland, California, United States": {
+  "lat": 37.75027,
+  "lng": -122.20293,
+  "osm_name": "Oakland Arena, 7000, Coliseum Way, Oakland, Alameda County, California, 94621, United States"
+ },
+ "PayPal Park, San Jose, California, United States": {
+  "lat": 37.35131,
+  "lng": -121.92467,
+  "osm_name": "PayPal Park, 1123, Coleman Avenue, North San Jose, San Jose, Santa Clara County, California, 95110, United States"
+ },
+ "London City Airport, London, United Kingdom": {
+  "lat": 51.50427,
+  "lng": 0.0549,
+  "osm_name": "London City Airport, Parker Street, Silvertown, London Borough of Newham, Greater London, England, E16 2PD, United Kingdom"
+ },
+ "London Luton Airport, Luton, United Kingdom": {
+  "lat": 51.8781,
+  "lng": -0.36643,
+  "osm_name": "London Luton Airport, Harrowden Road, Hart Hill, Luton, England, LU2 9LY, United Kingdom"
+ },
+ "Emirates Stadium, London, United Kingdom": {
+  "lat": 51.55504,
+  "lng": -0.1084,
+  "osm_name": "Emirates Stadium, 75, Drayton Park, Finsbury Park, London Borough of Islington, Greater London, England, N5 1BU, United Kingdom"
+ },
+ "Hampstead Heath, London, United Kingdom": {
+  "lat": 51.56415,
+  "lng": -0.16714,
+  "osm_name": "Hampstead Heath, London Borough of Camden, Greater London, England, United Kingdom"
+ },
+ "Great Ormond Street Hospital, London, United Kingdom": {
+  "lat": 51.52249,
+  "lng": -0.12037,
+  "osm_name": "Great Ormond Street Hospital for Children, Great Ormond Street, Holborn, London Borough of Camden, Greater London, England, WC1N 3JH, United Kingdom"
+ },
+ "St Mary's Hospital, Praed Street, London, United Kingdom": {
+  "lat": 51.51743,
+  "lng": -0.17432,
+  "osm_name": "St Mary's Hospital, Praed Street, Paddington, City of Westminster, Greater London, England, W2 1NY, United Kingdom"
+ },
+ "Queen Mary University of London, Mile End Road, London, United Kingdom": {
+  "lat": 51.52474,
+  "lng": -0.03931,
+  "osm_name": "Queen Mary University of London, 327, Mile End Road, Mile End, London Borough of Tower Hamlets, Greater London, England, E1 4NS, United Kingdom"
+ },
+ "Lenox Hill Hospital, New York, New York, United States": {
+  "lat": 40.77364,
+  "lng": -73.96086,
+  "osm_name": "Lenox Hill Hospital, 100, East 77th Street, Upper East Side, Manhattan Community Board 8, Manhattan, New York County, New York, 10075, United States"
+ },
+ "111 East 210th Street, Bronx, New York, United States": {
+  "lat": 40.88009,
+  "lng": -73.87984,
+  "osm_name": "Montefiore Medical Center West Campus Moses Division Hospital, 111, East 210th Street, Norwood, The Bronx, Bronx County, New York, 10467, United States"
+ },
+ "New York University, Washington Square, New York, New York, United States": {
+  "lat": 43.04984,
+  "lng": -76.15291,
+  "osm_name": "State University of New York at Oswego - Syracuse Campus, 2, West Washington Street, Armory Square, City of Syracuse, Onondaga County, New York, 13202, United States"
+ },
+ "Whitehall Ferry Terminal, New York, New York, United States": {
+  "lat": 40.70055,
+  "lng": -74.01303,
+  "osm_name": "Whitehall, FDR Drive, Whitehall, Manhattan Community Board 1, Manhattan, New York County, New York, 10004, United States"
+ },
+ "New York City Hall, New York, New York, United States": {
+  "lat": 40.71274,
+  "lng": -74.00594,
+  "osm_name": "New York City Hall, 260, Broadway, Lower Manhattan, Manhattan Community Board 1, Manhattan, New York County, New York, 10000, United States"
+ },
+ "Brooklyn Museum, Brooklyn, New York, United States": {
+  "lat": 40.67095,
+  "lng": -73.96329,
+  "osm_name": "Brooklyn Museum, 200, Eastern Parkway, Brooklyn, Kings County, New York, 11238, United States"
+ },
+ "Carnegie Hall, New York, New York, United States": {
+  "lat": 40.76503,
+  "lng": -73.97989,
+  "osm_name": "Carnegie Hall, 7th Avenue, Midtown, Manhattan Community Board 5, Manhattan, New York County, New York, 10106, United States"
+ },
+ "60 Centre Street, New York, New York, United States": {
+  "lat": 40.71428,
+  "lng": -74.00149,
+  "osm_name": "New York State Supreme Court, 60, Centre Street, Civic Center, Manhattan Community Board 1, Manhattan, New York County, New York, 10007, United States"
+ },
+ "70 Washington Square South, New York, NY 10012, United States": {
+  "lat": 40.72943,
+  "lng": -73.99722,
+  "osm_name": "Elmer Holmes Bobst Library, 70, Washington Square South, Greenwich Village, Manhattan Community Board 2, Manhattan, New York County, New York, 10012, United States"
  }
 }

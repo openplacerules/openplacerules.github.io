@@ -2,6 +2,36 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2026-12-23",
+      "id": "corridor-depth-sf-london-all-five-airports-nyc-northwell-nyu-906",
+      "title": "Twenty-one new corridor entries across San Francisco Bay Area, London and New York City: crossing 900 total entries, completing all five London airports, Northwell Health 2026 recording policy, Emirates Stadium, NYU and Film SF/Oakland drones (906 total)",
+      "summary": "Depth-first corridor additions from live-verified official sources. San Francisco Bay Area (+6, now 43): Alameda County Superior Court recording rules, San Jose State University drones compliance, Film SF drone filming permits, City of Oakland drone filming permits, Oakland Arena and Coliseum drones/cameras policy, and PayPal Park stadium cameras, recording and drones policy. London (+7, now 68): London City Airport 5 km drone flight restriction zone, London Luton Airport filming permits (completing all five London airports), Emirates Stadium 2026-27 ground regulations (drones and mobile recording), Hampstead Heath filming and recreational drone ban, Great Ormond Street Hospital (GOSH), Imperial College Healthcare NHS Trust, and Queen Mary University of London drones guidance. New York City (+8, now 44): Northwell Health Policy 800.22 audiovisual recording of patients and premises (implemented May 2026), Montefiore Einstein media photography consent, New York University campus filming and residence halls policy, Staten Island Ferry filming permits, NYC MOME exterior filming rules, Brooklyn Museum private shoots, Carnegie Hall concert photography and recording prohibition, and New York State Unified Court System 22 NYCRR section 29.1 courthouse recording ban. Summaries say only what each source says. Data is informational, not legal advice.",
+      "links": [
+        "/p/alameda-county-superior-court-media-and-recording-rules/",
+        "/p/san-jose-state-university-sjsu-drones-compliance/",
+        "/p/san-francisco-film-sf-drone-filming-permit-requirements/",
+        "/p/city-of-oakland-filming-with-drones-permit-policy/",
+        "/p/oakland-arena-and-coliseum-drones-and-cameras-policy/",
+        "/p/paypal-park-san-jose-cameras-recording-and-drones/",
+        "/p/london-city-airport-lcy-5km-drone-flight-restriction-zone/",
+        "/p/london-luton-airport-lla-filming-and-photography-permits/",
+        "/p/emirates-stadium-arsenal-ground-regulations-drones-and-recording/",
+        "/p/hampstead-heath-london-filming-photography-and-drones/",
+        "/p/great-ormond-street-hospital-gosh-london-filming-and-photography/",
+        "/p/imperial-college-healthcare-nhs-trust-london-filming-and-photography/",
+        "/p/queen-mary-university-of-london-qmul-drones-guidance/",
+        "/p/northwell-health-new-york-policy-800-22-audiovisual-recording/",
+        "/p/montefiore-medical-center-bronx-nyc-media-photography-policy/",
+        "/p/new-york-university-nyu-campus-filming-and-photography/",
+        "/p/staten-island-ferry-nyc-dot-filming-and-photography-permits/",
+        "/p/nyc-mome-exterior-filming-and-photography-permit-rules/",
+        "/p/brooklyn-museum-new-york-film-and-photo-shoots/",
+        "/p/carnegie-hall-new-york-photography-and-recording-policy/",
+        "/p/new-york-state-courts-22-nycrr-29-1-courthouse-recording/",
+        "/changes/"
+      ]
+    },
+    {
       "date": "2026-12-22",
       "id": "corridor-depth-sf-sap-center-smart-glasses-presidio-ninth-circuit-nyc-london",
       "title": "Eighteen new corridor entries across San Francisco Bay Area, New York City and London: SAP Center AI smart-glasses ban, Presidio, Ninth Circuit, Barclays Center, Central Park, Stansted, The O2, Tottenham Hotspur Stadium, UCLH and Imperial College London (885 total)",
