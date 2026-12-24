@@ -265,8 +265,8 @@ add(name="San Francisco Museum of Modern Art (SFMOMA)", kind="museum", scope="ve
     rules={"recording": "restricted"},
     summary="Photography and videography are allowed for personal, noncommercial use except where indicated. No flashes, tripods or selfie sticks. Photography may be restricted in certain exhibitions.",
     date=None, status="in_force",
-    source="https://www.sfmoma.org/visit/visitor-guidelines/guidelines-for-visiting-sfmoma/",
-    publisher="San Francisco Museum of Modern Art", via=None)
+    source="https://d1hhug17qm51in.cloudfront.net/www-media/2025/09/26131006/SFMOMA_VisGuide_Fall25_kh-072425_EN_web.pdf",
+    publisher="San Francisco Museum of Modern Art (visitor guide)", via="https://www.sfmoma.org/visit/visitor-guidelines/")
 
 add(name="Museum of Fine Arts, Boston", kind="museum", scope="venue", country="US", region="Massachusetts",
     geo="Museum of Fine Arts, Boston",

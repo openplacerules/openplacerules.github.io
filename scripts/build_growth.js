@@ -153,7 +153,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
 <header><a class="brand" href="${up}"><img src="${up}favicon.svg" width="28" height="28" alt="">OpenPlaceRules</a><span style="opacity:.75;font-size:13px">robots.txt for the physical world</span>
 <nav style="margin-left:auto;display:flex;gap:12px;font-size:13px;flex-wrap:wrap"><a href="${up}near/">Near me</a><a href="${up}places/">All places</a><a href="${up}changes/">Changes</a><a href="${up}recent/">Recent</a><a href="${up}stories/">Stories</a><a href="${up}contribute/">Contribute</a><a href="${up}press/">Press</a><a href="${up}new/">Make your file</a><a href="${up}sign.html">Free door sign</a><a href="${up}spec.html">Spec</a><a href="${up}developers/">Developers</a></nav></header>
 <main>${body}</main>
-<footer><p class="disclaimer">${esc(core.DISCLAIMER.replace(/ Terms: \S+$/, ''))}</p><p class="muted" id="data-updated">Data updated ${esc(FRESH.data_updated)} · ${FRESH.entries} entries · <a href="${up}developers/#freshness">how fresh is it?</a></p><a href="${up}contribute/">Contribute</a> · <a href="${up}recent/">Recently added</a> · <a href="${up}credits/">Credits</a> · <a href="${up}badges/">Badges</a> · <a href="${up}wanted/">Most wanted</a> · <a href="${up}developers/">Developers</a> · <a href="${up}integrations/">Integrations</a> · <a href="${up}examples/">Examples</a> · <a href="${up}validate/">Validate a file</a> · <a href="${up}terms.html">Terms of Use</a> · <a href="${up}privacy.html">Privacy</a> · <a href="${up}data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X (@openplacerules)</a> · <a href="https://bsky.app/profile/openplacerules.bsky.social" rel="me">Bluesky</a> · Data ODbL-1.0 · spec CC-BY-4.0 · code MIT</footer>
+<footer><p class="disclaimer">${esc(core.DISCLAIMER.replace(/ Terms: \S+$/, ''))}</p><p class="muted" id="data-updated">Data updated ${esc(FRESH.data_updated)} · ${FRESH.entries} entries · <a href="${up}developers/#freshness">how fresh is it?</a></p><a href="${up}contribute/">Contribute</a> · <a href="${up}recent/">Recently added</a> · <a href="${up}credits/">Credits</a> · <a href="${up}badges/">Badges</a> · <a href="${up}wanted/">Most wanted</a> · <a href="${up}developers/">Developers</a> · <a href="${up}integrations/">Integrations</a> · <a href="${up}for-venues/">For venues</a> · <a href="${up}glasses-sdks/">Glasses SDKs</a> · <a href="${up}examples/">Examples</a> · <a href="${up}validate/">Validate a file</a> · <a href="${up}terms.html">Terms of Use</a> · <a href="${up}privacy.html">Privacy</a> · <a href="${up}data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X (@openplacerules)</a> · <a href="https://bsky.app/profile/openplacerules.bsky.social" rel="me">Bluesky</a> · Data ODbL-1.0 · spec CC-BY-4.0 · code MIT</footer>
 </body></html>`;
 }
 
@@ -214,7 +214,7 @@ ${copyJs}</div>`;
 
 // ---------- per-place pages ----------
 const byCountry = {};
-const urls = ['/', '/places/', '/sign.html', '/check.html', '/spec.html'];
+const urls = ['/', '/places/', '/sign.html', '/check.html', '/spec.html', '/for-venues/', '/glasses-sdks/'];
 for (const e of entries) {
   (byCountry[e.country] = byCountry[e.country] || []).push(e);
   const rel = `p/${e.id}/index.html`, url = `${SITE}/p/${e.id}/`;

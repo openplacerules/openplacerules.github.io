@@ -49,9 +49,9 @@ cp('web/brand', 'brand');
 if (fs.existsSync(path.join(root, 'assets'))) cp('assets', 'assets'); // pictures linked from community posts
 const esc = (t) => t.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
-// The map page: same file as the local app, marked as the static edition.
+// The map page: same file as the local app, without the local-preview label.
 const idx = path.join(out, 'index.html');
-fs.writeFileSync(idx, fs.readFileSync(idx, 'utf8').replace(' · local preview · ', ' · preview (static edition) · '));
+fs.writeFileSync(idx, fs.readFileSync(idx, 'utf8').replace(' · local preview · ', ' · '));
 // Hand-written pages use https://openplacerules.org in canonical/OG tags; rewrite to the deploy origin.
 for (const f of ['index.html', 'spec.html', 'terms.html', 'privacy.html']) {
   const fp = path.join(out, f);
@@ -70,7 +70,7 @@ const notice = (file, title, desc, body, abs = false) => { const b = abs ? '/' :
 <link rel="stylesheet" href="${b}style.css"></head><body>
 <header><h1><a href="${b || './'}" style="color:#fff;text-decoration:none">OpenPlaceRules</a></h1><span>${title}</span></header>
 <main style="max-width:760px;margin:24px auto;padding:0 16px">${body}</main>
-<footer class="site-foot"><a href="${b}terms.html">Terms of Use</a> · <a href="${b}privacy.html">Privacy</a> · <a href="${b}data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X (@openplacerules)</a> · <a href="https://bsky.app/profile/openplacerules.bsky.social" rel="me">Bluesky</a> · Not legal advice</footer></body></html>`; };
+<footer class="site-foot"><a href="${b}for-venues/">For venues</a> · <a href="${b}glasses-sdks/">Glasses SDKs</a> · <a href="${b}terms.html">Terms of Use</a> · <a href="${b}privacy.html">Privacy</a> · <a href="${b}data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X (@openplacerules)</a> · <a href="https://bsky.app/profile/openplacerules.bsky.social" rel="me">Bluesky</a> · Not legal advice</footer></body></html>`; };
 fs.writeFileSync(path.join(out, 'submit.html'), notice('submit.html', 'Report a place', 'Report a published rule for camera glasses, recording, AI capture, robots or drones, with its source.',
   `<p>This is the static (read-only) edition of the registry. Reports are not accepted here yet.</p>
 <p>Until a public submission channel is opened, see the <a href="spec.html">spec</a>; every registry entry links to its public source.</p>`));
@@ -143,3 +143,8 @@ fs.writeFileSync(path.join(out, '_headers'), `/data/*
 
 let n = 0; (function walk(d) { for (const f of fs.readdirSync(d, { withFileTypes: true })) f.isDirectory() ? walk(path.join(d, f.name)) : n++; })(out);
 console.log(`static site: ${out} (${n} files, ${seed.entries.length} entries)`);
+
+// Hand-written pages kept in web/: /for-venues/ (venue door sign and place-rules.json generator) and /glasses-sdks/ (smart-glasses SDK matrix).
+for (const d of ['for-venues', 'glasses-sdks']) if (fs.existsSync(path.join(root, 'web', d))) cp('web/' + d, d);
+// Root /openapi.json: same OpenAPI 3.1 description as /api/v1/openapi.json, for tools that look at the site root.
+fs.copyFileSync(path.join(root, 'web/api/v1/openapi.json'), path.join(out, 'openapi.json'));

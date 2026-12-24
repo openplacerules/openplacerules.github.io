@@ -369,8 +369,8 @@ add(name="China (drone controlled airspace around airports)",
     rules={"drones": "restricted"},
     summary="Mainland China's Interim Regulations on the Flight Management of Unmanned Aircraft (the map area excludes Hong Kong and Macao, which have their own rules), in force since 1 January 2024, designate airspace above airports and a surrounding area as unmanned-aircraft controlled airspace, together with airspace above 120 m, restricted and prohibited areas, border areas, military sites and key infrastructure (Article 19). Unless an exemption applies, flights require an application to the air traffic management authority by 12:00 the day before (Article 26).",
     effective_from="2024-01-01", status="in_force",
-    source="https://www.caac.gov.cn/XXGK/XXGK/FLFG/202401/t20240115_222642.html",
-    publisher="Civil Aviation Administration of China (CAAC)")
+    source="https://www.gov.cn/zhengce/zhengceku/202306/content_6888800.htm",
+    publisher="State Council of China policy library, text of State Council and Central Military Commission Order 761")
 
 add(name="Indonesia (drones near airports)",
     kind="jurisdiction", scope="jurisdiction", country="ID", region=None,

@@ -179,9 +179,9 @@ add(name="Gimpo International Airport control zone (Seoul)", kind="airport", sco
     rules={"drones":"restricted"}, summary="Airfield control zones extend 9.3 km; unauthorized flight in a control zone that disrupts aircraft is a criminal offence.",
     date="2026-01", status="in_force", source=SW, publisher="Seoul Window (secondary)", via=None)
 add(name="Angkor Archaeological Park", kind="monument", scope="venue", country="KH", region="Siem Reap", geo="Angkor Wat",
-    rules={"drones":"prohibited","recording":"restricted"}, summary="Drones (and 360/180-degree cameras) may not be used at Angkor without a prior written request to the APSARA Authority, which checks the content and purpose (spokesperson Long Kosal, Jan 2023); APSARA's visitor code of conduct also bars drones without written permission. Personal photos and videos are fine.",
-    date="2023-01-06", status="in_force", source="https://eacnews.asia/home/details/18661", publisher="EAC News (secondary, quoting the APSARA Authority spokesperson)", source_type="secondary",
-    via="https://siemreap.net/wp-content/uploads/2017/04/angkor-visitor-code-of-conduct-english.pdf")
+    rules={"drones":"prohibited","recording":"restricted"}, summary="The APSARA National Authority's Angkor Visitor Code of Conduct states that flying drones, and filming or taking pictures with professional equipment for commercial purposes, requires a permit from the APSARA National Authority. A January 2023 news report quoting an APSARA spokesperson also named 360/180-degree cameras; that report is no longer online.",
+    date="2023-01-06", status="in_force", source="https://siemreap.net/wp-content/uploads/2017/04/angkor-visitor-code-of-conduct-english.pdf", publisher="APSARA National Authority (Angkor Visitor Code of Conduct, copy hosted on siemreap.net)", source_type="official",
+    via=None)
 add(name="India (drone airspace zones)", kind="jurisdiction", scope="jurisdiction", country="IN", region=None, geo=None, boundary="India",
     rules={"drones":"restricted"}, summary="Digital Sky airspace map: green zones need no permission (up to 400 ft); yellow zones need ATC permission; red zones need Central Government permission.",
     date=None, status="in_force", source="https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1757850&lang=2&reg=3", publisher="Press Information Bureau, Ministry of Civil Aviation", via=None)

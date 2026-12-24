@@ -4451,8 +4451,8 @@
    "temporary": false,
    "lifecycle_note": null,
    "source": {
-    "url": "https://www.premier.vic.gov.au/smart-glasses-be-banned-all-victorian-schools",
-    "publisher": "Premier of Victoria",
+    "url": "https://www2.education.vic.gov.au/pal/smart-glasses-covert-filming-devices/policy",
+    "publisher": "Victorian Department of Education",
     "found_via": "https://vr.org/smart-glasses-bans",
     "type": "official"
    },
@@ -4596,21 +4596,21 @@
     "camera_glasses": "prohibited"
    },
    "zones": [],
-   "summary": "Section 144 order bans wearing, using and selling camera glasses with hidden recording ability (and disguised mini cameras) across Punjab. First 30-day order 2026-10-20; extended for another 30 days (reported 2026-11-19).",
-   "effective_or_reported_date": "2026-11-19",
+   "summary": "Section 144 order bans wearing, using and selling camera glasses with hidden recording ability (and disguised mini cameras) across Punjab. First 30-day order 2026-10-20; extended for 30 days on 2026-11-19 and again for another 30 days on 2026-12-19.",
+   "effective_or_reported_date": "2026-12-19",
    "status": "in_force_temporary",
    "effective_from": "2026-10-20",
-   "expires": "2026-12-18",
+   "expires": "2027-01-17",
    "temporary": true,
-   "lifecycle_note": "First 30-day order from 2026-10-20 (Dawn). Extension order issued 2026-11-19 under s.144 CrPC for 30 days, effective immediately, unless withdrawn earlier (Dunya News 2026-11-19; Express Tribune and Pakistan Observer 2026-11-20). Counting 30 days from 19 Nov gives a last day of 18 Dec 2026; the notification text itself was not found online, so the end date is derived, not published. Found by the refresher flagging the first expiry. Secondary only: the Punjab government sites (punjab.gov.pk, home.punjab.gov.pk) could not be reached on 2026-11-30.",
+   "lifecycle_note": "First 30-day order from 2026-10-20 (Dawn). Extended on 2026-11-19 for 30 days (Dunya News 2026-11-19). Extended again by the Punjab Home Department under s.144 CrPC for another 30 days with immediate effect on 2026-12-19 (Dawn 2026-12-19 and 2026-12-20; Pakistan Observer 2026-12-19; Pakistan Tribune 2026-12-19, which says it lasts 30 days unless withdrawn earlier). Counting 30 days from 19 Dec gives a last day of 17 Jan 2027; the notification text itself was not found online, so the end date is derived, not published. Secondary only: no official Punjab notification was found online.",
    "source": {
-    "url": "https://www.dunyanews.tv/en/Pakistan/983738-punjab-extends-ban-on-use-sale-of-cameraenabled-smart-glasses-other",
-    "publisher": "Dunya News",
-    "found_via": "https://www.dawn.com/news/2038582/punjab-govt-issues-ban-on-use-and-sale-of-camera-enabled-smart-glasses-devices-with-hidden-recording-ability",
+    "url": "https://www.dawn.com/news/2052349",
+    "publisher": "Dawn",
+    "found_via": "https://www.dunyanews.tv/en/Pakistan/983738-punjab-extends-ban-on-use-sale-of-cameraenabled-smart-glasses-other",
     "type": "secondary"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-12-24"
   },
   {
    "id": "canadian-department-of-national-defence-caf-secure-zones",
@@ -20930,21 +20930,21 @@
     "recording": "restricted"
    },
    "zones": [],
-   "summary": "Drones (and 360/180-degree cameras) may not be used at Angkor without a prior written request to the APSARA Authority, which checks the content and purpose (spokesperson Long Kosal, Jan 2023); APSARA's visitor code of conduct also bars drones without written permission. Personal photos and videos are fine.",
+   "summary": "The APSARA National Authority's Angkor Visitor Code of Conduct states that flying drones, and filming or taking pictures with professional equipment for commercial purposes, requires a permit from the APSARA National Authority. A January 2023 news report quoting an APSARA spokesperson also named 360/180-degree cameras; that report is no longer online.",
    "effective_or_reported_date": "2023-01-06",
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": "Stale source: Source check on 2026-11-29: the EAC News article now fails with a TLS certificate error, and no official replacement could be fetched. The APSARA National Authority's code-of-conduct page (apsaraauthority.gov.kh/download-category/code-of-conduct/) links to images on apsaraauthority.info that no longer load. The rules are kept as last reported (retrieved 2026-11-21) until an official source is found. See https://github.com/openplacerules/openplacerules.github.io/issues/13",
+   "lifecycle_note": "Official text (APSARA National Authority, Angkor Visitor Code of Conduct, footer, read 2026-12-24): \"Flying drones, filming or taking pictures with professional equipment for commercial purposes requires a permit from the APSARA National Authority.\" The code of conduct is an official APSARA document; this copy is hosted on siemreap.net because the APSARA-hosted copies no longer load. It replaced a dead secondary news source (EAC News) on 2026-12-24. See https://github.com/openplacerules/openplacerules.github.io/issues/13",
    "source": {
-    "url": "https://eacnews.asia/home/details/18661",
-    "publisher": "EAC News (secondary, quoting the APSARA Authority spokesperson)",
-    "found_via": "https://siemreap.net/wp-content/uploads/2017/04/angkor-visitor-code-of-conduct-english.pdf",
-    "type": "secondary"
+    "url": "https://siemreap.net/wp-content/uploads/2017/04/angkor-visitor-code-of-conduct-english.pdf",
+    "publisher": "APSARA National Authority (Angkor Visitor Code of Conduct, copy hosted on siemreap.net)",
+    "found_via": null,
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-24"
   },
   {
    "id": "india-drone-airspace-zones",
@@ -74371,9 +74371,9 @@
    "temporary": false,
    "lifecycle_note": null,
    "source": {
-    "url": "https://www.sfmoma.org/visit/visitor-guidelines/guidelines-for-visiting-sfmoma/",
-    "publisher": "San Francisco Museum of Modern Art",
-    "found_via": null,
+    "url": "https://d1hhug17qm51in.cloudfront.net/www-media/2025/09/26131006/SFMOMA_VisGuide_Fall25_kh-072425_EN_web.pdf",
+    "publisher": "San Francisco Museum of Modern Art (visitor guide)",
+    "found_via": "https://www.sfmoma.org/visit/visitor-guidelines/",
     "type": "official"
    },
    "verification": "reported, unverified by owner",
@@ -97690,8 +97690,8 @@
    "temporary": false,
    "lifecycle_note": null,
    "source": {
-    "url": "https://www.caac.gov.cn/XXGK/XXGK/FLFG/202401/t20240115_222642.html",
-    "publisher": "Civil Aviation Administration of China (CAAC)",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202306/content_6888800.htm",
+    "publisher": "State Council of China policy library, text of State Council and Central Military Commission Order 761",
     "found_via": null,
     "type": "official"
    },
@@ -100914,7 +100914,7 @@
     "url": "https://www.timessquarenyc.org/nye/nye-faq",
     "publisher": "Times Square Alliance",
     "found_via": null,
-    "type": "secondary"
+    "type": "official"
    },
    "verification": "reported, unverified by owner",
    "retrieved": "2026-12-06"
@@ -132133,7 +132133,7 @@
    "source": {
     "url": "https://www.tj.gov.cn/sy/tzgg/202609/t20260930_7386087.html",
     "publisher": "Tianjin Municipal People's Government",
-    "found_via": "https://www.caac.gov.cn/XXGK/XXGK/FLFG/202401/t20240115_222642.html",
+    "found_via": "https://www.gov.cn/zhengce/zhengceku/202306/content_6888800.htm",
     "type": "official"
    },
    "verification": "reported, unverified by owner",
@@ -137126,7 +137126,7 @@
    "temporary": false,
    "lifecycle_note": "Official text (CAAC interpretation of the standard, 2026-04-21, read 2026-12-11): “对于新生产的民用无人驾驶航空器，自2026年5月1日本标准实施之日起必须满足要求；对于已售在用的存量民用无人驾驶航空器，则留有12个月的过渡期……过渡期结束后，任何不满足实名登记和激活要求的民用无人驾驶航空器，将不允许继续运行。” Exact end date of the transition is not stated on the page.",
    "source": {
-    "url": "https://www.caac.gov.cn/ZWFWQJD/ZCJD/202604/t20260421_230620.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/zcjd/art/2026/art_912810382.html",
     "publisher": "Civil Aviation Administration of China (CAAC)",
     "found_via": null,
     "type": "official"
@@ -137161,10 +137161,10 @@
    "effective_from": "2024-01-01",
    "expires": null,
    "temporary": false,
-   "lifecycle_note": "Official text (CAAC copy of Order 761, Article 19, read 2026-12-11): “（三）军事禁区、军事管理区、监管场所等涉密单位以及周边一定范围的区域；（四）重要军工设施保护区域、核设施控制区域、易燃易爆等危险品的生产和仓储区域，以及可燃重要物资的大型仓储区域” and “未经空中交通管理机构批准，不得在管制空域内实施无人驾驶航空器飞行活动。”",
+   "lifecycle_note": "Official text (State Council policy library copy of Order 761, Article 19, read 2026-12-11): “（三）军事禁区、军事管理区、监管场所等涉密单位以及周边一定范围的区域；（四）重要军工设施保护区域、核设施控制区域、易燃易爆等危险品的生产和仓储区域，以及可燃重要物资的大型仓储区域” and “未经空中交通管理机构批准，不得在管制空域内实施无人驾驶航空器飞行活动。”",
    "source": {
-    "url": "https://www.caac.gov.cn/XXGK/XXGK/FLFG/202401/t20240115_222642.html",
-    "publisher": "Civil Aviation Administration of China (CAAC), text of State Council and Central Military Commission Order 761",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202306/content_6888800.htm",
+    "publisher": "State Council of China policy library, text of State Council and Central Military Commission Order 761",
     "found_via": null,
     "type": "official"
    },
@@ -137199,10 +137199,10 @@
    "effective_from": "2024-01-01",
    "expires": null,
    "temporary": false,
-   "lifecycle_note": "Official text (CAAC copy of Order 761, Article 19, read 2026-12-11): “（七）重要革命纪念地、重要不可移动文物以及周边一定范围的区域” and “未经空中交通管理机构批准，不得在管制空域内实施无人驾驶航空器飞行活动。”",
+   "lifecycle_note": "Official text (State Council policy library copy of Order 761, Article 19, read 2026-12-11): “（七）重要革命纪念地、重要不可移动文物以及周边一定范围的区域” and “未经空中交通管理机构批准，不得在管制空域内实施无人驾驶航空器飞行活动。”",
    "source": {
-    "url": "https://www.caac.gov.cn/XXGK/XXGK/FLFG/202401/t20240115_222642.html",
-    "publisher": "Civil Aviation Administration of China (CAAC), text of State Council and Central Military Commission Order 761",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202306/content_6888800.htm",
+    "publisher": "State Council of China policy library, text of State Council and Central Military Commission Order 761",
     "found_via": null,
     "type": "official"
    },
@@ -137237,10 +137237,10 @@
    "effective_from": "2024-01-01",
    "expires": null,
    "temporary": false,
-   "lifecycle_note": "Official text (CAAC copy of Order 761, Article 19, read 2026-12-11): “（五）发电厂、变电站、加油（气）站、供水厂、公共交通枢纽、航电枢纽、重大水利设施、港口、高速公路、铁路电气化线路等公共基础设施以及周边一定范围的区域和饮用水水源保护区” and “未经空中交通管理机构批准，不得在管制空域内实施无人驾驶航空器飞行活动。”",
+   "lifecycle_note": "Official text (State Council policy library copy of Order 761, Article 19, read 2026-12-11): “（五）发电厂、变电站、加油（气）站、供水厂、公共交通枢纽、航电枢纽、重大水利设施、港口、高速公路、铁路电气化线路等公共基础设施以及周边一定范围的区域和饮用水水源保护区” and “未经空中交通管理机构批准，不得在管制空域内实施无人驾驶航空器飞行活动。”",
    "source": {
-    "url": "https://www.caac.gov.cn/XXGK/XXGK/FLFG/202401/t20240115_222642.html",
-    "publisher": "Civil Aviation Administration of China (CAAC), text of State Council and Central Military Commission Order 761",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202306/content_6888800.htm",
+    "publisher": "State Council of China policy library, text of State Council and Central Military Commission Order 761",
     "found_via": null,
     "type": "official"
    },
@@ -149214,9 +149214,9 @@
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": "Official text (Exploratorium, Press Visits, read 2026-12-22): 'All photography or video intended for editorial or broadcast use must be approved in advance by the Communications Department. Informal photography and video for personal, noncommercial use are permitted during regular public hours, provided they do not disrupt other visitors. Photographing individuals without their consent (or a guardian's consent for minors) is not permitted.'",
+   "lifecycle_note": "Official text (Exploratorium, Visit FAQ, 'Is it okay to shoot photos and video in the museum?', read 2026-12-24): 'Informal photography and video for personal use, including engagement and wedding shoots, are allowed during regular public hours as long as other visitors' experiences are not disrupted and the photos are for noncommercial use. Photography of strangers is not allowed for any reason without the person's (or their guardian's) express, written consent.' The FAQ adds that photography or filming intended for publication in television or film or on radio must be approved by the Marketing Department.",
    "source": {
-    "url": "https://www.exploratorium.edu/press-office/press-visits",
+    "url": "https://www.exploratorium.edu/visit/faq",
     "publisher": "Exploratorium",
     "found_via": null,
     "type": "official"

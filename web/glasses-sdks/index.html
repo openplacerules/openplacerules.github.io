@@ -1,0 +1,722 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart-Glasses SDK Compatibility Matrix · OpenPlaceRules</title><meta name="description" content="A neutral, source-linked comparison of camera, microphone, location, display and SDK support across Meta, MentraOS, Brilliant Labs Frame, Even Realities G1, XREAL, Rokid and xg.glass."><link rel="canonical" href="https://openplacerules.org/glasses-sdks/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="OpenPlaceRules"><meta property="og:title" content="Smart-Glasses SDK Compatibility Matrix · OpenPlaceRules">
+<meta property="og:description" content="A neutral, source-linked comparison of camera, microphone, location, display and SDK support across seven smart-glasses platforms."><meta property="og:url" content="https://openplacerules.org/glasses-sdks/"><meta property="og:image" content="../og.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#111111">
+<style>body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1c1c1c;background:#f7f7f5}
+header{padding:10px 16px;background:#111;color:#fff;display:flex;gap:16px;align-items:center;flex-wrap:wrap}header a{color:#9cf}header .brand{color:#fff;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:8px}header .brand img{width:28px;height:28px;display:block}
+main{max-width:1680px;margin:20px auto;padding:0 16px}h1{font-size:26px;line-height:1.25;margin:8px 0}h2{font-size:20px;margin:26px 0 8px}
+.box{background:#fff;border:1px solid #e3e3e3;border-radius:10px;padding:12px 14px;margin:14px 0}.muted{color:#666;font-size:14px}
+.btn{display:inline-block;padding:8px 12px;border-radius:8px;background:#1a5fb4;color:#fff;text-decoration:none;margin:4px 6px 4px 0;font-size:14px;border:0;cursor:pointer;font-family:inherit}
+.btn.alt{background:#fff;color:#1a5fb4;border:1px solid #1a5fb4}code,pre{background:#f1f1f1;padding:2px 5px;border-radius:4px;font-size:13px;white-space:pre-wrap;word-break:break-all}
+a{color:#1a5fb4}
+footer{max-width:1680px;margin:30px auto;padding:0 16px 30px;color:#777;font-size:13px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 8px}
+.controls input[type=search]{flex:1 1 260px;padding:8px 10px;border:1px solid #ccc;border-radius:6px;font:inherit;box-sizing:border-box;background:#fff}
+#filters{display:flex;flex-wrap:wrap;gap:6px}
+#filters button{background:#fff;color:#1a5fb4;border:1px solid #1a5fb4;border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer;margin:0}
+#filters button.on{background:#1a5fb4;color:#fff}
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid #e3e3e3;border-radius:10px}
+table.matrix{border-collapse:collapse;width:100%;font-size:14px;min-width:980px}
+table.matrix th,table.matrix td{border-bottom:1px solid #eee;padding:8px;text-align:left;vertical-align:top}
+table.matrix th{background:#f6f6f4;position:sticky;top:0}
+table.matrix td.plat{min-width:150px}
+.st{display:inline-block;padding:0 8px;border-radius:9px;color:#fff;font-size:12px;font-weight:600;white-space:nowrap}
+.st.yes{background:#1e8449}.st.limited{background:#b9770e}.st.no{background:#7f8c8d}.st.wrapper{background:#1a5fb4}.st.unknown{background:#95a5a6}
+.detail{display:block;color:#444;font-size:13px;margin-top:3px}
+.docs{margin:3px 0 0;padding-left:16px;font-size:13px}
+.cards{display:none}.table-hint{display:none}@media (min-width:821px) and (max-width:1700px){.table-hint{display:block}}
+.card{background:#fff;border:1px solid #e3e3e3;border-radius:10px;padding:12px 14px;margin:12px 0}
+.card h3{margin:0 0 4px;font-size:18px}
+.card dl{display:grid;grid-template-columns:minmax(110px,34%) 1fr;gap:6px 10px;margin:8px 0 0;font-size:14px}
+.card dt{font-weight:600;color:#444}.card dd{margin:0}
+.legend{font-size:13px;color:#444}.legend span{margin-right:10px;display:inline-block}
+@media (max-width:820px){.table-wrap{display:none}.cards{display:block}main{padding:0 12px}}
+</style></head><body>
+<header><a class="brand" href="../"><img src="favicon.svg" width="28" height="28" alt="">OpenPlaceRules</a><span style="opacity:.75;font-size:13px">robots.txt for the physical world</span>
+<nav style="margin-left:auto;display:flex;gap:12px;font-size:13px;flex-wrap:wrap"><a href="../near/">Near me</a><a href="../places/">All places</a><a href="../changes/">Changes</a><a href="../recent/">Recent</a><a href="../stories/">Stories</a><a href="../contribute/">Contribute</a><a href="../press/">Press</a><a href="../new/">Make your file</a><a href="../sign.html">Free door sign</a><a href="../spec.html">Spec</a><a href="../developers/">Developers</a></nav></header>
+<main>
+<h1>Smart-glasses SDK compatibility matrix</h1>
+<p>A neutral "Can I use" style overview of what third-party developers can reach on seven smart-glasses platforms: camera, microphone, location, display, languages and open-source status. Every cell links back to the official docs it came from. If the official docs did not clearly say, the cell says <b>Unverified / Check docs</b> rather than guessing.</p>
+<p class="box"><b>Last verified <span id="verified">2026-12-24</span>.</b> SDKs move quickly. Please check the linked official docs before relying on a row, and <a href="https://github.com/openplacerules/openplacerules.github.io/issues/new?title=Glasses%20SDK%20matrix%3A%20correction%20or%20new%20headset&amp;body=Platform%3A%0AWhat%20should%20change%3A%0AOfficial%20source%20link%3A">submit a correction or add a headset</a> if something has changed. Machine-readable version: <a href="data.json"><code>data.json</code></a>.</p>
+
+<div class="controls">
+<label for="q" class="muted" style="font-weight:600">Search</label>
+<input type="search" id="q" placeholder="Search platforms, devices, languages..." aria-label="Search the matrix">
+<div id="filters" role="group" aria-label="Filters">
+<button type="button" data-filter="all" class="on" aria-pressed="true">All</button>
+<button type="button" data-filter="camera" aria-pressed="false">Has camera</button>
+<button type="button" data-filter="hud" aria-pressed="false">Has HUD</button>
+<button type="button" data-filter="oss" aria-pressed="false">Open-source SDK</button>
+<button type="button" data-filter="android-kotlin" aria-pressed="false">Android/Kotlin</button>
+<button type="button" data-filter="typescript-js" aria-pressed="false">TypeScript/JS</button>
+<button type="button" data-filter="python" aria-pressed="false">Python</button>
+</div>
+</div>
+<p class="muted" id="count" aria-live="polite"></p>
+<p class="muted table-hint">On narrower screens the table scrolls sideways. On phones each platform is shown as a card.</p>
+
+<div class="table-wrap"><table class="matrix" id="matrix">
+<thead><tr><th>Platform</th><th>Camera</th><th>Pre-capture / permission hook</th><th>Microphone / audio</th><th>GPS / location</th><th>Display / HUD</th><th>SDK languages and targets</th><th>Open source</th><th>OpenPlaceRules</th></tr></thead>
+<tbody id="rows"></tbody>
+</table></div>
+<div class="cards" id="cards"></div>
+<noscript><p class="box">This page needs JavaScript for filtering and search. The same data is in <a href="data.json">data.json</a>.</p></noscript>
+
+<div class="box legend"><b>Legend:</b>
+<span><span class="st yes">Yes</span> officially documented</span>
+<span><span class="st limited">Limited</span> available with a stated limit</span>
+<span><span class="st no">No</span> officially not available</span>
+<span><span class="st wrapper">Via custom wrapper</span> your app starts capture, so it can check first</span>
+<span><span class="st unknown">Unverified / Check docs</span> not clearly stated</span>
+</div>
+
+<h2 id="sources">Official sources checked</h2>
+<ul id="sources-list"></ul>
+
+<h2 id="place-rules">Adding location-aware place rules to your glasses app</h2>
+<div class="box">
+<p>Many venues, campuses and cities publish rules on camera glasses, recording and AI capture. If your app knows roughly where the wearer is, it can look those rules up and show a short, sourced hint before a photo or recording, and leave the decision to the wearer.</p>
+<p><a class="btn" href="../api/v1/">OpenPlaceRules v1 API</a> <a class="btn alt" href="../developers/#integrations">Developer docs and examples</a> <a class="btn alt" href="../">openplacerules.org</a></p>
+<pre>curl https://openplacerules.org/api/v1/near/index.json
+curl https://openplacerules.org/api/v1/near/37/-123.json</pre>
+<p>The API is static JSON: no key and no sign-up. Read the near index, then the 1 degree tile that holds the position. <code>unknown</code> means no published rule was found, never that something is allowed.</p>
+<p><b>Ready starting points:</b></p>
+<ul>
+<li><b>xg.glass (Kotlin):</b> a separate adapter that plugs into the optional pre-capture hint hook proposed in <a href="https://github.com/hkust-spark/xg-glass-sdk/pull/109">xg-glass-sdk PR #109</a>. Built and tested locally, ready once that PR is merged.</li>
+<li><b>MentraOS (TypeScript):</b> a client and miniapp example that checks the phone's location before the glasses camera takes a photo. <a href="https://github.com/openplacerules/openplacerules.github.io/tree/main/examples/mentra">Published Mentra miniapp example</a>.</li>
+<li><b>Python and ROS 2:</b> a standard-library helper, <code>check_place(lat=..., lng=..., activity="robots")</code>, with a ROS 2 GPS node example. Also handy for glasses host apps written in Python, such as Brilliant Labs Frame apps.</li>
+<li><b>Brilliant Labs Frame and Halo:</b> <a href="https://github.com/openplacerules/openplacerules.github.io/tree/main/examples/brilliant-labs">Python host app example</a>.</li>
+</ul>
+<p class="muted">Adapters are optional helpers. They never block capture: if a lookup times out or the device is offline, the answer is unknown and the app carries on.</p>
+</div>
+</main>
+<footer><p class="disclaimer">Information only, not legal advice or permission. Reported entries come from public sources and are unverified by the place owner; unknown does not mean allowed. Law and on-site rules prevail. Platform capabilities belong to their makers and can change; trademarks belong to their owners.</p><p class="muted">Matrix last verified 2026-12-24</p><a href="../contribute/">Contribute</a> · <a href="../recent/">Recently added</a> · <a href="../credits/">Credits</a> · <a href="../developers/">Developers</a> · <a href="../integrations/">Integrations</a> · <a href="../examples/">Examples</a> · <a href="../terms.html">Terms of Use</a> · <a href="../privacy.html">Privacy</a> · <a href="https://x.com/openplacerules" rel="me">X (@openplacerules)</a> · <a href="https://bsky.app/profile/openplacerules.bsky.social" rel="me">Bluesky</a> · Data ODbL-1.0 · spec CC-BY-4.0 · code MIT</footer>
+<script id="sdk-data" type="application/json">{
+  "title": "Smart-Glasses SDK Compatibility Matrix",
+  "last_verified": "2026-12-24",
+  "note": "Capabilities are taken from each vendor's official developer documentation, official GitHub repositories or official product pages, checked on 2026-12-24. Where the official docs do not clearly say, the cell reads Unverified / Check docs. SDKs change quickly, so please confirm against the linked docs before you rely on a row.",
+  "legend": {
+    "Yes": "Officially documented as available to third-party developers.",
+    "Limited": "Available with a stated limit, for example only on some models, only with an accessory, or only in beta.",
+    "No": "Officially stated as not available.",
+    "Via custom wrapper": "No dedicated hook is documented, but your app starts the capture itself, so it can check the rules just before it does.",
+    "Unverified / Check docs": "Not clearly stated in the official docs we checked."
+  },
+  "platforms": [
+    {
+      "id": "meta",
+      "name": "Meta Ray-Ban / Meta Wearables",
+      "vendor": "Meta",
+      "devices": "Ray-Ban Meta (Gen 1 and Gen 2), Ray-Ban Meta Optics, Meta glasses, Meta Ray-Ban Display, Oakley Meta HSTN, Oakley Meta Vanguard",
+      "camera": {
+        "status": "Yes",
+        "detail": "Device Access Toolkit (DAT): live camera stream plus standalone photo capture (photo capture is beta and cannot be published yet). Web Apps on Meta Ray-Ban Display: camera through the standard getUserMedia() API, for verified developers in Developer Mode."
+      },
+      "pre_capture_hook": {
+        "status": "Via custom wrapper",
+        "detail": "Your phone app (DAT) or web app starts the stream or photo itself, so it can look up the place rules just before it does. Camera permission is granted by the wearer in the Meta AI app. No dedicated pre-capture hook is documented."
+      },
+      "audio": {
+        "status": "Yes",
+        "detail": "Microphone input over Bluetooth HFP, plus in-stream audio alongside the camera stream (beta, development and beta release channels only). Speakers over A2DP. Web Apps: microphone through getUserMedia()."
+      },
+      "location": {
+        "status": "Limited",
+        "detail": "Web Apps on Meta Ray-Ban Display: navigator.geolocation, normally sourced through the paired phone because the glasses have no standalone satellite receiver. DAT for phone apps: no location API found in the guides we checked (Unverified / Check docs)."
+      },
+      "display": {
+        "type": "color",
+        "label": "Color additive display on Meta Ray-Ban Display only (600 x 600); other supported models have no display",
+        "detail": "DAT has a Display capability for Meta Ray-Ban Display glasses. Web Apps run in the Chromium-based browser on those glasses."
+      },
+      "sdk": {
+        "languages": [
+          "Kotlin (Android)",
+          "Swift (iOS)",
+          "JavaScript / HTML (Web Apps)"
+        ],
+        "targets": "Android 10+, iOS 17.2+, and Web Apps on Meta Ray-Ban Display",
+        "tags": [
+          "android-kotlin",
+          "typescript-js"
+        ]
+      },
+      "open_source": {
+        "status": "No",
+        "detail": "The DAT Android and iOS repositories are public on GitHub but are licensed under the Meta Wearables Developer Terms."
+      },
+      "docs": [
+        {
+          "label": "DAT getting started",
+          "url": "https://wearables.developer.meta.com/docs/develop/dat/getting-started-toolkit/"
+        },
+        {
+          "label": "Permissions and registration",
+          "url": "https://wearables.developer.meta.com/docs/develop/dat/permissions-requests/"
+        },
+        {
+          "label": "Camera capture",
+          "url": "https://wearables.developer.meta.com/docs/develop/dat/camera-capture/"
+        },
+        {
+          "label": "Web Apps: camera and microphone",
+          "url": "https://wearables.developer.meta.com/docs/develop/webapps/build/camera-and-mic/"
+        },
+        {
+          "label": "Web Apps: sensors and location",
+          "url": "https://wearables.developer.meta.com/docs/develop/webapps/build/sensors-and-location/"
+        }
+      ],
+      "openplacerules": {
+        "status": "Works through your app",
+        "detail": "Your Android or iOS app, or web app, can call the OpenPlaceRules API before it starts the camera. Kotlin and Swift lookup examples are published.",
+        "links": [
+          {
+            "label": "Kotlin example",
+            "url": "https://github.com/openplacerules/openplacerules.github.io/tree/main/examples/kotlin"
+          },
+          {
+            "label": "Swift example",
+            "url": "https://github.com/openplacerules/openplacerules.github.io/tree/main/examples/swift"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mentraos",
+      "name": "MentraOS",
+      "vendor": "Mentra",
+      "devices": "Officially supported: Mentra Live and Even Realities G2. Also listed: Even Realities G1, Mentra Mach 1, Vuzix Z100, Xingyi AR99",
+      "camera": {
+        "status": "Limited",
+        "detail": "session.camera.takePhoto takes a still on glasses that have a camera, such as Mentra Live, or on the phone camera. Mentra's compatibility matrix lists a camera only for Mentra Live."
+      },
+      "pre_capture_hook": {
+        "status": "Via custom wrapper",
+        "detail": "Your miniapp calls takePhoto itself, so it can check the rules first. CAMERA must be declared in the miniapp manifest."
+      },
+      "audio": {
+        "status": "Yes",
+        "detail": "session.mic gives raw audio frames, voice activity and the wake word; transcription and text to speech are also available. On Mentra Mach 1 and Vuzix Z100 the microphone comes from the connected phone."
+      },
+      "location": {
+        "status": "Yes",
+        "detail": "session.location reports the phone's GPS position, as a one-shot fix or continuous updates. Needs LOCATION in the manifest."
+      },
+      "display": {
+        "type": "depends",
+        "label": "Depends on the glasses: HUD on display glasses (Even G1/G2, Vuzix Z100, AR99); Mentra Live has no display",
+        "detail": "session.display.render() draws text, images and shapes to the glasses HUD."
+      },
+      "sdk": {
+        "languages": [
+          "TypeScript / JavaScript (@mentra/miniapp)"
+        ],
+        "targets": "Miniapps run on the phone inside the Mentra App (Android and iPhone)",
+        "tags": [
+          "typescript-js"
+        ]
+      },
+      "open_source": {
+        "status": "Yes",
+        "detail": "MentraOS is Apache-2.0 on GitHub."
+      },
+      "docs": [
+        {
+          "label": "Miniapp SDK overview",
+          "url": "https://docs.mentraglass.com/app-devs/getting-started/overview"
+        },
+        {
+          "label": "Photos",
+          "url": "https://docs.mentraglass.com/app-devs/core-concepts/camera/photos"
+        },
+        {
+          "label": "Location",
+          "url": "https://docs.mentraglass.com/app-devs/core-concepts/location"
+        },
+        {
+          "label": "GitHub: MentraOS",
+          "url": "https://github.com/Mentra-Community/MentraOS"
+        },
+        {
+          "label": "Glasses compatibility matrix",
+          "url": "https://github.com/Mentra-Community/MentraOS/blob/dev/glasses-compatibility.md"
+        }
+      ],
+      "openplacerules": {
+        "status": "Ready adapter",
+        "detail": "A MentraOS miniapp example is published, and a newer TypeScript client plus miniapp example (150 m spatial cache, fails open) is built and tested locally.",
+        "links": [
+          {
+            "label": "Mentra miniapp example",
+            "url": "https://github.com/openplacerules/openplacerules.github.io/tree/main/examples/mentra"
+          }
+        ]
+      }
+    },
+    {
+      "id": "brilliant-frame",
+      "name": "Brilliant Labs Frame",
+      "vendor": "Brilliant Labs",
+      "devices": "Frame (the current Brilliant SDK also supports Halo)",
+      "camera": {
+        "status": "Yes",
+        "detail": "720p color camera. frame.camera.capture takes single JPEG images (square, up to 720 x 720) that the host app downloads over Bluetooth."
+      },
+      "pre_capture_hook": {
+        "status": "Via custom wrapper",
+        "detail": "The host app drives capture, so it can check the rules before it sends the capture command."
+      },
+      "audio": {
+        "status": "Yes",
+        "detail": "Microphone streaming to the host at 8 or 16 kHz."
+      },
+      "location": {
+        "status": "Unverified / Check docs",
+        "detail": "No GPS on Frame is listed in the official hardware manual, and no location API appears in the Lua API reference. A host app can use the phone's or computer's own location."
+      },
+      "display": {
+        "type": "color",
+        "label": "Color micro-OLED, 640 x 400, up to 16 colors per frame",
+        "detail": "Text and bitmaps through frame.display."
+      },
+      "sdk": {
+        "languages": [
+          "Python",
+          "Flutter (Dart)",
+          "Web Bluetooth (TypeScript / JavaScript)",
+          "Lua on the glasses"
+        ],
+        "targets": "Python on Mac, Linux, Windows; Flutter on iOS and Android; browsers with Web Bluetooth",
+        "tags": [
+          "python",
+          "typescript-js"
+        ]
+      },
+      "open_source": {
+        "status": "Yes",
+        "detail": "Brilliant SDK monorepo is BSD-3-Clause; the older frame-sdk-python is MIT. Frame firmware source is public on GitHub."
+      },
+      "docs": [
+        {
+          "label": "Frame SDK",
+          "url": "https://docs.brilliant.xyz/frame/frame-sdk/"
+        },
+        {
+          "label": "Frame Lua API",
+          "url": "https://docs.brilliant.xyz/frame/frame-sdk-lua/"
+        },
+        {
+          "label": "Frame hardware",
+          "url": "https://docs.brilliant.xyz/frame/hardware/"
+        },
+        {
+          "label": "GitHub: brilliant_sdk",
+          "url": "https://github.com/brilliantlabsAR/brilliant_sdk"
+        }
+      ],
+      "openplacerules": {
+        "status": "Published example",
+        "detail": "A Python host app example shows a short heads-up on the glasses and prints the full answer.",
+        "links": [
+          {
+            "label": "Brilliant Labs example",
+            "url": "https://github.com/openplacerules/openplacerules.github.io/tree/main/examples/brilliant-labs"
+          }
+        ]
+      }
+    },
+    {
+      "id": "even-g1",
+      "name": "Even Realities G1",
+      "vendor": "Even Realities",
+      "devices": "Even G1 (Even Hub, the current official SDK, is documented around the Even G2)",
+      "camera": {
+        "status": "No",
+        "detail": "No glasses camera is described in Even's official G1 demo and Bluetooth protocol. Even Hub apps can use the phone camera, and the docs note the G2 has no camera."
+      },
+      "pre_capture_hook": {
+        "status": "No",
+        "detail": "No glasses camera to gate. If your app uses the phone camera through Even Hub, your app starts that capture itself."
+      },
+      "audio": {
+        "status": "Yes",
+        "detail": "The official G1 demo documents opening the glasses microphone and receiving its audio stream (LC3). Even Hub can capture from the glasses mic array or the phone mic."
+      },
+      "location": {
+        "status": "Limited",
+        "detail": "Even Hub location APIs read from the phone's location services. For the G1 Bluetooth protocol itself, no location feature is documented."
+      },
+      "display": {
+        "type": "monochrome",
+        "label": "Monochrome HUD: official demo sends 1-bit, 576 x 136 BMP images and text",
+        "detail": "Even Hub describes the G2 display as monochrome green."
+      },
+      "sdk": {
+        "languages": [
+          "Flutter (Dart) with Kotlin / Swift Bluetooth layers (official G1 demo)",
+          "TypeScript / JavaScript (Even Hub SDK)"
+        ],
+        "targets": "Android and iOS companion apps",
+        "tags": [
+          "typescript-js"
+        ]
+      },
+      "open_source": {
+        "status": "Limited",
+        "detail": "The official EvenDemoApp for G1 is BSD-2-Clause. The Even Hub SDK on npm is MIT. The enterprise SDKs are Apache-2.0 but are for authorized enterprise G2 glasses."
+      },
+      "docs": [
+        {
+          "label": "GitHub: EvenDemoApp (G1 protocol)",
+          "url": "https://github.com/even-realities/EvenDemoApp"
+        },
+        {
+          "label": "Even Hub docs",
+          "url": "https://hub.evenrealities.com/docs/get-started/overview"
+        },
+        {
+          "label": "Even Hub device APIs",
+          "url": "https://hub.evenrealities.com/docs/build/device-apis"
+        }
+      ],
+      "openplacerules": {
+        "status": "Works through your app",
+        "detail": "Your companion app or Even Hub plugin can call the OpenPlaceRules API with the phone's location before showing a hint on the HUD.",
+        "links": [
+          {
+            "label": "TypeScript example",
+            "url": "https://github.com/openplacerules/openplacerules.github.io/tree/main/examples/typescript"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xreal",
+      "name": "XREAL",
+      "vendor": "XREAL",
+      "devices": "XREAL Air, Air 2, Air 2 Pro, Air 2 Ultra, One, One Pro, 1S",
+      "camera": {
+        "status": "Limited",
+        "detail": "RGB camera access is supported only with the RGB camera accessory (Eye) for the XREAL One series. Air 2 Ultra has dual grayscale tracking cameras; Air, Air 2 and Air 2 Pro have no RGB camera."
+      },
+      "pre_capture_hook": {
+        "status": "Via custom wrapper",
+        "detail": "Where the RGB camera is available, your Unity app starts access or recording itself, so it can check the rules first."
+      },
+      "audio": {
+        "status": "Limited",
+        "detail": "The glasses have microphones (4 on the One series). The RGB camera recording sample offers a Mic Audio option. A general microphone API is Unverified / Check docs."
+      },
+      "location": {
+        "status": "Unverified / Check docs",
+        "detail": "No GPS or location API is described in the XREAL SDK docs we checked. Apps run on an Android phone or Beam Pro, which have their own location."
+      },
+      "display": {
+        "type": "color",
+        "label": "Full-color AR display, 1920 x 1080 per eye (1920 x 1200 on XREAL 1S)",
+        "detail": "Panel technology is not stated in the SDK docs we checked."
+      },
+      "sdk": {
+        "languages": [
+          "Unity (C#)"
+        ],
+        "targets": "Android (Beam Pro or supported Android phones)",
+        "tags": []
+      },
+      "open_source": {
+        "status": "No",
+        "detail": "The XREAL SDK is distributed as a download from XREAL. Some older sample repositories on GitHub are MIT, but the SDK itself is not published as open source."
+      },
+      "docs": [
+        {
+          "label": "XREAL SDK overview",
+          "url": "https://docs.xreal.com/"
+        },
+        {
+          "label": "XREAL devices",
+          "url": "https://docs.xreal.com/XREALDevices/XREAL%20Glasses"
+        },
+        {
+          "label": "Access RGB Camera",
+          "url": "https://docs.xreal.com/Camera/Access%20RGB%20Camera"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://docs.xreal.com/Getting%20Started%20with%20XREAL%20SDK"
+        }
+      ],
+      "openplacerules": {
+        "status": "Works through your app",
+        "detail": "A Unity app on Android can call the OpenPlaceRules API over HTTPS with the phone's location. No XREAL-specific example yet.",
+        "links": [
+          {
+            "label": "Developers",
+            "url": "../developers/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rokid",
+      "name": "Rokid",
+      "vendor": "Rokid",
+      "devices": "Rokid Glasses (YodaOS-Sprite). Enterprise Rokid Glass3 has its own separate SDK docs.",
+      "camera": {
+        "status": "Yes",
+        "detail": "CXR-L SDK (phone side): remote JPEG photo capture from the glasses. Rokid lists a 12 MP camera on Rokid Glasses."
+      },
+      "pre_capture_hook": {
+        "status": "Via custom wrapper",
+        "detail": "Your phone app requests the photo itself once the scene is built, so it can check the rules first."
+      },
+      "audio": {
+        "status": "Yes",
+        "detail": "CXR-L provides a PCM audio stream from the glasses."
+      },
+      "location": {
+        "status": "Unverified / Check docs",
+        "detail": "No location capability is listed in the CXR-L introduction we checked."
+      },
+      "display": {
+        "type": "monochrome",
+        "label": "Dual monochrome green Micro-LED waveguide, 480 x 640 per eye",
+        "detail": "CXR-L can show a Custom View built from layout JSON, or run a Custom App on the glasses through CXR-S."
+      },
+      "sdk": {
+        "languages": [
+          "Android (CXR-L client-l, CXR-S cxr-service-bridge)",
+          "iOS (CocoaPods RGCxrClient)"
+        ],
+        "targets": "Android and iOS phone apps through the Rokid AI App or Hi Rokid; glasses-side Android apps with CXR-S",
+        "tags": [
+          "android-kotlin"
+        ]
+      },
+      "open_source": {
+        "status": "Unverified / Check docs",
+        "detail": "The SDKs are distributed as Maven and CocoaPods packages with sample projects. We did not find a license statement in the docs we checked."
+      },
+      "docs": [
+        {
+          "label": "Rokid Open Platform",
+          "url": "https://open.rokid.com/"
+        },
+        {
+          "label": "CXR-L SDK introduction",
+          "url": "https://custom.rokid.com/prod/rokid_web/84feb39f8ef141b0ad0326f902ab881f/pc/us/663f26766e7348059905815bc022e1f7.html"
+        },
+        {
+          "label": "Rokid Glasses overview",
+          "url": "https://global.rokid.com/blogs/academy-glasses/glasses-1-1-overview"
+        },
+        {
+          "label": "Enterprise Glass3 SDK docs",
+          "url": "https://x-docs.rokid.com/docs/en/terminal-sdk/glasses/"
+        }
+      ],
+      "openplacerules": {
+        "status": "Works through your app",
+        "detail": "Your phone app can call the OpenPlaceRules API before requesting a photo, and show the result in a Custom View.",
+        "links": [
+          {
+            "label": "Developers",
+            "url": "../developers/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xg-glass",
+      "name": "xg.glass (HKUST SPARK)",
+      "vendor": "HKUST SPARK (open-source SDK, not a glasses maker)",
+      "devices": "One API across Rokid Glasses, Meta Wearables, Brilliant Labs Frame, RayNeo X2 / X3 Pro, INMO Air3, Even Realities G1, Omi Glass, and a simulator",
+      "camera": {
+        "status": "Limited",
+        "detail": "Photo capture through one API. Depends on the glasses: the README's support table marks video streaming for RayNeo, INMO and the simulator."
+      },
+      "pre_capture_hook": {
+        "status": "Limited",
+        "detail": "An optional pre-capture hint hook (PreCaptureHintGlassesClient) is proposed in PR #109, which is still open. It is off by default and never delays capture. Until it merges, apps can wrap their own capture calls."
+      },
+      "audio": {
+        "status": "Yes",
+        "detail": "Microphone input and audio output are two of the four core interfaces (camera, microphone, display, audio output)."
+      },
+      "location": {
+        "status": "Limited",
+        "detail": "The SDK does not read device location. The app supplies a location provider, for example from the phone."
+      },
+      "display": {
+        "type": "depends",
+        "label": "Depends on the connected glasses",
+        "detail": "Display output is one of the four core interfaces."
+      },
+      "sdk": {
+        "languages": [
+          "Kotlin (Android)",
+          "Swift (iOS, Swift Package)",
+          "CLI (PyPI)"
+        ],
+        "targets": "Android (minSdk 28), iOS 17.2+ (device support varies by glasses)",
+        "tags": [
+          "android-kotlin",
+          "python"
+        ]
+      },
+      "open_source": {
+        "status": "Yes",
+        "detail": "Apache-2.0 on GitHub."
+      },
+      "docs": [
+        {
+          "label": "xg.glass",
+          "url": "https://xg.glass/"
+        },
+        {
+          "label": "xg.glass docs",
+          "url": "https://xg.glass/docs/"
+        },
+        {
+          "label": "GitHub: hkust-spark/xg-glass-sdk",
+          "url": "https://github.com/hkust-spark/xg-glass-sdk"
+        },
+        {
+          "label": "PR #109: pre-capture hint hook",
+          "url": "https://github.com/hkust-spark/xg-glass-sdk/pull/109"
+        }
+      ],
+      "openplacerules": {
+        "status": "Ready adapter",
+        "detail": "A separate Kotlin adapter implements the PR #109 pre-capture hint hook and reads the OpenPlaceRules API. It is built and tested locally and is ready once PR #109 is merged.",
+        "links": [
+          {
+            "label": "PR #109",
+            "url": "https://github.com/hkust-spark/xg-glass-sdk/pull/109"
+          }
+        ]
+      }
+    }
+  ],
+  "openplacerules_adapters": [
+    {
+      "name": "xg.glass adapter (Kotlin)",
+      "status": "Built and tested locally, waiting on xg-glass-sdk PR #109"
+    },
+    {
+      "name": "MentraOS example (TypeScript)",
+      "status": "Built and tested locally; an earlier Mentra miniapp example is published"
+    },
+    {
+      "name": "Python and ROS 2 helper",
+      "status": "Built and tested locally; works for any Python app, including robot and drone stacks"
+    }
+  ]
+}</script>
+<script>
+(function () {
+  "use strict";
+  var DATA = JSON.parse(document.getElementById("sdk-data").textContent);
+  var active = {};
+  var query = "";
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function cls(status) {
+    var s = String(status || "").toLowerCase();
+    if (s === "yes") return "yes";
+    if (s === "limited" || s === "partly") return "limited";
+    if (s === "no") return "no";
+    if (s.indexOf("wrapper") >= 0) return "wrapper";
+    return "unknown";
+  }
+  function badge(status) { return '<span class="st ' + cls(status) + '">' + esc(status) + "</span>"; }
+  function links(list) {
+    if (!list || !list.length) return "";
+    return '<ul class="docs">' + list.map(function (l) {
+      return '<li><a href="' + esc(l.url) + '" rel="noopener">' + esc(l.label) + "</a></li>";
+    }).join("") + "</ul>";
+  }
+  function cap(c) { return badge(c.status) + '<span class="detail">' + esc(c.detail) + "</span>"; }
+
+  function cells(p) {
+    return [
+      ["Platform", "<b>" + esc(p.name) + '</b><span class="detail">' + esc(p.devices) + "</span>" + links(p.docs)],
+      ["Camera", cap(p.camera)],
+      ["Pre-capture / permission hook", cap(p.pre_capture_hook)],
+      ["Microphone / audio", cap(p.audio)],
+      ["GPS / location", cap(p.location)],
+      ["Display / HUD", "<b>" + esc(p.display.label) + '</b><span class="detail">' + esc(p.display.detail) + "</span>"],
+      ["SDK languages and targets", esc(p.sdk.languages.join(", ")) + '<span class="detail">' + esc(p.sdk.targets) + "</span>"],
+      ["Open source", cap(p.open_source)],
+      ["OpenPlaceRules", "<b>" + esc(p.openplacerules.status) + '</b><span class="detail">' + esc(p.openplacerules.detail) + "</span>" + links(p.openplacerules.links)]
+    ];
+  }
+
+  function haystack(p) { return JSON.stringify(p).toLowerCase(); }
+
+  function matches(p) {
+    var keys = Object.keys(active).filter(function (k) { return active[k]; });
+    for (var i = 0; i < keys.length; i++) {
+      var k = keys[i];
+      if (k === "camera" && !(p.camera.status === "Yes" || p.camera.status === "Limited")) return false;
+      if (k === "hud" && p.display.type === "none") return false;
+      if (k === "oss" && !(p.open_source.status === "Yes" || p.open_source.status === "Limited")) return false;
+      if ((k === "android-kotlin" || k === "typescript-js" || k === "python") && p.sdk.tags.indexOf(k) < 0) return false;
+    }
+    if (query) {
+      var words = query.toLowerCase().split(/\s+/).filter(Boolean);
+      var h = haystack(p);
+      for (var j = 0; j < words.length; j++) if (h.indexOf(words[j]) < 0) return false;
+    }
+    return true;
+  }
+
+  function render() {
+    var shown = DATA.platforms.filter(matches);
+    var rows = document.getElementById("rows");
+    var cards = document.getElementById("cards");
+    rows.innerHTML = shown.map(function (p) {
+      return "<tr>" + cells(p).map(function (c, i) { return '<td' + (i === 0 ? ' class="plat"' : "") + ">" + c[1] + "</td>"; }).join("") + "</tr>";
+    }).join("") || '<tr><td colspan="9">No platforms match. Try clearing a filter.</td></tr>';
+    cards.innerHTML = shown.map(function (p) {
+      var cs = cells(p);
+      return '<article class="card"><h3>' + esc(p.name) + '</h3><p class="muted">' + esc(p.devices) + "</p><dl>" +
+        cs.slice(1).map(function (c) { return "<dt>" + esc(c[0]) + "</dt><dd>" + c[1] + "</dd>"; }).join("") +
+        "</dl><b>Official docs</b>" + links(p.docs) + "</article>";
+    }).join("") || '<p class="box">No platforms match. Try clearing a filter.</p>';
+    document.getElementById("count").textContent = "Showing " + shown.length + " of " + DATA.platforms.length + " platforms";
+  }
+
+  document.getElementById("filters").addEventListener("click", function (e) {
+    var b = e.target.closest("button[data-filter]");
+    if (!b) return;
+    var f = b.getAttribute("data-filter");
+    if (f === "all") { active = {}; }
+    else { active[f] = !active[f]; }
+    Array.prototype.forEach.call(document.querySelectorAll("#filters button"), function (x) {
+      var k = x.getAttribute("data-filter");
+      var on = k === "all" ? !Object.keys(active).some(function (a) { return active[a]; }) : !!active[k];
+      x.classList.toggle("on", on);
+      x.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    render();
+  });
+  document.getElementById("q").addEventListener("input", function (e) { query = e.target.value.trim(); render(); });
+  document.getElementById("verified").textContent = DATA.last_verified;
+
+  var src = document.getElementById("sources-list");
+  src.innerHTML = DATA.platforms.map(function (p) {
+    return "<li><b>" + esc(p.name) + ":</b> " + p.docs.map(function (l) {
+      return '<a href="' + esc(l.url) + '" rel="noopener">' + esc(l.label) + "</a>";
+    }).join(", ") + "</li>";
+  }).join("");
+
+  render();
+})();
+</script>
+</body></html>

@@ -173,14 +173,14 @@ test('after the end date, a temporary entry is published as expired in the page 
     execFileSync('node', [path.join(root, 'scripts/build_growth.js'), out], { env });
     return out;
   };
-  let out = buildOn('2026-12-19');
+  let out = buildOn('2027-01-18');
   const html = fs.readFileSync(path.join(out, 'p', id, 'index.html'), 'utf8');
-  assert.ok(html.includes('Restriction ended 2026-12-18'), 'ended title');
+  assert.ok(html.includes('Restriction ended 2027-01-17'), 'ended title');
   assert.ok(html.includes('Status: expired'), 'status line');
   assert.strictEqual(JSON.parse(fs.readFileSync(path.join(out, 'api/v1/places', id + '.json'), 'utf8')).place.status, 'expired');
   assert.strictEqual(JSON.parse(fs.readFileSync(path.join(out, 'p', id, 'rules.json'), 'utf8')).status, 'expired');
   fs.rmSync(out, { recursive: true, force: true });
-  out = buildOn('2026-12-18');
+  out = buildOn('2027-01-17');
   const html18 = fs.readFileSync(path.join(out, 'p', id, 'index.html'), 'utf8');
   assert.ok(!html18.includes('Restriction ended'), 'still in force on the last day');
   assert.ok(html18.includes('Status: in force temporary'), 'status line on last day');

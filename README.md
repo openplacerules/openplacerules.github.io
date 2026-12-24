@@ -11,7 +11,7 @@ Courts, schools, pools, gyms, theatres, museums, parks and cities are already wr
 OpenPlaceRules is an open, robots.txt-style file (`/.well-known/place-rules.json`) where any place can publish whether
 camera glasses, recording, AI capture, robots and drones are **allowed / restricted / prohibited**, by zone and time.
 Owners prove they control the place with a meta tag or a DNS record. Alongside the file there is a free public registry, a map, and an API and MCP server that AI agents and devices can ask:
-*"Can I record here?"* <!-- stats:intro -->The registry is seeded with 1,009 real rules taken from public sources (49 jurisdictions incl. the EU; 1,003 from official sources; live figures in [stats.json](https://openplacerules.org/data/stats.json)).<!-- /stats -->
+*"Can I record here?"* <!-- stats:intro -->The registry is seeded with 1,009 real rules taken from public sources (49 jurisdictions incl. the EU; 1,005 from official sources; live figures in [stats.json](https://openplacerules.org/data/stats.json)).<!-- /stats -->
 
 > Every seed entry is **reported, unverified by owner** and links to its source; owner-verified files override them. Not legal advice.
 
@@ -209,7 +209,7 @@ Community conversation is in [GitHub Discussions](https://github.com/openplaceru
 * Counts on the site (home page, `/press/`, `/stats/`, `llms.txt`, meta descriptions) are filled at build time from `lib/site_stats.js`, the same numbers as [`/data/stats.json`](https://openplacerules.org/data/stats.json). The README's counts sit in `<!-- stats:... -->` blocks: run `npm run readme-stats` after a data change. `tests/counts.test.js` fails if a typed count comes back or the README is stale.
 
 ## Seed data: what's in it and how it was collected
-* <!-- stats:data -->1,009 entries in 49 jurisdictions (incl. the Vatican, Hong Kong, Taiwan, Switzerland, the EU, Czechia and South Africa): 1,003 from official sources, 6 secondary (labelled). By activity: camera glasses 197, recording 515, AI capture 10, robots 46, drones 525. 940 have coordinates; 269 have a circle or polygon. Live figures: [stats.json](https://openplacerules.org/data/stats.json).<!-- /stats -->
+* <!-- stats:data -->1,009 entries in 49 jurisdictions (incl. the Vatican, Hong Kong, Taiwan, Switzerland, the EU, Czechia and South Africa): 1,005 from official sources, 4 secondary (labelled). By activity: camera glasses 197, recording 515, AI capture 10, robots 46, drones 525. 940 have coordinates; 269 have a circle or polygon. Live figures: [stats.json](https://openplacerules.org/data/stats.json).<!-- /stats -->
 * Entries without coordinates are organization- or nationwide (exam boards, park agencies, etc.) and appear in the list only.
 * Smart-glasses entries were found via VR.org's tracker "Where Smart Glasses Are Banned" (updated Nov 15, 2026). Each links the primary or press source that the tracker cites.
   The landmark, drone and robot entries come from official pages (NPS, FAA TFRs, Royal Parks, English Heritage, National Trust, Vatican Museums, Westminster Abbey, Taj Mahal, Toronto, SF Public Works) or from secondary sources, labelled `source.type`.
@@ -217,7 +217,7 @@ Community conversation is in [GitHub Discussions](https://github.com/openplaceru
 
 ## Known gaps
 * No entry is owner-verified yet (the first successful claim PR has not been merged). The verifier is tested with fixtures, not live venues; `data/crawl-domains.txt` lists no real domains.
-* <!-- stats:secondary -->6 entries<!-- /stats --> still rely on secondary sources (news reports, including of smart-glasses bans; Angkor via EAC News 2023;
+* <!-- stats:secondary -->4 entries<!-- /stats --> still rely on secondary sources (news reports, including of smart-glasses bans;
   Gimpo control-zone radius and the P73 radius via Seoul Window).
 * Circles are approximations of official zones: Japan's 1,000 m is measured from the facility boundary (circle from a centre point under-covers); CAAS/OneMap and
   CAD Drone Map are authoritative; Hong Kong airport and Gimpo still use geocoded points. Two Thai palaces (Phu Phan, Thaksin) have no coordinates.

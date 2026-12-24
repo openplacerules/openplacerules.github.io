@@ -39,12 +39,12 @@ test('a site that disappears is marked stale and stops deciding', async () => {
 
 test('lifecycle report flags expired, temporary and upcoming rules', () => {
   const seed = JSON.parse(fs.readFileSync(path.join(dir, 'seed.json')));
-  const rep = crawl.lifecycleReport(seed.entries, { 'https://www.dawn.com/x': { status: 404 } }, '2026-12-25');
+  const rep = crawl.lifecycleReport(seed.entries, { 'https://www.dawn.com/x': { status: 404 } }, '2027-01-20');
   const ids = (k) => rep[k].map((x) => x.id);
   assert.ok(ids('expired').includes('punjab-province-pakistan'));
   assert.ok(ids('temporary_open_ended').includes('senedd-siambr-welsh-parliament-debating-chamber'));
   assert.ok(ids('not_yet_in_force').includes('victoria-schools-students'));
-  const rep2 = crawl.lifecycleReport(seed.entries, {}, '2026-12-01');
+  const rep2 = crawl.lifecycleReport(seed.entries, {}, '2027-01-01');
   assert.ok(rep2.expiring_30d.map((x) => x.id).includes('punjab-province-pakistan'));
   assert.ok(crawl.toMarkdown(rep, []).includes('Expired'));
 });

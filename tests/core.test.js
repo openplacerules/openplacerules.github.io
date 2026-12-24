@@ -74,7 +74,7 @@ test('real seed queries', () => {
   assert.equal(core.check(E, { lat: 13.70, lng: 100.78, activity: 'drones' }).answer, 'prohibited'); // near Suvarnabhumi
   assert.equal(core.check(E, { lat: 40.44, lng: -79.99, activity: 'robots' }).answer, 'restricted'); // Pittsburgh, PA state law polygon
   assert.equal(core.check(E, { lat: 31.52, lng: 74.35, activity: 'camera_glasses', date: '2026-11-21' }).answer, 'prohibited'); // Punjab order (extended)
-  assert.equal(core.check(E, { lat: 31.52, lng: 74.35, activity: 'camera_glasses', date: '2027-01-15' }).answer, 'unknown'); // after estimated expiry
+  assert.equal(core.check(E, { lat: 31.52, lng: 74.35, activity: 'camera_glasses', date: '2027-01-20' }).answer, 'unknown'); // after estimated expiry (extended to 2027-01-17 on 2026-12-19)
 });
 
 // Chains and operators (applies_at "own_sites") never decide by distance from their representative point.

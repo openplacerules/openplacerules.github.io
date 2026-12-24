@@ -180,11 +180,8 @@ add(
              "be approved in advance by the Communications Department, and filming scenes for movies, TV commercials, or interview "
              "backgrounds is considered individually by request."),
     date=None, status="in_force",
-    lifecycle_note=("Official text (Exploratorium, Press Visits, read 2026-12-22): 'All photography or video intended for editorial or "
-                    "broadcast use must be approved in advance by the Communications Department. Informal photography and video for "
-                    "personal, noncommercial use are permitted during regular public hours, provided they do not disrupt other visitors. "
-                    "Photographing individuals without their consent (or a guardian's consent for minors) is not permitted.'"),
-    source="https://www.exploratorium.edu/press-office/press-visits",
+    lifecycle_note=("Official text (Exploratorium, Visit FAQ, 'Is it okay to shoot photos and video in the museum?', read 2026-12-24): 'Informal photography and video for personal use, including engagement and wedding shoots, are allowed during regular public hours as long as other visitors' experiences are not disrupted and the photos are for noncommercial use. Photography of strangers is not allowed for any reason without the person's (or their guardian's) express, written consent.' The FAQ adds that photography or filming intended for publication in television or film or on radio must be approved by the Marketing Department."),
+    source="https://www.exploratorium.edu/visit/faq",
     publisher="Exploratorium",
     source_type="official",
 )

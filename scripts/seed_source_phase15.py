@@ -35,7 +35,7 @@ add(name="Times Square New Year's Eve 2027 viewing areas",
     status="starts_soon", effective_from="2026-12-31", expires="2027-01-01", temporary=True, date="2026-12-06",
     lifecycle_note="Official text (Times Square Alliance, NYE FAQ, read 2026-12-06): \"Note that all bags will be searched. ... Items that are NOT permitted: Backpacks Large bags Umbrellas Lawn chairs or other folding chairs Picnic blankets Large coolers Alcohol Drones Weapons Other large items that could obstruct someone's view\". The Times Square Alliance produces the event with the NYPD; FAA airspace restrictions and New York City's own drone rules apply separately and are not part of this entry.",
     source="https://www.timessquarenyc.org/nye/nye-faq",
-    publisher="Times Square Alliance")
+    publisher="Times Square Alliance", source_type="official")
 
 VP = {v["slug"]: v for v in json.load(open(os.path.join(os.path.dirname(__file__), "phase15_sydney_nye_vantage_points.json")))["points"]}
 VP_PICK = [("mrs-macquaries-point", "Mrs Macquarie's Point"),

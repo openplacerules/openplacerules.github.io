@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>OpenPlaceRules — can I record here?</title>
+<title>OpenPlaceRules: can I record here?</title>
 <meta name="description" content="Open, sourced registry and robots.txt-style spec (/.well-known/place-rules.json) of what public sources say about camera glasses, recording, AI capture, robots and drones at a place. Map, API and MCP server.">
 <link rel="canonical" href="https://openplacerules.org/">
 <link rel="alternate" type="application/atom+xml" title="Recently added entries" href="https://openplacerules.org/feed.xml">
@@ -87,12 +87,53 @@
   .mapattr{display:block}
  }
  .mapattr{display:none;font-size:10.5px;color:var(--muted);text-align:right;margin:4px 16px 0}
+
+ /* Try a coordinate: live lookup above the map */
+ .try{position:relative;z-index:900;padding:10px 18px 9px;background:#fff;border-bottom:1px solid var(--hair)}
+ .try form{display:flex;gap:8px;align-items:flex-end;flex-wrap:wrap}
+ .try h2{font-size:14px;font-weight:650;margin:0 6px 7px 0;white-space:nowrap}
+ .try label{display:flex;flex-direction:column;gap:2px;font-size:11px;color:var(--muted)}
+ .try input,.try select{width:auto;padding:7px 10px;font-size:13.5px}
+ .try input[type=number]{width:118px}
+ .try button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid rgba(0,0,0,.12);background:#fff;color:var(--ink);padding:7px 12px}
+ .try button.go{background:var(--link);border-color:var(--link);color:#fff;font-weight:600;padding:7px 16px}
+ .try .presets{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:7px;font-size:12px;color:var(--muted)}
+ .try .presets button{padding:4px 10px;border-radius:999px;font-size:12.5px;background:rgba(0,0,0,.035)}
+ .try .presets button:hover{background:rgba(10,102,216,.08)}
+ .try .dev{margin-top:6px;font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+ .try .dev code{background:rgba(0,0,0,.045);padding:1px 5px;border-radius:5px;font-size:11.5px}
+ #tryOut{display:none;margin-top:8px;padding:9px 12px;border-radius:12px;background:#f7f9fb;border:1px solid var(--hair);font-size:13px;max-height:34vh;overflow:auto}
+ #tryOut .srcs{margin:4px 0 0;padding-left:18px}
+ #tryOut .copyrow{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:7px;font-size:12px;color:var(--muted)}
+ #tryOut .copyrow button{padding:3px 10px;border-radius:999px;font-size:12px}
+ .verified-note{display:block;margin-top:3px}
+ @media (max-width:800px){
+  .try{padding:9px 12px 8px}
+  .try h2{flex-basis:100%;margin-bottom:2px}
+  .try label{flex:1 1 0;min-width:0}
+  .try input[type=number],.try select{width:100%}
+  .try .presets{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+  .try .presets::-webkit-scrollbar{display:none}
+  .try .presets button{white-space:nowrap}
+ }
  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
  @media (prefers-reduced-transparency:reduce){aside,.controls,.legend,header,.leaflet-bar,.jump{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}}
 </style>
 </head>
 <body>
-<header><h1><img src="favicon.svg" width="26" height="26" alt="">OpenPlaceRules</h1><span class="tag">Open registry of camera-glasses, recording, AI-capture, robot &amp; drone rules · local preview · reported entries are unverified by owner</span><nav aria-label="Site"><a href="near/">Near me</a><a href="submit.html">Report a place</a><a href="claim.html">Claim your place</a><a href="contribute/">Contribute</a><a href="press/">Press</a><a href="spec.html">Spec</a><a href="developers/">Developers</a></nav></header>
+<header><h1><img src="favicon.svg" width="26" height="26" alt="">OpenPlaceRules</h1><span class="tag">Open registry of camera-glasses, recording, AI-capture, robot &amp; drone rules · every entry links to its public source</span><nav aria-label="Site"><a href="near/">Near me</a><a href="submit.html">Report a place</a><a href="claim.html">Claim your place</a><a href="contribute/">Contribute</a><a href="press/">Press</a><a href="spec.html">Spec</a><a href="developers/">Developers</a><a href="for-venues/">For venues</a><a href="glasses-sdks/">Glasses SDKs</a></nav></header>
+<section class="try" id="try" aria-label="Try a coordinate">
+ <form id="tryForm">
+  <h2>Try a coordinate</h2>
+  <label>Latitude<input id="tryLat" type="number" step="any" min="-90" max="90" inputmode="decimal" placeholder="37.7803" required></label>
+  <label>Longitude<input id="tryLng" type="number" step="any" min="-180" max="180" inputmode="decimal" placeholder="-122.4160" required></label>
+  <label>Activity<select id="tryAct"><option value="recording" selected>Recording / photos</option><option value="camera_glasses">Camera glasses</option><option value="ai_capture">AI capture</option><option value="robots">Robots</option><option value="drones">Drones</option></select></label>
+  <button class="go" type="submit">Check</button>
+ </form>
+ <div class="presets"><span>Try:</span><button type="button" data-lat="37.7803" data-lng="-122.4160">SF: Asian Art Museum</button><button type="button" data-lat="51.5087" data-lng="-0.1286">London: National Gallery</button><button type="button" data-lat="40.7396" data-lng="-74.0089">NYC: Whitney Museum</button><button type="button" data-lat="30.2747" data-lng="-97.7404">Austin: Texas State Capitol</button><button type="button" data-lat="1.2812" data-lng="103.8650">Singapore: Gardens by the Bay</button></div>
+ <div id="tryOut" role="status" aria-live="polite"></div>
+ <div class="dev">For developers: <code>curl https://openplacerules.org/api/v1/near/37/-123.json</code> · API index <a href="api/v1/index.json">/api/v1/index.json</a> · <a href="openapi.json">OpenAPI</a> · MCP: <code>npx -y github:openplacerules/openplacerules.github.io</code> · <a href="check.html">shareable check page</a></div>
+</section>
 <div class="wrap">
  <div class="mapbox"><div id="map" role="region" aria-label="Map of place rules"></div>
   <div class="hint" id="hint" aria-hidden="true"><span>Use two fingers to move the map</span></div>
@@ -112,7 +153,7 @@
    <div id="checkOut"></div>
   </div>
   <div id="list"></div>
-  <div class="note"><span id="stat-line"><b data-stat="entries"></b> source-linked entries in <b data-stat="jurisdictions"></b> jurisdictions, <b data-stat="owner_verified"></b> owner-verified (<a href="data/stats.json">stats</a>).</span> Data: public sources linked on each entry. Multi-site and jurisdiction entries are drawn at a representative point; chains and operators (hollow rings) apply only at their own sites and count in lookups only at listed sites. Not legal advice. Map tiles © OpenStreetMap contributors.<br><a href="contribute/">Contribute</a> · <a href="recent/">Recently added</a> · <a href="badges/">Badges</a> · <a href="developers/">Developers</a> · <a href="validate/">Validate a file</a> · <a href="terms.html">Terms of Use</a> · <a href="privacy.html">Privacy</a> · <a href="data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X (@openplacerules)</a> · <a href="https://bsky.app/profile/openplacerules.bsky.social" rel="me">Bluesky</a></div>
+  <div class="note"><span id="stat-line"><b data-stat="entries"></b> source-linked entries in <b data-stat="jurisdictions"></b> jurisdictions, <b data-stat="owner_verified"></b> owner-verified (<a href="data/stats.json">stats</a>).</span><span class="verified-note">Every entry links to the public source it was reported from, and most sources are official venue or government pages. "Owner-verified" is narrower: it means the venue itself has claimed the entry and confirmed its rules.</span> Data: public sources linked on each entry. Multi-site and jurisdiction entries are drawn at a representative point; chains and operators (hollow rings) apply only at their own sites and count in lookups only at listed sites. Not legal advice. Map tiles © OpenStreetMap contributors.<br><a href="contribute/">Contribute</a> · <a href="recent/">Recently added</a> · <a href="badges/">Badges</a> · <a href="developers/">Developers</a> · <a href="for-venues/">For venues</a> · <a href="glasses-sdks/">Glasses SDKs</a> · <a href="validate/">Validate a file</a> · <a href="terms.html">Terms of Use</a> · <a href="privacy.html">Privacy</a> · <a href="data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X (@openplacerules)</a> · <a href="https://bsky.app/profile/openplacerules.bsky.social" rel="me">Bluesky</a></div>
  </aside>
 </div>
 <script src="vendor/leaflet.js"></script>
@@ -189,7 +230,38 @@ map.on('click',async ev=>{const act=document.getElementById('act').value||'recor
  const r=STATIC?PlaceRulesCore.check(all,{lat:ev.latlng.lat,lng:((ev.latlng.lng+540)%360)-180,activity:act}):await (await fetch(`api/check?lat=${ev.latlng.lat}&lng=${((ev.latlng.lng+540)%360)-180}&activity=${act}`)).json();
  const o=document.getElementById('checkOut');o.style.display='block';
  o.innerHTML=`<span class="pill ${r.answer}">${LABEL[act]}: ${({allowed:"source: permitted",restricted:"source: restricted",prohibited:"source: not permitted"})[r.answer]||r.answer}</span> ${esc(r.explanation)}<br><small>Confidence: ${esc(r.confidence)}</small>${(r.chains_and_operators||[]).length?`<br><small>${r.chains_and_operators.length} chain/operator rule(s) nearby apply only at their own sites: ${r.chains_and_operators.slice(0,4).map(c=>esc(c.name)).join(', ')}${r.chains_and_operators.length>4?'…':''}</small>`:''}<br><small>${esc(r.disclaimer||'')} <a href="terms.html">Terms</a></small>`;});
-let STATIC=false;
-fetch('api/places?limit=5000').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>{STATIC=true;return fetch('data/seed.json').then(r=>r.json())}).then(d=>{all=d.entries;fillStats();render();});
+const STATIC=true;
+fetch('data/seed.json').then(r=>r.json()).then(d=>{all=d.entries;fillStats();render();if(window.__tryPending){const p=window.__tryPending;window.__tryPending=null;window.tryCheck(...p)}});
+
+// Try a coordinate: same check() and same seed data the map uses, so no extra requests.
+(function(){
+ const out=document.getElementById('tryOut'), form=document.getElementById('tryForm');
+ const SHOWN={allowed:'source: permitted',restricted:'source: restricted',prohibited:'source: not permitted',unknown:'no rule found'};
+ const ORIGIN='https://openplacerules.org';
+ function clip(s,n){s=String(s||'');return s.length>n?s.slice(0,n-1).replace(/\s+\S*$/,'')+'...':s}
+ function copy(text,btn){const done=()=>{const o=btn.textContent;btn.textContent='Copied';setTimeout(()=>btn.textContent=o,1400)};
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(done,()=>fallback(text,done));else fallback(text,done)}
+ function fallback(text,done){const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){}ta.remove()}
+ let copies={};
+ window.tryCheck=function(lat,lng,act){
+  if(!all.length){out.style.display='block';out.textContent='Loading the registry...';window.__tryPending=[lat,lng,act];return}
+  const r=PlaceRulesCore.check(all,{lat,lng,activity:act});
+  const ms=(r.matches||[]).filter(m=>m.source);
+  const list=ms.slice(0,3).map(m=>'<li><a href="p/'+encodeURIComponent(m.id)+'/">'+esc(m.name)+'</a>'+(m.site?' (at '+esc(m.site)+')':'')+': <a href="'+esc(m.source)+'" target="_blank" rel="noopener">official source</a></li>').join('');
+  const share=ORIGIN+'/check.html?lat='+lat+'&lng='+lng+'&a='+act;
+  const curl='curl https://openplacerules.org/api/v1/near/'+Math.floor(lat)+'/'+Math.floor(lng)+'.json';
+  const mcp='check_place_rules {"lat": '+lat+', "lng": '+lng+', "activity": "'+act+'"}';
+  copies={share,curl,mcp};
+  out.style.display='block';
+  out.innerHTML='<span class="pill '+esc(r.answer)+'">'+esc(LABEL[act])+': '+esc(SHOWN[r.answer]||r.answer)+'</span> <small>'+lat+', '+lng+' \u00b7 confidence: '+esc(r.confidence)+'</small><div>'+esc(clip(r.explanation,420))+'</div>'+
+   (list?'<ul class="srcs">'+list+'</ul>':'<div><small>No sourced rule found for this spot and activity. Unknown does not mean allowed.</small></div>')+
+   '<div class="copyrow"><span>Copy:</span><button type="button" data-copy="share">Share link</button><button type="button" data-copy="curl">curl command</button><button type="button" data-copy="mcp">MCP call</button></div>'+
+   '<small>'+esc(r.disclaimer||'Unknown does not mean allowed.')+'</small>';
+ };
+ out.addEventListener('click',ev=>{const b=ev.target.closest('button[data-copy]');if(b)copy(copies[b.dataset.copy],b)});
+ form.addEventListener('submit',ev=>{ev.preventDefault();const lat=parseFloat(document.getElementById('tryLat').value),lng=parseFloat(document.getElementById('tryLng').value);if(!Number.isFinite(lat)||!Number.isFinite(lng))return;window.tryCheck(+lat.toFixed(5),+lng.toFixed(5),document.getElementById('tryAct').value||'recording')});
+ document.querySelectorAll('.try .presets button').forEach(b=>b.addEventListener('click',()=>{document.getElementById('tryLat').value=b.dataset.lat;document.getElementById('tryLng').value=b.dataset.lng;window.tryCheck(+b.dataset.lat,+b.dataset.lng,document.getElementById('tryAct').value||'recording')}));
+})();
+
 </script>
 </body></html>

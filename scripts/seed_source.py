@@ -91,7 +91,7 @@ add(name="Early childhood education and care services (Australia, staff)", kind=
 add(name="Victoria schools (students)", kind="school", scope="jurisdiction", country="AU", region="Victoria",
     geo="Melbourne, Victoria, Australia", rules={"camera_glasses":"restricted"},
     summary="Students at every Victorian school must keep smart glasses switched off and stored during school hours (Ministerial Order No. 1515).",
-    date="2027-01-28", status="starts_soon", source="https://www.premier.vic.gov.au/smart-glasses-be-banned-all-victorian-schools", publisher="Premier of Victoria", via=VR)
+    date="2027-01-28", status="starts_soon", source="https://www2.education.vic.gov.au/pal/smart-glasses-covert-filming-devices/policy", publisher="Victorian Department of Education", via=VR)
 add(name="Victoria government schools (adults and visitors)", kind="school", scope="jurisdiction", country="AU", region="Victoria",
     geo="Melbourne, Victoria, Australia", rules={"camera_glasses":"prohibited"},
     summary="Nobody, parents and visitors included, may wear or use smart glasses on government school premises or at school events.",
@@ -106,8 +106,8 @@ add(name="Oslo municipal schools", kind="school", scope="multi_site", country="N
     date="2026-08", status="in_force", source="https://vestreaker.osloskolen.no/nyhetsarkiv/bruk-av-ki-briller-i-skolen/", publisher="Osloskolen", via=VR)
 add(name="Punjab province (Pakistan)", kind="jurisdiction", scope="jurisdiction", country="PK", region="Punjab",
     geo="Lahore, Pakistan", rules={"camera_glasses":"prohibited"},
-    summary="Section 144 order bans wearing, using and selling camera glasses with hidden recording ability (and disguised mini cameras) across Punjab. First 30-day order 2026-10-20; extended for another 30 days (reported 2026-11-19).",
-    date="2026-11-19", status="in_force_temporary", source="https://www.dunyanews.tv/en/Pakistan/983738-punjab-extends-ban-on-use-sale-of-cameraenabled-smart-glasses-other", publisher="Dunya News", via="https://www.dawn.com/news/2038582/punjab-govt-issues-ban-on-use-and-sale-of-camera-enabled-smart-glasses-devices-with-hidden-recording-ability")
+    summary="Section 144 order bans wearing, using and selling camera glasses with hidden recording ability (and disguised mini cameras) across Punjab. First 30-day order 2026-10-20; extended for 30 days on 2026-11-19 and again for another 30 days on 2026-12-19.",
+    date="2026-12-19", status="in_force_temporary", source="https://www.dawn.com/news/2052349", publisher="Dawn", via="https://www.dunyanews.tv/en/Pakistan/983738-punjab-extends-ban-on-use-sale-of-cameraenabled-smart-glasses-other")
 add(name="Canadian Department of National Defence / CAF secure zones", kind="military", scope="organization", country="CA", region=None,
     geo=None, rules={"camera_glasses":"prohibited","ai_capture":"prohibited"},
     summary="AI glasses are forbidden in all Operations, Security and High Security Zones.",

@@ -47,7 +47,7 @@ test('seed: FAA TFR polygons and circles answer point checks', () => {
 
 test('seed: Punjab extension end date is derived and labelled', () => {
   const p = byName(/^Punjab province/)[0];
-  assert.strictEqual(p.expires, '2026-12-18');
+  assert.strictEqual(p.expires, '2027-01-17');
   assert.match(p.lifecycle_note, /derived, not published/);
 });
 

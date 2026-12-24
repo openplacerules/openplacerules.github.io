@@ -54,7 +54,7 @@ add(
     ),
     source="https://www.tj.gov.cn/sy/tzgg/202609/t20260930_7386087.html",
     publisher="Tianjin Municipal People's Government",
-    via="https://www.caac.gov.cn/XXGK/XXGK/FLFG/202401/t20240115_222642.html", source_type="official",
+    via="https://www.gov.cn/zhengce/zhengceku/202306/content_6888800.htm", source_type="official",
 )
 add(
     name="Shanghai (drone controlled airspace outside the designated suitable zones)",
@@ -117,7 +117,7 @@ add(
         "Official text (CAAC interpretation of the standard, 2026-04-21, read 2026-12-11): “对于新生产的民用无人驾驶航空器，自2026年5月1日本标准实施之日起必须满足要求；对于已售在用的存量民用无人驾驶航空器，则留有12个月的过渡期……"
         "过渡期结束后，任何不满足实名登记和激活要求的民用无人驾驶航空器，将不允许继续运行。” Exact end date of the transition is not stated on the page."
     ),
-    source="https://www.caac.gov.cn/ZWFWQJD/ZCJD/202604/t20260421_230620.html",
+    source="https://www.caac.gov.cn/xxgk/fdzdgknr/zcjd/art/2026/art_912810382.html",
     publisher="Civil Aviation Administration of China (CAAC)", source_type="official",
 )
 add(
@@ -135,11 +135,11 @@ add(
     ),
     status="in_force", date=None, effective_from="2024-01-01",
     lifecycle_note=(
-        "Official text (CAAC copy of Order 761, Article 19, read 2026-12-11): “（三）军事禁区、军事管理区、监管场所等涉密单位以及周边一定范围的区域；（四）重要军工设施保护区域、核设施控制区域、易燃易爆等危险品的生产和仓储区域，以及可燃重要物资的大型仓储区域” "
+        "Official text (State Council policy library copy of Order 761, Article 19, read 2026-12-11): “（三）军事禁区、军事管理区、监管场所等涉密单位以及周边一定范围的区域；（四）重要军工设施保护区域、核设施控制区域、易燃易爆等危险品的生产和仓储区域，以及可燃重要物资的大型仓储区域” "
         "and “未经空中交通管理机构批准，不得在管制空域内实施无人驾驶航空器飞行活动。”"
     ),
-    source="https://www.caac.gov.cn/XXGK/XXGK/FLFG/202401/t20240115_222642.html",
-    publisher="Civil Aviation Administration of China (CAAC), text of State Council and Central Military Commission Order 761", source_type="official",
+    source="https://www.gov.cn/zhengce/zhengceku/202306/content_6888800.htm",
+    publisher="State Council of China policy library, text of State Council and Central Military Commission Order 761", source_type="official",
 )
 add(
     name="China (airspace over revolutionary memorial sites and important immovable cultural relics)",
@@ -154,10 +154,10 @@ add(
     ),
     status="in_force", date=None, effective_from="2024-01-01",
     lifecycle_note=(
-        "Official text (CAAC copy of Order 761, Article 19, read 2026-12-11): “（七）重要革命纪念地、重要不可移动文物以及周边一定范围的区域” and “未经空中交通管理机构批准，不得在管制空域内实施无人驾驶航空器飞行活动。”"
+        "Official text (State Council policy library copy of Order 761, Article 19, read 2026-12-11): “（七）重要革命纪念地、重要不可移动文物以及周边一定范围的区域” and “未经空中交通管理机构批准，不得在管制空域内实施无人驾驶航空器飞行活动。”"
     ),
-    source="https://www.caac.gov.cn/XXGK/XXGK/FLFG/202401/t20240115_222642.html",
-    publisher="Civil Aviation Administration of China (CAAC), text of State Council and Central Military Commission Order 761", source_type="official",
+    source="https://www.gov.cn/zhengce/zhengceku/202306/content_6888800.htm",
+    publisher="State Council of China policy library, text of State Council and Central Military Commission Order 761", source_type="official",
 )
 add(
     name="China (airspace over transport hubs, power, water, ports, expressways and other public infrastructure)",
@@ -173,11 +173,11 @@ add(
     ),
     status="in_force", date=None, effective_from="2024-01-01",
     lifecycle_note=(
-        "Official text (CAAC copy of Order 761, Article 19, read 2026-12-11): “（五）发电厂、变电站、加油（气）站、供水厂、公共交通枢纽、航电枢纽、重大水利设施、港口、高速公路、铁路电气化线路等公共基础设施以及周边一定范围的区域和饮用水水源保护区” "
+        "Official text (State Council policy library copy of Order 761, Article 19, read 2026-12-11): “（五）发电厂、变电站、加油（气）站、供水厂、公共交通枢纽、航电枢纽、重大水利设施、港口、高速公路、铁路电气化线路等公共基础设施以及周边一定范围的区域和饮用水水源保护区” "
         "and “未经空中交通管理机构批准，不得在管制空域内实施无人驾驶航空器飞行活动。”"
     ),
-    source="https://www.caac.gov.cn/XXGK/XXGK/FLFG/202401/t20240115_222642.html",
-    publisher="Civil Aviation Administration of China (CAAC), text of State Council and Central Military Commission Order 761", source_type="official",
+    source="https://www.gov.cn/zhengce/zhengceku/202306/content_6888800.htm",
+    publisher="State Council of China policy library, text of State Council and Central Military Commission Order 761", source_type="official",
 )
 add(
     name="China (military restricted zones and military administrative zones: photography and low-flying ban)",
