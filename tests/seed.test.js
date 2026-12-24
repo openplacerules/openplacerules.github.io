@@ -318,3 +318,48 @@ test('seed: phase 38 corridor batch (SF Bay Area Alameda Court, SJSU, Film SF dr
   assert.strictEqual(E.find((x) => x.id === 'hampstead-heath-london-filming-photography-and-drones').rules.drones, 'prohibited');
   assert.strictEqual(E.find((x) => x.id === 'new-york-state-courts-22-nycrr-29-1-courthouse-recording').rules.recording, 'prohibited');
 });
+
+test('seed: phase 39 official robot-law queue and Tier 2 hardware-city batch (DC/NC Dec 2026 statute refreshes; SG LTA, Coral Gables, Foster City, Austin; Austin, Miami, Phoenix, DFW, Houston, Singapore, LA)', () => {
+  const ids = [
+    'singapore-lta-autonomous-mobile-robots-public-paths',
+    'coral-gables-personal-delivery-devices-ordinance-2026-18',
+    'foster-city-autonomous-delivery-robots-pilot',
+    'austin-personal-delivery-devices-pilot-resolution-20170810-012',
+    'city-of-austin-film-production-city-permits',
+    'capmetro-austin-rail-media-photography-safety-guidelines',
+    'university-of-texas-at-austin-uav-and-filming-policy',
+    'texas-state-capitol-grounds-spb-drone-policy',
+    'texas-state-capitol-spb-production-policy',
+    'q2-stadium-austin-cameras-and-drones-policy',
+    'kaseya-center-miami-cameras-recording-and-drones',
+    'florida-international-university-fiu-uas-drone-policy',
+    'vizcaya-museum-and-gardens-miami-photography-and-filming',
+    'phoenix-sky-harbor-airport-phx-drones',
+    'arizona-state-university-asu-uas-policy',
+    'phoenix-zoo-photography-and-video-policy',
+    'dfw-international-airport-filming-and-photography-permit',
+    'dart-dallas-commercial-photography-and-filming-policy',
+    'ut-dallas-utdpp1128-unmanned-aircraft-systems-policy',
+    'smu-dallas-drone-basic-safety-rules',
+    'american-airlines-center-dallas-cameras-and-recording',
+    'perot-museum-dallas-cameras-and-drones-policy',
+    'fort-worth-zoo-photography-and-video-policy',
+    'university-of-houston-system-uas-drone-policy',
+    'national-university-of-singapore-nus-filming-and-photography',
+    'intuit-dome-inglewood-camera-and-video-policy',
+    'griffith-observatory-los-angeles-photography-and-drones',
+    'los-angeles-county-parks-drones-prohibited',
+  ];
+  for (const id of ids) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.strictEqual(e.retrieved, '2026-12-24', id);
+  }
+  const dc = E.find((x) => x.id === 'district-of-columbia-sidewalks-state-delivery-robot-law');
+  assert.strictEqual(dc.effective_or_reported_date, '2026-12-05');
+  const nc = E.find((x) => x.id === 'north-carolina-sidewalks-state-delivery-robot-law');
+  assert.strictEqual(nc.effective_or_reported_date, '2026-12-01');
+  assert.strictEqual(E.find((x) => x.id === 'texas-state-capitol-grounds-spb-drone-policy').rules.drones, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'singapore-lta-autonomous-mobile-robots-public-paths').rules.robots, 'restricted');
+});

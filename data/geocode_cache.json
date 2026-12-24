@@ -3074,5 +3074,140 @@
   "lat": 40.72943,
   "lng": -73.99722,
   "osm_name": "Elmer Holmes Bobst Library, 70, Washington Square South, Greenwich Village, Manhattan Community Board 2, Manhattan, New York County, New York, 10012, United States"
+ },
+ "Singapore": {
+  "lat": 1.35208,
+  "lng": 103.81984,
+  "osm_name": "Singapore"
+ },
+ "Coral Gables, Florida, United States": {
+  "lat": 25.72149,
+  "lng": -80.26838,
+  "osm_name": "Coral Gables, Florida, United States"
+ },
+ "Foster City, California, United States": {
+  "lat": 37.55855,
+  "lng": -122.27108,
+  "osm_name": "Foster City, California, United States"
+ },
+ "Austin, Texas, United States": {
+  "lat": 30.26715,
+  "lng": -97.74306,
+  "osm_name": "Austin, Texas, United States"
+ },
+ "Austin City Hall, Austin, Texas, United States": {
+  "lat": 30.26498,
+  "lng": -97.7466,
+  "osm_name": "Austin City Hall, Austin, Texas, United States"
+ },
+ "Downtown Station, Austin, Texas, United States": {
+  "lat": 30.26485,
+  "lng": -97.73851,
+  "osm_name": "Downtown Station, Austin, Texas, United States"
+ },
+ "University of Texas at Austin, Austin, Texas, United States": {
+  "lat": 30.28492,
+  "lng": -97.73406,
+  "osm_name": "University of Texas at Austin, Austin, Texas, United States"
+ },
+ "Texas State Capitol, Austin, Texas, United States": {
+  "lat": 30.27467,
+  "lng": -97.74035,
+  "osm_name": "Texas State Capitol, Austin, Texas, United States"
+ },
+ "Q2 Stadium, Austin, Texas, United States": {
+  "lat": 30.3877,
+  "lng": -97.7195,
+  "osm_name": "Q2 Stadium, Austin, Texas, United States"
+ },
+ "Kaseya Center, Miami, Florida, United States": {
+  "lat": 25.7814,
+  "lng": -80.187,
+  "osm_name": "Kaseya Center, Miami, Florida, United States"
+ },
+ "Florida International University, Miami, Florida, United States": {
+  "lat": 25.7562,
+  "lng": -80.3755,
+  "osm_name": "Florida International University, Miami, Florida, United States"
+ },
+ "Vizcaya Museum and Gardens, Miami, Florida, United States": {
+  "lat": 25.74439,
+  "lng": -80.21049,
+  "osm_name": "Vizcaya Museum and Gardens, Miami, Florida, United States"
+ },
+ "Phoenix Sky Harbor International Airport, Phoenix, Arizona, United States": {
+  "lat": 33.43428,
+  "lng": -112.01158,
+  "osm_name": "Phoenix Sky Harbor International Airport, Phoenix, Arizona, United States"
+ },
+ "Arizona State University, Tempe, Arizona, United States": {
+  "lat": 33.42424,
+  "lng": -111.92805,
+  "osm_name": "Arizona State University, Tempe, Arizona, United States"
+ },
+ "Phoenix Zoo, Phoenix, Arizona, United States": {
+  "lat": 33.4505,
+  "lng": -111.9472,
+  "osm_name": "Phoenix Zoo, Phoenix, Arizona, United States"
+ },
+ "Dallas Fort Worth International Airport, Texas, United States": {
+  "lat": 32.89981,
+  "lng": -97.04034,
+  "osm_name": "Dallas Fort Worth International Airport, Texas, United States"
+ },
+ "DART Headquarters, Dallas, Texas, United States": {
+  "lat": 32.78118,
+  "lng": -96.80183,
+  "osm_name": "DART Headquarters, Dallas, Texas, United States"
+ },
+ "University of Texas at Dallas, Richardson, Texas, United States": {
+  "lat": 32.98576,
+  "lng": -96.7501,
+  "osm_name": "University of Texas at Dallas, Richardson, Texas, United States"
+ },
+ "Southern Methodist University, Dallas, Texas, United States": {
+  "lat": 32.84122,
+  "lng": -96.78452,
+  "osm_name": "Southern Methodist University, Dallas, Texas, United States"
+ },
+ "American Airlines Center, Dallas, Texas, United States": {
+  "lat": 32.79051,
+  "lng": -96.81036,
+  "osm_name": "American Airlines Center, Dallas, Texas, United States"
+ },
+ "Perot Museum of Nature and Science, Dallas, Texas, United States": {
+  "lat": 32.78687,
+  "lng": -96.80673,
+  "osm_name": "Perot Museum of Nature and Science, Dallas, Texas, United States"
+ },
+ "Fort Worth Zoo, Fort Worth, Texas, United States": {
+  "lat": 32.72191,
+  "lng": -97.35638,
+  "osm_name": "Fort Worth Zoo, Fort Worth, Texas, United States"
+ },
+ "University of Houston, Houston, Texas, United States": {
+  "lat": 29.71995,
+  "lng": -95.34223,
+  "osm_name": "University of Houston, Houston, Texas, United States"
+ },
+ "National University of Singapore, Singapore": {
+  "lat": 1.29664,
+  "lng": 103.77639,
+  "osm_name": "National University of Singapore, Singapore"
+ },
+ "Intuit Dome, Inglewood, California, United States": {
+  "lat": 33.9449,
+  "lng": -118.3426,
+  "osm_name": "Intuit Dome, Inglewood, California, United States"
+ },
+ "Griffith Observatory, Los Angeles, California, United States": {
+  "lat": 34.11843,
+  "lng": -118.30039,
+  "osm_name": "Griffith Observatory, Los Angeles, California, United States"
+ },
+ "Los Angeles County, California, United States": {
+  "lat": 34.05223,
+  "lng": -118.24368,
+  "osm_name": "Los Angeles County, California, United States"
  }
 }

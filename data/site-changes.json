@@ -3,6 +3,43 @@
   "updates": [
     {
       "date": "2026-12-24",
+      "id": "tier2-hardware-cities-and-official-robot-laws-934",
+      "title": "Twenty-eight new official entries across Tier 2 hardware cities and delivery-robot laws, plus Dec 2026 statute refreshes for D.C. and North Carolina (934 total)",
+      "summary": "Official-source sprint batch adding 28 live-verified entries and refreshing 2 amended state statutes. Amended statute refreshes: District of Columbia (D.C. Code 50-110.03, D.C. Law 26-193 effective Dec 5, 2026, 275 lb weight limit) and North Carolina (S.L. 2026-46 Sec. 20 effective Dec 1, 2026, 55x36 in dimensions and expanded bicycle-lane/shoulder/parking-lot operation). New official delivery-robot rules (+4): Singapore LTA (AMR public-path exemptions), Coral Gables Ordinance No. 2026-18, Foster City pilot, and Austin Resolution 20170810-012. Tier 2 hardware-city expansion (+24): Austin (+6: City film permits, CapMetro, UT Austin, Texas State Capitol drones and production policies, Q2 Stadium), Miami (+3: Kaseya Center, FIU Policy #500.001, Vizcaya), Phoenix (+3: Sky Harbor drones, ASU UAS, Phoenix Zoo), Dallas-Fort Worth (+7: DFW Airport, DART, UT Dallas UTDPP1128, SMU drones, American Airlines Center, Perot Museum, Fort Worth Zoo), Houston (+1: UH System SAM 01.F.02), Singapore (+1: NUS campus filming), and Los Angeles (+3: Intuit Dome, Griffith Observatory and Griffith Park, LA County Parks). Summaries say only what each official source says. Data is informational, not legal advice.",
+      "links": [
+        "/p/singapore-lta-autonomous-mobile-robots-public-paths/",
+        "/p/coral-gables-personal-delivery-devices-ordinance-2026-18/",
+        "/p/foster-city-autonomous-delivery-robots-pilot/",
+        "/p/austin-personal-delivery-devices-pilot-resolution-20170810-012/",
+        "/p/city-of-austin-film-production-city-permits/",
+        "/p/capmetro-austin-rail-media-photography-safety-guidelines/",
+        "/p/university-of-texas-at-austin-uav-and-filming-policy/",
+        "/p/texas-state-capitol-grounds-spb-drone-policy/",
+        "/p/texas-state-capitol-spb-production-policy/",
+        "/p/q2-stadium-austin-cameras-and-drones-policy/",
+        "/p/kaseya-center-miami-cameras-recording-and-drones/",
+        "/p/florida-international-university-fiu-uas-drone-policy/",
+        "/p/vizcaya-museum-and-gardens-miami-photography-and-filming/",
+        "/p/phoenix-sky-harbor-airport-phx-drones/",
+        "/p/arizona-state-university-asu-uas-policy/",
+        "/p/phoenix-zoo-photography-and-video-policy/",
+        "/p/dfw-international-airport-filming-and-photography-permit/",
+        "/p/dart-dallas-commercial-photography-and-filming-policy/",
+        "/p/ut-dallas-utdpp1128-unmanned-aircraft-systems-policy/",
+        "/p/smu-dallas-drone-basic-safety-rules/",
+        "/p/american-airlines-center-dallas-cameras-and-recording/",
+        "/p/perot-museum-dallas-cameras-and-drones-policy/",
+        "/p/fort-worth-zoo-photography-and-video-policy/",
+        "/p/university-of-houston-system-uas-drone-policy/",
+        "/p/national-university-of-singapore-nus-filming-and-photography/",
+        "/p/intuit-dome-inglewood-camera-and-video-policy/",
+        "/p/griffith-observatory-los-angeles-photography-and-drones/",
+        "/p/los-angeles-county-parks-drones-prohibited/",
+        "/changes/"
+      ]
+    },
+    {
+      "date": "2026-12-24",
       "id": "delivery-robot-state-laws-official-sources-freshness-timestamps",
       "title": "US state delivery-robot entries rewritten from official statutes, West Virginia source moved to the official bill, and weekly link-check time added to the API stats",
       "summary": "The 23 US state and District of Columbia delivery-robot entries whose summaries still credited a secondary table were re-checked against official state statutes, enrolled bills and agency pages, and rewritten in our own words. West Virginia now links the official enrolled HB 4675 (2022) PDF and is an official source, and the Nevada entry now links the official NRS chapter 484B text, which confirms delivery robots may operate only at Nevada System of Higher Education institutions and the sidewalks and crosswalks directly next to them. /api/stats.json, /data/stats.json and /api/v1/index.json now show link_check_run_at and link_check_url for the weekly source-link check.",
@@ -253,7 +290,7 @@
       "date": "2026-12-14",
       "id": "wikidata-ids-on-entries",
       "title": "Entries can now carry a Wikidata id, a suggestion from the OpenStreetMap US board",
-      "summary": "279 entries now have an optional wikidata field (for example Q421084 for the Acropolis Museum) in the API JSON and as a small “Wikidata: Q…” link on each place page. Many OpenStreetMap objects already carry a wikidata tag, so a map tool can follow it to the rules here. We only added an id where the name, the country and (for venues) the coordinates all agree, and skipped anything unclear; temporary airspace restrictions and events get none. Owners' place-rules.json files may carry the same optional place.wikidata. Thanks to Matt Whilden of the OpenStreetMap US board, who suggested using Wikidata as the cross-link. Wikidata data is CC0.",
+      "summary": "279 entries now have an optional wikidata field (for example Q421084 for the Acropolis Museum) in the API JSON and as a small \u201cWikidata: Q\u2026\u201d link on each place page. Many OpenStreetMap objects already carry a wikidata tag, so a map tool can follow it to the rules here. We only added an id where the name, the country and (for venues) the coordinates all agree, and skipped anything unclear; temporary airspace restrictions and events get none. Owners' place-rules.json files may carry the same optional place.wikidata. Thanks to Matt Whilden of the OpenStreetMap US board, who suggested using Wikidata as the cross-link. Wikidata data is CC0.",
       "links": [
         "/p/acropolis-museum/",
         "/developers/#wikidata",
@@ -294,7 +331,7 @@
     {
       "date": "2026-12-12",
       "id": "batch-2026-12-12-army-navy-tfr-and-faa-tfrs",
-      "title": "Added 11 entries: Army-Navy Game VIP drone restriction over MetLife Stadium and New York, other FAA restrictions for 12 to 18 December, Library of Congress, Shakespeare’s Globe, Kennedy Space Center Visitor Complex and Warner Bros. Studio Tour London",
+      "title": "Added 11 entries: Army-Navy Game VIP drone restriction over MetLife Stadium and New York, other FAA restrictions for 12 to 18 December, Library of Congress, Shakespeare\u2019s Globe, Kennedy Space Center Visitor Complex and Warner Bros. Studio Tour London",
       "summary": "The FAA temporary flight restriction for VIP movement on 12 December 2026 over Newark and East Rutherford (FDC 6/2175, also issued as 6/2177 and 6/2178), on the day of the Army-Navy Game at MetLife Stadium, is now listed: a 10 NM inner core and 30 NM outer ring, surface to 17,999 ft MSL, from 1815 UTC (1315 EST) to 0045 UTC on 13 December (1945 EST), with unmanned aircraft listed as not authorised. The rings cover New York City. Also added from the FAA TFR list: the Palm Beach drone restriction 6/2225, the Middleburg, Doral and West Palm Beach VIP restrictions, and the Santa Rosa Island (Eglin) and Idaho National Laboratory security restrictions. Venue rules added from official pages: Library of Congress photography rules and drone ban, Shakespeare's Globe filming and photography permission rule, the Kennedy Space Center Visitor Complex drone ban, and Warner Bros. Studio Tour London photography and drone rules. For Yango's delivery robots in Dubai, no public Dubai or UAE rule on where delivery robots may operate was found, so no entry was added. Summaries say only what each source says; no sourced rule found in this registry is not permission. Data is informational, not legal advice.",
       "links": [
         "/p/army-navy-game-metlife-stadium-vip-tfr-fdc-6-2175/",
@@ -740,7 +777,7 @@
       "date": "2026-11-29",
       "id": "verify-your-place",
       "title": "Verify your place: free, automatic owner verification",
-      "summary": "A listed place can now mark its entry verified by owner by itself. On /verify/ it picks its entry and gets a token, then publishes it on its official domain in a small /.well-known/place-rules.json file or a DNS TXT record at _openplacerules.<domain>. A daily automated check confirms it (or straight away via an optional GitHub issue), with no account and no maintainer merge. The entry page, badge, widget, embed and API then show verified by owner with the date. The check repeats daily, and an entry goes back to listed, with a note, if the proof disappears. The domain must be the entry’s official source domain; lookalikes, shared sites and news sources are refused. API: new owner_verification field (OpenAPI 1.1.0). Spec: optional openplacerules property and section 7.3.",
+      "summary": "A listed place can now mark its entry verified by owner by itself. On /verify/ it picks its entry and gets a token, then publishes it on its official domain in a small /.well-known/place-rules.json file or a DNS TXT record at _openplacerules.<domain>. A daily automated check confirms it (or straight away via an optional GitHub issue), with no account and no maintainer merge. The entry page, badge, widget, embed and API then show verified by owner with the date. The check repeats daily, and an entry goes back to listed, with a note, if the proof disappears. The domain must be the entry\u2019s official source domain; lookalikes, shared sites and news sources are refused. API: new owner_verification field (OpenAPI 1.1.0). Spec: optional openplacerules property and section 7.3.",
       "links": [
         "/verify/",
         "/badges/",
@@ -793,7 +830,7 @@
       "date": "2026-11-29",
       "id": "most-wanted",
       "title": "Most-wanted places",
-      "summary": "New /wanted/ page listing places people have asked us to add, taken from open request issues and the Add a place discussions, with the date, a link and the real 👍 count from GitHub. It is rebuilt with the site every day. When there are no open requests it says so and links to request or add a place. Machine copy at /wanted/requests.json.",
+      "summary": "New /wanted/ page listing places people have asked us to add, taken from open request issues and the Add a place discussions, with the date, a link and the real \ud83d\udc4d count from GitHub. It is rebuilt with the site every day. When there are no open requests it says so and links to request or add a place. Machine copy at /wanted/requests.json.",
       "links": [
         "/wanted/"
       ]
@@ -843,7 +880,7 @@
       "date": "2026-11-29",
       "id": "static-api-v1-and-validator",
       "title": "Static JSON API v1 and a file validator",
-      "summary": "New read-only API at /api/v1/, rebuilt with the site: every place, one place, one jurisdiction, and 1° near tiles for nearby lookups, described by an OpenAPI 3.1 file and served with CORS open to any site. A developer guide has curl, JavaScript and Python examples. A new /validate/ page checks a place-rules.json against the JSON Schema in your browser, uploads nothing, and explains how to publish and verify the file. Older endpoints such as /api/stats.json and /data/ keep working.",
+      "summary": "New read-only API at /api/v1/, rebuilt with the site: every place, one place, one jurisdiction, and 1\u00b0 near tiles for nearby lookups, described by an OpenAPI 3.1 file and served with CORS open to any site. A developer guide has curl, JavaScript and Python examples. A new /validate/ page checks a place-rules.json against the JSON Schema in your browser, uploads nothing, and explains how to publish and verify the file. Older endpoints such as /api/stats.json and /data/ keep working.",
       "commits": [
         "ed3cbef"
       ],
