@@ -2,6 +2,19 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2026-12-24",
+      "id": "delivery-robot-state-laws-official-sources-freshness-timestamps",
+      "title": "US state delivery-robot entries rewritten from official statutes, West Virginia source moved to the official bill, and weekly link-check time added to the API stats",
+      "summary": "The 23 US state and District of Columbia delivery-robot entries whose summaries still credited a secondary table were re-checked against official state statutes, enrolled bills and agency pages, and rewritten in our own words. West Virginia now links the official enrolled HB 4675 (2022) PDF and is an official source, and the Nevada entry now links the official NRS chapter 484B text, which confirms delivery robots may operate only at Nevada System of Higher Education institutions and the sidewalks and crosswalks directly next to them. /api/stats.json, /data/stats.json and /api/v1/index.json now show link_check_run_at and link_check_url for the weekly source-link check.",
+      "links": [
+        "/p/west-virginia-sidewalks-state-delivery-robot-law/",
+        "/p/nevada-sidewalks-state-delivery-robot-law/",
+        "/api/stats.json",
+        "/api/v1/index.json",
+        "/data/freshness.json"
+      ]
+    },
+    {
       "date": "2026-12-23",
       "id": "corridor-depth-sf-london-all-five-airports-nyc-northwell-nyu-906",
       "title": "Twenty-one new corridor entries across San Francisco Bay Area, London and New York City: crossing 900 total entries, completing all five London airports, Northwell Health 2026 recording policy, Emirates Stadium, NYU and Film SF/Oakland drones (906 total)",

@@ -475,6 +475,9 @@ write('data/places.csv', ['id,name,kind,country,region,lat,lng,' + ACTS.join(','
     e.status, e.expires, e.verification, e.source && e.source.type, e.source && e.source.url, e.retrieved, e.freshness && e.freshness.checked_at, e.freshness && e.freshness.valid_until, e.freshness && e.freshness.source_hash, e.freshness && e.freshness.needs_reread].map(csvq).join(','))).join('\n') + '\n');
 const ownerVerified = entries.filter((e) => /^verified/.test(e.verification || ''));
 const stats = siteStats.compute(seed);
+// Weekly source-link check timestamp, so API users see when sources were last checked next to the counts.
+stats.link_check_run_at = FRESH.last_link_check ? FRESH.last_link_check.run_at : null;
+stats.link_check_url = `${SITE}/data/freshness.json`;
 write('data/stats.json', JSON.stringify(stats, null, 2));
 write('api/stats.json', JSON.stringify(stats, null, 2));
 // Share cards: /og/<id>.png for every entry (scripts/build_og.js, cached by content hash in .og-cache/)

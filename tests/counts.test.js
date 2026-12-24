@@ -52,7 +52,10 @@ test('built pages show the same counts as /data/stats.json', () => {
   execFileSync('node', [path.join(root, 'scripts/build_growth.js'), out], { env });
   const st = JSON.parse(fs.readFileSync(path.join(out, 'data/stats.json'), 'utf8'));
   const published = require('../lib/registry').loadPublished(path.join(root, 'data'));
-  assert.deepStrictEqual(st, require('../lib/site_stats').compute(published));
+  const { link_check_run_at, link_check_url, ...counts } = st;
+  assert.deepStrictEqual(counts, require('../lib/site_stats').compute(published));
+  assert.ok(link_check_run_at === null || !isNaN(Date.parse(link_check_run_at)), 'link_check_run_at is a timestamp or null');
+  assert.match(link_check_url, /\/data\/freshness\.json$/);
   assert.deepStrictEqual(JSON.parse(fs.readFileSync(path.join(out, 'api/stats.json'), 'utf8')), st);
 
   const home = fs.readFileSync(path.join(out, 'index.html'), 'utf8');
