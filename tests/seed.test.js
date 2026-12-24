@@ -419,3 +419,56 @@ test('seed: phase 40 Tier 2 hardware-city sprint batch 2 (Tokyo, Los Angeles, Ph
   assert.strictEqual(E.find((x) => x.id === 'usc-los-angeles-unmanned-aerial-systems-drone-policy').rules.drones, 'prohibited');
   assert.strictEqual(E.find((x) => x.id === 'singapore-nparks-drone-flying-parks-and-nature-reserves').rules.drones, 'restricted');
 });
+
+test('seed: phase 41 Tier 2 hardware-city sprint batch 3 (Phoenix, Austin, Dallas-Fort Worth, Miami, Tokyo)', () => {
+  const ids = [
+    'musical-instrument-museum-phoenix-photography-and-recording-rules',
+    'taliesin-west-scottsdale-photography-and-videography-rules',
+    'arizona-science-center-phoenix-photography-and-videography-guidelines',
+    'maricopa-county-superior-court-phoenix-filming-empty-courtrooms',
+    'scottsdale-parks-and-preserve-drone-rules',
+    'city-of-scottsdale-commercial-filming-permit',
+    'city-of-tempe-parks-hobbyist-drone-restrictions',
+    'city-of-mesa-parks-drone-designated-areas',
+    'arizona-state-university-commercial-filming-and-photography-approval',
+    'phoenix-theatre-company-photography-and-recording-during-performances',
+    'travis-county-civil-and-family-courts-austin-recording-and-photographing',
+    'moody-center-austin-cameras-and-recording-equipment-prohibited',
+    'austin-public-library-filming-and-professional-photography-requests',
+    'zilker-botanical-garden-austin-photography-session-fee-and-filming-permits',
+    'austin-bergstrom-international-airport-commercial-filming-rules',
+    'austin-convention-center-drone-and-uav-operations-at-events',
+    'dallas-love-field-airport-commercial-filming-and-photography-permit',
+    'fort-worth-botanic-garden-photography-passes-and-drones',
+    'nasher-sculpture-center-dallas-photoshoots-and-drones',
+    'att-stadium-arlington-camera-restrictions-and-drone-prohibition',
+    'modern-art-museum-of-fort-worth-photography-policies',
+    'globe-life-field-arlington-camera-equipment-and-drones-prohibited',
+    'portmiami-commercial-filming-and-photography-permit',
+    'miami-dade-transit-metrorail-filming-and-photography-permit-rules',
+    'perez-art-museum-miami-visitor-photography-and-video-rules',
+    'miami-dade-college-unmanned-aircraft-systems-drone-policy',
+    'zoo-miami-personal-photography-and-commercial-filming-permits',
+    'lowe-art-museum-university-of-miami-gallery-photography-rules',
+    'jr-east-stations-and-trains-photography-and-recording-manners',
+    'mori-art-museum-roppongi-tokyo-gallery-photography-rules',
+    'national-art-center-tokyo-photography-tripods-and-drones',
+    'sumida-hokusai-museum-tokyo-photography-permitted-areas',
+    'tokyo-photographic-art-museum-exhibition-room-photography-rules',
+    'shibuya-city-parks-tokyo-commercial-filming-permission',
+    'kyu-furukawa-gardens-tokyo-photography-rules',
+  ];
+  assert.strictEqual(ids.length, 35);
+  for (const id of ids) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.strictEqual(e.retrieved, '2026-12-24', id);
+    assert.ok(e.location.lat !== null && e.location.lng !== null, id + ' coordinates');
+    assert.ok(!/[\u2014\u2013]/.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' em dash');
+  }
+  assert.strictEqual(E.find((x) => x.id === 'phoenix-theatre-company-photography-and-recording-during-performances').rules.recording, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'fort-worth-botanic-garden-photography-passes-and-drones').rules.drones, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'national-art-center-tokyo-photography-tripods-and-drones').rules.drones, 'prohibited');
+  assert.ok(E.length >= 1009, 'total ' + E.length);
+});

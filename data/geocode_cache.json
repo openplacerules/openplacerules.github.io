@@ -3383,5 +3383,183 @@
   "lat": 1.28964,
   "lng": 103.85595,
   "osm_name": "Esplanade Theatres on the Bay, 8, Raffles Avenue, Marina Centre, Civic District, Downtown Core, Central Region, Singapore, 039802, Singapore"
+ },
+ "Musical Instrument Museum, Phoenix, Arizona, United States": {
+  "lat": 33.66751,
+  "lng": -111.97834,
+  "osm_name": "Musical Instrument Museum, 4725, East Mayo Boulevard, Desert View, Phoenix, Maricopa County, Arizona, 85050, United States"
+ },
+ "Taliesin West, Scottsdale, Arizona, United States": {
+  "lat": 33.60658,
+  "lng": -111.84499,
+  "osm_name": "Taliesin West, 12345, North Taliesin Drive, Taliesin West, Scottsdale, Maricopa County, Arizona, 85060, United States"
+ },
+ "Arizona Science Center, Phoenix, Arizona, United States": {
+  "lat": 33.44867,
+  "lng": -112.06664,
+  "osm_name": "Arizona Science Center, 600, East Washington Street, Downtown, Central City, Phoenix, Maricopa County, Arizona, 85004, United States"
+ },
+ "Central Court Building, 201 West Jefferson Street, Phoenix, Arizona, United States": null,
+ "Scottsdale City Hall, Scottsdale, Arizona, United States": {
+  "lat": 33.49314,
+  "lng": -111.92077,
+  "osm_name": "Scottsdale City Hall, 3939, North Drinkwater Boulevard, Downtown Scottsdale, Scottsdale, Maricopa County, Arizona, 85251, United States"
+ },
+ "Scottsdale, Arizona, United States": {
+  "lat": 33.5967,
+  "lng": -111.89102,
+  "osm_name": "Scottsdale, Maricopa County, Arizona, United States"
+ },
+ "Tempe, Arizona, United States": {
+  "lat": 33.38632,
+  "lng": -111.92644,
+  "osm_name": "Tempe, Maricopa County, Arizona, United States"
+ },
+ "Mesa, Arizona, United States": {
+  "lat": 33.41546,
+  "lng": -111.73616,
+  "osm_name": "Mesa, Maricopa County, Arizona, United States"
+ },
+ "The Phoenix Theatre Company, Phoenix, Arizona, United States": null,
+ "Civil and Family Courts Facility, Austin, Texas, United States": null,
+ "Moody Center, Austin, Texas, United States": {
+  "lat": 30.28094,
+  "lng": -97.73065,
+  "osm_name": "Moody Center, 2001, Robert Dedman Drive, Austin, Travis County, Texas, 78712, United States"
+ },
+ "Austin Central Library, Austin, Texas, United States": {
+  "lat": 30.26602,
+  "lng": -97.75171,
+  "osm_name": "Austin Central Library, 710, West Cesar Chavez Street, Seaholm, Austin, Travis County, Texas, 78701, United States"
+ },
+ "Zilker Botanical Garden, Austin, Texas, United States": {
+  "lat": 30.26955,
+  "lng": -97.773,
+  "osm_name": "Zilker Botanical Garden, Austin, Travis County, Texas, United States"
+ },
+ "Austin-Bergstrom International Airport, Austin, Texas, United States": {
+  "lat": 30.19349,
+  "lng": -97.66501,
+  "osm_name": "Austin-Bergstrom International Airport, 3600, Presidential Boulevard, Austin, Travis County, Texas, 78719, United States"
+ },
+ "Austin Convention Center, Austin, Texas, United States": {
+  "lat": 30.26359,
+  "lng": -97.73975,
+  "osm_name": "Austin Convention Center, 500, Austin, Travis County, Texas, 78701, United States"
+ },
+ "Dallas Love Field, Dallas, Texas, United States": {
+  "lat": 32.84524,
+  "lng": -96.84732,
+  "osm_name": "Dallas Love Field, 8008, Herb Kelleher Way, Dallas, Dallas County, Texas, 75235, United States"
+ },
+ "Fort Worth Botanic Garden, Fort Worth, Texas, United States": {
+  "lat": 32.73828,
+  "lng": -97.36369,
+  "osm_name": "Fort Worth Botanic Garden, 3220, Fort Worth, Tarrant County, Texas, 76107, United States"
+ },
+ "Nasher Sculpture Center, Dallas, Texas, United States": {
+  "lat": 32.78824,
+  "lng": -96.80015,
+  "osm_name": "Nasher Sculpture Center, 2001, Flora Street, Klyde Warren Park-Arts District PID, Downtown PID, Dallas, Dallas County, Texas, 75201, United States"
+ },
+ "AT&T Stadium, Arlington, Texas, United States": {
+  "lat": 32.74785,
+  "lng": -97.09283,
+  "osm_name": "AT&T Stadium, 1, AT&T Way, Arlington, Tarrant County, Texas, 76011, United States"
+ },
+ "Modern Art Museum of Fort Worth, Fort Worth, Texas, United States": {
+  "lat": 32.74956,
+  "lng": -97.3633,
+  "osm_name": "Modern Art Museum of Fort Worth, 3200, Darnell Street, Fort Worth, Tarrant County, Texas, 76107, United States"
+ },
+ "Globe Life Field, Arlington, Texas, United States": {
+  "lat": 32.74764,
+  "lng": -97.0841,
+  "osm_name": "Globe Life Field, 734, Stadium Drive, Arlington, Tarrant County, Texas, 76011, United States"
+ },
+ "PortMiami, Miami, Florida, United States": null,
+ "Government Center station, Miami, Florida, United States": {
+  "lat": 25.77606,
+  "lng": -80.19611,
+  "osm_name": "Government Center, Northwest 2nd Street, Downtown Miami, Torch of Friendship, Miami, Miami-Dade County, Florida, 33131, United States"
+ },
+ "Perez Art Museum Miami, Miami, Florida, United States": {
+  "lat": 25.78603,
+  "lng": -80.18634,
+  "osm_name": "P\u00e9rez Art Museum Miami, 1103, Biscayne Boulevard, HMS Bounty, Miami, Miami-Dade County, Florida, 33132, United States"
+ },
+ "Miami Dade College, Wolfson Campus, Miami, Florida, United States": null,
+ "Zoo Miami, Miami, Florida, United States": {
+  "lat": 25.61337,
+  "lng": -80.39992,
+  "osm_name": "The Miami-Dade Zoological Park and Gardens, Southwest 120th Avenue, Miami-Dade County, Florida, 33177, United States"
+ },
+ "Lowe Art Museum, Coral Gables, Florida, United States": {
+  "lat": 25.71927,
+  "lng": -80.27557,
+  "osm_name": "Lowe Art Museum, 1301, Stanford Drive, Coral Gables, Miami-Dade County, Florida, 33124, United States"
+ },
+ "Tokyo Station, Tokyo, Japan": {
+  "lat": 35.68028,
+  "lng": 139.76457,
+  "osm_name": "\u6771\u4eac\u99c5(\u6539\u672d\u5916), \u4e38\u306e\u5185\u4e8c\u4e01\u76ee, \u4e38\u306e\u5185, \u5343\u4ee3\u7530\u533a, \u6771\u4eac\u90fd, 100-0005, \u65e5\u672c"
+ },
+ "Mori Art Museum, Roppongi Hills, Tokyo, Japan": null,
+ "The National Art Center, Tokyo, Japan": null,
+ "Sumida Hokusai Museum, Tokyo, Japan": {
+  "lat": 35.69638,
+  "lng": 139.80047,
+  "osm_name": "\u3059\u307f\u3060\u5317\u658e\u7f8e\u8853\u9928, 2, \u4e80\u6ca2\u4e8c\u4e01\u76ee, \u4e80\u6ca2, \u58a8\u7530\u533a, \u6771\u4eac\u90fd, 130-0014, \u65e5\u672c"
+ },
+ "Tokyo Photographic Art Museum, Ebisu, Tokyo, Japan": null,
+ "Shibuya City Office, Tokyo, Japan": {
+  "lat": 35.66485,
+  "lng": 139.69925,
+  "osm_name": "\u6e0b\u8c37\u533a\u5f79\u6240\u524d\u516c\u8846\u4fbf\u6240, \u30a4\u30a8\u30ed\u30fc\u30b9\u30c8\u30ea\u30fc\u30c8, \u795e\u5357\u4e00\u4e01\u76ee, \u795e\u5357, \u6e0b\u8c37\u533a, \u6771\u4eac\u90fd, 150-0041, \u65e5\u672c"
+ },
+ "Kyu-Furukawa Gardens, Tokyo, Japan": {
+  "lat": 35.74245,
+  "lng": 139.74624,
+  "osm_name": "\u65e7\u53e4\u6cb3\u5ead\u5712, 39, \u897f\u30b1\u539f, \u5317\u533a, \u6771\u4eac\u90fd, 114-0024, \u65e5\u672c"
+ },
+ "Maricopa County Superior Court": {
+  "lat": 33.44655,
+  "lng": -112.07652,
+  "osm_name": "Maricopa County Superior Court Complex, 101, West Jefferson Street, Phoenix, Arizona"
+ },
+ "1825 N Central Ave, Phoenix, AZ": {
+  "lat": 33.46742,
+  "lng": -112.07368,
+  "osm_name": "1825, North Central Avenue, Phoenix, Arizona"
+ },
+ "Travis County Civil and Family Courts Facility": {
+  "lat": 30.28033,
+  "lng": -97.7427,
+  "osm_name": "Travis County Civil and Family Courts Facility, Austin, Texas"
+ },
+ "Port of Miami": {
+  "lat": 25.77351,
+  "lng": -80.1692,
+  "osm_name": "Port of Miami, Miami, Florida"
+ },
+ "Miami Dade College Wolfson Campus": {
+  "lat": 25.77843,
+  "lng": -80.19058,
+  "osm_name": "Miami Dade College - Wolfson Campus, Miami, Florida"
+ },
+ "Mori Art Museum": {
+  "lat": 35.66043,
+  "lng": 139.72926,
+  "osm_name": "Mori Art Museum, Roppongi, Tokyo"
+ },
+ "National Art Center Tokyo": {
+  "lat": 35.66534,
+  "lng": 139.72644,
+  "osm_name": "National Art Center Tokyo"
+ },
+ "Tokyo Photographic Art Museum": {
+  "lat": 35.64154,
+  "lng": 139.7134,
+  "osm_name": "Tokyo Photographic Art Museum, Ebisu, Tokyo"
  }
 }
