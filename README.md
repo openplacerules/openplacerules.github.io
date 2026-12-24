@@ -1,6 +1,8 @@
 # OpenPlaceRules
 
 [![openplacerules/openplacerules.github.io MCP server](https://glama.ai/mcp/servers/openplacerules/openplacerules.github.io/badges/score.svg)](https://glama.ai/mcp/servers/openplacerules/openplacerules.github.io)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-openplacerules-openplacerules-github-io-a115e809/badge.svg)](https://www.tensorblock.co/mcp/servers/github-openplacerules-openplacerules-github-io-a115e809)
+
 
 Live site: **https://openplacerules.org**. [https://openplacerules.github.io](https://openplacerules.github.io) and **https://openplacerules.com** redirect there (see `docs/custom-domain.md`). Spec file path stays `/.well-known/place-rules.json`, spec id `place-rules/0.1`.
 
