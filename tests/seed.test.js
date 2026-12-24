@@ -363,3 +363,59 @@ test('seed: phase 39 official robot-law queue and Tier 2 hardware-city batch (DC
   assert.strictEqual(E.find((x) => x.id === 'texas-state-capitol-grounds-spb-drone-policy').rules.drones, 'prohibited');
   assert.strictEqual(E.find((x) => x.id === 'singapore-lta-autonomous-mobile-robots-public-paths').rules.robots, 'restricted');
 });
+
+test('seed: phase 40 Tier 2 hardware-city sprint batch 2 (Tokyo, Los Angeles, Phoenix, Austin, Dallas-Fort Worth, Miami, Singapore)', () => {
+  const ids = [
+    'tokyo-haneda-airport-terminals-photography-and-filming',
+    'narita-international-airport-photography-and-filming-rules',
+    'shinjuku-gyoen-national-garden-tokyo-drones-and-photography',
+    'national-museum-of-western-art-tokyo-photography-rules',
+    'edo-tokyo-museum-photography-rules',
+    'imperial-palace-east-gardens-tokyo-photography-and-filming-rules',
+    'hama-rikyu-gardens-tokyo-drones-and-photography-rules',
+    'teamlab-borderless-azabudai-hills-tokyo-photography-rules',
+    'tokyo-tower-commercial-filming-and-live-streaming',
+    'tokyo-metropolitan-art-museum-exhibition-room-photography',
+    'los-angeles-international-airport-lax-film-office-filming-and-photography',
+    'hollywood-burbank-airport-bur-filming-public-areas',
+    'long-beach-airport-lgb-commercial-filming-protocol',
+    'la-metro-los-angeles-photography-and-filming-guidelines',
+    'ucla-los-angeles-drone-procedures',
+    'usc-los-angeles-unmanned-aerial-systems-drone-policy',
+    'los-angeles-county-superior-court-cameras-and-recording-general-order',
+    'hollywood-bowl-los-angeles-cameras-recording-and-drones',
+    'walt-disney-concert-hall-los-angeles-photography-and-recording',
+    'moca-los-angeles-photography-and-video-rules',
+    'phoenix-art-museum-photography-and-videography-guidelines',
+    'desert-botanical-garden-phoenix-photo-and-video-shoots',
+    'bullock-texas-state-history-museum-austin-photo-and-video-policy',
+    'lbj-presidential-library-austin-photography-and-video',
+    'blanton-museum-of-art-austin-photography-and-video-guidelines',
+    'circuit-of-the-americas-austin-cameras-and-drones',
+    'dallas-museum-of-art-visitor-photography-guidelines',
+    'amon-carter-museum-fort-worth-photo-and-video-policy',
+    'dallas-arboretum-and-botanical-garden-drones-and-photography',
+    'dallas-zoo-drones-and-commercial-photography',
+    'frost-science-museum-miami-photography-and-videography',
+    'historymiami-museum-miami-visitor-photography-video-and-drones',
+    'fairchild-tropical-botanic-garden-miami-filming-and-photography',
+    'miami-international-airport-mia-film-and-photo-permit',
+    'singapore-public-transport-photography-and-videography-guidelines-lta',
+    'singapore-nparks-drone-flying-parks-and-nature-reserves',
+    'national-museum-of-singapore-filming-and-photography-rules',
+    'mandai-wildlife-reserve-singapore-drones-and-flash-photography',
+    'marina-bay-singapore-ura-commercial-filming-and-photography-permit',
+    'esplanade-theatres-on-the-bay-singapore-photography-and-recording',
+  ];
+  assert.strictEqual(ids.length, 40);
+  for (const id of ids) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.strictEqual(e.retrieved, '2026-12-24', id);
+    assert.ok(e.location.lat !== null && e.location.lng !== null, id + ' coordinates');
+    assert.ok(!/[\u2014\u2013]/.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' em dash');
+  }
+  assert.strictEqual(E.find((x) => x.id === 'usc-los-angeles-unmanned-aerial-systems-drone-policy').rules.drones, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'singapore-nparks-drone-flying-parks-and-nature-reserves').rules.drones, 'restricted');
+});
