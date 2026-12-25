@@ -3561,5 +3561,160 @@
   "lat": 35.64154,
   "lng": 139.7134,
   "osm_name": "Tokyo Photographic Art Museum, Ebisu, Tokyo"
+ },
+ "Parliament House, Singapore": {
+  "lat": 1.28867,
+  "lng": 103.8511,
+  "osm_name": "The Arts House, 1, Old Parliament Lane, City Hall, Civic District, Downtown Core, Central Region, Singapore, 179429, Singapore"
+ },
+ "Singapore Botanic Gardens, Singapore": {
+  "lat": 1.31463,
+  "lng": 103.81562,
+  "osm_name": "Singapore Botanic Gardens, 1, Central Region, Singapore, 259569, Singapore"
+ },
+ "National Stadium, Kallang, Singapore": {
+  "lat": 1.30449,
+  "lng": 103.87434,
+  "osm_name": "National Stadium, Stadium Park Connector, Tanjong Rhu, Kallang, Central Region, Singapore, 397628, Singapore"
+ },
+ "Sengkang General Hospital, Singapore": {
+  "lat": 1.39541,
+  "lng": 103.89339,
+  "osm_name": "Sengkang General Hospital, 1, Anchorvale Street, Anchorvale, Sengkang, North-east Region, Singapore, 545047, Singapore"
+ },
+ "Jurong Community Hospital, Singapore": {
+  "lat": 1.33275,
+  "lng": 103.74666,
+  "osm_name": "Jurong Community Hospital, 1, Jurong East Street 21, Jurong Gateway, Jurong East, West Region, Singapore, 609606, Singapore"
+ },
+ "Sentosa, Singapore": {
+  "lat": 1.24969,
+  "lng": 103.82975,
+  "osm_name": "Sentosa, Southern Islands, Central Region, Singapore"
+ },
+ "Nanyang Technological University, Singapore": {
+  "lat": 1.34841,
+  "lng": 103.68293,
+  "osm_name": "Nanyang Technological University, 50, Nanyang Avenue, Murai, Western Water Catchment, West Region, Singapore, 639798, Singapore"
+ },
+ "Peranakan Museum, Singapore": {
+  "lat": 1.29429,
+  "lng": 103.84911,
+  "osm_name": "Peranakan Museum, 39, Armenian Street, Bras Basah, Museum, Central Region, Singapore, 179941, Singapore"
+ },
+ "Tanjong Pagar Distripark, Singapore": {
+  "lat": 1.27188,
+  "lng": 103.83655,
+  "osm_name": "SAM at Tanjong Pagar Distripark, 39, Keppel Road, City Terminals, HarbourFront, Bukit Merah, Central Region, Singapore, 089065, Singapore"
+ },
+ "Tokyo Metro, Tokyo, Japan": {
+  "lat": 35.67591,
+  "lng": 139.73784,
+  "osm_name": "\u6771\u4eac\u30e1\u30c8\u30ed, \u5916\u5800\u901a\u308a, \u6c38\u7530\u753a\u4e8c\u4e01\u76ee, \u6c38\u7530\u753a, \u5343\u4ee3\u7530\u533a, \u6771\u4eac\u90fd, 100-0014, \u65e5\u672c"
+ },
+ "Toei Subway, Tokyo, Japan": {
+  "lat": 35.67272,
+  "lng": 139.80811,
+  "osm_name": "\u6771\u4eac\u90fd\u4ea4\u901a\u5c40\u6728\u5834\u8eca\u4e21\u691c\u4fee\u5834, \u4e09\u30c4\u76ee\u901a\u308a, \u6728\u5834\u56db\u4e01\u76ee, \u6728\u5834, \u6c5f\u6771\u533a, \u6771\u4eac\u90fd, 135-0042, \u65e5\u672c"
+ },
+ "Tokyo Metropolitan Teien Art Museum, Tokyo, Japan": {
+  "lat": 35.63684,
+  "lng": 139.71928,
+  "osm_name": "\u6771\u4eac\u90fd\u5ead\u5712\u7f8e\u8853\u9928, \u76ee\u9ed2\u51fa\u53e3, \u767d\u91d1\u53f0\u4e94\u4e01\u76ee, \u767d\u91d1\u53f0, \u6e2f\u533a, \u6771\u4eac\u90fd, 108-0071, \u65e5\u672c"
+ },
+ "Tokyo, Japan": {
+  "lat": 35.67686,
+  "lng": 139.76389,
+  "osm_name": "\u6771\u4eac\u90fd, \u65e5\u672c"
+ },
+ "Tokyo Metropolitan Hiroo Hospital, Tokyo, Japan": {
+  "lat": 35.64682,
+  "lng": 139.72147,
+  "osm_name": "\u6771\u4eac\u90fd\u7acb\u5e83\u5c3e\u75c5\u9662, 10, \u6075\u6bd4\u5bff\u4e8c\u4e01\u76ee, \u6075\u6bd4\u5bff, \u6e0b\u8c37\u533a, \u6771\u4eac\u90fd, 150-0013, \u65e5\u672c"
+ },
+ "BMO Stadium, Los Angeles, California, United States": {
+  "lat": 34.01281,
+  "lng": -118.28409,
+  "osm_name": "BMO Stadium, South Coliseum Drive, Exposition Park, Los Angeles, Los Angeles County, California, 90037, United States"
+ },
+ "Grammy Museum, Los Angeles, California, United States": {
+  "lat": 34.0447,
+  "lng": -118.26461,
+  "osm_name": "Grammy Museum, 800, West Olympic Boulevard, South Park, Downtown, Los Angeles, Los Angeles County, California, 90015, United States"
+ },
+ "California State University, Los Angeles, California, United States": {
+  "lat": 33.78177,
+  "lng": -118.1152,
+  "osm_name": "California State University, Long Beach, East 7th Street, Long Beach, Los Angeles County, California, 90822, United States"
+ },
+ "Los Angeles General Medical Center, Los Angeles, California, United States": {
+  "lat": 34.05941,
+  "lng": -118.20924,
+  "osm_name": "Los Angeles General Medical Center, 2051, Marengo Street, Boyle Heights, Los Angeles, Los Angeles County, California, 90033, United States"
+ },
+ "Austin Municipal Court, Austin, Texas, United States": {
+  "lat": 30.20139,
+  "lng": -97.70407,
+  "osm_name": "City of Austin Municipal Court, 6800, Burleson Road, Martinshore, Austin, Travis County, Texas, 78754, United States"
+ },
+ "Bass Concert Hall, Austin, Texas, United States": {
+  "lat": 30.28624,
+  "lng": -97.73124,
+  "osm_name": "Bass Concert Hall, 2350, Robert Dedman Drive, Eastwoods, Austin, Travis County, Texas, 78712, United States"
+ },
+ "Harry Ransom Center, Austin, Texas, United States": {
+  "lat": 30.28441,
+  "lng": -97.74122,
+  "osm_name": "Harry Ransom Center, 300, West 21st Street, West Campus, Austin, Travis County, Texas, 78705, United States"
+ },
+ "State Farm Stadium, Glendale, Arizona, United States": {
+  "lat": 33.52704,
+  "lng": -112.26171,
+  "osm_name": "State Farm Stadium, Grand Canal Trail, Glendale, Maricopa County, Arizona, 85305, United States"
+ },
+ "Phoenix Children's Hospital, Phoenix, Arizona, United States": {
+  "lat": 33.47892,
+  "lng": -112.04107,
+  "osm_name": "Phoenix Children's Hospital, 1919, East Thomas Road, Urbandale, Encanto, Phoenix, Maricopa County, Arizona, 85016, United States"
+ },
+ "Dallas City Hall, Dallas, Texas, United States": {
+  "lat": 32.77627,
+  "lng": -96.79694,
+  "osm_name": "Dallas City Hall, 1500, Marilla Street, Downtown PID, Dallas, Dallas County, Texas, 75242, United States"
+ },
+ "University of North Texas, Denton, Texas, United States": {
+  "lat": 33.2098,
+  "lng": -97.15147,
+  "osm_name": "University of North Texas, 1155, Union Circle, Denton, Denton County, Texas, 76203, United States"
+ },
+ "Klyde Warren Park, Dallas, Texas, United States": {
+  "lat": 32.78979,
+  "lng": -96.80117,
+  "osm_name": "Klyde Warren Park, 2012, Downtown PID, Dallas, Dallas County, Texas, 75201, United States"
+ },
+ "Fort Worth Stockyards, Fort Worth, Texas, United States": {
+  "lat": 32.78922,
+  "lng": -97.34679,
+  "osm_name": "Fort Worth Stock Yards Company, East Exchange Avenue, Fort Worth Stockyards National Historic District, Fort Worth, Tarrant County, Texas, 76164, United States"
+ },
+ "Ariat Arena, Fort Worth, Texas": {
+  "lat": 32.74107,
+  "lng": -97.36848,
+  "osm_name": "Ariat Arena, 1911, Montgomery Street, Fort Worth, Tarrant County, Texas, 76107, United States"
+ },
+ "Frost Art Museum, Miami, Florida": {
+  "lat": 25.75383,
+  "lng": -80.37304,
+  "osm_name": "Patricia & Phillip Frost Art Museum, 10975, Southwest 17th Street, University Park, Miami, Miami-Dade County, Florida, 33199, United States"
+ },
+ "Miami Beach Botanical Garden, Miami Beach, Florida, United States": {
+  "lat": 25.79567,
+  "lng": -80.13552,
+  "osm_name": "Miami Beach Botanical Garden, 2000, Convention Center Drive, Miami Beach, Miami-Dade County, Florida, 33139, United States"
+ },
+ "University of Miami Hospital, Miami, Florida, United States": {
+  "lat": 25.78885,
+  "lng": -80.21409,
+  "osm_name": "University of Miami Hospital and Clinics, Northwest 14th Terrace, Miami, Miami-Dade County, Florida, 33136, United States"
  }
 }

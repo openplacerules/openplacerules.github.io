@@ -472,3 +472,54 @@ test('seed: phase 41 Tier 2 hardware-city sprint batch 3 (Phoenix, Austin, Dalla
   assert.strictEqual(E.find((x) => x.id === 'national-art-center-tokyo-photography-tripods-and-drones').rules.drones, 'prohibited');
   assert.ok(E.length >= 1009, 'total ' + E.length);
 });
+
+test('seed: phase 42 Tier 2 hardware-city sprint batch 4 (Singapore, Tokyo, Los Angeles, Austin, Phoenix, Dallas-Fort Worth, Miami)', () => {
+  const ids = [
+    'parliament-house-singapore-photography-not-allowed',
+    'singapore-botanic-gardens-drones-and-model-aircraft-not-allowed',
+    'changi-airport-singapore-filming-and-photography-permits',
+    'national-stadium-singapore-photography-and-videography-conditions-of-entry',
+    'sengkang-general-hospital-singapore-photography-and-recording-of-patients-or-staff',
+    'jurong-community-hospital-singapore-ward-photography-and-video-recording-prohibited',
+    'sentosa-singapore-filming-and-commercial-photography-prior-approval',
+    'ntu-library-singapore-filming-photoshoots-and-audio-recording-permit',
+    'peranakan-museum-singapore-photography-and-filming-rules',
+    'singapore-art-museum-photography-and-filming-guidelines',
+    'singapore-nparks-parks-and-nature-reserves-filming-and-commercial-photography-permit',
+    'tokyo-metro-stations-and-trains-personal-photography-rules',
+    'toei-transportation-tokyo-station-and-vehicle-filming-permission',
+    'tokyo-metropolitan-teien-art-museum-no-photography-in-galleries',
+    'tokyo-metropolitan-police-remote-operated-small-vehicle-delivery-robot-notification',
+    'tokyo-metropolitan-hospitals-location-filming-permission',
+    'bmo-stadium-los-angeles-camera-and-video-recording-policy',
+    'grammy-museum-los-angeles-photography-and-recording-rules',
+    'cal-state-la-los-angeles-unmanned-aerial-systems-drone-guidelines',
+    'los-angeles-county-health-services-hospitals-media-and-filming-rules',
+    'austin-municipal-court-courtroom-photographs-and-recordings-prohibited',
+    'texas-performing-arts-austin-photo-and-video-policy',
+    'harry-ransom-center-austin-camera-use-policy',
+    'state-farm-stadium-glendale-prohibited-cameras-and-drones',
+    'phoenix-childrens-hospital-visitor-photography-and-recording-prohibited',
+    'city-of-dallas-commercial-filming-permit-public-property',
+    'university-of-north-texas-denton-unmanned-aircraft-system-policy',
+    'klyde-warren-park-dallas-drone-use-and-commercial-filming-permits',
+    'fort-worth-stockyards-commercial-photography-and-filming-permission',
+    'ariat-arena-fort-worth-camera-recording-and-drone-rules',
+    'frost-art-museum-fiu-miami-visitor-photography-and-video-rules',
+    'miami-beach-botanical-garden-photo-shoots-and-commercial-filming',
+    'uhealth-miller-school-miami-filming-and-photography-prior-approval',
+  ];
+  assert.strictEqual(ids.length, 33);
+  for (const id of ids) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.strictEqual(e.retrieved, '2026-12-25', id);
+    assert.ok(e.location.lat !== null && e.location.lng !== null, id + ' coordinates');
+    assert.ok(!/[\u2014\u2013]/.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' em dash');
+  }
+  assert.strictEqual(E.find((x) => x.id === 'parliament-house-singapore-photography-not-allowed').rules.recording, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'tokyo-metropolitan-police-remote-operated-small-vehicle-delivery-robot-notification').rules.robots, 'restricted');
+  assert.strictEqual(E.find((x) => x.id === 'singapore-botanic-gardens-drones-and-model-aircraft-not-allowed').rules.drones, 'prohibited');
+  assert.ok(E.length >= 1042, 'total ' + E.length);
+});
