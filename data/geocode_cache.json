@@ -3846,5 +3846,195 @@
   "lat": 35.64734,
   "lng": 139.78674,
   "osm_name": "D\u30bf\u30ef\u30fc\u8c4a\u6d32, \u8c4a\u6d32\u516d\u4e01\u76ee, \u8c4a\u6d32, \u6c5f\u6771\u533a, \u6771\u4eac\u90fd, 135-0061, \u65e5\u672c"
+ },
+ "London Borough of Lambeth, London, United Kingdom": {
+  "lat": 51.46047,
+  "lng": -0.12131,
+  "osm_name": "London Borough of Lambeth, Greater London, England, United Kingdom"
+ },
+ "City of London, London, United Kingdom": {
+  "lat": 51.51562,
+  "lng": -0.092,
+  "osm_name": "City of London, Greater London, England, United Kingdom"
+ },
+ "London Borough of Richmond upon Thames, London, United Kingdom": {
+  "lat": 51.44055,
+  "lng": -0.30764,
+  "osm_name": "London Borough of Richmond upon Thames, Greater London, England, United Kingdom"
+ },
+ "New York City, New York, USA": {
+  "lat": 40.71273,
+  "lng": -74.00602,
+  "osm_name": "New York, United States"
+ },
+ "National Portrait Gallery, London": {
+  "lat": 51.50928,
+  "lng": -0.12832,
+  "osm_name": "National Portrait Gallery, St Martin's Place, East Marylebone, Covent Garden, City of Westminster, Greater London, England, WC2H 0HE, United Kingdom"
+ },
+ "British Library, London": {
+  "lat": 51.52991,
+  "lng": -0.12769,
+  "osm_name": "British Library, 96, Euston Road, Somers Town, London Borough of Camden, Greater London, England, NW1 2DB, United Kingdom"
+ },
+ "National Theatre, South Bank, London": {
+  "lat": 51.50704,
+  "lng": -0.11453,
+  "osm_name": "National Theatre, Christine Schwarzman Square, South Bank, Waterloo, London Borough of Lambeth, Greater London, England, SE1 8XT, United Kingdom"
+ },
+ "Design Museum, Kensington, London": {
+  "lat": 51.49992,
+  "lng": -0.20016,
+  "osm_name": "Design Museum, 224-238, Kensington High Street, Kensington, Royal Borough of Kensington and Chelsea, Greater London, England, W8 6AG, United Kingdom"
+ },
+ "Wallace Collection, Manchester Square, London": {
+  "lat": 51.51752,
+  "lng": -0.15304,
+  "osm_name": "The Wallace Collection, Manchester Square, East Marylebone, Marylebone, City of Westminster, Greater London, England, W1U 3BN, United Kingdom"
+ },
+ "Wellcome Collection, Euston Road, London": {
+  "lat": 51.52597,
+  "lng": -0.13402,
+  "osm_name": "Wellcome Collection, 183, Euston Road, St Pancras, London Borough of Camden, Greater London, England, NW1 2BE, United Kingdom"
+ },
+ "Courtauld Gallery, Somerset House, London": {
+  "lat": 51.51162,
+  "lng": -0.1177,
+  "osm_name": "manual: Courtauld Gallery"
+ },
+ "Sadler's Wells Theatre, Rosebery Avenue, London": {
+  "lat": 51.52946,
+  "lng": -0.10615,
+  "osm_name": "Sadler's Wells, Rosebery Avenue, Angel, Clerkenwell, London Borough of Islington, Greater London, England, EC1R 4TN, United Kingdom"
+ },
+ "The Old Vic, Waterloo Road, London": {
+  "lat": 51.50123,
+  "lng": -0.10863,
+  "osm_name": "The Old Vic, Waterloo Road, South Bank, Waterloo, London Borough of Lambeth, Greater London, England, SE1 7BE, United Kingdom"
+ },
+ "London Coliseum, St Martin's Lane, London": {
+  "lat": 51.51,
+  "lng": -0.12623,
+  "osm_name": "London Coliseum, 32-35, St Martin's Lane, East Marylebone, Covent Garden, City of Westminster, Greater London, England, WC2N 4ES, United Kingdom"
+ },
+ "Barbican Centre, Silk Street, London": {
+  "lat": 51.52004,
+  "lng": -0.09212,
+  "osm_name": "Barbican Centre, Silk Street, Barbican, City of London, Greater London, England, EC2Y 8DX, United Kingdom"
+ },
+ "High Line, Manhattan, New York, USA": {
+  "lat": 40.75012,
+  "lng": -74.00316,
+  "osm_name": "High Line, Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, 10199, United States"
+ },
+ "Stephen A. Schwarzman Building, New York Public Library, New York, USA": {
+  "lat": 40.75334,
+  "lng": -73.98215,
+  "osm_name": "manual: New York Public Library"
+ },
+ "Frick Collection, 1 East 70th Street, New York, USA": {
+  "lat": 40.77126,
+  "lng": -73.96717,
+  "osm_name": "Frick Collection, 1, East 70th Street, Lenox Hill, Manhattan Community Board 8, Manhattan, New York County, New York, 10021, United States"
+ },
+ "Intrepid Museum, Pier 86, New York, USA": {
+  "lat": 40.7646,
+  "lng": -73.9996,
+  "osm_name": "manual: Intrepid Museum, New York"
+ },
+ "Bronx Zoo, Bronx, New York, USA": {
+  "lat": 40.8493,
+  "lng": -73.87714,
+  "osm_name": "Bronx Zoo, 2300, Southern Boulevard, Belmont, The Bronx, Bronx County, New York, 10460, United States"
+ },
+ "New York Botanical Garden, Bronx, New York, USA": {
+  "lat": 40.86224,
+  "lng": -73.87715,
+  "osm_name": "New York Botanical Garden, 2900, The Bronx, Bronx County, New York, 10458, United States"
+ },
+ "Radio City Music Hall, 1260 6th Avenue, New York, USA": {
+  "lat": 40.75981,
+  "lng": -73.97928,
+  "osm_name": "Radio City Music Hall, 1260, 6th Avenue, Rockefeller Center, Manhattan Community Board 5, Manhattan, New York County, New York, 10111, United States"
+ },
+ "Brooklyn Botanic Garden, Brooklyn, New York, USA": {
+  "lat": 40.66766,
+  "lng": -73.96363,
+  "osm_name": "Brooklyn Botanic Garden, Brooklyn, Kings County, New York, United States"
+ },
+ "Brooklyn Academy of Music, 30 Lafayette Avenue, Brooklyn, New York, USA": {
+  "lat": 40.68639,
+  "lng": -73.97794,
+  "osm_name": "manual: Brooklyn Academy of Music"
+ },
+ "New Museum, 235 Bowery, New York, USA": {
+  "lat": 40.72235,
+  "lng": -73.99284,
+  "osm_name": "New Museum, 235, Bowery, Manhattan Community Board 3, Manhattan, New York County, New York, 10002, United States"
+ },
+ "Little Island, Pier 55, New York, USA": {
+  "lat": 40.742,
+  "lng": -74.01061,
+  "osm_name": "manual: Little Island, Manhattan"
+ },
+ "Computer History Museum, Mountain View, California, USA": {
+  "lat": 37.41425,
+  "lng": -122.07746,
+  "osm_name": "Computer History Museum, 1401, North Shoreline Boulevard, Mountain View, Santa Clara County, California, 94043, United States"
+ },
+ "Oakland Museum of California, 1000 Oak Street, Oakland, California, USA": {
+  "lat": 37.79861,
+  "lng": -122.2636,
+  "osm_name": "Oakland Museum of California, 1000, Oak Street, Civic Center, Downtown Oakland, Oakland, Alameda County, California, 94607, United States"
+ },
+ "Moscone Center, San Francisco, California, USA": {
+  "lat": 37.78471,
+  "lng": -122.40031,
+  "osm_name": "Moscone Center, 3rd Street, South of Market, Financial District, San Francisco, California, 94105, United States"
+ },
+ "Stanford University, Stanford, California, USA": {
+  "lat": 37.43131,
+  "lng": -122.16937,
+  "osm_name": "Stanford University, 450, Jane Stanford Way, Escondido Village, Stanford, Santa Clara County, California, 94305, United States"
+ },
+ "SFJAZZ Center, 201 Franklin Street, San Francisco, California, USA": {
+  "lat": 37.77638,
+  "lng": -122.42157,
+  "osm_name": "SFJAZZ Center, 201, Franklin Street, Hayes Valley, Civic Center, San Francisco, California, 94102, United States"
+ },
+ "Oakland Zoo, Oakland, California, USA": {
+  "lat": 37.75079,
+  "lng": -122.14515,
+  "osm_name": "Oakland Zoo, 9777, Golf Links Road, Oakland, Alameda County, California, 94577, United States"
+ },
+ "San Jose Museum of Art, San Jose, California, USA": {
+  "lat": 37.33367,
+  "lng": -121.89004,
+  "osm_name": "San Jos\u00e9 Museum of Art, 110, South Market Street, Downtown Historic District, Japantown, San Jose, Santa Clara County, California, 95113, United States"
+ },
+ "Berkeley Art Museum and Pacific Film Archive, Berkeley, California, USA": {
+  "lat": 37.87095,
+  "lng": -122.2664,
+  "osm_name": "manual: BAMPFA"
+ },
+ "San Francisco Botanical Garden, Golden Gate Park, San Francisco, California, USA": {
+  "lat": 37.76736,
+  "lng": -122.46968,
+  "osm_name": "manual: San Francisco Botanical Garden"
+ },
+ "Cooper Hewitt, Smithsonian Design Museum, New York, USA": {
+  "lat": 40.78428,
+  "lng": -73.9577,
+  "osm_name": "manual: Cooper Hewitt"
+ },
+ "War Memorial Opera House, San Francisco, California, USA": {
+  "lat": 37.77854,
+  "lng": -122.42093,
+  "osm_name": "War Memorial Opera House, 301, Van Ness Avenue, Civic Center, San Francisco, California, 94102, United States"
+ },
+ "Cantor Arts Center, Stanford, California, USA": {
+  "lat": 37.43301,
+  "lng": -122.17088,
+  "osm_name": "Cantor Arts Center, 328, Lomita Drive, Stanford, Santa Clara County, California, 94305, United States"
  }
 }

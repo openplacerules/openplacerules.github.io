@@ -568,3 +568,65 @@ test('seed: phase 43 Tier 2 hardware-city sprint batch 5 (Austin, Phoenix, Dalla
   assert.strictEqual(E.find((x) => x.id === 'texas-motor-speedway-drones-prohibited-and-camera-policy').rules.drones, 'prohibited');
   assert.ok(E.length >= 1069, 'total ' + E.length);
 });
+
+test('seed: phase 44 London and NYC sidewalk/micromobility rules plus London, NYC and SF Bay Area venues (sprint batch 6)', () => {
+  const ids = [
+    'transport-for-london-tfl-e-scooters-powered-transporters-pavements-sidewalks',
+    'lambeth-london-rental-e-scooters-pavement-riding-offence-sidewalks',
+    'city-of-london-rental-e-scooters-illegal-on-pavement-sidewalks',
+    'richmond-upon-thames-london-rental-e-scooters-not-on-pavements-sidewalks',
+    'new-york-city-sidewalks-bicycle-and-e-bike-riding-not-permitted-nyc-dot',
+    'new-york-city-sidewalks-e-scooter-riders-may-not-ride-on-sidewalk',
+    'new-york-city-parks-electric-micromobility-pilot-e-bikes-and-e-scooters',
+    'new-york-city-autonomous-vehicle-testing-permit-program-nyc-dot',
+    'national-portrait-gallery-london-personal-photography-tripods-and-flash-prohibited',
+    'british-library-reading-rooms-london-self-service-photography-no-audio-or-video-recording',
+    'national-theatre-london-personal-photos-unauthorised-commercial-filming-prohibited',
+    'design-museum-london-personal-photography-no-flash-tripods-or-selfie-sticks',
+    'wallace-collection-london-personal-photography-drones-and-equipment-not-permitted',
+    'wellcome-collection-london-personal-photography-professional-filming-by-arrangement',
+    'courtauld-gallery-london-personal-photos-and-videos-no-flash-or-selfie-sticks',
+    'sadlers-wells-london-no-cameras-phones-or-recording-equipment-in-auditorium',
+    'the-old-vic-london-photos-and-filming-not-allowed-during-performance',
+    'english-national-opera-london-coliseum-do-not-photograph-or-record-performance',
+    'barbican-centre-london-photographs-and-recording-devices-prohibited-during-performances',
+    'the-high-line-new-york-city-film-and-photo-shoots-approval-drones-not-permitted',
+    'new-york-public-library-handheld-cameras-personal-photos-flash-and-tripods-prohibited',
+    'frick-collection-new-york-city-no-photography-in-galleries-no-videography',
+    'intrepid-museum-new-york-city-personal-pictures-recording-devices-approval-drones-prohibited',
+    'bronx-zoo-new-york-city-personal-photography-commercial-filming-permission',
+    'new-york-botanical-garden-bronx-photography-rules-and-drone-use-prohibited',
+    'radio-city-music-hall-new-york-city-photos-videos-recording-devices-and-drones-prohibited',
+    'brooklyn-botanic-garden-new-york-city-personal-photography-permits-drones-not-permitted',
+    'brooklyn-academy-of-music-bam-photography-and-personal-recording-devices-prohibited',
+    'new-museum-new-york-city-personal-photography-and-video-permitted-drones-not-allowed',
+    'little-island-new-york-city-personal-photos-allowed-commercial-shoots-and-drones-prohibited',
+    'computer-history-museum-mountain-view-personal-photography-professional-cameras-prohibited',
+    'oakland-museum-of-california-personal-photography-no-tripods-selfie-sticks-or-drones',
+    'moscone-center-san-francisco-permission-required-for-filming',
+    'stanford-university-campus-filming-photography-livestreaming-and-recording-restricted',
+    'sfjazz-center-san-francisco-no-cameras-or-photography-allowed',
+    'oakland-zoo-drones-and-flying-objects-not-allowed',
+    'san-jose-museum-of-art-personal-non-flash-photography-professional-filming-approval',
+    'bampfa-uc-berkeley-photos-and-short-videos-no-flash-no-recording-in-theater',
+    'gardens-of-golden-gate-park-san-francisco-photography-permits-and-tripod-rules',
+    'cooper-hewitt-smithsonian-design-museum-new-york-city-photography-no-tripods-selfie-sticks',
+    'san-francisco-ballet-war-memorial-opera-house-photographs-and-recordings-forbidden',
+    'cantor-arts-center-stanford-personal-non-flash-photography-no-videography-or-photo-shoots',
+  ];
+  assert.strictEqual(ids.length, 42);
+  for (const id of ids) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.strictEqual(e.retrieved, '2026-12-26', id);
+    assert.ok(e.location.lat !== null && e.location.lng !== null, id + ' coordinates');
+    assert.ok(!/[\u2014\u2013]/.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' em dash');
+    assert.ok(!/crypto|token|web3|airdrop|fundraising/i.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' banned word');
+  }
+  const pilot = E.find((x) => x.id === 'new-york-city-parks-electric-micromobility-pilot-e-bikes-and-e-scooters');
+  assert.strictEqual(pilot.expires, '2026-12-31');
+  assert.strictEqual(E.find((x) => x.id === 'sadlers-wells-london-no-cameras-phones-or-recording-equipment-in-auditorium').rules.recording, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'intrepid-museum-new-york-city-personal-pictures-recording-devices-approval-drones-prohibited').rules.drones, 'prohibited');
+  assert.ok(E.length >= 1111, 'total ' + E.length);
+});
