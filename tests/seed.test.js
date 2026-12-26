@@ -523,3 +523,48 @@ test('seed: phase 42 Tier 2 hardware-city sprint batch 4 (Singapore, Tokyo, Los 
   assert.strictEqual(E.find((x) => x.id === 'singapore-botanic-gardens-drones-and-model-aircraft-not-allowed').rules.drones, 'prohibited');
   assert.ok(E.length >= 1042, 'total ' + E.length);
 });
+
+test('seed: phase 43 Tier 2 hardware-city sprint batch 5 (Austin, Phoenix, Dallas-Fort Worth, Miami, Los Angeles, Singapore, Tokyo)', () => {
+  const ids = [
+    'long-center-austin-photography-and-recording-devices-restricted',
+    'lady-bird-johnson-wildflower-center-austin-photo-video-and-drone-policies',
+    'acl-live-moody-theater-austin-cameras-recording-devices-and-drones-prohibited',
+    'st-davids-healthcare-austin-media-interviews-photos-and-video-approval',
+    'contemporary-austin-laguna-gloria-photoshoot-bookings-and-commercial-approval',
+    'valley-metro-phoenix-filming-and-photography-guidelines',
+    'heard-museum-phoenix-photography-and-filming-policy',
+    'phoenix-sky-harbor-airport-phx-commercial-and-media-filming-permit',
+    'global-credit-union-arena-phoenix-camera-policy',
+    'mesa-arts-center-professional-cameras-and-recording-devices-theater-policy',
+    'phoenix-convention-center-filming-and-commercial-photography-authorization',
+    'dallas-medical-center-farmers-branch-visitors-refrain-from-photographs-or-videos',
+    'baylor-scott-white-health-dallas-media-interviews-and-photographs-approval',
+    'texas-motor-speedway-drones-prohibited-and-camera-policy',
+    'sixth-floor-museum-dealey-plaza-dallas-filming-photography-and-drone-rules',
+    'frontiers-of-flight-museum-dallas-photography-and-videography-approval',
+    'texas-christian-university-fort-worth-filming-drones-and-photography-policy',
+    'trinity-metro-fort-worth-commercial-filming-advance-approval',
+    'dallas-county-civil-courts-recording-and-broadcasting-rules',
+    'baptist-health-south-florida-miami-recording-devices-including-glasses-prohibited',
+    'adrienne-arsht-center-miami-photography-filming-and-recording-prohibited',
+    'kia-forum-inglewood-camera-and-recording-policy',
+    'kk-womens-and-childrens-hospital-singapore-unauthorised-photography-and-recording-prohibited',
+    'national-university-hospital-singapore-photography-and-video-recording-prohibited',
+    'singapore-indoor-stadium-photography-recording-and-drone-conditions-of-entry',
+    'tokyo-district-court-photography-and-recording-not-allowed-on-premises',
+    'tokyo-d-tower-hospital-photography-and-recording-without-permission-prohibited',
+  ];
+  assert.strictEqual(ids.length, 27);
+  for (const id of ids) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.strictEqual(e.retrieved, '2026-12-26', id);
+    assert.ok(e.location.lat !== null && e.location.lng !== null, id + ' coordinates');
+    assert.ok(!/[\u2014\u2013]/.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' em dash');
+  }
+  assert.strictEqual(E.find((x) => x.id === 'baptist-health-south-florida-miami-recording-devices-including-glasses-prohibited').rules.camera_glasses, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'tokyo-district-court-photography-and-recording-not-allowed-on-premises').rules.recording, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'texas-motor-speedway-drones-prohibited-and-camera-policy').rules.drones, 'prohibited');
+  assert.ok(E.length >= 1069, 'total ' + E.length);
+});

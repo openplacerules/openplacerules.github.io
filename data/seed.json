@@ -1,9 +1,9 @@
 {
  "dataset": "OpenPlaceRules seed",
  "version": "0.2.0",
- "generated": "2026-12-25T04:06:55+0000",
+ "generated": "2026-12-26T04:06:58+0000",
  "notice": "Every entry is reported from a public source and is UNVERIFIED BY THE OWNER of the place. Not legal advice. Coordinates for multi-site entries are a representative point only; admin boundaries are simplified OpenStreetMap polygons.",
- "count": 1042,
+ "count": 1069,
  "entries": [
   {
    "id": "u-s-district-court-for-the-district-of-maryland",
@@ -155377,6 +155377,999 @@
    "retrieved": "2026-12-25",
    "applies_at": "own_sites",
    "sites": []
+  },
+  {
+   "id": "long-center-austin-photography-and-recording-devices-restricted",
+   "name": "Long Center for the Performing Arts (Austin): photography and recording devices restricted in the theatre",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "US",
+   "region": "Texas",
+   "location": {
+    "lat": 30.26026,
+    "lng": -97.75124,
+    "precision": "landmark",
+    "geocode_query": "Long Center for the Performing Arts, Austin, Texas, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The Long Center FAQ says that, due to copyright laws and in consideration of the performers, the use of photographic or recording devices inside the theatre is restricted, and guests can ask a volunteer usher to confirm the photo policy for a specific event. Commercial filming and photography must be arranged through the Long Center in advance, with commercial licensing rates and labor costs. Personal photos are allowed at no cost but not when the Center is hosting an event or performance, and no professional photography or filming sessions may take place on the lawn without prior permission.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Long Center for the Performing Arts, Frequently Asked Questions, read 2026-12-26): 'due to copyright laws and in consideration of the performers, the use of photographic or recording devices inside the theatre is restricted.' 'Commercial filming and photography must be arranged through the Long Center in advance and depends upon calendar availability.'",
+   "source": {
+    "url": "https://thelongcenter.org/frequently-asked-questions/",
+    "publisher": "Long Center for the Performing Arts (Austin)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "id": "lady-bird-johnson-wildflower-center-austin-photo-video-and-drone-policies",
+   "name": "Lady Bird Johnson Wildflower Center (Austin): formal photography appointments, no commercial shoots, drones need permission",
+   "kind": "park",
+   "scope": "venue",
+   "country": "US",
+   "region": "Texas",
+   "location": {
+    "lat": 30.18377,
+    "lng": -97.87223,
+    "precision": "landmark",
+    "geocode_query": "Wildflower Center, Austin",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted",
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "The Lady Bird Johnson Wildflower Center, part of The University of Texas at Austin, lets guests take photos for themselves, but formal photography such as portraits must be scheduled and paid for. No commercial photography or videography, such as advertisements, catalogs or commercials, is allowed, and under University of Texas System rules the Center cannot be used by external organizations for commercial purposes. The use of drones on Wildflower Center property is prohibited by The University of Texas at Austin without explicit permission. TV, film and video requests are handled by the university filming office.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Lady Bird Johnson Wildflower Center, Photo & Video Policies, read 2026-12-26): 'Drones: The use of drones on Wildflower Center property is prohibited by The University of Texas at Austin without explicit permission.' 'No commercial photography or videography (for advertisements, catalogs, commercials, etc.) is allowed at the Wildflower Center'.",
+   "source": {
+    "url": "https://www.wildflower.org/photo-video-policies",
+    "publisher": "Lady Bird Johnson Wildflower Center, The University of Texas at Austin",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "id": "acl-live-moody-theater-austin-cameras-recording-devices-and-drones-prohibited",
+   "name": "ACL Live at the Moody Theater (Austin): professional cameras, recording devices and drones prohibited",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "US",
+   "region": "Texas",
+   "location": {
+    "lat": 30.26548,
+    "lng": -97.74719,
+    "precision": "landmark",
+    "geocode_query": "Moody Theater, Austin, Texas, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted",
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "ACL Live's show FAQ lists prohibited items, including video cameras, monopods, tripods, audio recording devices unless special permission is granted, drones, selfie sticks and cameras with telephoto or zoom lenses. No professional photography equipment or audio/video recording equipment is allowed into the venue. Only cameras without detachable lenses that are smaller than a shirt pocket are allowed.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (ACL Live, Frequently Asked Questions, read 2026-12-26): 'Prohibited items include ... video cameras, monopods, tripods, audio recording devices (unless special permission is granted), drones, selfie sticks and cameras with telephoto or zoom lenses.' 'No professional photography equipment or audio/video recording equipment will be allowed into the venue.'",
+   "source": {
+    "url": "https://www.acllive.com/frequently-asked-questions",
+    "publisher": "ACL Live at the Moody Theater (Austin)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "id": "st-davids-healthcare-austin-media-interviews-photos-and-video-approval",
+   "name": "St. David's HealthCare hospitals (Austin): media interviews, photos and video need approval",
+   "kind": "hospital",
+   "scope": "organization",
+   "country": "US",
+   "region": "Texas",
+   "location": {
+    "lat": 30.2897,
+    "lng": -97.72569,
+    "precision": "representative_point",
+    "geocode_query": "St. David's Medical Center, Austin, Texas, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "St. David's HealthCare says all requests for interviews and photographs with patients, physicians or employees at a St. David's HealthCare facility must be approved by a representative at ECPR Texas before scheduling. This covers its Central Texas facilities, including St. David's Medical Center and Heart Hospital of Austin. Requests for permission to obtain photos or video footage at an area facility go to ECPR Texas, which must accompany news media at all times on St. David's HealthCare property. News media should not set up cameras in an emergency department ambulance driveway or anywhere that blocks patient access to an emergency department entrance.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (St. David's HealthCare, Media Inquiries, read 2026-12-26): 'All requests for interviews and photographs with patients, physicians or employees at a St. David's HealthCare facility must be approved by a representative at ECPR Texas prior to scheduling.'",
+   "source": {
+    "url": "https://www.stdavids.com/about-us/media-inquiries",
+    "publisher": "St. David's HealthCare",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26",
+   "applies_at": "own_sites",
+   "sites": []
+  },
+  {
+   "id": "contemporary-austin-laguna-gloria-photoshoot-bookings-and-commercial-approval",
+   "name": "The Contemporary Austin at Laguna Gloria: photoshoot bookings and commercial shoot approval",
+   "kind": "museum",
+   "scope": "venue",
+   "country": "US",
+   "region": "Texas",
+   "location": {
+    "lat": 30.31222,
+    "lng": -97.77427,
+    "precision": "landmark",
+    "geocode_query": "Laguna Gloria, Austin, Texas, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The Contemporary Austin's professional photography guidelines for Laguna Gloria say photography sessions are for small-scale personal shoots only, such as engagement, bridal or small family portraits. All photography sessions, including proposals, must be scheduled at least 72 hours in advance, with a fee of $150 per hour. Commercial, fashion, editorial, styled or large group shoots do not qualify as a standard portrait session and require separate approval and pricing. Only one photography session is permitted on the grounds at a time.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (The Contemporary Austin, Professional Photography, rev 2025, read 2026-12-26): 'All photography sessions, including proposals, must be scheduled at least 72 hours in advance and are subject to availability.' 'Commercial, Fashion, Editorial, Styled, or Group/Large Photo Sessions: Does not qualify as a standard portrait session and requires separate approval and pricing.'",
+   "source": {
+    "url": "https://thecontemporaryaustin.org/wp-content/uploads/2025/08/TheContemporary_Photography_rev2025.pdf",
+    "publisher": "The Contemporary Austin",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "id": "valley-metro-phoenix-filming-and-photography-guidelines",
+   "name": "Valley Metro (Phoenix): personal filming allowed, commercial filming needs prior approval",
+   "kind": "transit",
+   "scope": "organization",
+   "country": "US",
+   "region": "Arizona",
+   "location": {
+    "lat": 33.44823,
+    "lng": -112.02926,
+    "precision": "representative_point",
+    "geocode_query": "Valley Metro Rail, Phoenix, Arizona, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Valley Metro's filming and photography guidelines say passengers and members of the public may take photos and record videos for personal or amateur use aboard Valley Metro vehicles and in publicly accessible areas, including transit stations, without prior approval, as long as they follow the Respect the Ride Code of Conduct. They must not interfere with transit operations, block doors, aisles or platforms, or harass other passengers. Commercial productions that need coordinated use of Valley Metro property, vehicles, facilities or operational resources must receive prior approval.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Valley Metro, Filming & Photography, read 2026-12-26): 'Personal, amateur and routine news media photography and filming are permitted on Valley Metro vehicles and in publicly accessible areas without prior approval'. 'Commercial productions requiring special access, equipment or operational coordination must receive prior approval.'",
+   "source": {
+    "url": "https://www.valleymetro.org/contact/filming-photography",
+    "publisher": "Valley Metro (Phoenix)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26",
+   "applies_at": "own_sites",
+   "sites": []
+  },
+  {
+   "id": "heard-museum-phoenix-photography-and-filming-policy",
+   "name": "Heard Museum (Phoenix): personal photography allowed, commercial and editorial filming need approval",
+   "kind": "museum",
+   "scope": "venue",
+   "country": "US",
+   "region": "Arizona",
+   "location": {
+    "lat": 33.4716,
+    "lng": -112.0722,
+    "precision": "landmark",
+    "geocode_query": "Heard Museum, Phoenix, Arizona, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The Heard Museum photography and filming policy, dated 11/10/26, welcomes handheld photography and short-form video for personal, non-commercial use in most public areas. Flash and setup equipment, including tripods, monopods, gimbals, lighting and external audio gear, are not permitted in exhibition spaces unless approved in writing, and some exhibitions, artworks or performances may prohibit photography. Editorial photography and filming require advance approval, and commercial photography and filming are not permitted without advance written permission. The museum reserves the right to restrict photography or filming at any time.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Heard Museum, Photography & Filming Policy, 11/10/26, read 2026-12-26): 'Flash and setup equipment, including tripods, monopods, gimbals, lighting, and external audio gear, are not permitted in exhibition spaces unless approved in writing.' 'Commercial photography and filming are not permitted without advance written permission from the Heard Museum.'",
+   "source": {
+    "url": "https://heard.org/wp-content/uploads/2026/11/Photo_Film-Regulations-HeardMuseum.pdf",
+    "publisher": "Heard Museum (Phoenix)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "id": "phoenix-sky-harbor-airport-phx-commercial-and-media-filming-permit",
+   "name": "Phoenix Sky Harbor International Airport (PHX): commercial and media filming permit",
+   "kind": "airport",
+   "scope": "venue",
+   "country": "US",
+   "region": "Arizona",
+   "location": {
+    "lat": 33.43428,
+    "lng": -112.01158,
+    "precision": "landmark",
+    "geocode_query": "Phoenix Sky Harbor International Airport, Phoenix, Arizona, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "City of Phoenix Aviation Department Rule and Regulation 05-03 covers commercial and media filming on airport property at Phoenix Sky Harbor International Airport, Phoenix Deer Valley Airport and Phoenix Goodyear Airport. Any person or company that wishes to commercially film on airport property must first submit an application through the City of Phoenix Film Office, which the Aviation Director or a designee reviews. After approval, a Phoenix Film and Digital Media Permit is issued, and Aviation Department escorts for commercial filming are charged at $125 per hour, subject to exceptions.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (City of Phoenix Aviation Department, R&R 05-03, Commercial and Media Filming on Airport Property, read 2026-12-26): 'Any person or company that wishes to Commercially Film on Airport property must first submit an application through the City of Phoenix Film Office.'",
+   "source": {
+    "url": "https://www.skyharbor.com/media/ri3p25dq/rr-05-03-pr-commercial-media-filming-on-airport-property.pdf",
+    "publisher": "City of Phoenix Aviation Department",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "id": "global-credit-union-arena-phoenix-camera-policy",
+   "name": "Global Credit Union Arena (Phoenix): flash photography and detachable-lens cameras not permitted",
+   "kind": "stadium",
+   "scope": "venue",
+   "country": "US",
+   "region": "Arizona",
+   "location": {
+    "lat": 33.51015,
+    "lng": -112.12892,
+    "precision": "landmark",
+    "geocode_query": "GCU Arena, Phoenix",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Global Credit Union Arena at Grand Canyon University in Phoenix says it does not permit flash photography or cameras with detachable lenses. The camera policy may occasionally be adjusted for a particular event, in which case the modified policy is posted at the arena entrance.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Global Credit Union Arena, Frequently Asked Questions, read 2026-12-26): 'Global Credit Union Arena does not permit flash photography or cameras with detachable lenses. This camera policy may occasionally be adjusted to suit a particular event'.",
+   "source": {
+    "url": "https://www.gcuarena.com/frequently-asked-questions/",
+    "publisher": "Global Credit Union Arena, Grand Canyon University",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "id": "mesa-arts-center-professional-cameras-and-recording-devices-theater-policy",
+   "name": "Mesa Arts Center (Phoenix area): professional cameras and recording devices not allowed in theaters",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "US",
+   "region": "Arizona",
+   "location": {
+    "lat": 33.41416,
+    "lng": -111.83029,
+    "precision": "landmark",
+    "geocode_query": "Mesa Arts Center, Mesa, Arizona, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Mesa Arts Center lists professional cameras and audio recording devices among prohibited items. No professional cameras, flash cameras or recording devices are allowed in the theaters, and additional restrictions may apply. Professional cameras include DSLR or mirrorless cameras, cameras with detachable or extended lenses, cameras with external flashes, tripods, monopods and stabilizers. Family photos on campus are welcomed without prior notice, but professional photo shoots or filming need prior approval from Event Services. Some events strictly forbid any recording devices.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Mesa Arts Center, Safety Policies and Visitor Guidelines, read 2026-12-26): 'No professional cameras, flash cameras, or recording devices are allowed in the theaters.' 'any professional photo shoots or filming activities require prior approval from our Event Services team.'",
+   "source": {
+    "url": "https://www.mesaartscenter.com/mesa-arts-center-policies",
+    "publisher": "Mesa Arts Center",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "id": "phoenix-convention-center-filming-and-commercial-photography-authorization",
+   "name": "Phoenix Convention Center and Venues: filming and commercial shoots need authorization",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "US",
+   "region": "Arizona",
+   "location": {
+    "lat": 33.44934,
+    "lng": -112.06938,
+    "precision": "landmark",
+    "geocode_query": "Phoenix Convention Center, Phoenix, Arizona, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The Phoenix Convention Center FAQ says the Phoenix Convention Center and Venues try to accommodate commercial, non-commercial and amateur photography and videography requests. Cell phone cameras, small tablets, small point and shoot cameras, monopods, tripods and selfie sticks are permitted. All non-commercial filming and requests for commercial shoots, news stories and similar work must contact the department's Public Information Officer for authorization. The Phoenix Convention Center and Venues and the City of Phoenix do not sign location releases.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Phoenix Convention Center, FAQ, read 2026-12-26): 'Cell phone cameras, small tablets, or small point & shoot cameras, mono/tripods and selfie sticks are permitted. All non-commercial filming and requests, for commercial shoots, news stories, etc., are required to contact the department's Public Information Officer (PIO) at 602-534-7633, for authorization.'",
+   "source": {
+    "url": "https://www.phoenixconventioncenter.com/faq",
+    "publisher": "Phoenix Convention Center & Venues",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "id": "dallas-medical-center-farmers-branch-visitors-refrain-from-photographs-or-videos",
+   "name": "Dallas Medical Center (Farmers Branch): visitors asked to refrain from photographs or videos",
+   "kind": "hospital",
+   "scope": "venue",
+   "country": "US",
+   "region": "Texas",
+   "location": {
+    "lat": 32.91501,
+    "lng": -96.8702,
+    "precision": "landmark",
+    "geocode_query": "Dallas Medical Center, Farmers Branch, Texas, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Dallas Medical Center's visitor information asks visitors to follow infection control precautions, keep noise to a minimum, refrain from taking photographs or videos, and comply with restrictions on smoking, alcohol and illegal substances, to protect the health, safety and privacy of patients.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Dallas Medical Center, Visitor Information, read 2026-12-26): 'Visitors must follow infection control precautions, keep noise to a minimum, refrain from taking photographs or videos, and comply with restrictions on smoking, alcohol and illegal substances.'",
+   "source": {
+    "url": "https://dallasmedcenter.com/patients-visitors/visitor-information/",
+    "publisher": "Dallas Medical Center",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "id": "baylor-scott-white-health-dallas-media-interviews-and-photographs-approval",
+   "name": "Baylor Scott & White Health facilities (Dallas-Fort Worth): media interviews and photographs need approval",
+   "kind": "hospital",
+   "scope": "organization",
+   "country": "US",
+   "region": "Texas",
+   "location": {
+    "lat": 32.78994,
+    "lng": -96.77792,
+    "precision": "representative_point",
+    "geocode_query": "Baylor University Medical Center, Dallas, Texas, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Baylor Scott & White Health media policies say Media Relations must approve requests for interviews and photographs with patients, physicians or employees at Baylor Scott & White facilities before scheduling. News media must have a media relations escort while on Baylor Scott & White property. News media should not set up cameras in an emergency department ambulance driveway or anywhere that blocks access to an emergency department entrance, and permission is needed in advance to tape on a Baylor heliport.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Baylor Scott & White Health Online Newsroom, Media Policies, read 2026-12-26): 'Media Relations must approve requests for interviews and photographs with patients, physicians or employees at Baylor Scott & White facilities before scheduling.'",
+   "source": {
+    "url": "https://news.bswhealth.com/pages/requests",
+    "publisher": "Baylor Scott & White Health",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26",
+   "applies_at": "own_sites",
+   "sites": []
+  },
+  {
+   "id": "texas-motor-speedway-drones-prohibited-and-camera-policy",
+   "name": "Texas Motor Speedway (Fort Worth area): drones prohibited, camera policy",
+   "kind": "stadium",
+   "scope": "venue",
+   "country": "US",
+   "region": "Texas",
+   "location": {
+    "lat": 33.03712,
+    "lng": -97.28163,
+    "precision": "landmark",
+    "geocode_query": "Texas Motor Speedway, Fort Worth, Texas, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted",
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "Texas Motor Speedway's track policies list prohibited items that include selfie sticks, tripods and monopods, and unmanned aerial vehicles (UAVs), also known as drones. Its camera policy says guests can bring cameras with detachable lenses, and all items must be in a bag no larger than 18 by 18 by 14 inches.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Texas Motor Speedway, Track Policies, read 2026-12-26), prohibited items include: 'Selfie Sticks Tripods and monopods' and 'Unmanned aerial vehicles (UAVs), also known as drones'. 'Camera Policy Yes, you can bring cameras with detachable lenses'.",
+   "source": {
+    "url": "https://texasmotorspeedway.com/events/track-policies/",
+    "publisher": "Texas Motor Speedway",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "id": "sixth-floor-museum-dealey-plaza-dallas-filming-photography-and-drone-rules",
+   "name": "The Sixth Floor Museum at Dealey Plaza (Dallas): filming and photography sessions, drones prohibited outside",
+   "kind": "museum",
+   "scope": "venue",
+   "country": "US",
+   "region": "Texas",
+   "location": {
+    "lat": 32.77971,
+    "lng": -96.80844,
+    "precision": "landmark",
+    "geocode_query": "The Sixth Floor Museum, Dallas",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted",
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Sixth Floor Museum at Dealey Plaza production guidelines, updated November 2026, say all filming and photography sessions must be coordinated and supervised by a senior Museum staff member, and fees may be charged for sessions such as commercial photography and documentaries. The use of drones to film or photograph Dealey Plaza or the exterior of the Museum is prohibited. Because of copyright restrictions, filming or photography of individual photographs on the exhibit panels or of the exhibit films is strictly prohibited, while in-context wide shots of the exhibits are allowed.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (The Sixth Floor Museum at Dealey Plaza, Production Guidelines for Filming / Photography, updated November 2026, read 2026-12-26): 'The use of drones to film or photograph Dealey Plaza or the exterior of The Sixth Floor Museum at Dealey Plaza is prohibited.' 'Due to copyright restrictions, filming or photography of individual photographs on the exhibit panels or of the exhibit films is strictly prohibited.'",
+   "source": {
+    "url": "https://www.jfk.org/wp-content/uploads/TSFM_Production_Guidelines_2026.pdf",
+    "publisher": "The Sixth Floor Museum at Dealey Plaza",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "id": "frontiers-of-flight-museum-dallas-photography-and-videography-approval",
+   "name": "Frontiers of Flight Museum (Dallas): personal photos allowed, other photography needs written approval",
+   "kind": "museum",
+   "scope": "venue",
+   "country": "US",
+   "region": "Texas",
+   "location": {
+    "lat": 32.8424,
+    "lng": -96.83543,
+    "precision": "landmark",
+    "geocode_query": "Frontiers of Flight Museum, Dallas, Texas, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The Frontiers of Flight Museum at Dallas Love Field says photos for personal use are absolutely allowed. Photography or videography for any other use must be requested in advance and written approval received.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Frontiers of Flight Museum, Visit, read 2026-12-26): 'Is photography allowed? Yes! Photos for personal use are absolutely allowed. Photography or videography for any other use must be requested in advance and written approval received.'",
+   "source": {
+    "url": "https://flightmuseum.com/visit/",
+    "publisher": "Frontiers of Flight Museum",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "id": "texas-christian-university-fort-worth-filming-drones-and-photography-policy",
+   "name": "Texas Christian University (Fort Worth): commercial filming approval and drone approval",
+   "kind": "university",
+   "scope": "organization",
+   "country": "US",
+   "region": "Texas",
+   "location": {
+    "lat": 32.70801,
+    "lng": -97.36119,
+    "precision": "representative_point",
+    "geocode_query": "Texas Christian University, Fort Worth, Texas, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted",
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "TCU's filming, drones and photography policy says amateur still photography, filming and videotaping will not be prohibited unless the recording affects University operations or policies. Commercial photography and filming are reviewed by the Office of Marketing and Communication, outside groups need a location request and contract, a location fee is required, and a TCU employee must be present during the shoot. Any request to operate drones on TCU's campus must be reviewed and approved by Risk Management.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Texas Christian University, Filming, Drones & Photography Policy, read 2026-12-26): 'amateur still photography and filming and videotaping will not be prohibited unless the recording affects University operations or policies.' 'any request to operate drones on TCU's campus must be reviewed and approved by Risk Management.'",
+   "source": {
+    "url": "https://events.tcu.edu/planning-resources/policy-index/filming-drones-and-photography-policy.php",
+    "publisher": "Texas Christian University",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26",
+   "applies_at": "own_sites",
+   "sites": []
+  },
+  {
+   "id": "trinity-metro-fort-worth-commercial-filming-advance-approval",
+   "name": "Trinity Metro (Fort Worth): commercial filming on property or vehicles needs advance approval",
+   "kind": "transit",
+   "scope": "organization",
+   "country": "US",
+   "region": "Texas",
+   "location": {
+    "lat": 32.75155,
+    "lng": -97.32571,
+    "precision": "representative_point",
+    "geocode_query": "Fort Worth Central Station, Fort Worth, Texas, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Trinity Metro's rider guidelines say filming for commercial purposes on Trinity Metro property or on any Trinity Metro vehicle must be approved in advance. Anyone planning to produce video for a media outlet or for commercial purposes is asked to contact Trinity Metro marketing in advance.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Trinity Metro, Rider Guidelines, October 2026, read 2026-12-26): 'Filming for commercial purposes on Trinity Metro property or on any Trinity Metro vehicle must be approved in advance.'",
+   "source": {
+    "url": "https://ridetrinitymetro.org/wp-content/uploads/2026/10/Rider-Guidelines-October-2026.pdf",
+    "publisher": "Trinity Metro (Fort Worth)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26",
+   "applies_at": "own_sites",
+   "sites": []
+  },
+  {
+   "id": "dallas-county-civil-courts-recording-and-broadcasting-rules",
+   "name": "Dallas County civil courts (Dallas): rules for recording and broadcasting court proceedings",
+   "kind": "court",
+   "scope": "organization",
+   "country": "US",
+   "region": "Texas",
+   "location": {
+    "lat": 32.77861,
+    "lng": -96.80732,
+    "precision": "representative_point",
+    "geocode_query": "Dallas County courthouse, Dallas, Texas",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The Supreme Court of Texas adopted rules, requested by the civil courts of Dallas County, governing the recording and broadcasting of civil proceedings in Dallas County district courts, county courts at law, probate courts and justice of the peace courts whose dockets are primarily non-criminal. Electronic media coverage is allowed in the courtroom only as permitted by Texas Rule of Civil Procedure 18c and these rules, and generally only after written notice filed with the clerk and served on the parties no later than the day before the proceeding. The court may allow, deny, limit or terminate coverage. Coverage of proceedings held in chambers, proceedings closed to the public and jury selection is prohibited, and filming, photographing or recording jurors in the courtroom or jury deliberation room is prohibited.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Supreme Court of Texas order adopting Rules Governing the Recording and Broadcasting of Court Proceedings in the Civil Courts of Dallas County, posted by Dallas County, read 2026-12-26): 'Electronic media coverage is allowed in the courtroom only as permitted by Rule 18c of the Texas Rules of Civil Procedure and these rules.' 'Filming, photographing or recording jurors or alternate jurors in the courtroom or in the jury deliberation room is prohibited.'",
+   "source": {
+    "url": "https://www.dallascounty.org/Assets/uploads/docs/district-clerk/media_rules.pdf",
+    "publisher": "Supreme Court of Texas / Dallas County civil courts",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26",
+   "applies_at": "own_sites",
+   "sites": []
+  },
+  {
+   "id": "baptist-health-south-florida-miami-recording-devices-including-glasses-prohibited",
+   "name": "Baptist Health South Florida (Miami): recording devices, including camera glasses, prohibited",
+   "kind": "hospital",
+   "scope": "organization",
+   "country": "US",
+   "region": "Florida",
+   "location": {
+    "lat": 25.68513,
+    "lng": -80.33861,
+    "precision": "representative_point",
+    "geocode_query": "Baptist Hospital of Miami, Miami, Florida, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "prohibited",
+    "camera_glasses": "prohibited"
+   },
+   "zones": [],
+   "summary": "Baptist Health South Florida visitor guidelines say that, to protect the privacy of patients and staff, the use of recording devices, including cell phone cameras and wearable recording devices such as glasses, is prohibited at its facilities.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Baptist Health South Florida, Visitor Guidelines, read 2026-12-26): 'To protect the privacy of our patients and staff, the use of recording devices, including cell phone cameras and wearable recording devices such as glasses, is prohibited at our facilities.'",
+   "source": {
+    "url": "https://baptisthealth.net/patient-resources/visitor-guidelines",
+    "publisher": "Baptist Health South Florida",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26",
+   "applies_at": "own_sites",
+   "sites": []
+  },
+  {
+   "id": "adrienne-arsht-center-miami-photography-filming-and-recording-prohibited",
+   "name": "Adrienne Arsht Center (Miami): photography, filming and recording strictly prohibited",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "US",
+   "region": "Florida",
+   "location": {
+    "lat": 25.78763,
+    "lng": -80.19006,
+    "precision": "landmark",
+    "geocode_query": "Adrienne Arsht Center for the Performing Arts, Miami, Florida, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Adrienne Arsht Center FAQ says all audio, visual and audio/visual devices and photography, filming, recording and taping are strictly prohibited. The Arsht reserves the right to deny entry to, or remove, any guest who refuses to comply.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Adrienne Arsht Center, FAQs, read 2026-12-26): 'All audio, visual and audio/visual devices and photography, filming, recording and taping is strictly prohibited.'",
+   "source": {
+    "url": "https://www.arshtcenter.org/plan-your-visit/faqs/",
+    "publisher": "Adrienne Arsht Center for the Performing Arts (Miami)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "id": "kia-forum-inglewood-camera-and-recording-policy",
+   "name": "Kia Forum (Inglewood): video cameras, recording devices and professional lenses not permitted",
+   "kind": "stadium",
+   "scope": "venue",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 33.95822,
+    "lng": -118.34197,
+    "precision": "landmark",
+    "geocode_query": "Kia Forum, Inglewood, California, United States",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The Kia Forum venue policies say video cameras, monopods, tripods, audio recording devices and cameras with professional telephoto or zoom lenses are not permitted inside the Kia Forum. Non-professional or disposable cameras may be brought in, but for some events photography may be completely prohibited. The prohibited items list also includes recording devices and GoPros.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Kia Forum, Venue Policies, read 2026-12-26): 'Video cameras, monopods, tripods, audio recording devices and cameras with professional telephoto or zoom lenses are NOT permitted inside the Kia Forum.' 'for some events, photography may be completely prohibited.'",
+   "source": {
+    "url": "https://thekiaforum.com/venue-policies/",
+    "publisher": "Kia Forum (Inglewood)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "id": "kk-womens-and-childrens-hospital-singapore-unauthorised-photography-and-recording-prohibited",
+   "name": "KK Women's and Children's Hospital (Singapore): unauthorised photography and recording prohibited",
+   "kind": "hospital",
+   "scope": "venue",
+   "country": "SG",
+   "region": "Singapore",
+   "location": {
+    "lat": 1.31053,
+    "lng": 103.84678,
+    "precision": "landmark",
+    "geocode_query": "KK Women's and Children's Hospital, Singapore",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "KK Women's and Children's Hospital visitor registration information says unauthorised photography and/or audio/video recording using any device is prohibited within KKH premises.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (KK Women's and Children's Hospital, Visitor Registration, read 2026-12-26): 'Unauthorised photography and/or audio/video recording using any device is prohibited within KKH premises.'",
+   "source": {
+    "url": "https://www.kkh.com.sg/patient-services/clinic-services/visitor-registration",
+    "publisher": "KK Women's and Children's Hospital (Singapore)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "id": "national-university-hospital-singapore-photography-and-video-recording-prohibited",
+   "name": "National University Hospital (Singapore): photography and video recording prohibited",
+   "kind": "hospital",
+   "scope": "venue",
+   "country": "SG",
+   "region": "Singapore",
+   "location": {
+    "lat": 1.29428,
+    "lng": 103.78307,
+    "precision": "landmark",
+    "geocode_query": "National University Hospital, Singapore",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "National University Hospital's visiting policy says photography and video recording are prohibited, to respect the privacy of patients, visitors and staff. NUH reserves the right to request that such recordings be deleted.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (National University Hospital, Visiting Policy & Registration, read 2026-12-26): 'Photography and video recording are prohibited. This is to respect the privacy of our patients, visitors and staff. NUH reserves the right to request for such recordings to be deleted.'",
+   "source": {
+    "url": "https://www.nuh.com.sg/care-at-nuh/visiting-policy-and-registration",
+    "publisher": "National University Hospital (Singapore)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "id": "singapore-indoor-stadium-photography-recording-and-drone-conditions-of-entry",
+   "name": "Singapore Indoor Stadium: recording equipment restrictions and drones not permitted",
+   "kind": "stadium",
+   "scope": "venue",
+   "country": "SG",
+   "region": "Singapore",
+   "location": {
+    "lat": 1.30087,
+    "lng": 103.87435,
+    "precision": "landmark",
+    "geocode_query": "Singapore Indoor Stadium, Kallang, Singapore",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted",
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Conditions of Entry for Events at the Singapore Indoor Stadium list tripods, monopods and selfie sticks, and remote control cars, drones or unmanned aerial vehicles, among items not allowed. Video cameras, monopods, tripods, selfie sticks, audio recording devices and professional cameras with telephoto or zoom lenses are not permitted for Events. Some Events, at the promoter's request, may prohibit any devices for photography, video and audio recording, including live streaming. Using recordings or images taken within the venue for commercial gain without the Company's consent is prohibited.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (The Kallang Group, Conditions of Entry for Events at the Singapore Indoor Stadium, read 2026-12-26): 'video cameras, monopods, tripods,selfie sticks, audio recording devices and professional cameras (those including telephoto or zoom lenses) are not permitted for Events.' Prohibited items include 'remote control cars, drones or unmanned aerial vehicles'.",
+   "source": {
+    "url": "https://www.sportshub.com.sg/coe/singapore-indoor-stadium",
+    "publisher": "The Kallang Group (Singapore Indoor Stadium)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "id": "tokyo-district-court-photography-and-recording-not-allowed-on-premises",
+   "name": "Tokyo District Court: photography and recording not allowed on court premises",
+   "kind": "court",
+   "scope": "venue",
+   "country": "JP",
+   "region": "Tokyo",
+   "location": {
+    "lat": 35.67521,
+    "lng": 139.75258,
+    "precision": "landmark",
+    "geocode_query": "Tokyo District Court, Chiyoda, Tokyo, Japan",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "The Tokyo District Court's guidance for people attending trials says that on court premises, including not only courtrooms but also corridors inside the building and the front garden outside, photography, recording and similar acts are not allowed, while note-taking is free. Visitors are asked to turn off mobile phones before entering a courtroom.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Tokyo District Court, individual trial observation guidance, read 2026-12-26): '裁判所敷地内（法廷内だけでなく、庁舎内廊下・庁舎外の前庭などを含む）では、写真撮影、録音等はできません（メモは自由です。）' (On court premises, including not only inside courtrooms but also corridors in the building and the front garden outside, photography, audio recording and the like are not allowed; notes are free.)",
+   "source": {
+    "url": "https://www.courts.go.jp/tokyo/kengaku/kozin_boutyou/",
+    "publisher": "Tokyo District Court (Courts of Japan)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "id": "tokyo-d-tower-hospital-photography-and-recording-without-permission-prohibited",
+   "name": "Tokyo D Tower Hospital: photography and recording without permission prohibited",
+   "kind": "hospital",
+   "scope": "venue",
+   "country": "JP",
+   "region": "Tokyo",
+   "location": {
+    "lat": 35.64734,
+    "lng": 139.78674,
+    "precision": "landmark",
+    "geocode_query": "Dタワー豊洲",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "Tokyo D Tower Hospital in Toyosu says that, to protect the privacy and personal information of patients and staff, photography (photos, video and similar) and audio recording inside the hospital without permission are prohibited, and data may be deleted if unpermitted recording is found. People who wish to photograph or record are asked to speak to staff and submit a photography and recording application form. Posting photos, videos or recordings to social media without permission is also prohibited.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Tokyo D Tower Hospital, notice on photography and recording, read 2026-12-26): '当院では、患者さんや職員のプライバシー及び個人情報を保護するため、院内で許可なく撮影（写真、録画等）および録音等を行うことを禁止しています。' (To protect the privacy and personal information of patients and staff, photography and audio recording inside the hospital without permission are prohibited.)",
+   "source": {
+    "url": "https://www.tdhospital.jp/no-photography/",
+    "publisher": "Tokyo D Tower Hospital",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-26"
   }
  ]
 }

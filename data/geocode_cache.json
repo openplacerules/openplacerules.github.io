@@ -3716,5 +3716,135 @@
   "lat": 25.78885,
   "lng": -80.21409,
   "osm_name": "University of Miami Hospital and Clinics, Northwest 14th Terrace, Miami, Miami-Dade County, Florida, 33136, United States"
+ },
+ "Long Center for the Performing Arts, Austin, Texas, United States": {
+  "lat": 30.26026,
+  "lng": -97.75124,
+  "osm_name": "The Long Center for the Performing Arts, 701, West Riverside Drive, Auditorium Shores, Austin, Travis County, Texas, 78704, United States"
+ },
+ "Wildflower Center, Austin": {
+  "lat": 30.18377,
+  "lng": -97.87223,
+  "osm_name": "Ladybird Johnson Wildflower Center, Austin, Travis County, Texas, 78739, United States"
+ },
+ "Moody Theater, Austin, Texas, United States": {
+  "lat": 30.26548,
+  "lng": -97.74719,
+  "osm_name": "Moody Theater, 310, West 2nd Street, Warehouse District, Austin, Travis County, Texas, 78701, United States"
+ },
+ "St. David's Medical Center, Austin, Texas, United States": {
+  "lat": 30.2897,
+  "lng": -97.72569,
+  "osm_name": "Saint David's Medical Center, 919, East 32nd Street, University Park, Austin, Travis County, Texas, 78705, United States"
+ },
+ "Laguna Gloria, Austin, Texas, United States": {
+  "lat": 30.31222,
+  "lng": -97.77427,
+  "osm_name": "Laguna Gloria, West 35th Street, Austin, Travis County, Texas, 78703, United States"
+ },
+ "Valley Metro Rail, Phoenix, Arizona, United States": {
+  "lat": 33.44823,
+  "lng": -112.02926,
+  "osm_name": "Valley Metro Light Rail, East Washington Street, Central City, Phoenix, Maricopa County, Arizona, 85004, United States"
+ },
+ "Heard Museum, Phoenix, Arizona, United States": {
+  "lat": 33.4716,
+  "lng": -112.0722,
+  "osm_name": "Heard Museum, 2301, North Central Avenue, Encanto, Phoenix, Maricopa County, Arizona, 85004, United States"
+ },
+ "GCU Arena, Phoenix": {
+  "lat": 33.51015,
+  "lng": -112.12892,
+  "osm_name": "GCU Arena, 3300, West Camelback Road, Northwest Village, Alhambra, Phoenix, Maricopa County, Arizona, 85017, United States"
+ },
+ "Mesa Arts Center, Mesa, Arizona, United States": {
+  "lat": 33.41416,
+  "lng": -111.83029,
+  "osm_name": "Mesa Arts Center, 1, East Main Street, Downtown Mesa, Mesa, Maricopa County, Arizona, 85201, United States"
+ },
+ "Phoenix Convention Center, Phoenix, Arizona, United States": {
+  "lat": 33.44934,
+  "lng": -112.06938,
+  "osm_name": "Phoenix Convention Center, Downtown, Central City, Phoenix, Maricopa County, Arizona, United States"
+ },
+ "Dallas Medical Center, Farmers Branch, Texas, United States": {
+  "lat": 32.91501,
+  "lng": -96.8702,
+  "osm_name": "Dallas Medical Center, 7, Medical Parkway, Farmers Branch, Dallas County, Texas, 75234, United States"
+ },
+ "Baylor University Medical Center, Dallas, Texas, United States": {
+  "lat": 32.78994,
+  "lng": -96.77792,
+  "osm_name": "Baylor University Medical Center, 3500, Gaston Avenue, Dallas, Dallas County, Texas, 75246, United States"
+ },
+ "Texas Motor Speedway, Fort Worth, Texas, United States": {
+  "lat": 33.03712,
+  "lng": -97.28163,
+  "osm_name": "Texas Motor Speedway, 3545, Lone Star Circle, Fort Worth, Denton County, Texas, 76177, United States"
+ },
+ "The Sixth Floor Museum, Dallas": {
+  "lat": 32.77971,
+  "lng": -96.80844,
+  "osm_name": "The Sixth Floor Museum at Dealey Plaza, 411, Elm Street, West End Historic District, Downtown PID, Dallas, Dallas County, Texas, 75202, United States"
+ },
+ "Frontiers of Flight Museum, Dallas, Texas, United States": {
+  "lat": 32.8424,
+  "lng": -96.83543,
+  "osm_name": "Frontiers of Flight Museum, 6911, Lemmon Avenue, Dallas, Dallas County, Texas, 75209, United States"
+ },
+ "Texas Christian University, Fort Worth, Texas, United States": {
+  "lat": 32.70801,
+  "lng": -97.36119,
+  "osm_name": "Texas Christian University, Merida Avenue, Fort Worth, Tarrant County, Texas, 76109, United States"
+ },
+ "Fort Worth Central Station, Fort Worth, Texas, United States": {
+  "lat": 32.75155,
+  "lng": -97.32571,
+  "osm_name": "Fort Worth Central Station, 1001, Jones Street, Downtown Fort Worth, Sundance Square, Fort Worth, Tarrant County, Texas, 76102, United States"
+ },
+ "Dallas County courthouse, Dallas, Texas": {
+  "lat": 32.77861,
+  "lng": -96.80732,
+  "osm_name": "Dallas County Courthouse, 100, South Houston Street, West End Historic District, Downtown PID, Dallas, Dallas County, Texas, 75202, United States"
+ },
+ "Baptist Hospital of Miami, Miami, Florida, United States": {
+  "lat": 25.68513,
+  "lng": -80.33861,
+  "osm_name": "Baptist Hospital of Miami, 8900, Southwest 88th Street, Miami, Miami-Dade County, Florida, 33176, United States"
+ },
+ "Adrienne Arsht Center for the Performing Arts, Miami, Florida, United States": {
+  "lat": 25.78763,
+  "lng": -80.19006,
+  "osm_name": "Adrienne Arsht Center for the Performing Arts, 1300, Biscayne Boulevard, Miami, Miami-Dade County, Florida, 33132, United States"
+ },
+ "Kia Forum, Inglewood, California, United States": {
+  "lat": 33.95822,
+  "lng": -118.34197,
+  "osm_name": "Kia Forum, 3900, West Manchester Boulevard, Inglewood, Los Angeles County, California, 90305, United States"
+ },
+ "KK Women's and Children's Hospital, Singapore": {
+  "lat": 1.31053,
+  "lng": 103.84678,
+  "osm_name": "KK Women's and Children's Hospital, Kampong Java Road, Kampong Java, Crawford, Kallang, Central Region, Singapore, 219248, Singapore"
+ },
+ "National University Hospital, Singapore": {
+  "lat": 1.29428,
+  "lng": 103.78307,
+  "osm_name": "National University Hospital, Lower Kent Ridge Road, National University of Singapore, one-north, Queenstown, Central Region, Singapore, 119074, Singapore"
+ },
+ "Singapore Indoor Stadium, Kallang, Singapore": {
+  "lat": 1.30087,
+  "lng": 103.87435,
+  "osm_name": "Singapore Indoor Stadium, Stadium Crescent, Tanjong Rhu, Crawford, Kallang, Central Region, Singapore, 397693, Singapore"
+ },
+ "Tokyo District Court, Chiyoda, Tokyo, Japan": {
+  "lat": 35.67521,
+  "lng": 139.75258,
+  "osm_name": "\u6771\u4eac\u5730\u65b9\u88c1\u5224\u6240, 4, \u971e\u304c\u95a2\u4e00\u4e01\u76ee, \u971e\u304c\u95a2, \u5343\u4ee3\u7530\u533a, \u6771\u4eac\u90fd, 100-8920, \u65e5\u672c"
+ },
+ "D\u30bf\u30ef\u30fc\u8c4a\u6d32": {
+  "lat": 35.64734,
+  "lng": 139.78674,
+  "osm_name": "D\u30bf\u30ef\u30fc\u8c4a\u6d32, \u8c4a\u6d32\u516d\u4e01\u76ee, \u8c4a\u6d32, \u6c5f\u6771\u533a, \u6771\u4eac\u90fd, 135-0061, \u65e5\u672c"
  }
 }
