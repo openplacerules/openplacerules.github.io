@@ -200,7 +200,7 @@ add(name="Christ the Redeemer sanctuary (Corcovado), Rio de Janeiro",
     kind="monument", scope="venue", country="BR", region="Rio de Janeiro",
     geo="Cristo Redentor, Rio de Janeiro, Brazil",
     rules={"drones": "prohibited", "recording": "restricted"},
-    summary="The Christ the Redeemer Sanctuary says recreational drone use on Corcovado is not allowed, including small drones, and no drone operations are allowed during visiting hours; professional operations need the Sanctuary's express authorisation and the competent authorities' permits, and closing hours do not free the airspace. Visitors may photograph their visit respectfully; organised shoots, pre-wedding sessions, campaigns, filming and broadcasts must be submitted in advance. Commercial use of the monument's image needs separate approval. Smart glasses are not stated.",
+    summary="The Christ the Redeemer Sanctuary says it is forbidden to use drones during a visit, including for personal photos and videos, and that recreational drone flights on Corcovado are prohibited at any time, including small drones and flights before opening or after closing. The earlier drone page said operations linked to previously authorised celebrations could be submitted for review outside visiting hours; that review path is no longer stated. Visitors may photograph their visit respectfully; organised shoots, pre-wedding sessions, campaigns, filming and broadcasts must be submitted in advance. Commercial use of the monument's image needs separate approval. Smart glasses are not stated.",
     status="in_force",
     source="https://www.santuariocristoredentor.com.br/uso-de-drones",
     publisher="Santuário Cristo Redentor (Archdiocese of Rio de Janeiro)")

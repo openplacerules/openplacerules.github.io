@@ -230,7 +230,7 @@ add(name="Schönbrunn Palace", kind="monument", scope="venue", country="AT", reg
 add(name="Kunsthistorisches Museum Vienna", kind="museum", scope="venue", country="AT", region="Vienna",
     geo="Kunsthistorisches Museum, Vienna",
     rules={"recording": "restricted"},
-    summary="Photography and filming are only permitted for private, non-commercial purposes. Flash and tripods are not permitted. Signs may ban photography of particular works of art.",
+    summary="Photography and filming are only permitted for private, non-commercial purposes. Flash and tripods are not permitted. Signs may ban photography of particular works of art. Filming and photographing employees is not permitted.",
     date=None, status="in_force",
     source="https://www.khm.at/en/visit",
     publisher="KHM Museumsverband", via=None)

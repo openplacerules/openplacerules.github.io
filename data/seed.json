@@ -412,16 +412,17 @@
    },
    "geometry": null,
    "rules": {
+    "camera_glasses": "prohibited",
     "recording": "prohibited"
    },
    "zones": [],
-   "summary": "GOV.UK security guidance for court and tribunal buildings: \"You can take in phones and cameras, but you must not take photos or make videos with them.\" In custody suites most electronic items, such as phones and smart watches, must be handed in. Smart glasses are not mentioned on this page (not stated).",
+   "summary": "GOV.UK security guidance for court and tribunal buildings lists \"smart glasses - such as Ray-Ban Meta Smart Glasses\" among items you cannot take in. \"You can take in phones and cameras, but you must not take photos or make videos with them.\" In custody suites most electronic items, such as phones and smart watches, must be handed in.",
    "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
    "expires": null,
    "temporary": false,
-   "lifecycle_note": "Correction 2026-11-30: the earlier entry said Meta glasses are prohibited and taken at the entrance (The Guardian, 11 Aug 2026). That rule is not on the official GOV.UK page checked, so it is no longer shown as fact; only the stated photo and video rule is.",
+   "lifecycle_note": "Checked 2026-12-27: the official GOV.UK security page now lists smart glasses, such as Ray-Ban Meta Smart Glasses, among items visitors cannot take into a court or tribunal building. A check on 2026-11-30 had found that wording absent, so the earlier Guardian report was not shown as fact.",
    "source": {
     "url": "https://www.gov.uk/entering-court-or-tribunal-building",
     "publisher": "GOV.UK (HM Courts & Tribunals Service): Going through security at a court or tribunal building",
@@ -429,7 +430,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30",
+   "retrieved": "2026-12-27",
    "applies_at": "own_sites",
    "sites": [
     {
@@ -74193,7 +74194,7 @@
     "recording": "restricted"
    },
    "zones": [],
-   "summary": "Photography and filming are only permitted for private, non-commercial purposes. Flash and tripods are not permitted. Signs may ban photography of particular works of art.",
+   "summary": "Photography and filming are only permitted for private, non-commercial purposes. Flash and tripods are not permitted. Signs may ban photography of particular works of art. Filming and photographing employees is not permitted.",
    "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
@@ -74207,7 +74208,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-12-27"
   },
   {
    "id": "belvedere",
@@ -100408,7 +100409,7 @@
     "recording": "restricted"
    },
    "zones": [],
-   "summary": "The Christ the Redeemer Sanctuary says recreational drone use on Corcovado is not allowed, including small drones, and no drone operations are allowed during visiting hours; professional operations need the Sanctuary's express authorisation and the competent authorities' permits, and closing hours do not free the airspace. Visitors may photograph their visit respectfully; organised shoots, pre-wedding sessions, campaigns, filming and broadcasts must be submitted in advance. Commercial use of the monument's image needs separate approval. Smart glasses are not stated.",
+   "summary": "The Christ the Redeemer Sanctuary says it is forbidden to use drones during a visit, including for personal photos and videos, and that recreational drone flights on Corcovado are prohibited at any time, including small drones and flights before opening or after closing. The earlier drone page said operations linked to previously authorised celebrations could be submitted for review outside visiting hours; that review path is no longer stated. Visitors may photograph their visit respectfully; organised shoots, pre-wedding sessions, campaigns, filming and broadcasts must be submitted in advance. Commercial use of the monument's image needs separate approval. Smart glasses are not stated.",
    "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
@@ -100422,7 +100423,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-12-27"
   },
   {
    "id": "table-mountain-aerial-cableway-cape-town",
