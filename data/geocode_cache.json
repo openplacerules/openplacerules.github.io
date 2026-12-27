@@ -4036,5 +4036,110 @@
   "lat": 37.43301,
   "lng": -122.17088,
   "osm_name": "Cantor Arts Center, 328, Lomita Drive, Stanford, Santa Clara County, California, 94305, United States"
+ },
+ "Santa Clara Valley Transportation Authority, San Jose, California, USA": {
+  "lat": 37.4001,
+  "lng": -121.93972,
+  "osm_name": "Santa Clara Valley Transportation Authority, North San Jose, San Jose, Santa Clara County, California, United States"
+ },
+ "San Mateo County Transit District, San Carlos, California, USA": {
+  "lat": 37.50646,
+  "lng": -122.26175,
+  "osm_name": "San Mateo County Transit District, 1250, San Carlos Avenue, San Carlos, San Mateo County, California, 94070, United States"
+ },
+ "Petaluma Downtown station": {
+  "lat": 38.23727,
+  "lng": -122.63487,
+  "osm_name": "Petaluma Downtown, Lakeville Street, East Petaluma, Petaluma, Sonoma County, California, 94952, United States"
+ },
+ "Santa Clara Valley Medical Center, San Jose, California, USA": {
+  "lat": 37.30554,
+  "lng": -121.85043,
+  "osm_name": "Valley Health Center Tully, 500, Tully Road, San Jose, Santa Clara County, California, 95111, United States"
+ },
+ "California Memorial Stadium, Berkeley, California, USA": {
+  "lat": 37.87099,
+  "lng": -122.25074,
+  "osm_name": "California Memorial Stadium, North Stairs, Panoramic Hill, Berkeley, Alameda County, California, 94720, United States"
+ },
+ "Stanford Stadium, Stanford, California, USA": {
+  "lat": 37.43453,
+  "lng": -122.16199,
+  "osm_name": "Stanford Stadium, 625, Nelson Road, Escondido Village, Stanford, Santa Clara County, California, 94304, United States"
+ },
+ "Excite Ballpark, San Jose, California, USA": {
+  "lat": 37.32061,
+  "lng": -121.86241,
+  "osm_name": "Excite Ballpark, 588, East Alma Avenue, San Jose, Santa Clara County, California, 95112, United States"
+ },
+ "Royal Courts of Justice, Strand, London, United Kingdom": {
+  "lat": 51.51422,
+  "lng": -0.11322,
+  "osm_name": "Royal Courts of Justice, Strand, St Clement Danes, Covent Garden, City of Westminster, Greater London, England, WC2A 2LL, United Kingdom"
+ },
+ "Rolls Building, London": {
+  "lat": 51.51575,
+  "lng": -0.11034,
+  "osm_name": "Rolls Building, Rolls Buildings, West Smithfield, Blackfriars, City of London, Greater London, England, EC4A 1AY, United Kingdom"
+ },
+ "City Hall, Kamal Chunchie Way, London, United Kingdom": {
+  "lat": 51.5073,
+  "lng": 0.01621,
+  "osm_name": "City Hall, Kamal Chunchie Way, Custom House, Canning Town, London Borough of Newham, Greater London, England, E16 1ZE, United Kingdom"
+ },
+ "London Stadium, Queen Elizabeth Olympic Park, London, United Kingdom": {
+  "lat": 51.53669,
+  "lng": -0.01575,
+  "osm_name": "London Marathon Community Track, Queen Elizabeth Olympic Park, London Borough of Newham, Greater London, England, E20 2ST, United Kingdom"
+ },
+ "The Royal Marsden Hospital, Fulham Road, London, United Kingdom": {
+  "lat": 51.49057,
+  "lng": -0.17262,
+  "osm_name": "The Royal Marsden Hospital, Fulham Road, Brompton, Royal Borough of Kensington and Chelsea, Greater London, England, SW3 6JB, United Kingdom"
+ },
+ "Whittington Hospital, Magdala Avenue, London, United Kingdom": {
+  "lat": 51.5664,
+  "lng": -0.13736,
+  "osm_name": "Whittington Hospital, Magdala Avenue, Archway, London Borough of Islington, Greater London, England, N19 5DX, United Kingdom"
+ },
+ "Evelina London Children's Hospital": {
+  "lat": 51.4983,
+  "lng": -0.11846,
+  "osm_name": "Evelina London Children's Hospital, Westminster Bridge Road, South Bank, Waterloo, London Borough of Lambeth, Greater London, England, SE1 7EH, United Kingdom"
+ },
+ "London Borough of Ealing, London, United Kingdom": {
+  "lat": 51.52508,
+  "lng": -0.31429,
+  "osm_name": "London Borough of Ealing, Greater London, England, United Kingdom"
+ },
+ "London Borough of Hillingdon, London, United Kingdom": {
+  "lat": 51.54252,
+  "lng": -0.44833,
+  "osm_name": "London Borough of Hillingdon, Greater London, England, United Kingdom"
+ },
+ "London Borough of Tower Hamlets, London, United Kingdom": {
+  "lat": 51.51461,
+  "lng": -0.03506,
+  "osm_name": "London Borough of Tower Hamlets, Greater London, England, United Kingdom"
+ },
+ "London Borough of Wandsworth, London, United Kingdom": {
+  "lat": 51.4519,
+  "lng": -0.19951,
+  "osm_name": "London Borough of Wandsworth, Greater London, England, United Kingdom"
+ },
+ "Queen Elizabeth Olympic Park, London, United Kingdom": {
+  "lat": 51.54496,
+  "lng": -0.01718,
+  "osm_name": "Queen Elizabeth Olympic Park, Hackney Wick, London Borough of Hackney, Greater London, England, United Kingdom"
+ },
+ "UBS Arena": {
+  "lat": 40.71169,
+  "lng": -73.72592,
+  "osm_name": "UBS Arena, 2400, Hempstead Turnpike, Village of Floral Park, Town of Hempstead, Nassau County, New York, 11001, United States"
+ },
+ "USTA Billie Jean King National Tennis Center": {
+  "lat": 40.74958,
+  "lng": -73.84654,
+  "osm_name": "USTA Billie Jean King National Tennis Center, New York Avenue, Queens, Queens County, New York, 11368, United States"
  }
 }

@@ -630,3 +630,44 @@ test('seed: phase 44 London and NYC sidewalk/micromobility rules plus London, NY
   assert.strictEqual(E.find((x) => x.id === 'intrepid-museum-new-york-city-personal-pictures-recording-devices-approval-drones-prohibited').rules.drones, 'prohibited');
   assert.ok(E.length >= 1111, 'total ' + E.length);
 });
+
+test('seed: phase 45 corridor batch, SF Bay Area transit, hospitals and stadiums, London courts, hospitals, stadium and borough drone rules, NYC arenas (daily batch 2026-12-27)', () => {
+  const ids = [
+    'vta-santa-clara-valley-transportation-authority-filming-photography-license',
+    'samtrans-san-mateo-county-transit-district-film-permit-buses-caltrain',
+    'smart-sonoma-marin-area-rail-transit-permission-required-filming-photography',
+    'santa-clara-valley-healthcare-scvmc-oconnor-st-louise-patient-visitor-photography-recording',
+    'california-memorial-stadium-berkeley-cameras-video-cameras-prohibited',
+    'stanford-athletics-facilities-stanford-stadium-video-cameras-long-lenses-drones-prohibited',
+    'excite-ballpark-san-jose-giants-cameras-lenses-tripods-permission',
+    'royal-courts-of-justice-london-photography-live-streaming-filming-prohibited',
+    'rolls-building-london-courts-photography-live-streaming-filming-prohibited',
+    'city-hall-greater-london-authority-photography-filming-admissions-policy',
+    'london-stadium-queen-elizabeth-olympic-park-camera-equipment-and-drones',
+    'royal-marsden-london-recording-filming-and-photography-guidance',
+    'whittington-health-london-filming-and-photography-live-broadcast-consent',
+    'evelina-london-childrens-hospital-filming-and-photography',
+    'ealing-council-london-parks-drones-ranger-discretion',
+    'hillingdon-council-london-drone-policy-parks-open-spaces-zero-tolerance',
+    'tower-hamlets-london-parks-rules-drones-model-aircraft-not-permitted',
+    'wandsworth-london-drone-filming-guidelines-battersea-park',
+    'richmond-upon-thames-london-pspo-2026-drones-power-driven-model-aircraft',
+    'queen-elizabeth-olympic-park-london-drone-use-policy-2026',
+    'ubs-arena-belmont-park-elmont-professional-cameras-recording-devices-drones-prohibited',
+    'usta-billie-jean-king-national-tennis-center-us-open-cameras-recording-drones-prohibited',
+  ];
+  assert.strictEqual(ids.length, 22);
+  for (const id of ids) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.strictEqual(e.retrieved, '2026-12-27', id);
+    assert.ok(e.location.lat !== null && e.location.lng !== null, id + ' coordinates');
+    assert.ok(!/[—–]/.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' em dash');
+    assert.ok(!/crypto|token|web3|airdrop|fundraising/i.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' banned word');
+  }
+  assert.strictEqual(E.find((x) => x.id === 'royal-courts-of-justice-london-photography-live-streaming-filming-prohibited').rules.recording, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'richmond-upon-thames-london-pspo-2026-drones-power-driven-model-aircraft').expires, '2029-09-21');
+  assert.strictEqual(E.find((x) => x.id === 'ubs-arena-belmont-park-elmont-professional-cameras-recording-devices-drones-prohibited').rules.drones, 'prohibited');
+  assert.ok(E.length >= 1133, 'total ' + E.length);
+});
