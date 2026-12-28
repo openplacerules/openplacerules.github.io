@@ -4141,5 +4141,115 @@
   "lat": 40.74958,
   "lng": -73.84654,
   "osm_name": "USTA Billie Jean King National Tennis Center, New York Avenue, Queens, Queens County, New York, 11368, United States"
+ },
+ "San Jose Mineta International Airport": {
+  "lat": 37.36333,
+  "lng": -121.92934,
+  "osm_name": "San Jos\u00e9 Mineta International Airport, 1701, Airport Boulevard, North San Jose, San Jose, Santa Clara County, California, 95110, United States"
+ },
+ "Midpeninsula Regional Open Space District, Los Altos, California, USA": {
+  "lat": 37.3964,
+  "lng": -122.10456,
+  "osm_name": "Midpeninsula Regional Open Space District, 5050, West El Camino Real, Los Altos, Santa Clara County, California, 94022, United States"
+ },
+ "East Bay Municipal Utility District, Oakland, California, USA": {
+  "lat": 37.80124,
+  "lng": -122.27085,
+  "osm_name": "East Bay Municipal Utility District, 375;383, 11th Street, Chinatown, Downtown Oakland, Oakland, Alameda County, California, 94612, United States"
+ },
+ "London Borough of Hackney, London, United Kingdom": {
+  "lat": 51.54888,
+  "lng": -0.04767,
+  "osm_name": "London Borough of Hackney, Greater London, England, United Kingdom"
+ },
+ "Royal Borough of Greenwich, London, United Kingdom": {
+  "lat": 51.46863,
+  "lng": 0.04883,
+  "osm_name": "Royal Borough of Greenwich, Greater London, England, United Kingdom"
+ },
+ "London Borough of Brent, London, United Kingdom": {
+  "lat": 51.564,
+  "lng": -0.27591,
+  "osm_name": "London Borough of Brent, Greater London, England, United Kingdom"
+ },
+ "National Maritime Museum, Greenwich, London, United Kingdom": {
+  "lat": 51.48078,
+  "lng": -0.00512,
+  "osm_name": "National Maritime Museum, Romney Road, Greenwich Town Centre, East Greenwich, Royal Borough of Greenwich, Greater London, England, SE10 9NF, United Kingdom"
+ },
+ "Somerset House, London, United Kingdom": {
+  "lat": 51.51169,
+  "lng": -0.11744,
+  "osm_name": "The Courtauld Institute of Art, Strand, St Clement Danes, Covent Garden, City of Westminster, Greater London, England, WC2R 0RN, United Kingdom"
+ },
+ "Selhurst Park, London, United Kingdom": {
+  "lat": 51.39824,
+  "lng": -0.08526,
+  "osm_name": "Selhurst Park, Whitehorse Lane, Thornton Heath, London Borough of Croydon, Greater London, England, SE25 6PU, United Kingdom"
+ },
+ "The Oval, Kennington, London, United Kingdom": {
+  "lat": 51.48385,
+  "lng": -0.11503,
+  "osm_name": "Kia Oval, Kennington Oval, Oval, London Borough of Lambeth, Greater London, England, SE11 5SS, United Kingdom"
+ },
+ "St George's Hospital, Tooting, London, United Kingdom": {
+  "lat": 51.42643,
+  "lng": -0.17584,
+  "osm_name": "St George's Hospital, Blackshaw Road, Summerstown, London Borough of Wandsworth, Greater London, England, SW17 0QT, United Kingdom"
+ },
+ "Homerton University Hospital, London, United Kingdom": {
+  "lat": 51.5508,
+  "lng": -0.04548,
+  "osm_name": "Homerton University Hospital, Clifden Road, Clapton Park, Homerton, London Borough of Hackney, Greater London, England, E5 0LJ, United Kingdom"
+ },
+ "Governors Island, New York, USA": {
+  "lat": 40.68865,
+  "lng": -74.01828,
+  "osm_name": "Governors Island, Manhattan, New York County, New York, United States"
+ },
+ "New-York Historical Society, Manhattan, New York, USA": {
+  "lat": 40.77925,
+  "lng": -73.9743,
+  "osm_name": "New-York Historical Society, 170, Central Park West, Upper West Side, Manhattan Community Board 7, Manhattan, New York County, New York, 10024, United States"
+ },
+ "Museum of the City of New York, Manhattan, New York, USA": {
+  "lat": 40.79253,
+  "lng": -73.9518,
+  "osm_name": "Museum of the City of New York, 1220, 5th Avenue, Manhattan Community Board 11, Manhattan, New York County, New York, 10029, United States"
+ },
+ "Forest Hills Stadium, Queens, New York, USA": {
+  "lat": 40.7197,
+  "lng": -73.85018,
+  "osm_name": "Forest Hills Stadium, 69th Avenue, Forest Hills Gardens, Queens, Queens County, New York, 11375, United States"
+ },
+ "New York Transit Museum, Brooklyn, New York, USA": {
+  "lat": 40.69052,
+  "lng": -73.98998,
+  "osm_name": "New York Transit Museum, 99, Schermerhorn Street, Downtown Brooklyn, Brooklyn, Kings County, New York, 11201, United States"
+ },
+ "MoMA PS1, Long Island City, Queens, New York, USA": {
+  "lat": 40.74558,
+  "lng": -73.94747,
+  "osm_name": "MoMA PS1, 46th Road, Court Square, Long Island City, Queens, Queens County, New York, 11109, United States"
+ },
+ "Coyote Point Recreation Area, San Mateo, California": {
+  "lat": 37.58795,
+  "lng": -122.32726,
+  "osm_name": "Coyote Point Recreation Area, San Mateo, San Mateo County, California, United States"
+ },
+ "San Carlos Airport": {
+  "lat": 37.51259,
+  "lng": -122.25089,
+  "osm_name": "San Carlos Airport, Terminal Way, San Carlos, San Mateo County, California, 94064, United States"
+ },
+ "California State University East Bay": {
+  "lat": 37.65552,
+  "lng": -122.05588,
+  "osm_name": "California State University - East Bay, 25800, Carlos Bee Boulevard, Hayward, Alameda County, California, 94542, United States"
+ },
+ "Manhattan Municipal Building, New York": {
+  "lat": 40.71303,
+  "lng": -74.00347,
+  "osm_name": "David N. Dinkins Manhattan Municipal Building, 1, Centre Street, Lower Manhattan, Manhattan, New York County, New York, 10007, United States"
  }
 }

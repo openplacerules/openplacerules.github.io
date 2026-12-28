@@ -671,3 +671,46 @@ test('seed: phase 45 corridor batch, SF Bay Area transit, hospitals and stadiums
   assert.strictEqual(E.find((x) => x.id === 'ubs-arena-belmont-park-elmont-professional-cameras-recording-devices-drones-prohibited').rules.drones, 'prohibited');
   assert.ok(E.length >= 1133, 'total ' + E.length);
 });
+
+test('seed: phase 46 corridor batch, SF Bay Area airports, parks and watershed drone rules and university, London borough park drone rules, museums, stadiums, hospitals and airport filming, NYC parks, museums, arena and city buildings (daily batch 2026-12-28)', () => {
+  const ids = [
+    'san-jose-mineta-international-airport-sjc-commercial-film-video-photography-policy',
+    'midpeninsula-regional-open-space-district-preserves-drones-not-permitted-filming-permits',
+    'east-bay-municipal-utility-district-ebmud-watershed-lands-drones-remote-controlled-devices-prohibited',
+    'san-mateo-county-parks-drones-self-propelled-model-vehicles-prohibited',
+    'san-carlos-and-half-moon-bay-airports-san-mateo-county-drone-notification-within-5-miles',
+    'cal-state-east-bay-hayward-drone-use-prohibited-without-approved-flight-operations-plan',
+    'hackney-council-london-parks-recreational-drones-not-permitted',
+    'royal-borough-of-greenwich-london-parks-open-spaces-drones-not-allowed',
+    'brent-council-london-parks-flying-drones-model-aircraft-not-permitted-unless-permitted',
+    'royal-museums-greenwich-national-maritime-museum-cutty-sark-drones-commercial-photography-not-allowed',
+    'somerset-house-london-personal-photography-except-kings-barge-house-filming-may-be-stopped',
+    'selhurst-park-crystal-palace-london-ground-regulations-recording-personal-use-only',
+    'kia-oval-london-ground-regulations-cameras-recording-match-details-accreditation',
+    'st-georges-university-hospitals-london-no-photography-or-filming-without-prior-agreement',
+    'homerton-healthcare-london-recording-your-care-do-not-record-other-patients',
+    'london-city-airport-lcy-commercial-filming-photography-prior-approval',
+    'heathrow-airport-filming-permits-non-news-commercial-filming-photography',
+    'governors-island-new-york-city-drones-prohibited-items',
+    'new-york-historical-manhattan-personal-photos-flash-tripods-prohibited-recording-prohibited',
+    'museum-of-the-city-of-new-york-personal-still-photography-tripods-selfie-sticks-flash-not-permitted',
+    'forest-hills-stadium-queens-detachable-lens-cameras-recording-equipment-drones-not-allowed',
+    'new-york-transit-museum-brooklyn-personal-handheld-photos-no-tripods-selfie-sticks-drones',
+    'moma-ps1-long-island-city-tripods-professional-video-approval-drones-prohibited',
+    'nyc-dcas-municipal-building-borough-halls-courts-filming-photography-approval-required',
+  ];
+  assert.strictEqual(ids.length, 24);
+  for (const id of ids) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.strictEqual(e.retrieved, '2026-12-28', id);
+    assert.ok(e.location.lat !== null && e.location.lng !== null, id + ' coordinates');
+    assert.ok(!/[—–]/.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' em dash');
+    assert.ok(!/crypto|token|web3|airdrop|fundraising/i.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' banned word');
+  }
+  assert.strictEqual(E.find((x) => x.id === 'midpeninsula-regional-open-space-district-preserves-drones-not-permitted-filming-permits').rules.drones, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'st-georges-university-hospitals-london-no-photography-or-filming-without-prior-agreement').rules.recording, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'forest-hills-stadium-queens-detachable-lens-cameras-recording-equipment-drones-not-allowed').rules.drones, 'prohibited');
+  assert.ok(E.length >= 1157, 'total ' + E.length);
+});
