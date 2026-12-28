@@ -1,0 +1,198 @@
+{
+  "$comment": "OpenPlaceRules display labels. Display only: machine values (activity keys and allowed / restricted / prohibited) never change and stay in English. See spec/i18n/README.md.",
+  "version": "0.1.0",
+  "canonical": "en",
+  "fallback": "If the full BCP 47 tag has no label set, use the base language (es-MX falls back to es), then English.",
+  "groups": {
+    "values": [
+      "allowed",
+      "restricted",
+      "prohibited",
+      "unspecified"
+    ],
+    "activities": [
+      "camera_glasses",
+      "recording",
+      "ai_capture",
+      "robots",
+      "drones",
+      "ai_agents"
+    ],
+    "status": [
+      "in_force",
+      "in_force_temporary",
+      "starts_soon",
+      "proposed"
+    ]
+  },
+  "languages": {
+    "en": {
+      "name": "English",
+      "review": "canonical",
+      "values": {
+        "allowed": "allowed",
+        "restricted": "restricted",
+        "prohibited": "prohibited",
+        "unspecified": "unspecified"
+      },
+      "activities": {
+        "camera_glasses": "camera glasses",
+        "recording": "recording",
+        "ai_capture": "AI capture",
+        "robots": "robots",
+        "drones": "drones",
+        "ai_agents": "AI agents"
+      },
+      "status": {
+        "in_force": "in force",
+        "in_force_temporary": "in force (temporary)",
+        "starts_soon": "starts soon",
+        "proposed": "proposed"
+      }
+    },
+    "es": {
+      "name": "Spanish",
+      "review": "needs native review",
+      "values": {
+        "allowed": "permitido",
+        "restricted": "restringido",
+        "prohibited": "prohibido",
+        "unspecified": "no especificado"
+      },
+      "activities": {
+        "camera_glasses": "gafas con cámara",
+        "recording": "fotos, vídeo o audio",
+        "ai_capture": "captura con IA",
+        "robots": "robots",
+        "drones": "drones",
+        "ai_agents": "agentes de IA"
+      },
+      "status": {
+        "in_force": "en vigor",
+        "in_force_temporary": "en vigor (temporal)",
+        "starts_soon": "entrará en vigor pronto",
+        "proposed": "propuesto"
+      }
+    },
+    "ja": {
+      "name": "Japanese",
+      "review": "needs native review",
+      "values": {
+        "allowed": "許可",
+        "restricted": "制限あり",
+        "prohibited": "禁止",
+        "unspecified": "記載なし"
+      },
+      "activities": {
+        "camera_glasses": "カメラ付きメガネ",
+        "recording": "撮影・録音",
+        "ai_capture": "AIによる取り込み",
+        "robots": "ロボット",
+        "drones": "ドローン",
+        "ai_agents": "AIエージェント"
+      },
+      "status": {
+        "in_force": "施行中",
+        "in_force_temporary": "施行中（一時的）",
+        "starts_soon": "まもなく施行",
+        "proposed": "提案中"
+      }
+    },
+    "zh-Hans": {
+      "name": "Chinese (Simplified)",
+      "review": "needs native review",
+      "values": {
+        "allowed": "允许",
+        "restricted": "有限制",
+        "prohibited": "禁止",
+        "unspecified": "未说明"
+      },
+      "activities": {
+        "camera_glasses": "摄像眼镜",
+        "recording": "拍照、录像或录音",
+        "ai_capture": "AI采集",
+        "robots": "机器人",
+        "drones": "无人机",
+        "ai_agents": "AI智能体"
+      },
+      "status": {
+        "in_force": "生效中",
+        "in_force_temporary": "生效中（临时）",
+        "starts_soon": "即将生效",
+        "proposed": "提议中"
+      }
+    },
+    "ko": {
+      "name": "Korean",
+      "review": "needs native review",
+      "values": {
+        "allowed": "허용",
+        "restricted": "제한됨",
+        "prohibited": "금지",
+        "unspecified": "명시되지 않음"
+      },
+      "activities": {
+        "camera_glasses": "카메라 안경",
+        "recording": "사진·영상·음성 기록",
+        "ai_capture": "AI 캡처",
+        "robots": "로봇",
+        "drones": "드론",
+        "ai_agents": "AI 에이전트"
+      },
+      "status": {
+        "in_force": "시행 중",
+        "in_force_temporary": "시행 중(임시)",
+        "starts_soon": "곧 시행",
+        "proposed": "제안됨"
+      }
+    },
+    "de": {
+      "name": "German",
+      "review": "needs native review",
+      "values": {
+        "allowed": "erlaubt",
+        "restricted": "eingeschränkt",
+        "prohibited": "verboten",
+        "unspecified": "nicht angegeben"
+      },
+      "activities": {
+        "camera_glasses": "Kamerabrillen",
+        "recording": "Foto-, Video- oder Tonaufnahmen",
+        "ai_capture": "KI-Erfassung",
+        "robots": "Roboter",
+        "drones": "Drohnen",
+        "ai_agents": "KI-Agenten"
+      },
+      "status": {
+        "in_force": "in Kraft",
+        "in_force_temporary": "in Kraft (befristet)",
+        "starts_soon": "tritt bald in Kraft",
+        "proposed": "vorgeschlagen"
+      }
+    },
+    "fr": {
+      "name": "French",
+      "review": "needs native review",
+      "values": {
+        "allowed": "autorisé",
+        "restricted": "restreint",
+        "prohibited": "interdit",
+        "unspecified": "non précisé"
+      },
+      "activities": {
+        "camera_glasses": "lunettes à caméra",
+        "recording": "photo, vidéo ou audio",
+        "ai_capture": "capture par IA",
+        "robots": "robots",
+        "drones": "drones",
+        "ai_agents": "agents d'IA"
+      },
+      "status": {
+        "in_force": "en vigueur",
+        "in_force_temporary": "en vigueur (temporaire)",
+        "starts_soon": "entre bientôt en vigueur",
+        "proposed": "proposé"
+      }
+    }
+  }
+}

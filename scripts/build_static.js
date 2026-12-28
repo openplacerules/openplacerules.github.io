@@ -28,6 +28,7 @@ cp('SPEC.md', 'spec/SPEC.md');
 }
 cp('spec/place-rules.schema.json', 'spec/place-rules.schema.json');
 cp('spec/examples', 'spec/examples');
+cp('spec/i18n', 'spec/i18n');
 cp('licenses', 'licenses');
 cp('LICENSE', 'LICENSE.txt');
 

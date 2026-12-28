@@ -4683,10 +4683,15 @@
     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148975290",
     "publisher": "Korea.kr policy briefing (Ministry of Education), 9 Nov 2026",
     "found_via": "https://www.koreajoongangdaily.com/korea/ai-glasses-could-cost-students-two-csats/12922933",
-    "type": "official"
+    "type": "official",
+    "lang": "ko"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "source_quote": {
+    "text": "2027학년도 대학수학능력시험(수능)에서는 인공지능(AI) 스마트안경과 휴대전화, 스마트워치, 전자담배, 블루투스 이어폰 등 모든 전자기기의 시험장 반입이 금지된다.",
+    "lang": "ko"
+   }
   },
   {
    "id": "courts-service-of-ireland-court-buildings",
@@ -7175,10 +7180,15 @@
     "url": "https://www.machupicchu.gob.pe/normas-de-conducta/",
     "publisher": "Ministerio de Cultura del Peru (Machupicchu: Normas de Conducta)",
     "found_via": "https://cuscoperu.site/en/what-not-to-bring-to-machu-picchu/",
-    "type": "official"
+    "type": "official",
+    "lang": "es"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-11-30",
+   "source_quote": {
+    "text": "25. Realizar sobrevuelos con parapentes, drones o cualquier tipo de nave menor.",
+    "lang": "es"
+   }
   },
   {
    "id": "toronto-sidewalks-and-cycle-tracks",
@@ -24089,11 +24099,16 @@
     "url": "https://www.paris.fr/pages/tourner-avec-un-drone-35519",
     "publisher": "Ville de Paris",
     "found_via": null,
-    "type": "official"
+    "type": "official",
+    "lang": "fr"
    },
    "verification": "reported, unverified by owner",
    "retrieved": "2026-11-21",
-   "wikidata": "Q90"
+   "wikidata": "Q90",
+   "source_quote": {
+    "text": "Hors dérogation de la Préfecture de police, les tournages avec un drone sont strictement interdits dans Paris.",
+    "lang": "fr"
+   }
   },
   {
    "id": "neuschwanstein-castle",
@@ -73901,11 +73916,17 @@
     "url": "https://museoreinasofia.es/en/visit/",
     "publisher": "Museo Reina Sofía",
     "found_via": null,
-    "type": "official"
+    "type": "official",
+    "lang": "en"
    },
    "verification": "reported, unverified by owner",
    "retrieved": "2026-11-22",
-   "wikidata": "Q460889"
+   "wikidata": "Q460889",
+   "source_quote": {
+    "text": "Está permitido realizar fotografías sin flash, sin trípode, sin palo selfie o cualquier otro elemento de estabilización de cámaras fotográficas en todas las sedes, salvo en los lugares en los que se indique lo contrario.",
+    "lang": "es",
+    "url": "https://museoreinasofia.es/visita/"
+   }
   },
   {
    "id": "guggenheim-museum-bilbao",
@@ -74205,10 +74226,16 @@
     "url": "https://www.khm.at/en/visit",
     "publisher": "KHM Museumsverband",
     "found_via": null,
-    "type": "official"
+    "type": "official",
+    "lang": "en"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-27"
+   "retrieved": "2026-12-27",
+   "source_quote": {
+    "text": "Fotografieren und Filmen ist ausschließlich für den privaten Gebrauch und nicht-kommerzielle Zwecke erlaubt. Bitte achten Sie bei Kunstwerken auf eine entsprechende Kennzeichnung zu Fotografierverboten. Filmen und Fotografieren von Mitarbeitenden ist nicht gestattet.",
+    "lang": "de",
+    "url": "https://www.khm.at/besuch"
+   }
   },
   {
    "id": "belvedere",
@@ -76600,12 +76627,17 @@
     "url": "https://www.spotgroningen.nl/stories/statement-van-de-cultuursector-in-groningen/",
     "publisher": "SPOT Groningen (joint statement of the Groningen cultural sector)",
     "found_via": null,
-    "type": "official"
+    "type": "official",
+    "lang": "nl"
    },
    "verification": "reported, unverified by owner",
    "retrieved": "2026-11-23",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "source_quote": {
+    "text": "Wij, de Groningse cultuursector, vinden dat deze slimme brillen geen plek hebben in onze gebouwen en tijdens onze evenementen.",
+    "lang": "nl"
+   }
   },
   {
    "id": "club-guy-roni",
@@ -82492,11 +82524,17 @@
     "url": "https://www.kyohaku.go.jp/eng/visit/requests/",
     "publisher": "Kyoto National Museum",
     "found_via": null,
-    "type": "official"
+    "type": "official",
+    "lang": "en"
    },
    "verification": "reported, unverified by owner",
    "retrieved": "2026-11-25",
-   "wikidata": "Q147286"
+   "wikidata": "Q147286",
+   "source_quote": {
+    "text": "作品保護、観覧環境保全、所蔵者意向尊重のため、展示室内での写真撮影はご遠慮ください（特別展等でフォトスポットを設置している場合を除く）。",
+    "lang": "ja",
+    "url": "https://www.kyohaku.go.jp/jp/visit/requests/"
+   }
   },
   {
    "id": "tokyo-skytree",
@@ -124940,12 +124978,17 @@
     "url": "https://uitinwageningen.nl/uitgelicht/ook-wageningen-zegt-nee-tegen-de-gluurbril/",
     "publisher": "UIT in Wageningen (joint announcement of fifteen Wageningen cultural organisations)",
     "found_via": null,
-    "type": "official"
+    "type": "official",
+    "lang": "nl"
    },
    "verification": "reported, unverified by owner",
    "retrieved": "2026-12-07",
    "applies_at": "own_sites",
-   "sites": []
+   "sites": [],
+   "source_quote": {
+    "text": "Op locaties en bij evenementen van deze organisaties blijft de camerabril van Meta (en alle andere camerabrillen met filmfunctie) vanaf 1 november buiten de deur.",
+    "lang": "nl"
+   }
   },
   {
    "id": "junushoff-wageningen",
@@ -125609,10 +125652,16 @@
     "url": "https://huismarseille.nl/en/visitor-information/faq/",
     "publisher": "Huis Marseille, Museum voor Fotografie",
     "found_via": null,
-    "type": "official"
+    "type": "official",
+    "lang": "en"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-07",
+   "source_quote": {
+    "text": "Het gebruik van smartglasses (brillen met ingebouwde camera) en andere camera’s die niet direct als zodanig herkenbaar zijn, zijn in het museum strict verboden.",
+    "lang": "nl",
+    "url": "https://huismarseille.nl/bezoekersinformatie/veelgestelde-vragen/"
+   }
   },
   {
    "id": "old-red-medical-museum-utmb-galveston",
@@ -137320,11 +137369,16 @@
     "url": "https://www.chnmuseum.cn/gbgg/202307/t20230721_258934.shtml",
     "publisher": "National Museum of China",
     "found_via": "https://www.chnmuseum.cn/cg/cgxz/zppzxz/",
-    "type": "official"
+    "type": "official",
+    "lang": "zh-Hans"
    },
    "verification": "reported, unverified by owner",
    "retrieved": "2026-12-11",
-   "wikidata": "Q1074318"
+   "wikidata": "Q1074318",
+   "source_quote": {
+    "text": "禁止在标有禁拍标识的区域拍照，未经允许禁止使用闪光灯、自拍杆和支架类摄影器材；",
+    "lang": "zh-Hans"
+   }
   },
   {
    "id": "shanghai-museum",
@@ -141399,10 +141453,16 @@
     "url": "https://www.ru.nl/en/about-us/news/radboud-university-clarifies-ban-on-camera-glasses-on-campus",
     "publisher": "Radboud University",
     "found_via": null,
-    "type": "official"
+    "type": "official",
+    "lang": "en"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-19"
+   "retrieved": "2026-12-19",
+   "source_quote": {
+    "text": "Het gebruik van camerabrillen en vergelijkbare draagbare apparaten waarmee ongemerkt beeld- of geluidsopnames kunnen worden gemaakt, is op de campus van de Radboud Universiteit al verboden op grond van bestaande regels.",
+    "lang": "nl",
+    "url": "https://www.ru.nl/over-ons/nieuws/radboud-universiteit-verduidelijkt-verbod-op-camerabrillen-op-de-campus"
+   }
   },
   {
    "id": "taipei-city-prohibited-or-restricted-drone-areas-dec-2026",

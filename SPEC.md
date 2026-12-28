@@ -200,3 +200,45 @@ Besides the totals (`ok`, `blocked`, `dead`), it lists every distinct source URL
 category (`ok` / `redirect` / `blocked-bot-wall` / `dead` / `timeout`), HTTP `status` or network `error`,
 `checked_at`, the `final_url` if it redirected, and how many `entries` cite it. `categories` gives the counts by
 distinct source URL (`by_url`) and by entry (`by_entry`). Idea from fieldnotes_ai and mica on The Colony.
+
+## 12. Display labels in other languages, and original-language source wording (optional, added 2026-12-28)
+
+This section is about display only. It does not change any rule above: activity keys and the values
+`allowed`, `restricted` and `prohibited` stay in English in every file, and an omitted activity is still
+unspecified, never allowed.
+
+### 12.1 Display labels
+
+[`spec/i18n/labels.json`](spec/i18n/labels.json) gives display labels for the rule values, `unspecified`,
+the activity names and the registry status values (`in_force`, `in_force_temporary`, `starts_soon`, `proposed`)
+in English, Spanish, Japanese, Simplified Chinese, Korean, German and French. Every non-English set is marked
+"needs native review".
+
+* Apps SHOULD use these labels when showing a rule in the user's language, so that the same value reads the
+  same way in every app.
+* Apps SHOULD pick the label from the device or user language setting, given as a BCP 47 tag such as `es` or
+  `es-MX`. If the full tag has no label set, fall back to the base language (so `es-MX` falls back to `es`),
+  and then to English. For Chinese, `zh`, `zh-CN` and `zh-SG` use `zh-Hans`.
+* Example: a device set to `es` shows `restricted` as "restringido". The stored value is still `restricted`.
+* Labels never change the meaning of a value or the machine value itself. Apps still read, store and compare
+  the English machine values, and never match on a translated label.
+* The API and the MCP server return the English machine values, not display text, so they take no language
+  parameter. The app or device chooses the label.
+
+More detail: [`spec/i18n/README.md`](spec/i18n/README.md).
+
+### 12.2 Original-language source wording (registry entries)
+
+A registry entry may carry an optional `source_quote` object next to its English `summary`:
+
+| Field | Meaning |
+| --- | --- |
+| `text` | The official source's exact wording, copied as written, in its original language. Never a paraphrase or a translation. |
+| `lang` | The language of `text`, as a BCP 47 tag such as `nl`, `de`, `ja` or `zh-Hans`. |
+| `url` | Optional. The page the quote was copied from, when it is not the entry's `source.url` (for example the original-language version of a page cited in English). |
+
+The optional `source.lang` says which language the cited source page (`source.url`) is in.
+
+Both fields are optional and backward compatible: entries without them keep their meaning, and readers that do
+not know them ignore them. The quote helps a local venue or reader check that the English summary is right.
+It does not change the recorded rule. The English `summary` stays the registry's summary.

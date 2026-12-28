@@ -237,6 +237,15 @@ for (const e of entries) {
   const ownBox = core.isOwnSites(e) ? `<div class="box"><b>Applies only at its own sites.</b> This is a chain, operator or system entry: the rule applies at ${esc(e.name)}'s own sites, not across the area around its map point${L.lat != null ? ' (the map point is representative only)' : ''}. Nearby lookups count it only at listed sites.${sitesList.length ? siteUl + siteProv : ' The registry has no site locations for it yet.'}</div>` : '';
   const reachBox = !core.isOwnSites(e) && !e.geometry && (e.scope === 'venue' || e.scope === 'zones') && L.lat != null
     ? `<p class="muted">Nearby lookups count this entry within ${core.reachOf(e)} m of its map point${L.reach_m && L.reach_source ? `, because its source defines a larger area: ${esc(L.reach_source)}` : ' (the default for a single venue)'}.</p>` : '';
+  // Optional original-language source wording (SPEC section 12.2), shown next to the English summary.
+  const QUOTE_LANGS = { nl: 'Dutch', de: 'German', es: 'Spanish', ja: 'Japanese', ko: 'Korean', fr: 'French', 'zh-Hans': 'Chinese (Simplified)', 'zh-Hant': 'Chinese (Traditional)', it: 'Italian', pt: 'Portuguese', th: 'Thai', en: 'English', ca: 'Catalan', ur: 'Urdu' };
+  const quoteBox = (en) => {
+    const sq = en.source_quote;
+    if (!sq || typeof sq.text !== 'string' || !sq.text.trim() || typeof sq.lang !== 'string') return '';
+    const langName = QUOTE_LANGS[sq.lang] || sq.lang;
+    const from = sq.url ? ` <a href="${esc(sq.url)}" rel="nofollow noopener" hreflang="${esc(sq.lang)}">Original-language source</a>.` : '';
+    return `<blockquote class="box source-quote" lang="${esc(sq.lang)}" cite="${esc(sq.url || (en.source && en.source.url) || '')}"><b>Original source wording (${esc(langName)})</b><br>${esc(sq.text)}${from ? '<br><span class="muted" style="font-size:13px">' + from.trim() + '</span>' : ''}</blockquote>`;
+  };
   const proposedBox = e.status === 'proposed' ? `<div class="box" style="border-left:6px solid #b45309;background:#fef3c7"><b>Proposed, not in force.</b> The official record shows this rule under consideration, not adopted. It is listed so you can follow it; it does not decide any lookup.</div>` : '';
   const wdId = typeof e.wikidata === 'string' && /^Q[1-9][0-9]*$/.test(e.wikidata) ? e.wikidata : null;
   const wdLine = wdId ? '<p class="muted" style="font-size:13px">Wikidata: <a href="https://www.wikidata.org/wiki/' + wdId + '" rel="nofollow noopener">' + wdId + '</a> (the place or organisation this entry is about)</p>' : '';
@@ -247,7 +256,7 @@ for (const e of entries) {
     isBasedOn: e.source && e.source.url, license: 'https://opendatacommons.org/licenses/odbl/1-0/' };
   const body = `<p class="muted"><a href="../../c/${e.country.toLowerCase()}/">${esc(cname(e.country))}</a>${e.region ? ' · ' + esc(e.region) : ''} · ${esc(String(e.kind).replace(/_/g, ' '))}</p>
 <h1>${esc(q)}</h1>
-${proposedBox}<p style="font-size:18px">${esc(e.summary)}</p>${e.lifecycle_note ? `<p class="muted"><b>Note:</b> ${esc(e.lifecycle_note)}</p>` : ''}
+${proposedBox}<p style="font-size:18px">${esc(e.summary)}</p>${quoteBox(e)}${e.lifecycle_note ? `<p class="muted"><b>Note:</b> ${esc(e.lifecycle_note)}</p>` : ''}
 <div class="rules">${chips}</div>
 <p class="muted">${ownerLine(e, 2)} “Not stated” never means allowed: local law and on-site signs still apply.${life ? '<br>' + life : ''}</p>
 ${ownBox}${reachBox}${zones}

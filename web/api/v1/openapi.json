@@ -329,6 +329,10 @@
               "string",
               "null"
             ]
+          },
+          "lang": {
+            "type": "string",
+            "description": "Optional. Language of the cited source page, as a BCP 47 tag such as \"en\", \"nl\" or \"ja\" (SPEC section 12.2)."
           }
         },
         "additionalProperties": false
