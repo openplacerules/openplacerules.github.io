@@ -714,3 +714,47 @@ test('seed: phase 46 corridor batch, SF Bay Area airports, parks and watershed d
   assert.strictEqual(E.find((x) => x.id === 'forest-hills-stadium-queens-detachable-lens-cameras-recording-equipment-drones-not-allowed').rules.drones, 'prohibited');
   assert.ok(E.length >= 1157, 'total ' + E.length);
 });
+
+test('seed: phase 47 corridor batch, SF Bay Area courts, colleges and transit, London railways, airport and river drones, NYC hospitals, colleges and transit (daily batch 2026-12-29)', () => {
+  const ids = [
+    'cow-palace-daly-city-arena-professional-photography-detachable-lenses-drones',
+    'saint-marys-college-of-california-moraga-commercial-filming-drones',
+    'san-francisco-permit-center-recording-policy-wearable-cameras',
+    'salesforce-transit-center-san-francisco-film-permit-required',
+    'marin-county-superior-court-courtroom-hallway-recording-approval',
+    'san-mateo-county-superior-court-recording-permission-media-requests',
+    'college-of-san-mateo-filming-permission-insurance',
+    'san-francisco-state-university-sfsu-drone-flight-proposal',
+    'livermore-municipal-airport-commercial-filming-request-fees',
+    'london-biggin-hill-airport-drone-flight-restricted-zone',
+    'st-pancras-international-london-professional-photography-filming-application',
+    'south-western-railway-london-commercial-filming-requests',
+    'gatwick-express-london-trains-stations-filming-permission',
+    'c2c-railway-london-fenchurch-street-filming-insurance-off-peak',
+    'university-of-east-london-campus-drones-express-permission',
+    'city-of-london-corporation-guildhall-old-bailey-mansion-house-filming',
+    'port-of-london-authority-tidal-thames-drone-operations',
+    'mount-sinai-health-system-new-york-city-media-professional-recording-authorization',
+    'maimonides-medical-center-brooklyn-patient-visitor-photography-recording',
+    'united-nations-headquarters-new-york-city-visitor-photography-video-recording',
+    'roosevelt-island-tram-new-york-city-filming-weekdays-only',
+    'brooklyn-bankruptcy-court-recording-photographing-prohibited',
+    'fashion-institute-of-technology-new-york-city-recording-approval',
+    'borough-of-manhattan-community-college-bmcc-new-york-city-filming-permits',
+    'port-authority-bus-terminal-new-york-city-extended-photography-filming',
+  ];
+  assert.strictEqual(ids.length, 25);
+  for (const id of ids) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.strictEqual(e.retrieved, '2026-12-29', id);
+    assert.ok(e.location.lat !== null && e.location.lng !== null, id + ' coordinates');
+    assert.ok(!/[—–]/.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' em dash');
+    assert.ok(!/crypto|token|web3|airdrop|fundraising/i.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' banned word');
+  }
+  assert.strictEqual(E.find((x) => x.id === 'london-biggin-hill-airport-drone-flight-restricted-zone').rules.drones, 'restricted');
+  assert.strictEqual(E.find((x) => x.id === 'san-francisco-permit-center-recording-policy-wearable-cameras').rules.camera_glasses, 'restricted');
+  assert.strictEqual(E.find((x) => x.id === 'brooklyn-bankruptcy-court-recording-photographing-prohibited').rules.recording, 'prohibited');
+  assert.ok(E.length >= 1182, 'total ' + E.length);
+});

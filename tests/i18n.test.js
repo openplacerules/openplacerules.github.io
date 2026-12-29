@@ -68,9 +68,9 @@ test('registry fields: source_quote and source.lang are optional and checked', (
   assert.ok(validateRegistryFields({ source: { lang: '' } }).length);
 });
 
-test('registry fields: every seed entry is valid, count stays 1,157, quotes are present', () => {
-  assert.strictEqual(seed.entries.length, 1157);
-  assert.strictEqual(seed.count, 1157);
+test('registry fields: every seed entry is valid, count stays 1,182, quotes are present', () => {
+  assert.strictEqual(seed.entries.length, 1182);
+  assert.strictEqual(seed.count, 1182);
   for (const e of seed.entries) assert.deepStrictEqual(validateRegistryFields(e), [], e.id);
   const quoted = seed.entries.filter((e) => e.source_quote);
   assert.ok(quoted.length >= 5, 'quoted entries: ' + quoted.length);

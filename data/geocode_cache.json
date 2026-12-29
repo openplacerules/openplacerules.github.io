@@ -4251,5 +4251,130 @@
   "lat": 40.71303,
   "lng": -74.00347,
   "osm_name": "David N. Dinkins Manhattan Municipal Building, 1, Centre Street, Lower Manhattan, Manhattan, New York County, New York, 10007, United States"
+ },
+ "Cow Palace, Daly City": {
+  "lat": 37.70618,
+  "lng": -122.42021,
+  "osm_name": "Cow Palace, Daly City, San Mateo County, California, United States"
+ },
+ "Saint Mary's College of California, Moraga": {
+  "lat": 37.84096,
+  "lng": -122.10946,
+  "osm_name": "Saint Mary's College of California, De La Salle Drive, Moraga, Contra Costa County, California, 94575, United States"
+ },
+ "San Francisco Permit Center": {
+  "lat": 37.77452,
+  "lng": -122.41799,
+  "osm_name": "San Francisco Permit Center, 49, South Van Ness Avenue, South of Market, Civic Center, Mission, San Francisco, California, 94103, United States"
+ },
+ "Salesforce Transit Center, San Francisco": {
+  "lat": 37.78912,
+  "lng": -122.39686,
+  "osm_name": "Salesforce Transit Center, 425, Mission Street, Rincon Hill, Financial District, San Francisco, California, 94105, United States"
+ },
+ "Marin County Civic Center": {
+  "lat": 37.99803,
+  "lng": -122.53066,
+  "osm_name": "Marin County Civic Center, 3501, Civic Center Drive, Cerro, San Rafael, Marin County, California, 94903, United States"
+ },
+ "College of San Mateo": {
+  "lat": 37.53504,
+  "lng": -122.33476,
+  "osm_name": "College of San Mateo, 1700, West Hillsdale Boulevard, San Mateo, San Mateo County, California, 94402, United States"
+ },
+ "San Francisco State University": {
+  "lat": 37.72452,
+  "lng": -122.48,
+  "osm_name": "San Francisco State University, 1600, Holloway Avenue, Parkmerced, San Francisco, California, 94132, United States"
+ },
+ "Livermore Municipal Airport": {
+  "lat": 37.69332,
+  "lng": -121.81875,
+  "osm_name": "Livermore Municipal Airport, West Jack London Boulevard, Livermore, Alameda County, California, 94551, United States"
+ },
+ "London Biggin Hill Airport": {
+  "lat": 51.3305,
+  "lng": 0.03236,
+  "osm_name": "London Biggin Hill Airport, Milking Lane, London Borough of Bromley, Greater London, England, TN16 3BH, United Kingdom"
+ },
+ "St Pancras International": {
+  "lat": 51.53221,
+  "lng": -0.12762,
+  "osm_name": "St Pancras International, Midland Road, Somers Town, London Borough of Camden, Greater London, England, N1C 4QP, United Kingdom"
+ },
+ "London Waterloo station": {
+  "lat": 51.50196,
+  "lng": -0.11319,
+  "osm_name": "London Waterloo Station, Baylis Road, South Bank, Waterloo, London Borough of Lambeth, Greater London, England, SE1 8SW, United Kingdom"
+ },
+ "London Victoria station": {
+  "lat": 51.49505,
+  "lng": -0.14485,
+  "osm_name": "Victoria Station, Bridge Place, Victoria, City of Westminster, Greater London, England, SW1V 1JU, United Kingdom"
+ },
+ "Fenchurch Street railway station": {
+  "lat": 51.51133,
+  "lng": -0.07742,
+  "osm_name": "London Fenchurch Street, Cooper's Row, Leadenhall Market, Aldgate, City of London, Greater London, England, EC3N 2AU, United Kingdom"
+ },
+ "Guildhall, London": {
+  "lat": 51.51591,
+  "lng": -0.09202,
+  "osm_name": "Guildhall, Gresham Street, St Paul's, City of London, Greater London, England, EC2V 7HH, United Kingdom"
+ },
+ "Tower Bridge, London": {
+  "lat": 51.50552,
+  "lng": -0.07537,
+  "osm_name": "Tower Bridge, East Smithfield, Tower Hill, Wapping, London Borough of Tower Hamlets, Greater London, England, SE1 2LY, United Kingdom"
+ },
+ "Mount Sinai Hospital, Manhattan": {
+  "lat": 40.78996,
+  "lng": -73.95323,
+  "osm_name": "The Mount Sinai Hospital, 1, Park Avenue, Manhattan Community Board 11, Manhattan, New York County, New York, 10129, United States"
+ },
+ "Maimonides Medical Center, Brooklyn": {
+  "lat": 40.63942,
+  "lng": -73.99811,
+  "osm_name": "Maimonides Medical Center, 4802, 10th Avenue, Brooklyn, Kings County, New York, 11219, United States"
+ },
+ "Roosevelt Island Tramway": {
+  "lat": 40.75922,
+  "lng": -73.9592,
+  "osm_name": "Roosevelt Island Tramway, East 61st Street, Manhattan Community Board 8, Manhattan, New York County, New York, 10155, United States"
+ },
+ "Fashion Institute of Technology, Manhattan": {
+  "lat": 40.74712,
+  "lng": -73.9946,
+  "osm_name": "Fashion Institute of Technology, 7th Avenue, Chelsea District, Manhattan Community Board 5, Manhattan, New York County, New York, 10001, United States"
+ },
+ "Port Authority Bus Terminal, Manhattan": {
+  "lat": 40.75686,
+  "lng": -73.99147,
+  "osm_name": "Port Authority Bus Terminal, 625, 8th Avenue, Garment District, Manhattan Community Board 4, Manhattan, New York County, New York, 10036, United States"
+ },
+ "Hall of Justice, Redwood City, California": {
+  "lat": 37.48812,
+  "lng": -122.23073,
+  "osm_name": "San Mateo County Hall of Justice and Records, 401, Marshall Street, Redwood City, San Mateo County, California, 94063, United States"
+ },
+ "University of East London, London": {
+  "lat": 51.50737,
+  "lng": 0.06566,
+  "osm_name": "University of East London, B165, Manor Park, London Borough of Newham, Greater London, England, E12 6SJ, United Kingdom"
+ },
+ "United Nations Headquarters, New York": {
+  "lat": 40.74963,
+  "lng": -73.96739,
+  "osm_name": "United Nations Headquarters, 405, FDR Drive, Beekman, Manhattan Community Board 6, Manhattan, New York County, New York, 10017, United States"
+ },
+ "Conrad Duberstein": {
+  "lat": 40.69556,
+  "lng": -73.98951,
+  "osm_name": "Conrad B. Duberstein United States Bankruptcy Courthouse, 301, Cadman Plaza East, Downtown Brooklyn, Brooklyn, Kings County, New York, 11201, United States"
+ },
+ "199 Chambers Street, New York": {
+  "lat": 40.71873,
+  "lng": -74.01194,
+  "osm_name": "199, Chambers Street, Tribeca, Manhattan Community Board 1, Manhattan, New York County, New York, 10007, United States"
  }
 }
