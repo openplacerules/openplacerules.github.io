@@ -430,7 +430,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-27",
+   "retrieved": "2026-12-29",
    "applies_at": "own_sites",
    "sites": [
     {
@@ -4573,7 +4573,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21",
+   "retrieved": "2026-12-29",
    "applies_at": "own_sites",
    "sites": []
   },
@@ -5078,7 +5078,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30",
+   "retrieved": "2026-12-29",
    "applies_at": "own_sites",
    "sites": [
     {
@@ -5268,7 +5268,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "taj-mahal",
@@ -16869,7 +16869,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21",
+   "retrieved": "2026-12-29",
    "wikidata": "Q869"
   },
   {
@@ -16913,7 +16913,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "don-mueang-international-airport-9-km-drone-zone",
@@ -16956,7 +16956,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "phuket-international-airport-9-km-drone-zone",
@@ -16999,7 +16999,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "chiang-mai-international-airport-9-km-drone-zone",
@@ -17042,7 +17042,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "krabi-international-airport-9-km-drone-zone",
@@ -17085,7 +17085,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "samui-airport-9-km-drone-zone",
@@ -17128,7 +17128,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "hat-yai-international-airport-9-km-drone-zone",
@@ -17171,7 +17171,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "u-tapao-international-airport-9-km-drone-zone",
@@ -17214,7 +17214,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "mae-fah-luangchiang-rai-international-airport-9-km-drone-zon",
@@ -17257,7 +17257,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "khon-kaen-airport-9-km-drone-zone",
@@ -17300,7 +17300,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "buri-ram-airport-9-km-drone-zone",
@@ -17343,7 +17343,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "lampang-airport-9-km-drone-zone",
@@ -17386,7 +17386,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "loei-airport-9-km-drone-zone",
@@ -17429,7 +17429,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "chumphon-airport-9-km-drone-zone",
@@ -17472,7 +17472,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "lop-buri-khok-kathiam-aerodrome-9-km-drone-zone",
@@ -17515,7 +17515,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "thai-national-parks-dnp",
@@ -20236,7 +20236,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "singapore-national-drone-rules",
@@ -20353,7 +20353,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21",
+   "retrieved": "2026-12-29",
    "wikidata": "Q334"
   },
   {
@@ -20397,7 +20397,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "seletar-airport-5-km-drone-zone",
@@ -20440,7 +20440,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "paya-lebar-air-base-5-km-drone-zone",
@@ -20483,7 +20483,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "tengah-air-base-5-km-drone-zone",
@@ -20526,7 +20526,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "sembawang-air-base-5-km-drone-zone",
@@ -20569,7 +20569,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "hong-kong-international-airport-restricted-flying-zone",
@@ -26732,7 +26732,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-21"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "brownsville-faa-security-tfr-5-3679",
@@ -73272,7 +73272,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22",
+   "retrieved": "2026-12-29",
    "applies_at": "own_sites",
    "sites": [
     {
@@ -73920,7 +73920,7 @@
     "lang": "en"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22",
+   "retrieved": "2026-12-29",
    "wikidata": "Q460889",
    "source_quote": {
     "text": "Está permitido realizar fotografías sin flash, sin trípode, sin palo selfie o cualquier otro elemento de estabilización de cámaras fotográficas en todas las sedes, salvo en los lugares en los que se indique lo contrario.",
@@ -73999,7 +73999,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22",
+   "retrieved": "2026-12-29",
    "applies_at": "own_sites",
    "sites": []
   },
@@ -74349,7 +74349,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22",
+   "retrieved": "2026-12-29",
    "applies_at": "own_sites",
    "sites": [
     {
@@ -74479,7 +74479,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "los-angeles-county-museum-of-art-lacma",
@@ -74586,9 +74586,13 @@
     {
      "zone": "security screening areas and other restricted areas",
      "recording": "prohibited"
+    },
+    {
+     "zone": "September 11, 2001 historical exhibition (except where otherwise posted), In Memoriam exhibition, Auditorium, Rebirth at Ground Zero and South Tower Gallery",
+     "recording": "prohibited"
     }
    ],
-   "summary": "Personal photography is permitted at the 9/11 Memorial. In the Museum, photography is permitted for private, noncommercial use in all locations unless otherwise posted; the use of a flash is prohibited in all Memorial Museum areas at all times. Professional photography (including commercial purposes and professional equipment) is not permitted unless authorised. Cameras and audio recording devices may not be used in security screening areas, other restricted areas, or internal offices. Tripods and professional camera or audio equipment are not permitted (authorised professional equipment is at Security Staff discretion).",
+   "summary": "Personal photography is permitted at the 9/11 Memorial. In the Museum, photography is permitted for private, noncommercial use in all locations unless otherwise posted; the use of a flash is prohibited in all Memorial Museum areas at all times. The Museum also lists areas where photography, videography and audio recording are prohibited: the security screening area at the Museum Pavilion entrance, the September 11, 2001 historical exhibition (except where otherwise posted), the In Memoriam exhibition, the Auditorium, Rebirth at Ground Zero and the South Tower Gallery. Professional photography (including commercial purposes and professional equipment) is not permitted unless authorised. Cameras and audio recording devices may not be used in security screening areas, other restricted areas, or internal offices. Tripods and professional camera or audio equipment are not permitted (authorised professional equipment is at Security Staff discretion).",
    "effective_or_reported_date": null,
    "status": "in_force",
    "effective_from": null,
@@ -74602,7 +74606,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22",
+   "retrieved": "2026-12-29",
    "wikidata": "Q1136137"
   },
   {
@@ -75250,7 +75254,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "m-museum-hong-kong",
@@ -75998,7 +76002,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "changdeokgung",
@@ -76035,7 +76039,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22",
+   "retrieved": "2026-12-29",
    "wikidata": "Q477157"
   },
   {
@@ -76073,7 +76077,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22",
+   "retrieved": "2026-12-29",
    "wikidata": "Q482852"
   },
   {
@@ -76111,7 +76115,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22",
+   "retrieved": "2026-12-29",
    "wikidata": "Q482631"
   },
   {
@@ -76149,7 +76153,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "joseon-royal-tombs",
@@ -76186,7 +76190,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-22",
+   "retrieved": "2026-12-29",
    "applies_at": "own_sites",
    "sites": []
   },
@@ -76631,7 +76635,7 @@
     "lang": "nl"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23",
+   "retrieved": "2026-12-29",
    "applies_at": "own_sites",
    "sites": [],
    "source_quote": {
@@ -76673,7 +76677,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "de-noorderlingen",
@@ -76709,7 +76713,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "domies-toen",
@@ -76745,7 +76749,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "em2-groningen",
@@ -76781,7 +76785,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "eurosonic-noorderslag-esns",
@@ -76817,7 +76821,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "festival-hongerige-wolf",
@@ -76853,7 +76857,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "forum-groningen",
@@ -76889,7 +76893,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23",
+   "retrieved": "2026-12-29",
    "wikidata": "Q3076424"
   },
   {
@@ -76926,7 +76930,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "groninger-archieven",
@@ -76962,7 +76966,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23",
+   "retrieved": "2026-12-29",
    "wikidata": "Q2190733"
   },
   {
@@ -76999,7 +77003,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23",
+   "retrieved": "2026-12-29",
    "wikidata": "Q1542668"
   },
   {
@@ -77036,7 +77040,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "jonge-harten-festival",
@@ -77072,7 +77076,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "kamermuziek-festival-groningen",
@@ -77108,7 +77112,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "museum-aan-de-a",
@@ -77144,7 +77148,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23",
+   "retrieved": "2026-12-29",
    "wikidata": "Q121900753"
   },
   {
@@ -77181,7 +77185,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23",
+   "retrieved": "2026-12-29",
    "wikidata": "Q110978413"
   },
   {
@@ -77218,7 +77222,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23",
+   "retrieved": "2026-12-29",
    "wikidata": "Q23437720"
   },
   {
@@ -77255,7 +77259,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "noorderlicht",
@@ -77327,7 +77331,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "noordstaat",
@@ -77363,7 +77367,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "np3",
@@ -77399,7 +77403,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "sign-groningen",
@@ -77435,7 +77439,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "simplon",
@@ -77471,7 +77475,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23",
+   "retrieved": "2026-12-29",
    "wikidata": "Q2795688"
   },
   {
@@ -77508,7 +77512,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "landgoed-fraeylemaborg",
@@ -77544,7 +77548,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23",
+   "retrieved": "2026-12-29",
    "wikidata": "Q110414392"
   },
   {
@@ -77581,7 +77585,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "theater-de-steeg",
@@ -77617,7 +77621,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "tumult-groningen",
@@ -77653,7 +77657,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "vera-groningen",
@@ -77689,7 +77693,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "zummerbuhne",
@@ -77725,7 +77729,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-23"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "musis-stadstheater-arnhem",
@@ -82608,7 +82612,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-25",
+   "retrieved": "2026-12-29",
    "wikidata": "Q331613"
   },
   {
@@ -83932,7 +83936,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26",
+   "retrieved": "2026-12-29",
    "applies_at": "own_sites",
    "sites": [],
    "wikidata": "Q1808012"
@@ -84257,7 +84261,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "elbphilharmonie",
@@ -84814,7 +84818,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-26",
+   "retrieved": "2026-12-29",
    "wikidata": "Q180901"
   },
   {
@@ -98623,7 +98627,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-29",
+   "retrieved": "2026-12-29",
    "wikidata": "Q252"
   },
   {
@@ -100308,7 +100312,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "cn-tower-toronto",
@@ -100723,7 +100727,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "uk-parliament-westminster-estate-visitor-security",
@@ -100920,7 +100924,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "times-square-new-year-s-eve-2027-viewing-areas",
@@ -100956,7 +100960,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "sydney-nye-2026-mrs-macquaries-point",
@@ -100992,7 +100996,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "sydney-nye-2026-sydney-opera-house",
@@ -101028,7 +101032,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "sydney-nye-2026-east-circular-quay",
@@ -101064,7 +101068,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "sydney-nye-2026-west-circular-quay",
@@ -101100,7 +101104,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "sydney-nye-2026-barangaroo",
@@ -101136,7 +101140,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "sydney-nye-2026-darling-harbour",
@@ -101172,7 +101176,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "sydney-nye-2026-observatory-hill",
@@ -101208,7 +101212,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "sydney-nye-2026-dawes-point-tar-ra-park-the-rocks",
@@ -101244,7 +101248,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "sydney-nye-2026-bradleys-head",
@@ -101280,7 +101284,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "sydney-nye-2026-taronga-zoo",
@@ -101302,7 +101306,7 @@
     "drones": "prohibited"
    },
    "zones": [],
-   "summary": "The official Sydney New Year's Eve site, produced by the City of Sydney, lists Taronga Zoo (Bradleys Head Road, Mosman) as a New Year's Eve 2026 fireworks vantage point managed by Taronga Zoo. Its restrictions for the night are: No glass, No camping, No drones, No sunshades, No pets, No busking, No BYO alcohol. Hours on the night: 6pm – 12:30am. Admission: Tickets are required. $125 - $1000 Various ticket options available from Thursday 10 September at 12pm. The page does not state recording or camera-glasses rules. CASA's recreational drone rules separately bar flying at night, over people and in populous areas such as events.",
+   "summary": "The official Sydney New Year's Eve site, produced by the City of Sydney, lists Taronga Zoo (Bradleys Head Road, Mosman) as a New Year's Eve 2026 fireworks vantage point managed by Taronga Zoo. Its restrictions for the night are: No glass, No camping, No drones, No sunshades, No pets, No busking, No BYO alcohol. Hours on the night: 6pm – 12:30am. Admission: Tickets are required. All tickets have been sold. Visit Taronga Zoo. $125 - $1000 Various ticket options available from Thursday 10 September at 12pm. The page does not state recording or camera-glasses rules. CASA's recreational drone rules separately bar flying at night, over people and in populous areas such as events.",
    "effective_or_reported_date": "2026-12-06",
    "status": "starts_soon",
    "effective_from": "2026-12-31",
@@ -101316,7 +101320,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "sydney-nye-2026-luna-park",
@@ -101352,7 +101356,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "sydney-nye-2026-cockatoo-island",
@@ -101388,7 +101392,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "sydney-nye-2026-north-head",
@@ -101424,7 +101428,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "sydney-nye-2026-blues-point-reserve",
@@ -101460,7 +101464,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "sydney-nye-2026-cremorne-point",
@@ -101496,7 +101500,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "united-kingdom-drone-and-model-aircraft-code-caa",
@@ -115315,7 +115319,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "ces-2027-at-the-venetian-expo-show-rules",
@@ -115352,7 +115356,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "veltins-arena-gelsenkirchen",
@@ -116369,7 +116373,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06",
+   "retrieved": "2026-12-29",
    "applies_at": "own_sites",
    "sites": []
   },
@@ -116559,7 +116563,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06",
+   "retrieved": "2026-12-29",
    "applies_at": "own_sites",
    "sites": []
   },
@@ -116707,7 +116711,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-06",
+   "retrieved": "2026-12-29",
    "wikidata": "Q6841862"
   },
   {
@@ -124674,7 +124678,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07",
+   "retrieved": "2026-12-29",
    "applies_at": "own_sites",
    "sites": []
   },
@@ -124982,7 +124986,7 @@
     "lang": "nl"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07",
+   "retrieved": "2026-12-29",
    "applies_at": "own_sites",
    "sites": [],
    "source_quote": {
@@ -125024,7 +125028,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07",
+   "retrieved": "2026-12-29",
    "wikidata": "Q35100345"
   },
   {
@@ -125061,7 +125065,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07",
+   "retrieved": "2026-12-29",
    "wikidata": "Q38241506"
   },
   {
@@ -125098,7 +125102,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "grote-kerk-wageningen",
@@ -125134,7 +125138,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "movie-w-wageningen",
@@ -125170,7 +125174,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "loburg-wageningen",
@@ -125206,7 +125210,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "belmonte-arboretum-wageningen",
@@ -125242,7 +125246,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07",
+   "retrieved": "2026-12-29",
    "wikidata": "Q2332962"
   },
   {
@@ -125279,7 +125283,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07",
+   "retrieved": "2026-12-29",
    "wikidata": "Q21004657"
   },
   {
@@ -125316,7 +125320,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "atlantic-international-film-festival-recording-device-policy",
@@ -125735,7 +125739,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "kunsthaus-zurich",
@@ -125881,7 +125885,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "ces-2027-at-mandalay-bay-media-days-show-rules",
@@ -125918,7 +125922,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "ces-2027-at-the-venetian-exhibit-suites-show-rules",
@@ -125954,7 +125958,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "ces-2027-at-the-fontainebleau-las-vegas-show-rules",
@@ -125990,7 +125994,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "ces-2027-at-wynn-and-encore-hospitality-suites",
@@ -126474,7 +126478,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "tweede-kamer-house-rules",
@@ -126911,7 +126915,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07",
+   "retrieved": "2026-12-29",
    "wikidata": "Q1122261"
   },
   {
@@ -127100,7 +127104,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "nrf-2027-retails-big-show-javits-rules",
@@ -127136,7 +127140,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-07"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "kensington-palace-photography-and-filming",
@@ -127845,7 +127849,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-08"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "worldgaming-ice-igb-affiliate-barcelona-2027",
@@ -127881,7 +127885,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-08"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "ces-2027-at-vdara-hospitality-suites",
@@ -127953,7 +127957,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-10",
+   "retrieved": "2026-12-29",
    "applies_at": "own_sites",
    "sites": []
   },
@@ -137598,7 +137602,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-11"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "hong-kong-heritage-museum",
@@ -137962,7 +137966,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-11",
+   "retrieved": "2026-12-29",
    "wikidata": "Q8691"
   },
   {
@@ -138447,7 +138451,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-12",
+   "retrieved": "2026-12-29",
    "wikidata": "Q7725501"
   },
   {
@@ -140943,7 +140947,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-19"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "taichung-2027-new-years-eve-party-central-park-drone-prohibition",
@@ -141006,7 +141010,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-19"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "taichung-2027-new-years-day-flag-raising-drone-prohibition",
@@ -141069,7 +141073,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-19"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "miaoli-county-2027-new-years-day-flag-raising-drone-prohibition",
@@ -141144,7 +141148,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-19"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "new-taipei-christmasland-2026-drone-prohibition",
@@ -141211,7 +141215,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-19"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "new-taipei-2027-1314-cross-river-fireworks-drone-control-zone",
@@ -141282,7 +141286,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-19"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "hoboken-delivery-robot-pilot-personal-delivery-devices",
@@ -141418,7 +141422,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-19",
+   "retrieved": "2026-12-29",
    "applies_at": "own_sites",
    "sites": []
   },
@@ -141457,7 +141461,7 @@
     "lang": "en"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-19",
+   "retrieved": "2026-12-29",
    "source_quote": {
     "text": "Het gebruik van camerabrillen en vergelijkbare draagbare apparaten waarmee ongemerkt beeld- of geluidsopnames kunnen worden gemaakt, is op de campus van de Radboud Universiteit al verboden op grond van bestaande regels.",
     "lang": "nl",
@@ -147504,7 +147508,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-19"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "glenstone-museum-potomac-photography-policy",
@@ -147542,7 +147546,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-19"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "san-francisco-international-airport-sfo-filming-policy",
@@ -147578,7 +147582,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-20"
+   "retrieved": "2026-12-29"
   },
   {
    "id": "oakland-international-airport-oak-filming-requirements",
@@ -147909,7 +147913,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-20",
+   "retrieved": "2026-12-29",
    "applies_at": "own_sites",
    "sites": []
   },
@@ -148061,7 +148065,7 @@
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-20",
+   "retrieved": "2026-12-29",
    "applies_at": "own_sites",
    "sites": []
   },
