@@ -46,7 +46,7 @@ https://<该场所自己的域名>/.well-known/place-rules.json
 
 ### 3.1 `ai_agents`（可选、自我声明）
 
-`ai_agents` 说明代表某人行事的软件智能体（例如购物或预订智能体）是否可以通过该场所的网站或在其门口与该场所打交道。它是可选的、自我声明的：场所只有在其自身公布的政策如此规定时，才会在自己的 `/.well-known/place-rules.json` 中填写它，并将该政策链接为来源。它绝不会被推断；登记册只能根据场所自身公开的政策记录 `ai_agents`，绝不得根据门口的报告或传闻记录它。与每项活动一样，它取值为 `allowed`（允许）、`restricted`（有限制）或 `prohibited`（禁止）；如果缺失，答案为未说明（unspecified），绝不是允许。例如：一家自身政策页面称自动化购物智能体可以浏览、但不得下单的商店，可以公布 `"rules": { "ai_agents": "restricted" }`，并附 `"conditions": "智能体可以浏览；订单需要由人确认。"`
+`ai_agents` 说明代表某人行事的软件智能体（例如购物或预订智能体）是否可以通过该场所的网站或在其门口与该场所打交道。它是可选的、自我声明的：场所可以直接在自己的 `/.well-known/place-rules.json` 中填写它；或者，只有当场所自身公布的政策写明了该项规则时，登记册才会记录它，并将该政策链接为来源。它绝不会被推断；登记册只能根据场所自身公开的政策记录 `ai_agents`，绝不得根据门口的报告或传闻记录它。与每项活动一样，它取值为 `allowed`（允许）、`restricted`（有限制）或 `prohibited`（禁止）；如果缺失，答案为未说明（unspecified），绝不是允许。例如：一家自身政策页面称自动化购物智能体可以浏览、但不得下单的商店，可以公布 `"rules": { "ai_agents": "restricted" }`，并附 `"conditions": "智能体可以浏览；订单需要由人确认。"`
 
 ## 4. 取值
 
@@ -107,7 +107,7 @@ https://<该场所自己的域名>/.well-known/place-rules.json
      该文件可以只包含此属性。如果它也是一个有效的 `place-rules/0.1` 文档，则仅当它恰好证明其中一条条目时，这些规则才替换该条目的报告规则。
    * `_openplacerules.<domain>` 或 `<domain>` 处的一条 DNS TXT 记录，值为
      `openplacerules-verify=<id>:<token>`。DNS 仅验证条目；规则保持为报告的规则。
-3. **域名规则。** 域名必须是该条目官方来源（或官方网站）的主机，或该主机到其可注册域名的父域。例如：来源为 `visit.museum.org.uk` 时，允许 `visit.museum.org.uk` 或 `museum.org.uk`，绝不允许 `org.uk`、`other.museum.org.uk`、`museum-org.uk`、`museum.org.uk.example.com`。Punycode（`xn--`）仅精确匹配。公共后缀、共享平台（云存储、社交网络、文档主机）和二级来源一律不允许。
+3. **域名规则。** 域名必须是该条目官方来源（或官方网站）的主机，或该主机到其可注册域名的父域。例如：来源为 `visit.museum.org.uk` 时，允许 `visit.museum.org.uk` 或 `museum.org.uk`，绝不允许 `org.uk`、`museurn.org.uk`、`other.museum.org.uk`、`museum-org.uk`、`museum.org.uk.example.com`。Punycode（`xn--`）仅精确匹配。公共后缀、共享平台（云存储、社交网络、文档主机）和二级来源一律不允许。
 4. **检查。** `.github/workflows/verify-owner.yml` 每日运行，也可按需运行（issue 表单或手动运行）。它通过 HTTPS 获取文件（重定向必须保持在该域名上，最大 64 KB），并通过 DNS-over-HTTPS 查找 TXT 记录。成功时，它将 `data/owner/<domain>.json`（kind `entry-verification`，含 `verified_at`）提交。不会存储电子邮件、姓名或用户名。
 5. **重新验证。** 每日运行会重新检查每个已验证条目。连续两次确切未找到（不是超时或服务器错误）后，该条目会被降级：它再次显示为“报告的、未经所有者验证的”，并附有说明证明何时以及为何失效的注释。
 
