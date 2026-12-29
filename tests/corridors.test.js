@@ -34,6 +34,27 @@ test('categories follow the corridor brief', () => {
   assert.strictEqual(C.categoryOf(byId('san-jose-sidewalks')), 'delivery_robots_sidewalks');
 });
 
+test('delivery robot coverage excludes unrelated sidewalk and road vehicle rules', () => {
+  const ids = [
+    'transport-for-london-tfl-e-scooters-powered-transporters-pavements-sidewalks',
+    'lambeth-london-rental-e-scooters-pavement-riding-offence-sidewalks',
+    'city-of-london-rental-e-scooters-illegal-on-pavement-sidewalks',
+    'richmond-upon-thames-london-rental-e-scooters-not-on-pavements-sidewalks',
+    'new-york-city-sidewalks-bicycle-and-e-bike-riding-not-permitted-nyc-dot',
+    'new-york-city-sidewalks-e-scooter-riders-may-not-ride-on-sidewalk',
+    'new-york-city-autonomous-vehicle-testing-permit-program-nyc-dot',
+  ];
+  const cov = C.coverage(published.entries);
+  for (const id of ids) {
+    assert.ok(byId(id), id);
+    assert.strictEqual(C.categoryOf(byId(id)), 'sidewalks_micromobility', id);
+    assert.ok(cov.some((r) => r.categories.sidewalks_micromobility.entries.includes(id)), id + ' remains in a city pack');
+  }
+  for (const id of ['san-francisco-public-sidewalks', 'san-jose-sidewalks', 'fremont-ca-doordash-robot-encroachment-permit', 'concord-ca-delivery-robot-encroachment-permits', 'foster-city-autonomous-delivery-robots-pilot']) {
+    assert.strictEqual(C.categoryOf(byId(id)), 'delivery_robots_sidewalks', id);
+  }
+});
+
 test('coverage counts add up and gaps are categories under the threshold', () => {
   for (const r of C.coverage(published.entries)) {
     const sum = C.CATEGORY_KEYS.reduce((n, k) => n + r.categories[k].count, 0);
