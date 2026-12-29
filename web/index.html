@@ -192,9 +192,10 @@ function badges(e){const st=PlaceRulesCore.lifecycle(e,TODAY);let b='';if(PlaceR
 function displayVal(v){const b=String(v||'').trim().split(/\s/)[0];return {allowed:'source: permitted',restricted:'source: restricted',prohibited:'source: not permitted'}[b]||v}
 function sourceStates(k,v){const label=k==='recording'?'photography':(LABEL[k]||k);const raw=String(v||'').trim();const m=raw.match(/^(allowed|restricted|prohibited)\b(.*)$/i);if(!m)return 'Source states: '+raw;const be=/^(smart glasses|robots|drones|AI agents)$/.test(label)?'are':'is';const head={allowed:'Source states '+label+' '+be+' permitted',restricted:'Source states '+label+' '+be+' restricted',prohibited:'Source states '+label+' '+be+' not permitted'}[m[1].toLowerCase()];const rest=m[2].trim();return rest?head+' '+rest:head}
 function pills(r){return Object.entries(r).map(([k,v])=>`<span class="pill ${String(v).split(/\s/)[0]}">${LABEL[k]}: ${displayVal(v)}</span>`).join('')}
+function popupCheck(e){if(window.OpenPlaceRulesQuickCheck)return OpenPlaceRulesQuickCheck.html(e,false,false);var q=String.fromCharCode(34);return '<span hidden data-opr-entry='+q+esc(e.id)+q+'></span>';}
 function popup(e){return `<b>${esc(e.name)}</b>${badges(e)}<br>${pills(e.rules)}<br>${esc(e.summary)}`+
  (e.zones.length?`<br><i>Zones:</i> ${e.zones.map(z=>esc(z.zone)+' → '+esc(Object.entries(z).filter(([k])=>k!=='zone').map(([k,v])=>sourceStates(k,v)).join('; '))).join('; ')}`:'')+
- `<span hidden data-opr-entry="${esc(e.id)}"></span><br><small>${esc(e.effective_or_reported_date||'')} · ${esc(e.status)} · <a href="${esc(e.source.url)}" target="_blank" rel="noopener">source (${esc(e.source.publisher)})</a> · ${esc(e.verification)}</small>`}
+ `${popupCheck(e)}<br><small>${esc(e.effective_or_reported_date||'')} · ${esc(e.status)} · <a href="${esc(e.source.url)}" target="_blank" rel="noopener">source (${esc(e.source.publisher)})</a> · ${esc(e.verification)}</small>`}
 function render(){
  const q=document.getElementById('q').value, act=document.getElementById('act').value, val=document.getElementById('val').value;
  document.getElementById('actLbl').textContent=act?LABEL[act].toLowerCase():'record';

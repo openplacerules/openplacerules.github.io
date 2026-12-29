@@ -65,6 +65,7 @@
     '.opr-check.opr-check-full a.opr-check-yes:hover{background:#0054b3;border-color:#0054b3}' +
     '.opr-check .opr-check-note{font-size:12.5px;color:#6e6e73}' +
     '@media(max-width:480px){.opr-check a.opr-check-btn{min-height:40px}.opr-check.opr-check-full{padding:16px}.opr-check.opr-check-full .opr-check-actions{display:grid;grid-template-columns:1fr 1fr}.opr-check.opr-check-full a.opr-check-btn{padding:8px 6px;text-align:center}}' +
+    '@media(max-width:800px){.leaflet-popup-content:has(.opr-check){max-height:320px;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain}}' +
     '@media print{.opr-check{display:none!important}}';
 
   var api = { issueUrl: issueUrl, html: html, css: css };
