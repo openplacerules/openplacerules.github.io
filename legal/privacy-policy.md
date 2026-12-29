@@ -15,6 +15,7 @@ This policy explains what personal data OpenPlaceRules (the website, map, API an
 | **Report a place** form | Place details, rule summary and source URL (not personal data, unless you include some); **your email (optional)**, used only for moderator questions. | email optional |
 | Emails you send us | Your email address and message. | — |
 | GitHub issues you open (claims, reports, corrections) | Your GitHub username and the text of the issue, held on GitHub under GitHub's terms. | — |
+| Public contributions recognized on the contributor leaderboard | Your public GitHub username (or a name already credited publicly), points and links to public contributions. | You can ask to be removed |
 
 Please **do not include other people's personal data** (names, photos, contact details of staff or visitors) in reports.
 
@@ -24,6 +25,7 @@ The rules a place publishes in its own `/.well-known/place-rules.json` (includin
 
 - Verify domain ownership and show owner-verified rules — to provide the service you requested (contract / PDPA s.24(3)).
 - Contact you about your claim or report — our legitimate interest in accurate data (PDPA s.24(5); GDPR Art. 6(1)(f)); you can leave the email blank.
+- Recognize people who help improve the registry on the public contributor leaderboard: legitimate interest; you can object and ask to be removed.
 - Keep the service secure and prevent abuse — legitimate interest.
 - Comply with law — legal obligation.
 
@@ -39,6 +41,7 @@ Your **email is never published**. A claimed domain and the owner's published fi
 
 ## 4. How long we keep it
 
+- Contributor leaderboard: until you ask to be removed. Previous versions remain in the repository's public Git history.
 - Claim and report emails: up to **24 months** after the claim or report is closed, then deleted.
 - Verification records (domain, token, result, time): kept while the entry is owner-verified, plus 24 months as history.
 - Server logs at the host: per the host's retention, normally no more than 30 days.

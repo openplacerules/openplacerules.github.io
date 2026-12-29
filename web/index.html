@@ -194,7 +194,7 @@ function sourceStates(k,v){const label=k==='recording'?'photography':(LABEL[k]||
 function pills(r){return Object.entries(r).map(([k,v])=>`<span class="pill ${String(v).split(/\s/)[0]}">${LABEL[k]}: ${displayVal(v)}</span>`).join('')}
 function popup(e){return `<b>${esc(e.name)}</b>${badges(e)}<br>${pills(e.rules)}<br>${esc(e.summary)}`+
  (e.zones.length?`<br><i>Zones:</i> ${e.zones.map(z=>esc(z.zone)+' → '+esc(Object.entries(z).filter(([k])=>k!=='zone').map(([k,v])=>sourceStates(k,v)).join('; '))).join('; ')}`:'')+
- `<br><small>${esc(e.effective_or_reported_date||'')} · ${esc(e.status)} · <a href="${esc(e.source.url)}" target="_blank" rel="noopener">source (${esc(e.source.publisher)})</a> · ${esc(e.verification)}</small>`}
+ `<span hidden data-opr-entry="${esc(e.id)}"></span><br><small>${esc(e.effective_or_reported_date||'')} · ${esc(e.status)} · <a href="${esc(e.source.url)}" target="_blank" rel="noopener">source (${esc(e.source.publisher)})</a> · ${esc(e.verification)}</small>`}
 function render(){
  const q=document.getElementById('q').value, act=document.getElementById('act').value, val=document.getElementById('val').value;
  document.getElementById('actLbl').textContent=act?LABEL[act].toLowerCase():'record';

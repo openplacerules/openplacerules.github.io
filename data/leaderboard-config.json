@@ -1,0 +1,17 @@
+{
+  "maintainers": [
+    "openplacerules"
+  ],
+  "hidden": [],
+  "historicalIdeas": [
+    {
+      "key": "wikidata-matt-whilden",
+      "name": "Matt Whilden",
+      "title": "Suggested linking places to Wikidata",
+      "date": "2026-12-14",
+      "file": "README.md",
+      "verify": "Suggested by Matt Whilden",
+      "source": "https://github.com/openplacerules/openplacerules.github.io/commit/15a4cf849af4ee112cf426c9dc5fae9de2198751"
+    }
+  ]
+}

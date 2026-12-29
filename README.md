@@ -199,6 +199,7 @@ Community conversation is in [GitHub Discussions](https://github.com/openplaceru
 - Venues can [claim their place](https://openplacerules.org/claim.html).
 - Please follow the [Code of Conduct](CODE_OF_CONDUCT.md). See [CONTRIBUTING.md](CONTRIBUTING.md) for the full process.
 - Contributors are listed on the [credits page](https://openplacerules.org/credits/) only if they opt in.
+- The [contributor leaderboard](https://openplacerules.org/leaderboard/) recognizes public GitHub contributions. Email hello@openplacerules.org to be removed from it.
 
 ## Static API and validator
 * `/api/v1/` is a read-only JSON API written at build time by `lib/api_v1.js`: `index.json`, `places.json`, `places/<id>.json`, `countries.json`, `countries/<cc>.json`, `near/index.json` and 1° tiles `near/<floor(lat)>/<floor(lng)>.json`. It is described by the hand-written OpenAPI 3.1 file `web/api/v1/openapi.json` (served at `/api/v1/openapi.json`). Guide and examples: [openplacerules.org/developers/](https://openplacerules.org/developers/). `/api/stats.json` and `/data/*` stay as they were.

@@ -1,0 +1,52 @@
+{
+  "newRule": {
+    "points": 25,
+    "label": "New rule with a source",
+    "description": "Each new place rule with a public source, merged into the registry or added by a maintainer from your issue."
+  },
+  "correction": {
+    "points": 10,
+    "label": "Correction to an existing rule",
+    "description": "Each existing rule you meaningfully correct in a merged pull request."
+  },
+  "changed": {
+    "points": 10,
+    "label": "Verified change report",
+    "description": "A \"Something changed\" report that a maintainer verifies and that leads to a fix."
+  },
+  "translation": {
+    "points": 20,
+    "label": "Translation",
+    "description": "Each merged translation pull request."
+  },
+  "code": {
+    "points": 15,
+    "label": "Code, sample or integration",
+    "description": "Each merged pull request that adds or improves code, samples or integrations."
+  },
+  "idea": {
+    "points": 10,
+    "label": "Adopted idea",
+    "description": "An idea that a maintainer accepts and the project adopts."
+  },
+  "docs": {
+    "points": 5,
+    "label": "Documentation",
+    "description": "Each merged documentation pull request with more than 10 changed lines."
+  },
+  "smallDocs": {
+    "points": 3,
+    "label": "Small documentation fix",
+    "description": "Each merged documentation pull request with 10 or fewer changed lines."
+  },
+  "review": {
+    "points": 5,
+    "label": "Review",
+    "description": "A review of someone else's pull request, once per pull request when it is merged, or a review a maintainer accepts."
+  },
+  "confirmation": {
+    "points": 1,
+    "label": "Accepted confirmation",
+    "description": "A \"Yes, still right\" check that a maintainer marks as accepted. Up to 3 per person per day."
+  }
+}

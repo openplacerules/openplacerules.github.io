@@ -1,0 +1,31 @@
+name: label-checks
+# Applies the check type when GitHub does not apply labels for outside contributors.
+# This workflow never marks a check as accepted or fixed.
+on:
+  issues:
+    types: [opened]
+permissions:
+  issues: write
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Label the check
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        uses: actions/github-script@60a0d83039c74a4aee543508d2ffcb1c3799cdea # v7.0.1
+        with:
+          script: |
+            const issue = context.payload.issue;
+            const body = issue.body || '';
+            const first = body.replace(/\r\n/g, '\n').split('\n')[0].trim();
+            const match = /^Check: (confirmed|changed)$/.exec(first);
+            if (!match || !/^Entry id: [a-z0-9][a-z0-9-]*\s*$/im.test(body.replace(/\r/g, ''))) return;
+            const label = 'check:' + match[1];
+            await github.rest.issues.addLabels({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: issue.number,
+              labels: [label]
+            });

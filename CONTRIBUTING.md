@@ -49,9 +49,27 @@ Maintainers: merge claim PRs after a quick look (especially when the comment ask
 
 Venue staff who need help with a claim can also ask in the **General** Discussions category.
 
+## Quick checks and the contributor leaderboard
+
+Use **Still right?** on a place page or beside a place in a list. Choose **Yes, still right** or **Something changed**, then submit the prefilled GitHub issue.
+
+For maintainers:
+
+- Add **check:accepted** to a correct confirmation. Each person gets up to 3 confirmation points per UTC day, and at most one confirmation per place every 30 days.
+- Add **check:fixed** to a change report after verifying it and fixing the entry.
+- Add **contribution:new-rule** to a sourced report issue after adding its new rule to the registry.
+- Add **contribution:idea** to an issue or discussion whose idea was adopted, or **review:accepted** to recognize a review.
+- To recognize an idea or review in a comment, post a separate comment containing only **/credit @username idea** or **/credit @username review**.
+- Add **contribution:ignored** to exclude an item from the leaderboard.
+- To hide someone who asks to be removed, add their GitHub username or name to **hidden** in **data/leaderboard-config.json**.
+
+Rebuild locally with **node scripts/build-leaderboard.mjs** (requires the GitHub CLI). A daily workflow also rebuilds and publishes it.
+
 ## Credits
 
-People who contribute are listed on the [credits page](https://openplacerules.org/credits/) only if they opt in. See [`CREDITS.md`](CREDITS.md). We will not add a name, handle or link without that request.
+People who contribute are listed on the [credits page](https://openplacerules.org/credits/) only if they opt in. See [`CREDITS.md`](CREDITS.md). We will not add a name, handle or link to that credits page without that request.
+
+The separate [contributor leaderboard](https://openplacerules.org/leaderboard/) recognizes contributions from public GitHub activity and earlier suggestions already credited in this repository. It shows public names or GitHub handles and links to the contributions. Email hello@openplacerules.org to be removed from the leaderboard.
 
 ## Tests and local development
 

@@ -1,0 +1,56 @@
+name: leaderboard
+on:
+  schedule:
+    - cron: '17 3 * * *' # daily, 03:17 UTC
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: leaderboard
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      issues: read
+      pull-requests: read
+      discussions: read
+      actions: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 24
+      - name: Rebuild the contributor leaderboard
+        run: node scripts/build-leaderboard.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Save and publish changes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/leaderboard.json
+          if git diff --cached --quiet; then
+            echo 'No leaderboard changes.'
+            exit 0
+          fi
+          git commit -m 'Update the contributor leaderboard'
+          pushed=0
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              pushed=1
+              break
+            fi
+            git rebase --abort || true
+            sleep 3
+          done
+          if [ "$pushed" != 1 ]; then
+            echo 'Could not push the leaderboard.' >&2
+            exit 1
+          fi
+          # Pushes made with the workflow credentials do not start push workflows.
+          gh workflow run pages.yml --ref main
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

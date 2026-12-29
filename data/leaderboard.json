@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-29T10:28:10.926Z",
+  "repository": "https://github.com/openplacerules/openplacerules.github.io",
+  "leaderboard": [
+    {
+      "name": "yinoni",
+      "login": "yinoni",
+      "url": "https://github.com/yinoni",
+      "role": "community",
+      "points": 15,
+      "contributions": [
+        {
+          "type": "code",
+          "label": "Code, sample or integration",
+          "title": "Verilays drone-route sample: check the flown track after the flight",
+          "url": "https://github.com/openplacerules/openplacerules.github.io/pull/41",
+          "date": "2026-12-16",
+          "points": 15
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "name": "Matt Whilden",
+      "login": null,
+      "url": null,
+      "role": "community",
+      "points": 10,
+      "contributions": [
+        {
+          "type": "idea",
+          "label": "Adopted idea",
+          "title": "Suggested linking places to Wikidata",
+          "url": "https://github.com/openplacerules/openplacerules.github.io/commit/15a4cf849af4ee112cf426c9dc5fae9de2198751",
+          "date": "2026-12-14",
+          "points": 10
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "name": "flaviomartil",
+      "login": "flaviomartil",
+      "url": "https://github.com/flaviomartil",
+      "role": "community",
+      "points": 3,
+      "contributions": [
+        {
+          "type": "smallDocs",
+          "label": "Small documentation fix",
+          "title": "Spec fixtures pack: overlap, unknown activity, expired file, malformed",
+          "url": "https://github.com/openplacerules/openplacerules.github.io/pull/29",
+          "date": "2026-12-13",
+          "points": 3
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "name": "wilsonccccc",
+      "login": "wilsonccccc",
+      "url": "https://github.com/wilsonccccc",
+      "role": "community",
+      "points": 3,
+      "contributions": [
+        {
+          "type": "smallDocs",
+          "label": "Small documentation fix",
+          "title": "docs: add TensorBlock MCP Index badge",
+          "url": "https://github.com/openplacerules/openplacerules.github.io/pull/52",
+          "date": "2026-12-24",
+          "points": 3
+        }
+      ],
+      "rank": 3
+    }
+  ],
+  "team": [
+    {
+      "name": "openplacerules",
+      "login": "openplacerules",
+      "url": "https://github.com/openplacerules",
+      "role": "maintainer",
+      "points": 0,
+      "contributions": []
+    }
+  ],
+  "pending": [
+    {
+      "name": "Mr-Neutr0n",
+      "url": "https://github.com/Mr-Neutr0n",
+      "title": "fix: translate the spec into Japanese (needs native review)",
+      "contributionUrl": "https://github.com/openplacerules/openplacerules.github.io/pull/54",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "zhangxilun383566-boop",
+      "url": "https://github.com/zhangxilun383566-boop",
+      "title": "docs(i18n): add Simplified Chinese SPEC translation",
+      "contributionUrl": "https://github.com/openplacerules/openplacerules.github.io/pull/71",
+      "date": "2026-12-29"
+    }
+  ],
+  "rules": {
+    "newRule": {
+      "points": 25,
+      "label": "New rule with a source",
+      "description": "Each new place rule with a public source, merged into the registry or added by a maintainer from your issue."
+    },
+    "correction": {
+      "points": 10,
+      "label": "Correction to an existing rule",
+      "description": "Each existing rule you meaningfully correct in a merged pull request."
+    },
+    "changed": {
+      "points": 10,
+      "label": "Verified change report",
+      "description": "A \"Something changed\" report that a maintainer verifies and that leads to a fix."
+    },
+    "translation": {
+      "points": 20,
+      "label": "Translation",
+      "description": "Each merged translation pull request."
+    },
+    "code": {
+      "points": 15,
+      "label": "Code, sample or integration",
+      "description": "Each merged pull request that adds or improves code, samples or integrations."
+    },
+    "idea": {
+      "points": 10,
+      "label": "Adopted idea",
+      "description": "An idea that a maintainer accepts and the project adopts."
+    },
+    "docs": {
+      "points": 5,
+      "label": "Documentation",
+      "description": "Each merged documentation pull request with more than 10 changed lines."
+    },
+    "smallDocs": {
+      "points": 3,
+      "label": "Small documentation fix",
+      "description": "Each merged documentation pull request with 10 or fewer changed lines."
+    },
+    "review": {
+      "points": 5,
+      "label": "Review",
+      "description": "A review of someone else's pull request, once per pull request when it is merged, or a review a maintainer accepts."
+    },
+    "confirmation": {
+      "points": 1,
+      "label": "Accepted confirmation",
+      "description": "A \"Yes, still right\" check that a maintainer marks as accepted. Up to 3 per person per day."
+    }
+  },
+  "limits": {
+    "confirmationsPerDay": 3,
+    "confirmationRepeatDays": 30,
+    "reviewsPerDay": 3
+  }
+}

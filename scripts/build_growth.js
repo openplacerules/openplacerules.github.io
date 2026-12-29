@@ -169,7 +169,7 @@ function shareRow(url, text) {
 // ---------- venue widget (/widget/v1.js script, /embed/<id>/ iframe) ----------
 const OPRW = require(path.join(root, 'lib/widget.js'));
 // Iframe height: enough for the five rules plus listed zones (visitors can scroll inside if text wraps more).
-const widgetHeight = (e) => Math.min(900, 440 + 48 * ((e.zones || []).length));
+const widgetHeight = (e) => Math.min(990, 530 + 48 * ((e.zones || []).length));
 const widgetSnippets = (e) => ({
   script: `<script src="${SITE}/widget/v1.js" data-place="${e.id}" async></script>`,
   iframe: `<iframe src="${SITE}/embed/${e.id}/" title="Place rules for ${String(e.name).replace(/"/g, '&quot;')} (OpenPlaceRules)" width="100%" height="${widgetHeight(e)}" style="max-width:480px;border:0" loading="lazy"></iframe>`,
@@ -593,7 +593,7 @@ write('contribute/index.html', page({ rel: 'contribute/index.html', depth: 1,
 </ul>
 <p>Please use the category that fits. Do not post the same text in more than one place.</p>
 <h2>Credits</h2>
-<p>Merged contributors are listed on the <a href="../credits/">credits page</a> only if they opt in. Code is MIT, the spec CC-BY-4.0 and the data ODbL-1.0.</p>` }));
+<p>Merged contributors are listed on the <a href="../credits/">credits page</a> only if they opt in. The separate <a href="../leaderboard/">contributor leaderboard</a> recognizes public GitHub contributions; email hello@openplacerules.org to be removed from it. Code is MIT, the spec CC-BY-4.0 and the data ODbL-1.0.</p>` }));
 urls.push('/contribute/');
 
 const creditsMd = fs.readFileSync(path.join(root, 'CREDITS.md'), 'utf8');
@@ -1222,6 +1222,7 @@ for (const old of seed.superseded || []) {
 }
 // R10: markdown docs for agents
 write('llms-full.txt', fs.readFileSync(path.join(root, 'SPEC.md'), 'utf8'));
+require(path.join(root, 'lib/community_site.js')).renderPages({ write, page, urls, repo: REPO, esc });
 // ---------- generic badges, share card, sitemap, robots, llms.txt ----------
 { // merge into build_static's sitemap instead of replacing it
   const f = path.join(out, 'sitemap.xml');
@@ -1310,4 +1311,5 @@ The first npx run clones the repo and can take from half a minute to several min
 ## Places by jurisdiction
 ${countries.map((cc) => `- [${cname(cc)}](${SITE}/c/${cc.toLowerCase()}/): ${byCountry[cc].length} places`).join('\n')}
 `);
+require(path.join(root, 'lib/community_site.js')).enhance({ out, entries });
 console.log(`growth layer: ${entries.length} place pages, ${countries.length} country pages, ${urls.length} sitemap URLs -> ${out}`);
