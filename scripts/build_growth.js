@@ -522,6 +522,10 @@ write('press/index.html', page({ rel: 'press/index.html', depth: 1,
   body: `<h1>Press</h1>
 <p>OpenPlaceRules is an open registry and a robots.txt-style specification for the physical world. It records what public sources say about camera glasses, recording, AI capture, robots and drones at a place, and it defines a machine-readable file that a place can publish at <code>/.well-known/place-rules.json</code>.</p>
 <p>Every registry entry links to its source. Entries are reported from those sources and are unverified by the owner of the place unless marked otherwise. The registry is not legal advice. An omitted activity is unspecified and does not mean permitted.</p>
+<h2 id="published-articles">Published articles</h2>
+<p><a href="https://www.suasnews.com/2026/12/openplacerules-launches-open-registry-for-local-drone-flight-rules/">OpenPlaceRules Launches Open Registry for Local Drone Flight Rules</a><br>
+<span class="muted">sUAS News · <time datetime="2026-12-30">30 December 2026</time></span></p>
+<p>Our piece on why OpenPlaceRules started, published by sUAS News.</p>
 <h2>Latest figures</h2>
 <p class="muted">Taken from the published dataset (generated ${esc(stats.generated)}). These numbers are also at <a href="../data/stats.json"><code>/data/stats.json</code></a> and at the stable URL <a href="../api/stats.json"><code>/api/stats.json</code></a>.</p>
 <div class="rules"><div class="rule allowed"><b>Source-linked rules</b><span>${entries.length}</span></div><div class="rule restricted"><b>Jurisdictions</b><span>${countries.length}</span></div><div class="rule unspecified"><b>Official sources</b><span>${stats.official_sources}</span></div><div class="rule prohibited"><b>Owner-verified</b><span>${ownerVerified.length}</span></div></div>
