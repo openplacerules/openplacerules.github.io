@@ -1,9 +1,16 @@
 #!/usr/bin/env bash
-# Renders web/og.png (1200x630 social card) and favicon PNGs from web/favicon.svg with headless Chrome + Pillow. Local only.
+# Synchronizes legacy social preview URLs to the current front-page preview and renders favicon PNGs from web/favicon.svg. Local only.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 CH="google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --virtual-time-budget=5000"
-$CH --window-size=1200,630 --screenshot="$PWD/web/og.png" "file://$PWD/web/brand/og.html" >/dev/null 2>&1
+# Refresh previews by saving a new 1200x630 front-page screenshot and updating lib/social_preview.js.
+# Never regenerate the retired dark-panel preview.
+node -e '
+const fs = require("fs");
+const p = require("./lib/social_preview.js");
+const image = fs.readFileSync("web/" + p.current);
+for (const f of p.legacy) fs.writeFileSync("web/" + f, image);
+'
 printf '<html><body style="margin:0;background:transparent"><img src="%s" style="width:512px;height:512px;display:block"></body></html>' "file://$PWD/web/favicon.svg" > /tmp/fav.html
 $CH --window-size=512,512 --default-background-color=00000000 --screenshot=/tmp/fav512.png file:///tmp/fav.html >/dev/null 2>&1
 python3 - <<'PY'

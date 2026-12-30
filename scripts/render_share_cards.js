@@ -4,6 +4,7 @@
 // Usage: node scripts/render_share_cards.js [dist] [--chrome=/usr/bin/google-chrome] [--limit=N]. Local only; uploads nothing.
 'use strict';
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
+const socialPreview = require('../lib/social_preview.js');
 const args = process.argv.slice(2), opt = (k, d) => (args.find((a) => a.startsWith(`--${k}=`)) || '').split('=')[1] || d;
 const out = path.resolve(args.find((a) => !a.startsWith('--')) || path.join(__dirname, '..', 'dist'));
 const SITE = (process.env.SITE_URL || 'https://openplacerules.org').replace(/\/$/, '');
@@ -16,6 +17,9 @@ for (const id of ids) {
   execFileSync(chrome, ['--headless=new', '--no-sandbox', '--disable-gpu', '--hide-scrollbars', '--window-size=1200,630', `--screenshot=${png}`, 'file://' + path.join(dir, 'card.html')], { stdio: 'ignore' });
   if (!fs.existsSync(png)) continue;
   const f = path.join(dir, 'index.html');
-  fs.writeFileSync(f, fs.readFileSync(f, 'utf8').split(`${SITE}/og.png`).join(`${SITE}/p/${id}/card.png`)); n++;
+  let html = fs.readFileSync(f, 'utf8');
+  // Replace only generic previews; keep existing per-place and other custom images.
+  for (const image of [socialPreview.current, ...socialPreview.legacy]) html = html.split(`${SITE}/${image}`).join(`${SITE}/p/${id}/card.png`);
+  fs.writeFileSync(f, html); n++;
 }
 console.log(`share cards: ${n}/${ids.length} rendered`);

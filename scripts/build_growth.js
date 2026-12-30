@@ -16,6 +16,7 @@
 'use strict';
 const fs = require('fs'), path = require('path');
 const root = path.join(__dirname, '..');
+const socialPreview = require(path.join(root, 'lib/social_preview.js'));
 const out = path.resolve(process.argv[2] || path.join(root, 'dist'));
 const SITE = (process.env.SITE_URL || 'https://openplacerules.org').replace(/\/$/, '');
 const pageCopy = require(path.join(root, 'lib/page_copy.js'));
@@ -138,7 +139,7 @@ footer{max-width:820px;margin:30px auto;padding:0 16px 30px;color:#777;font-size
 #chg-filters button.on{background:#1a5fb4;color:#fff}
 .pill.botw{background:#111;color:#fff}`;
 
-function page({ rel, title, desc, body, jsonld, ogImage = '/og.png', ogAlt = 'OpenPlaceRules: open rules for camera glasses, recording, AI capture, robots and drones at a place', depth }) {
+function page({ rel, title, desc, body, jsonld, ogImage = '/' + socialPreview.current, ogAlt = socialPreview.alt, depth }) {
   const up = depth ? '../'.repeat(depth) : './';
   const url = SITE + '/' + rel.replace(/index\.html$/, '');
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
