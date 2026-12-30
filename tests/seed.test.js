@@ -758,3 +758,43 @@ test('seed: phase 47 corridor batch, SF Bay Area courts, colleges and transit, L
   assert.strictEqual(E.find((x) => x.id === 'brooklyn-bankruptcy-court-recording-photographing-prohibited').rules.recording, 'prohibited');
   assert.ok(E.length >= 1182, 'total ' + E.length);
 });
+
+test('seed: phase 48 corridor batch, SF Bay Area hospitals, courts and university, London railways and universities, NYC hospitals, colleges and transit (daily batch 2026-12-30)', () => {
+  const ids = [
+    'san-mateo-medical-center-visitor-recording-private-areas',
+    'marinhealth-medical-center-greenbrae-patient-consent-recordings-filming',
+    'stanford-medicine-hospital-clinics-palo-alto-media-filming-photography',
+    'sonoma-county-superior-court-santa-rosa-cameras-recording',
+    'solano-county-superior-court-fairfield-photography-recording-court-order',
+    'sonoma-state-university-rohnert-park-drone-prior-campus-approval',
+    'chiltern-railways-london-marylebone-station-photography',
+    'thameslink-railway-london-filming-advance-permission',
+    'greater-anglia-railway-london-liverpool-street-filming-permission',
+    'southeastern-railway-london-filming-requests-currently-not-accepted',
+    'soas-university-of-london-library-photography-filming',
+    'birkbeck-university-of-london-recording-teaching-sessions',
+    'university-of-greenwich-london-libraries-filming-permission',
+    'royal-academy-of-music-london-performance-venues-recording',
+    'va-new-york-harbor-health-care-visitation-policy-cameras',
+    'va-bronx-health-care-visitation-policy-cameras',
+    'queens-college-new-york-city-classroom-photography-recording',
+    'pratt-institute-brooklyn-libraries-filming-permission',
+    'juilliard-school-new-york-city-outside-parties-photography-recording',
+    'kingsborough-community-college-brooklyn-film-productions-drones',
+    'laguardia-community-college-queens-photography-video-guidelines',
+    'grand-central-terminal-new-york-city-film-photography-permit',
+  ];
+  assert.strictEqual(ids.length, 22);
+  for (const id of ids) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.strictEqual(e.retrieved, '2026-12-30', id);
+    assert.ok(e.location.lat !== null && e.location.lng !== null, id + ' coordinates');
+    assert.ok(!/[—–]/.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' em dash');
+    assert.ok(!/crypto|token|web3|airdrop|fundraising/i.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' banned word');
+  }
+  assert.strictEqual(E.find((x) => x.id === 'juilliard-school-new-york-city-outside-parties-photography-recording').rules.recording, 'prohibited');
+  assert.strictEqual(E.find((x) => x.id === 'kingsborough-community-college-brooklyn-film-productions-drones').rules.drones, 'restricted');
+  assert.ok(E.length >= 1204, 'total ' + E.length);
+});

@@ -4376,5 +4376,115 @@
   "lat": 40.71873,
   "lng": -74.01194,
   "osm_name": "199, Chambers Street, Tribeca, Manhattan Community Board 1, Manhattan, New York County, New York, 10007, United States"
+ },
+ "225 37th Avenue, San Mateo, California": {
+  "lat": 37.53216,
+  "lng": -122.29967,
+  "osm_name": "225, 37th Avenue, Hillsdale, San Mateo, San Mateo County, California, 94403, United States"
+ },
+ "Marin General Hospital, Greenbrae": {
+  "lat": 37.94899,
+  "lng": -122.53643,
+  "osm_name": "Marin General Hospital Emergency Entrance, Bon Air Road, Greenbrae, Kentfield, Marin County, California, 94904, United States"
+ },
+ "Stanford Hospital, Palo Alto": {
+  "lat": 37.43441,
+  "lng": -122.17489,
+  "osm_name": "Stanford Hospital, 300, Pasteur Drive, Palo Alto, Santa Clara County, California, 94305, United States"
+ },
+ "3055 Cleveland Avenue, Santa Rosa, California": {
+  "lat": 38.46887,
+  "lng": -122.7298,
+  "osm_name": "3055, Cleveland Avenue, Santa Rosa, Sonoma County, California, 95403, United States"
+ },
+ "600 Union Avenue, Fairfield, California": {
+  "lat": 38.24825,
+  "lng": -122.04041,
+  "osm_name": "600, Union Avenue, Fairfield, Solano County, California, 94533, United States"
+ },
+ "Sonoma State University, Rohnert Park": {
+  "lat": 38.33983,
+  "lng": -122.67342,
+  "osm_name": "Sonoma State University, 1801, East Cotati Avenue, Rohnert Park, Sonoma County, California, 94928, United States"
+ },
+ "London Marylebone railway station": {
+  "lat": 51.52437,
+  "lng": -0.16359,
+  "osm_name": "London Marylebone, Boston Place, Marylebone, City of Westminster, Greater London, England, NW1 6JJ, United Kingdom"
+ },
+ "London Bridge station": {
+  "lat": 51.50488,
+  "lng": -0.08515,
+  "osm_name": "London Bridge, Stainer Street, St Olave's Estate, Bermondsey Village, The Borough, London Borough of Southwark, Greater London, England, SE1 9SP, United Kingdom"
+ },
+ "Liverpool Street station, London": {
+  "lat": 51.51797,
+  "lng": -0.0822,
+  "osm_name": "Liverpool Street Station, Liverpool Street, Bishopsgate Without, Bishopsgate, City of London, Greater London, England, EC2M 7PY, United Kingdom"
+ },
+ "London Charing Cross railway station": {
+  "lat": 51.50788,
+  "lng": -0.12434,
+  "osm_name": "Charing Cross Railway Station, Villiers Street, Westminster, Covent Garden, City of Westminster, Greater London, England, WC2N 5HX, United Kingdom"
+ },
+ "SOAS University of London": {
+  "lat": 51.5219,
+  "lng": -0.12887,
+  "osm_name": "SOAS University of London, Gower Street, Bloomsbury, London Borough of Camden, Greater London, England, WC1E 6HG, United Kingdom"
+ },
+ "Birkbeck, University of London, Malet Street": {
+  "lat": 51.52184,
+  "lng": -0.13022,
+  "osm_name": "Birkbeck College, Malet Street, Bloomsbury, London Borough of Camden, Greater London, England, WC1E 7HX, United Kingdom"
+ },
+ "University of Greenwich, London": {
+  "lat": 51.48254,
+  "lng": -0.00665,
+  "osm_name": "University of Greenwich, Park Row, Greenwich Town Centre, East Greenwich, Royal Borough of Greenwich, Greater London, England, SE10 9LS, United Kingdom"
+ },
+ "Royal Academy of Music, London": {
+  "lat": 51.52346,
+  "lng": -0.15186,
+  "osm_name": "Royal Academy of Music, 1, Marylebone Road, East Marylebone, Marylebone, City of Westminster, Greater London, England, NW1 5JD, United Kingdom"
+ },
+ "423 East 23rd Street, Manhattan, New York": {
+  "lat": 40.73707,
+  "lng": -73.9769,
+  "osm_name": "Margaret Cochran Corbin VA Campus, 423, East 23rd Street, Kips Bay, Manhattan Community Board 6, Manhattan, New York County, New York, 10010, United States"
+ },
+ "130 West Kingsbridge Road, Bronx, New York": {
+  "lat": 40.8672,
+  "lng": -73.90551,
+  "osm_name": "James J Peters Veterans Affairs Medical Center, 130, West Kingsbridge Road, Kingsbridge Heights, The Bronx, Bronx County, New York, 10468, United States"
+ },
+ "65-30 Kissena Boulevard, Queens, New York": {
+  "lat": 40.73641,
+  "lng": -73.81784,
+  "osm_name": "65 30, Kissena Boulevard, Pomonok, Queens, Queens County, New York, 11367, United States"
+ },
+ "Pratt Institute, Brooklyn": {
+  "lat": 40.69134,
+  "lng": -73.96302,
+  "osm_name": "Pratt Institute, 200, Willoughby Avenue, Fort Greene, Brooklyn, Kings County, New York, 11205, United States"
+ },
+ "Juilliard School, New York": {
+  "lat": 40.77384,
+  "lng": -73.9831,
+  "osm_name": "The Juilliard School, 60, West 66th Street, Lincoln Square, Manhattan Community Board 7, Manhattan, New York County, New York, 10023, United States"
+ },
+ "Kingsborough Community College, Brooklyn": {
+  "lat": 40.57837,
+  "lng": -73.93475,
+  "osm_name": "Kingsborough Community College, John Berry Boulevard, Brooklyn, Kings County, New York, 11235, United States"
+ },
+ "LaGuardia Community College, Queens": {
+  "lat": 40.74415,
+  "lng": -73.93793,
+  "osm_name": "LaGuardia Community College, 31-10, Thomson Avenue, Queens, Queens County, New York, 11101, United States"
+ },
+ "Grand Central Terminal, Manhattan": {
+  "lat": 40.75269,
+  "lng": -73.97725,
+  "osm_name": "Grand Central Terminal, 89, East 42nd Street, Midtown South, Manhattan Community Board 5, Manhattan, New York County, New York, 10178, United States"
  }
 }
