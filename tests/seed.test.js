@@ -798,3 +798,46 @@ test('seed: phase 48 corridor batch, SF Bay Area hospitals, courts and universit
   assert.strictEqual(E.find((x) => x.id === 'kingsborough-community-college-brooklyn-film-productions-drones').rules.drones, 'restricted');
   assert.ok(E.length >= 1204, 'total ' + E.length);
 });
+
+test('seed: phase 49 corridor batch, SF Bay Area TFR, parks and venues, London hospitals, heliport and universities, NYC libraries, colleges, parks and stadium (daily batch 2026-12-31)', () => {
+  const ids = [
+    'san-francisco-bay-sausalito-drone-tfr-fdc-6-5496',
+    'santa-clara-county-parks-drones-commercial-photography-permits',
+    'marin-county-open-space-district-drones-prohibited',
+    'sonoma-county-regional-parks-drones-commercial-photography',
+    'palo-alto-open-space-parks-photography-film-drones',
+    'skyline-college-san-bruno-drones-prohibited',
+    'san-francisco-law-library-photography-filming',
+    'filoli-woodside-photography-drones',
+    'san-jose-city-film-permits-public-property',
+    'east-london-nhs-foundation-trust-filming-recording-prohibited',
+    'london-north-west-university-healthcare-nhs-media-filming-permission',
+    'london-heliport-battersea-drone-flight-restricted-zone',
+    'excel-london-filming-photography-permits',
+    'canary-wharf-estate-london-filming-photography-permits',
+    'goldsmiths-university-london-student-recording-teaching',
+    'university-of-westminster-london-student-class-recording-consent',
+    'brooklyn-college-library-new-york-city-filming-photography',
+    'hunter-college-new-york-city-film-media-student-filming',
+    'bronx-community-college-library-new-york-city-photography-filming',
+    'brooklyn-public-library-new-york-city-photography-filming',
+    'battery-park-city-parks-new-york-city-commercial-filming-permits',
+    'randalls-island-park-new-york-city-film-photo-permits',
+    'brooklyn-cyclones-maimonides-park-stadium-cameras',
+  ];
+  assert.strictEqual(ids.length, 23);
+  for (const id of ids) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.strictEqual(e.retrieved, '2026-12-31', id);
+    assert.ok(e.location.lat !== null && e.location.lng !== null, id + ' coordinates');
+    assert.ok(!/[—–]/.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' em dash');
+    assert.ok(!/crypto|token|web3|airdrop|fundraising/i.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' banned word');
+  }
+  const tfr = E.find((x) => x.id === 'san-francisco-bay-sausalito-drone-tfr-fdc-6-5496');
+  assert.strictEqual(tfr.rules.drones, 'prohibited');
+  assert.strictEqual(tfr.temporary, true);
+  assert.strictEqual(tfr.expires, '2027-01-01');
+  assert.ok(E.length >= 1227, 'total ' + E.length);
+});

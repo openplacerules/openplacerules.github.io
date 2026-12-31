@@ -4486,5 +4486,115 @@
   "lat": 40.75269,
   "lng": -73.97725,
   "osm_name": "Grand Central Terminal, 89, East 42nd Street, Midtown South, Manhattan Community Board 5, Manhattan, New York County, New York, 10178, United States"
+ },
+ "Santa Clara County, California": {
+  "lat": 37.23333,
+  "lng": -121.68463,
+  "osm_name": "Santa Clara County, California, United States"
+ },
+ "Marin County, California": {
+  "lat": 38.04091,
+  "lng": -122.61996,
+  "osm_name": "Marin County, California, United States"
+ },
+ "Sonoma County, California": {
+  "lat": 38.51108,
+  "lng": -122.84734,
+  "osm_name": "Sonoma County, California, United States"
+ },
+ "Palo Alto, California": {
+  "lat": 37.44433,
+  "lng": -122.15985,
+  "osm_name": "Palo Alto, Santa Clara County, California, United States"
+ },
+ "3300 College Drive, San Bruno, California": {
+  "lat": 37.63031,
+  "lng": -122.46613,
+  "osm_name": "Skyline College, 3300, College Drive, San Bruno, San Mateo County, California, 94066, United States"
+ },
+ "Filoli, Woodside, California": {
+  "lat": 37.46992,
+  "lng": -122.31135,
+  "osm_name": "Filoli Estate, 86, Ca\u00f1ada Road, Woodside, San Mateo County, California, 94062, United States"
+ },
+ "200 East Santa Clara Street, San Jose, California": {
+  "lat": 37.33803,
+  "lng": -121.88532,
+  "osm_name": "San Jos\u00e9 City Hall, 200, East Santa Clara Street, Horace Mann, San Jose, Santa Clara County, California, 95112, United States"
+ },
+ "East London NHS Foundation Trust": {
+  "lat": 51.51362,
+  "lng": -0.07207,
+  "osm_name": "East London NHS Foundation Trust, 9, Alie Street, East Smithfield, Tower Hill, Whitechapel, London Borough of Tower Hamlets, Greater London, England, E1 8GZ, United Kingdom"
+ },
+ "Northwick Park Hospital, Harrow, London": {
+  "lat": 51.57518,
+  "lng": -0.32153,
+  "osm_name": "Northwick Park Hospital, Watford Road, London Borough of Brent, Greater London, England, HA1 3UJ, United Kingdom"
+ },
+ "London Heliport, London": {
+  "lat": 51.46935,
+  "lng": -0.17894,
+  "osm_name": "London Heliport, Bridges Court, York Road Estate, Battersea, London Borough of Wandsworth, Greater London, England, SW11 3BE, United Kingdom"
+ },
+ "ExCeL London": {
+  "lat": 51.50811,
+  "lng": 0.02971,
+  "osm_name": "Excel, 1, Western Gateway, Custom House, Silvertown, London Borough of Newham, Greater London, England, E16 1XL, United Kingdom"
+ },
+ "Canary Wharf, London": {
+  "lat": 51.5049,
+  "lng": -0.019,
+  "osm_name": "Canary Wharf, London Borough of Tower Hamlets, Greater London, England, E14 5AB, United Kingdom"
+ },
+ "Goldsmiths, University of London": {
+  "lat": 51.47363,
+  "lng": -0.03725,
+  "osm_name": "Goldsmiths, University of London Campus, New Cross Road, New Cross, London Borough of Lewisham, Greater London, England, SE14 6NW, United Kingdom"
+ },
+ "University of Westminster, Regent Street, London": {
+  "lat": 51.5169,
+  "lng": -0.14331,
+  "osm_name": "University of Westminster, 309, Regent Street, East Marylebone, Mayfair, City of Westminster, Greater London, England, W1B 3BL, United Kingdom"
+ },
+ "Brooklyn College, New York": {
+  "lat": 40.63104,
+  "lng": -73.95201,
+  "osm_name": "Brooklyn College, 2900, Bedford Avenue, Brooklyn, Kings County, New York, 11210, United States"
+ },
+ "Hunter College, Park Avenue, Manhattan": {
+  "lat": 40.76831,
+  "lng": -73.96441,
+  "osm_name": "Hunter College, 695, Park Avenue, Carnegie Hill, Manhattan Community Board 8, Manhattan, New York County, New York, 10065, United States"
+ },
+ "Bronx Community College, New York": {
+  "lat": 40.85768,
+  "lng": -73.9129,
+  "osm_name": "Bronx Community College, 2155, University Avenue, University Heights, The Bronx, Bronx County, New York, 10453, United States"
+ },
+ "Battery Park City, Manhattan": {
+  "lat": 40.71102,
+  "lng": -74.01694,
+  "osm_name": "Battery Park City, Manhattan Community Board 1, Manhattan, New York County, New York, 10281, United States"
+ },
+ "Randall's Island Park, New York": {
+  "lat": 40.79394,
+  "lng": -73.91761,
+  "osm_name": "Randalls Island Park, Manhattan, New York County, New York, United States"
+ },
+ "Maimonides Park, Brooklyn": {
+  "lat": 40.57439,
+  "lng": -73.98402,
+  "osm_name": "Maimonides Park, Kensington Walk, Coney Island, Brooklyn, Kings County, New York, 11224, United States"
+ },
+ "1145 Market Street, San Francisco, California": {
+  "lat": 37.77947,
+  "lng": -122.41331,
+  "osm_name": "1145, Market Street, South of Market, Civic Center, San Francisco, California, 94102, United States"
+ },
+ "10 Grand Army Plaza, Brooklyn, New York": {
+  "lat": 40.67213,
+  "lng": -73.96819,
+  "osm_name": "Central Library, 10, Grand Army Plaza, Park Slope, Brooklyn, Kings County, New York, 11238, United States"
  }
 }

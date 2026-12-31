@@ -1,9 +1,9 @@
 {
  "dataset": "OpenPlaceRules seed",
  "version": "0.2.0",
- "generated": "2026-12-30T04:00:42+0000",
+ "generated": "2026-12-31T03:59:55+0000",
  "notice": "Every entry is reported from a public source and is UNVERIFIED BY THE OWNER of the place. Not legal advice. Coordinates for multi-site entries are a representative point only; admin boundaries are simplified OpenStreetMap polygons.",
- "count": 1204,
+ "count": 1227,
  "entries": [
   {
    "id": "u-s-district-court-for-the-district-of-maryland",
@@ -161368,6 +161368,845 @@
    },
    "verification": "reported, unverified by owner",
    "retrieved": "2026-12-30"
+  },
+  {
+   "id": "san-francisco-bay-sausalito-drone-tfr-fdc-6-5496",
+   "name": "San Francisco Bay airspace near Sausalito: temporary drone flight restriction, 31 December 2026 (FAA TFR FDC 6/5496)",
+   "kind": "airspace",
+   "scope": "radius",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.810278,
+    "lng": -122.385278,
+    "precision": "official_coordinates",
+    "geocode_query": null,
+    "radius_m": 2778,
+    "coordinates_source": "FAA NOTAM (SAUSALITO VOR/DME (SAU) 095 degree radial at 7.1 NM, 37 48 37N / 122 23 07W)"
+   },
+   "geometry": {
+    "type": "circle",
+    "center": [
+     37.810278,
+     -122.385278
+    ],
+    "radius_m": 2778
+   },
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "FAA NOTAM FDC 6/5496, a temporary flight restriction for Special Security Reasons under 14 CFR 99.7, authorizes no drone (UAS) operations except as described, within 1.5 nautical miles of 37 deg 48 min 37 sec N, 122 deg 23 min 07 sec W, from the surface up to and including 1,000 ft AGL. It applies from 31 December 2026 at 2100 PST (1 January 2027 at 0500 UTC) to 1 January 2027 at 0100 PST (0900 UTC). The listed exceptions are UAS operations directly supporting active national defense, homeland security, law enforcement, firefighting, search and rescue or disaster response missions; UAS operations supporting event operations; and commercial UAS operations with a valid statement of work. Those operations require an approved Special Governmental Interest airspace waiver and compliance with all other applicable federal aviation regulations.",
+   "effective_or_reported_date": "2026-12-30",
+   "status": "starts_soon",
+   "effective_from": "2027-01-01",
+   "expires": "2027-01-01",
+   "temporary": true,
+   "lifecycle_note": "Official text (FAA TFR detail, NOTAM FDC 6/5496, issued 2026-12-30 at 1445 UTC, read 2026-12-31): \"No UAS operations are authorized in the areas covered by this NOTAM (except as described).\" \"From January 01, 2027 at 0500 UTC (December 31, 2026 at 2100 PST)\" \"To January 01, 2027 at 0900 UTC (January 01, 2027 at 0100 PST)\". The registry start and end dates are the NOTAM dates in UTC. Check tfr.faa.gov for changes before flying.",
+   "source": {
+    "url": "https://tfr.faa.gov/tfr3/?page=detail_6_5496",
+    "publisher": "Federal Aviation Administration (TFR)",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "santa-clara-county-parks-drones-commercial-photography-permits",
+   "name": "Santa Clara County Parks (California): drones and commercial photography require permits",
+   "kind": "park",
+   "scope": "organization",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.23333,
+    "lng": -121.68463,
+    "precision": "representative_point",
+    "geocode_query": "Santa Clara County, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "restricted",
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Santa Clara County Parks allows drones only with a permit approved by the Parks Department director. Launching or landing drones, aircraft, or personal air vehicles is not allowed without a permit. Commercial photography or videography requires a permit.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Santa Clara County Parks, Park rules, read 2026-12-31): \"Drones are allowed only with a permit approved by the Parks Department director.\" \"Commercial photography or videography requires a permit.\"",
+   "source": {
+    "url": "https://parks.santaclaracounty.gov/plan-your-visit/park-rules",
+    "publisher": "Santa Clara County Parks",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "marin-county-open-space-district-drones-prohibited",
+   "name": "Marin County Open Space District (San Francisco Bay Area): drones and model airplanes prohibited",
+   "kind": "park",
+   "scope": "organization",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 38.04091,
+    "lng": -122.61996,
+    "precision": "representative_point",
+    "geocode_query": "Marin County, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "Marin County Parks says no model airplanes, drones, or any self-propelled craft are allowed on Marin County Open Space District lands.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Marin County Parks, Rules & Regulations, read 2026-12-31): \"No model airplanes, drones, or any self-propelled crafts are allowed on District lands.\"",
+   "source": {
+    "url": "https://parks.marincounty.gov/parkspreserves/rules-and-regulations",
+    "publisher": "Marin County Parks",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "sonoma-county-regional-parks-drones-commercial-photography",
+   "name": "Sonoma County Regional Parks (San Francisco Bay Area): drones prohibited, commercial photography needs special use permit",
+   "kind": "park",
+   "scope": "organization",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 38.51108,
+    "lng": -122.84734,
+    "precision": "representative_point",
+    "geocode_query": "Sonoma County, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "prohibited",
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Sonoma County Regional Parks does not allow the use of drones or model airplanes, boats and cars. Special Use Permits are required for events beyond routine park use, including commercial photography.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Sonoma County Regional Parks, Park Policies, read 2026-12-31): \"Drone/UAV/Remote Control - The use of drones, model airplanes, boats and cars are not allowed.\" \"Special Use Permits are required for events that go beyond the scope of routine park use, including weddings, cultural or religious ceremonies, commercial photography, educational or scientific research.\"",
+   "source": {
+    "url": "https://parks.sonomacounty.ca.gov/visit/park-policies",
+    "publisher": "Sonoma County Regional Parks",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "palo-alto-open-space-parks-photography-film-drones",
+   "name": "Palo Alto open space and parks (California): film permits and no drones",
+   "kind": "park",
+   "scope": "organization",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.44433,
+    "lng": -122.15985,
+    "precision": "representative_point",
+    "geocode_query": "Palo Alto, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "prohibited",
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The City of Palo Alto's photography and film policy for its open space and parks says personal photography and film meeting the policy's conditions do not need permits, low-impact photography and film need permits, and high-impact photography and film are not permissible. The use of drones is not permitted. Permit applicants should allow at least two weeks for approval and processing.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (City of Palo Alto, Open Space and Parks Photography and Film Policy, read 2026-12-31): \"The use of drones is not permitted\" \"Permits are required for low-impact photography and film\"",
+   "source": {
+    "url": "https://www.paloalto.gov/files/assets/public/v/2/community-services/parks-and-open-space/park-open-space-regulations/open-space-film-policy-2022.pdf",
+    "publisher": "City of Palo Alto",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "skyline-college-san-bruno-drones-prohibited",
+   "name": "Skyline College (San Bruno): hobby, recreational and commercial drones prohibited unless authorized",
+   "kind": "university",
+   "scope": "venue",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.63031,
+    "lng": -122.46613,
+    "precision": "landmark",
+    "geocode_query": "3300 College Drive, San Bruno, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "Skyline College cites San Mateo County Community College District Board Policy 8.49: the use of drones for hobby, recreational, commercial or business use on District property is prohibited except for District educational or research uses, or uses authorized by the District.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Skyline College, Photography & Drone Policies, read 2026-12-31): \"the use of drones for hobby, recreational, commercial or business use on District property is prohibited except for District educational, research or uses authorized by the District.\"",
+   "source": {
+    "url": "https://skylinecollege.edu/generalinformation/photography.php",
+    "publisher": "Skyline College",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "san-francisco-law-library-photography-filming",
+   "name": "San Francisco Law Library: photography and filming need permission",
+   "kind": "government",
+   "scope": "venue",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.77947,
+    "lng": -122.41331,
+    "precision": "landmark",
+    "geocode_query": "1145 Market Street, San Francisco, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The San Francisco Law Library prohibits professional or unauthorized photography or filming of the library facility, staff or patrons without expressed permission of Library management. Photographing any patron without permission is prohibited. Amateur photography recording a visit is generally permitted if it avoids capturing identifiable people without permission and does not cause a nuisance.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (San Francisco Law Library, Photography and filming in the San Francisco Law Library, read 2026-12-31): \"Professional or unauthorized photography or filming of the library facility, staff or patrons without expressed permission of Library management is prohibited.\"",
+   "source": {
+    "url": "https://www.sf.gov/information--photography-and-filming-san-francisco-law-library",
+    "publisher": "San Francisco Law Library",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "filoli-woodside-photography-drones",
+   "name": "Filoli (Woodside): handheld visitor photography allowed, drones prohibited during photography sessions",
+   "kind": "heritage",
+   "scope": "venue",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.46992,
+    "lng": -122.31135,
+    "precision": "landmark",
+    "geocode_query": "Filoli, Woodside, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted",
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "Filoli welcomes guests to take photos during a regular visit using a phone or handheld camera, and permits personal video recording. During any photography session, flash photography and tripods or stands inside the House are not permitted, and neither are drones or any aerial photography or videography.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Filoli, Photography & Filming Policy, read 2026-12-31): \"Guests are welcome to take photos during their regular visit using a phone or handheld personal or professional camera.\" \"No drones or any aerial photography or videography\"",
+   "source": {
+    "url": "https://filoli.org/visit/photography/",
+    "publisher": "Filoli",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "san-jose-city-film-permits-public-property",
+   "name": "City of San José (California): film permits for filming on public property",
+   "kind": "local_government",
+   "scope": "venue",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.33803,
+    "lng": -121.88532,
+    "precision": "landmark",
+    "geocode_query": "200 East Santa Clara Street, San Jose, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The City of San José Office of Cultural Affairs requires a film permit when filming involves public property such as sidewalks, plazas, streets and buildings, private commercial parking lots used for active production, film equipment that may block or impact access, or supported activities such as drones and stunts. Drone documentation must be submitted with the application if applicable.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (City of San José, Film Permit Application, read 2026-12-31): \"A City of San José Office of Cultural Affairs Film Permit is required when filming involves:\" \"Supported activities such as drones, stunts, night shoots, SFX lighting, or production vehicles\"",
+   "source": {
+    "url": "https://www.sanjoseca.gov/your-government/departments-offices/cultural-affairs/special-events/film-permit-application",
+    "publisher": "City of San José",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "east-london-nhs-foundation-trust-filming-recording-prohibited",
+   "name": "East London NHS Foundation Trust (London): filming or recording on premises not permitted",
+   "kind": "hospital",
+   "scope": "organization",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.51362,
+    "lng": -0.07207,
+    "precision": "representative_point",
+    "geocode_query": "East London NHS Foundation Trust",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "East London NHS Foundation Trust's visitor information says filming or recording on ELFT premises is not permitted.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (East London NHS Foundation Trust, Information for Visitors, read 2026-12-31): \"Filming or recording on ELFT premises is not permitted.\"",
+   "source": {
+    "url": "https://www.elft.nhs.uk/service-users-and-carers/information-visitors",
+    "publisher": "East London NHS Foundation Trust",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "london-north-west-university-healthcare-nhs-media-filming-permission",
+   "name": "London North West University Healthcare NHS Trust: media filming and photography need press office permission",
+   "kind": "hospital",
+   "scope": "organization",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.57518,
+    "lng": -0.32153,
+    "precision": "representative_point",
+    "geocode_query": "Northwick Park Hospital, Harrow, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "London North West University Healthcare NHS Trust's press office says filming and photography cannot take place without permission from the press office. Anyone found filming or taking photographs on its property without permission will be asked to leave.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (London North West University Healthcare NHS Trust, Press office, read 2026-12-31): \"Under no circumstances can filming and photography take place without permission from the press office.\"",
+   "source": {
+    "url": "https://www.lnwh.nhs.uk/press",
+    "publisher": "London North West University Healthcare NHS Trust",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "london-heliport-battersea-drone-flight-restricted-zone",
+   "name": "London Heliport (Battersea): drone flights in restricted zone need permission",
+   "kind": "airport",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.46935,
+    "lng": -0.17894,
+    "precision": "landmark",
+    "geocode_query": "London Heliport, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "London Heliport is a protected aerodrome. Drones may not be flown within its flight restricted zone without permission. The zone is active at all times and applies to all small unmanned aircraft, even small toys. Permission must come from the air traffic control officer on duty from 07:00 to 23:00 local time, and from the aerodrome operator outside those hours. Drone flight requests must be submitted 48 hours in advance.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (London Heliport, Drone Restrictions Around the Heliport, read 2026-12-31): \"You must not fly a SUA within the flight restricted zone of a protected aerodrome without obtaining permission.\" \"The London Heliport is a protected aerodrome.\"",
+   "source": {
+    "url": "https://londonheliport.co.uk/drone-restrictions-around-heliport/",
+    "publisher": "London Heliport",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "excel-london-filming-photography-permits",
+   "name": "ExCeL London: filming and photography permits outside licensed event spaces",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.50811,
+    "lng": 0.02971,
+    "precision": "landmark",
+    "geocode_query": "ExCeL London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "ExCeL London requires a permit issued by ExCeL London for any filming or photography outside licensed event spaces, including the boulevard, external estate and other shared spaces. Event organisers manage filming and photography within their licensed event spaces. Casual non-commercial use of personal devices is generally permitted.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (ExCeL London, Filming & photography permits, read 2026-12-31): \"Any filming or photography outside of licensed event spaces - including the boulevard, external estate, and other shared spaces - requires a permit issued by Excel London.\"",
+   "source": {
+    "url": "https://www.excel.london/visitor/venue-guide/filming-photography-permits",
+    "publisher": "ExCeL London",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "canary-wharf-estate-london-filming-photography-permits",
+   "name": "Canary Wharf Estate (London): permits for professional and some other filming and photography",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.5049,
+    "lng": -0.019,
+    "precision": "landmark",
+    "geocode_query": "Canary Wharf, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Canary Wharf requires a permit for filming or photography on the estate if it is for professional use, sale, commercial gain or media reproduction including social media, may cause disruption or harm, takes place indoors in common areas of buildings, or covers building entrances, shop fronts or security arrangements. Solely amateur outdoor photography with minimal equipment does not necessarily require a permit if the stated conditions are met.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Canary Wharf Group, Filming & Photography Permits, read 2026-12-31): \"The filming and photography is for professional use, sale, commercial gain or media reproduction including social media; and/or\"",
+   "source": {
+    "url": "https://group.canarywharf.com/media/filming-photography-permits/",
+    "publisher": "Canary Wharf Group",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "goldsmiths-university-london-student-recording-teaching",
+   "name": "Goldsmiths, University of London: limits on student recording of live teaching",
+   "kind": "university",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.47363,
+    "lng": -0.03725,
+    "precision": "landmark",
+    "geocode_query": "Goldsmiths, University of London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Goldsmiths permits students and support workers to make their own audio recordings of live teaching activities when the School does not make recordings available. Students may not record live teaching that contains confidential information which cannot be anonymised or is subject to confidentiality rules of an external professional body. Personal recordings must not be shared or reused, with an exception for the students the activities were originally intended for.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Goldsmiths, University of London, Digital Recording of Educational Activities Policy, read 2026-12-31): \"Students are not permitted to record 'live' teaching activities when the content of the activity contains confidential information which cannot be anonymised or is subject to confidentiality rules set by an external professional body validating the programme.\"",
+   "source": {
+    "url": "https://www.gold.ac.uk/media/docs/it/Digital-Recording-of-Educational-Activities-Policy.pdf",
+    "publisher": "Goldsmiths, University of London",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "university-of-westminster-london-student-class-recording-consent",
+   "name": "University of Westminster (London): student recording of classes needs prior consent",
+   "kind": "university",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.5169,
+    "lng": -0.14331,
+    "precision": "landmark",
+    "geocode_query": "University of Westminster, Regent Street, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The University of Westminster requires prior consent from the staff member managing a class or session before a student records it, unless the University specifically requires the recording under a programme of study or research. Consent is given only in exceptional circumstances, and consented recordings may be used only for private study.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (University of Westminster, Policy on the Use of Recording for Educational Purposes, read 2026-12-31): \"Unless students are specifically required by the University under a programme of study or research to make recordings, prior consent by the member of University staff managing a class or session will be required before a student recording of the class or session may be made.\"",
+   "source": {
+    "url": "https://www.westminster.ac.uk/sites/default/public-files/general-documents/policy-on-the-use-of-recording-for-educational-purposes.pdf",
+    "publisher": "University of Westminster",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "brooklyn-college-library-new-york-city-filming-photography",
+   "name": "Brooklyn College Library (New York City): filming and photography need permission",
+   "kind": "university",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.63104,
+    "lng": -73.95201,
+    "precision": "landmark",
+    "geocode_query": "Brooklyn College, New York",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Brooklyn College Library requires students filming for course assignments to seek permission before any filming. Students and other visitors filming or photographing for other reasons must receive permission from library administration. The Kimmich Room, LaGuardia Room and Library Science Room are not available for filming.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Brooklyn College Library, CUNY, Filming|Photography, read 2026-12-31): \"Students and other visitors wishing to film or photograph in the library for reasons other than a class assignment, must receive permission from library administration (see contact information below).\"",
+   "source": {
+    "url": "https://libguides.brooklyn.cuny.edu/publicpolicies/filming",
+    "publisher": "Brooklyn College Library, CUNY",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "hunter-college-new-york-city-film-media-student-filming",
+   "name": "Hunter College (New York City): Film & Media student filming restrictions",
+   "kind": "university",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.76831,
+    "lng": -73.96441,
+    "precision": "landmark",
+    "geocode_query": "Hunter College, Park Avenue, Manhattan",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Hunter College's Film & Media Department says journalism and documentary students do not need permission to film on campus and should carry press passes. Students may not film in the cafeteria kitchen, boiler rooms, pool, dorms, labs or roof. Filming in the library needs approval of the director of the library.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Hunter College, CUNY, Filming on Campus, read 2026-12-31): \"Students may not film in these locations: cafeteria kitchen, boiler rooms, pool, dorms, labs, roof.\" \"Filming in the library needs approval of the director of the library.\"",
+   "source": {
+    "url": "https://fm.hunter.cuny.edu/resources/filming-on-campus/",
+    "publisher": "Hunter College, CUNY",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "bronx-community-college-library-new-york-city-photography-filming",
+   "name": "Bronx Community College Library (New York City): photography and filming generally prohibited without advance authorization",
+   "kind": "university",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.85768,
+    "lng": -73.9129,
+    "precision": "landmark",
+    "geocode_query": "Bronx Community College, New York",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Photography, filming and other media production in the Bronx Community College Library are generally prohibited. They are permitted only when explicitly authorized in advance by the BCC Communications and Marketing Office, the Office of the Provost and Vice President for Academic Affairs, and the Chief Librarian. Requests must be submitted at least two weeks in advance.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Bronx Community College, CUNY, Library filming and photo policy memorandum, read 2026-12-31): \"Photography, filming, and other types of media production in the BCC Library are generally prohibited.\"",
+   "source": {
+    "url": "https://www.bcc.cuny.edu/wp-content/uploads/2025/06/filming-photo-policy.pdf",
+    "publisher": "Bronx Community College, CUNY",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "brooklyn-public-library-new-york-city-photography-filming",
+   "name": "Brooklyn Public Library (New York City): casual photography allowed, commercial and media filming need permission",
+   "kind": "government",
+   "scope": "organization",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.67213,
+    "lng": -73.96819,
+    "precision": "representative_point",
+    "geocode_query": "10 Grand Army Plaza, Brooklyn, New York",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Brooklyn Public Library allows casual amateur photography and filming as a remembrance of a visit if it does not interfere with Library operations or capture identifiable people without permission. Except as permitted by applicable law, commercial or media photography or filming in Library facilities requires prior written permission from BPL management.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Brooklyn Public Library, Photography, Filming and Videography Policy, read 2026-12-31): \"Except as permitted by applicable law, no commercial or media photography or filming may occur in Library facilities without the prior written permission and approval of BPL management.\"",
+   "source": {
+    "url": "https://www.bklynlibrary.org/use-the-library/policy/photography-filming-videography",
+    "publisher": "Brooklyn Public Library",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "battery-park-city-parks-new-york-city-commercial-filming-permits",
+   "name": "Battery Park City parks (New York City): advance permits for commercial film and photography",
+   "kind": "park",
+   "scope": "organization",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.71102,
+    "lng": -74.01694,
+    "precision": "representative_point",
+    "geocode_query": "Battery Park City, Manhattan",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Battery Park City Authority requires advance permits for certain activities in Battery Park City parks, including wedding ceremonies and wedding photography and commercial film, television, or still photography.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Battery Park City Authority, Permits, read 2026-12-31): \"These include, but are not limited to: group use of parks and ball fields; organized gatherings or athletic events; wedding ceremonies and wedding photography; commercial film, television, or still photography.\"",
+   "source": {
+    "url": "https://bpca.ny.gov/apply/permits/",
+    "publisher": "Battery Park City Authority",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "randalls-island-park-new-york-city-film-photo-permits",
+   "name": "Randall's Island Park (New York City): permit required for film, video and photo shoots",
+   "kind": "park",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.79394,
+    "lng": -73.91761,
+    "precision": "landmark",
+    "geocode_query": "Randall's Island Park, New York",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Randall's Island's permits page says a permit is required for all film, video and photo shoots on Randall's Island. Many shoots will also require a separate city filming permit, a certificate of insurance, a production fee and other documentation.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Randall's Island, Permits, read 2026-12-31): \"A permit is required for all film, video and photo shoots on Randall's Island.\"",
+   "source": {
+    "url": "https://randallsisland.org/programs/permits",
+    "publisher": "Randall's Island",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
+  },
+  {
+   "id": "brooklyn-cyclones-maimonides-park-stadium-cameras",
+   "name": "Brooklyn Cyclones Maimonides Park stadium (New York City): small still cameras permitted without interfering with other fans",
+   "kind": "stadium",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.57439,
+    "lng": -73.98402,
+    "precision": "landmark",
+    "geocode_query": "Maimonides Park, Brooklyn",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "allowed"
+   },
+   "zones": [],
+   "summary": "The Brooklyn Cyclones ballpark policies permit small film or digital still cameras inside the stadium. Fans taking pictures are not permitted to interfere with other fans' enjoyment of the game.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Brooklyn Cyclones, Ballpark policies, read 2026-12-31): \"Small film or digital still cameras are permitted inside the stadium. However, fans taking pictures will not be permitted to interfere with other fans' enjoyment of the game.\"",
+   "source": {
+    "url": "https://www.milb.com/brooklyn/ballpark/policies",
+    "publisher": "Brooklyn Cyclones",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2026-12-31"
   }
  ]
 }
