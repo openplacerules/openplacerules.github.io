@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T10:44:25.253Z",
+  "generatedAt": "2027-01-01T10:57:28.159Z",
   "repository": "https://github.com/openplacerules/openplacerules.github.io",
   "leaderboard": [
     {
@@ -100,6 +100,13 @@
       "title": "docs(i18n): add Simplified Chinese SPEC translation",
       "contributionUrl": "https://github.com/openplacerules/openplacerules.github.io/pull/71",
       "date": "2026-12-29"
+    },
+    {
+      "name": "Thakonkert",
+      "url": "https://github.com/Thakonkert",
+      "title": "docs(i18n): add Thai translation of the OpenPlaceRules specification",
+      "contributionUrl": "https://github.com/openplacerules/openplacerules.github.io/pull/72",
+      "date": "2026-12-31"
     }
   ],
   "rules": {
