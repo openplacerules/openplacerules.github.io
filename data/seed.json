@@ -1,9 +1,9 @@
 {
  "dataset": "OpenPlaceRules seed",
  "version": "0.2.0",
- "generated": "2026-12-31T03:59:55+0000",
+ "generated": "2027-01-01T03:54:33+0000",
  "notice": "Every entry is reported from a public source and is UNVERIFIED BY THE OWNER of the place. Not legal advice. Coordinates for multi-site entries are a representative point only; admin boundaries are simplified OpenStreetMap polygons.",
- "count": 1227,
+ "count": 1250,
  "entries": [
   {
    "id": "u-s-district-court-for-the-district-of-maryland",
@@ -162207,6 +162207,837 @@
    },
    "verification": "reported, unverified by owner",
    "retrieved": "2026-12-31"
+  },
+  {
+   "id": "napa-county-superior-court-smart-glasses-recording",
+   "name": "Superior Court of California, County of Napa: audio and video recording, including with smart glasses, forbidden in courthouses unless authorized",
+   "kind": "court",
+   "scope": "multi_site",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 38.48987,
+    "lng": -122.32184,
+    "precision": "representative_point",
+    "geocode_query": "Napa County, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted",
+    "camera_glasses": "restricted"
+   },
+   "zones": [],
+   "summary": "Under Napa County Superior Court Local Rule 2.15, revised effective 1 January 2027, audio and video recording and transmission are permitted only inside a courtroom and only when authorized by the presiding judicial officer. Recording or transmitting by any means, including mobile phones and smart glasses, is forbidden elsewhere in any courthouse, including lobbies, common areas, entrances and exits, unless the Presiding Judge authorizes it in writing. Sworn law enforcement personnel acting within the course and scope of their duties are exempt.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Superior Court of California, County of Napa, Local Rules, effective January 1, 2027, read 2027-01-01): \"Audio and video recording and transmission is permitted only inside a courtroom, and only when authorized by the judicial officer presiding in that courtroom.\" \"Audio and video recording and transmission by any means (to include mobile phones, smart glasses, and other devices) is forbidden anywhere else within any courthouse (including all lobbies, common areas, entrances, and exits), unless authorized in writing by the Presiding Judge.\"",
+   "source": {
+    "url": "https://www.napa.courts.ca.gov/system/files/general/rem-final-local-rules-eff-jan-1-2027.pdf",
+    "publisher": "Superior Court of California, County of Napa",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "contra-costa-county-superior-court-filming-photography-recording",
+   "name": "Superior Court of California, County of Contra Costa: no filming, photography or electronic recording in courthouses except as permitted",
+   "kind": "court",
+   "scope": "multi_site",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 38.01798,
+    "lng": -122.13301,
+    "precision": "representative_point",
+    "geocode_query": "Bray Courthouse, Martinez, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Contra Costa County Superior Court Local Rule 1.20 does not permit filming, photography or electronic recording in its courthouses except as permitted consistent with California Rules of Court, Rule 1.150 and the local rule. Violations may lead to termination of media coverage, removal of equipment, contempt proceedings or monetary sanctions. Under Rule 1.21, requests for video, still photography or audio coverage must be submitted to the assigned judicial officer on Judicial Council Form MC-500.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Superior Court of California, County of Contra Costa, Local Rules Effective January 1, 2027, read 2027-01-01): \"No filming, photography or electronic recording is permitted in the courthouses except as permitted in the courthouse or the courtroom consistent with California Rules of Court, Rule 1.150 and this Local Court Rule.\" \"Requests for any type of video, still photography, or audio coverage, including pool cameras, must be made in compliance with California Rules of Court, Rule 1.150(e)(1)\"",
+   "source": {
+    "url": "https://contracosta.courts.ca.gov/system/files/general/january-2027-local-rules-final.pdf",
+    "publisher": "Superior Court of California, County of Contra Costa",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "fremont-ca-city-parks-drones-prohibited",
+   "name": "City of Fremont, California parks and recreation areas: launching, landing or operating a drone prohibited except for emergency landings",
+   "kind": "park",
+   "scope": "jurisdiction",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.54827,
+    "lng": -121.98857,
+    "precision": "representative_point",
+    "geocode_query": "Fremont, Alameda County, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "Fremont Municipal Code section 12.20.060(y) prohibits launching, landing or operating a drone within any public park or recreation area of the city. Emergency landings are excepted, and the drone owner or operator must show the community services director that a real emergency justified the landing.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (City of Fremont, Fremont Municipal Code, Chapter 12.20, read 2027-01-01): \"Within the limits of any public park or recreation area of the city of Fremont, no person shall:\" \"(y) Launch, land, or operate a drone within any park or recreation area. This subsection shall not apply to an emergency landing by a drone within any park or recreation area.\"",
+   "source": {
+    "url": "https://www.codepublishing.com/CA/Fremont/html/Fremont12/Fremont1220.html",
+    "publisher": "City of Fremont",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "eugene-oneill-national-historic-site-danville-drones-prohibited",
+   "name": "Eugene O'Neill National Historic Site (Danville, California): unmanned aircraft prohibited unless approved by the Superintendent",
+   "kind": "park",
+   "scope": "venue",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.82259,
+    "lng": -122.00083,
+    "precision": "landmark",
+    "geocode_query": "Danville, Contra Costa County, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The National Park Service prohibits launching, landing or operating an unmanned aircraft from or on its lands and waters within Eugene O'Neill National Historic Site, unless the Superintendent approves in writing.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (U.S. National Park Service, Laws & Policies, Eugene O'Neill National Historic Site, read 2027-01-01): \"The launching, landing or operating or an unmanned aircraft from or on lands and waters administered by the National Park Service within the boundaries of Eugene O’Neill National Historic Site is prohibited except as approved in writing by the Superintendent.\"",
+   "source": {
+    "url": "https://www.nps.gov/euon/learn/management/lawsandpolicies.htm",
+    "publisher": "U.S. National Park Service",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "john-muir-national-historic-site-martinez-drones-filming",
+   "name": "John Muir National Historic Site (Martinez, California): drones prohibited and filming or photography permits required in listed cases",
+   "kind": "park",
+   "scope": "venue",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.99135,
+    "lng": -122.13224,
+    "precision": "landmark",
+    "geocode_query": "John Muir National Historic Site, Martinez, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "prohibited",
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The National Park Service prohibits launching, landing or operating an unmanned aircraft from or on its lands and waters within John Muir National Historic Site unless the Superintendent approves in writing. Filming, still photography and audio recording require a permit, subject to listed exceptions, when they take place in closed areas, require exclusive use of a site, involve more staging equipment than handheld equipment such as a tripod, or involve more than eight individuals.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (U.S. National Park Service, Laws & Policies, John Muir National Historic Site, read 2027-01-01): \"Launching, landing, or operating an unmanned aircraft from or on lands and waters administered by the National Park Service within the boundaries of John Muir NHS is prohibited except as approved in writing by the Superintendent.\" \"Filming, still photography, and audio recording activity may require a permit, consistent with 54 U.S.C. 100905.\"",
+   "source": {
+    "url": "https://www.nps.gov/jomu/learn/management/lawsandpolicies.htm",
+    "publisher": "U.S. National Park Service",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "oakland-seaport-port-of-oakland-drones-written-permission",
+   "name": "Oakland Seaport (Port of Oakland): drone and aircraft takeoff and landing require prior written permission",
+   "kind": "park",
+   "scope": "multi_site",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.79576,
+    "lng": -122.27882,
+    "precision": "representative_point",
+    "geocode_query": "Port of Oakland, 530 Water Street, Oakland, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "Port of Oakland Tariff 2-A, as published by the Oakland Seaport, says no person may land or take off with an aircraft, model aircraft or civil unmanned aircraft system in the Port Area, including water areas, without prior written permission from the Port's Director of Maritime or a designee. Careless or reckless operation and dropping objects from a small unmanned aircraft are also prohibited.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Port of Oakland, Oakland Seaport, Drone - UAS, read 2027-01-01): \"No person shall land or take off in any aircraft (including without limitation helicopters, seaplanes, and ultralight vehicles) nor land or takeoff any model aircraft or civil unmanned aircraft system (UAS), as those terms are defined in Public Law 112-95, Sections 331 (9) and 336, and 14 CFR Part 107, in the Port Area (including water areas) without having obtained prior written permission from the Port’s Director of Maritime or designee\" \"No person shall operate a model aircraft or UAS in the Port Area in a careless or reckless manner that may endanger the life or property of another or allow an object to be dropped from a small UAS.\"",
+   "source": {
+    "url": "https://www.oaklandseaport.com/resources/drone-uas",
+    "publisher": "Port of Oakland",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "berkeley-ca-shared-e-scooters-sidewalk-riding-prohibited",
+   "name": "City of Berkeley, California: shared e-scooter riding on sidewalks prohibited",
+   "kind": "jurisdiction",
+   "scope": "jurisdiction",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.87084,
+    "lng": -122.27286,
+    "precision": "representative_point",
+    "geocode_query": "Berkeley, Alameda County, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "robots": "prohibited"
+   },
+   "zones": [],
+   "summary": "The City of Berkeley's rules for riding and parking shared bikes and scooters say e-scooters must follow the rules of the road and that sidewalk riding is prohibited at all times. Parked devices must leave the sidewalk clear. This is an e-scooter rule; the page does not set a delivery-robot rule.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (City of Berkeley, Shared Bikes and Scooters, read 2027-01-01): \"E-scooters must follow the rules of the road.\" \"Sidewalk riding is prohibited at all times.\"",
+   "source": {
+    "url": "https://berkeleyca.gov/city-services/getting-around/shared-bikes-and-scooters",
+    "publisher": "City of Berkeley",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "san-francisco-sfmta-electric-scooters-sidewalk-riding-illegal",
+   "name": "San Francisco (SFMTA): riding an electric scooter on the sidewalk is illegal",
+   "kind": "jurisdiction",
+   "scope": "jurisdiction",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.78794,
+    "lng": -122.40752,
+    "precision": "representative_point",
+    "geocode_query": "San Francisco, California, USA",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "robots": "prohibited"
+   },
+   "zones": [],
+   "summary": "The San Francisco Municipal Transportation Agency says it is illegal to ride an electric scooter on the sidewalk in San Francisco. Its 2023 scooter safety campaign, covering permitted shared scooters and privately operated scooters, also says riding over 15 miles per hour is illegal. This is an electric scooter rule; the page does not set a delivery-robot rule.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (San Francisco Municipal Transportation Agency, Scooter Safety Campaign 2023, read 2027-01-01): \"Sidewalk riding has been a major concern for pedestrians in San Francisco, and it's illegal to ride an electric scooter on the sidewalk.\" \"riding over 15 miles per hour is illegal\"",
+   "source": {
+    "url": "https://www.sfmta.com/scooter-safety-campaign-2023",
+    "publisher": "San Francisco Municipal Transportation Agency",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "fulham-fc-craven-cottage-london-drones-cameras-prohibited",
+   "name": "Fulham FC, Craven Cottage stadium (London): unauthorised drones and professional cameras and recording devices prohibited",
+   "kind": "stadium",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.47492,
+    "lng": -0.22174,
+    "precision": "landmark",
+    "geocode_query": "Craven Cottage, Fulham, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "prohibited",
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Fulham FC's matchday list of prohibited items at Craven Cottage includes unauthorised fliers and drones, and large bodied cameras, professional cameras and recording devices, which applies to cameras with interchangeable lenses.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Fulham FC, Matchday at the Cottage, read 2027-01-01): \"Unauthorised fliers & drones\" \"Large bodied cameras, Professional cameras & recording devices (this applies to cameras that have interchangeable lenses)\"",
+   "source": {
+    "url": "https://www.fulhamfc.com/visit/matchday-at-the-cottage",
+    "publisher": "Fulham FC",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "brentford-fc-gtech-community-stadium-london-drones-prohibited",
+   "name": "Brentford FC, Gtech Community Stadium (London): drones must not be brought into the ground",
+   "kind": "stadium",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.49071,
+    "lng": -0.28898,
+    "precision": "landmark",
+    "geocode_query": "Gtech Community Stadium, Brentford, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "Brentford FC's ground regulations list drones among the items that must not be brought within the ground. Anyone in possession of such items is refused entry.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Brentford FC, Policies and Regulations, ground regulations, read 2027-01-01): \"must not be brought within the Ground - knives, Illegal Substances, fireworks, smoke canisters, air-horns, flares, weapons, dangerous or hazardous items, laser devices, bottles, glass vessels, cans, poles, drones and any article that might be used as a weapon and/or compromise public safety. Any person in possession of such items will be refused entry to the Ground.\"",
+   "source": {
+    "url": "https://www.brentfordfc.com/en/policies-and-regulations",
+    "publisher": "Brentford FC",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "charlton-athletic-the-valley-london-drones-prohibited",
+   "name": "Charlton Athletic, The Valley stadium (London): drones must not be brought into the ground",
+   "kind": "stadium",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.48639,
+    "lng": 0.03616,
+    "precision": "landmark",
+    "geocode_query": "The Valley, Charlton, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "Charlton Athletic's ground regulations list drones among the items that must not be brought within the ground. Anyone in possession of such items is refused entry.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Charlton Athletic Football Club, Ground Regulations, read 2027-01-01): \"must not be brought within the Ground - knives, Illegal Substances, fireworks, smoke canisters, air-horns, flares, weapons, dangerous or hazardous items, laser devices, bottles, glass vessels, cans, poles, drones and any article that might be used as a weapon and/or compromise public safety. Any person in possession of such items will be refused entry to the Ground.\"",
+   "source": {
+    "url": "https://www.cafc.co.uk/policies/ground-regulations",
+    "publisher": "Charlton Athletic Football Club",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "nelft-nhs-foundation-trust-london-media-filming-requests",
+   "name": "NELFT NHS Foundation Trust (North East London): media filming on Trust premises must be requested and is considered individually",
+   "kind": "hospital",
+   "scope": "multi_site",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.57738,
+    "lng": 0.11127,
+    "precision": "representative_point",
+    "geocode_query": "Goodmayes Hospital, Ilford, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "NELFT NHS Foundation Trust asks anyone who wants to film on any of its premises to call or email a request with details of the production. The Trust considers all proposals individually.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (NELFT NHS Foundation Trust, Media filming at NELFT, read 2027-01-01): \"We consider all proposals on an individual basis and will try to accommodate proposals where possible.\" \"If you want to film on any of the Trust's premises please call us or email your request\"",
+   "source": {
+    "url": "https://www.nelft.nhs.uk/filming-at-nelft/",
+    "publisher": "NELFT NHS Foundation Trust",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "croydon-health-services-nhs-london-photography-recording-consent",
+   "name": "Croydon Health Services NHS Trust, Croydon University Hospital (London): photographs and recordings must not capture other people without explicit consent",
+   "kind": "hospital",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.39009,
+    "lng": -0.11031,
+    "precision": "landmark",
+    "geocode_query": "Croydon University Hospital, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Croydon Health Services NHS Trust says photographs and recordings made on the hospital site should not capture other patients, visitors or staff without their explicit consent. If staff believe inappropriate images or recordings were made without consent, the Trust may ask to check devices and ask for deletion.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Croydon Health Services NHS Trust, Your stay at hospital, read 2027-01-01): \"Photographs and recordings made on the hospital site should not capture other patients, visitors or staff, unless you have their explicit consent.\"",
+   "source": {
+    "url": "https://www.croydonhealthservices.nhs.uk/your-stay-at-hospital/",
+    "publisher": "Croydon Health Services NHS Trust",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "raf-northolt-london-drone-flight-restriction-zone",
+   "name": "RAF Northolt (London): drone flights in the flight restriction zone require a request with 21 working days notice",
+   "kind": "airport",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.55438,
+    "lng": -0.41807,
+    "precision": "landmark",
+    "geocode_query": "RAF Northolt, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "RAF Northolt requires a request, with a minimum of 21 working days notice, for any drone flight within the RAF Northolt Flight Restriction Zone. A permit covers a single drone flight on a specific date and time unless otherwise stated, and operators must have valid liability insurance.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Royal Air Force, Flying Info, RAF Northolt, read 2027-01-01): \"A minimum 21 working days notice is required via this form . The request is to be submitted for any drone flight within the RAF Northolt Flight Restriction Zone (FRZ).\" \"A permit, once issued, will be for a single drone flight on a specific date and time (unless otherwise stated).\"",
+   "source": {
+    "url": "https://www.raf.mod.uk/our-organisation/stations/raf-northolt/flying-info/",
+    "publisher": "Royal Air Force",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "westminster-city-council-london-drone-filming-applications",
+   "name": "Westminster City Council (London): commercial and hobbyist drone pilots may need to apply before operating in the City of Westminster",
+   "kind": "local_government",
+   "scope": "jurisdiction",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.49732,
+    "lng": -0.13715,
+    "precision": "representative_point",
+    "geocode_query": "City of Westminster, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "Westminster City Council says commercial or hobbyist drone pilots who wish to operate in the City of Westminster may need to go through its application process. The council says it will likely request a flight plan and information on the lowest height flown and the take-off and landing point.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Westminster City Council, Filming with a drone, read 2027-01-01): \"Any commercial, or hobbyist, drone pilots who wish to operate in the City of Westminster may need to go through our application process.\"",
+   "source": {
+    "url": "https://www.westminster.gov.uk/licensing/city-promotions-events-and-filming/filming-and-photography-westminster/filming-drone",
+    "publisher": "Westminster City Council",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "avanti-west-coast-london-euston-train-photography",
+   "name": "Avanti West Coast railway stations, including London Euston: train photography allowed without flash or tripods, commercial use needs permission",
+   "kind": "transit",
+   "scope": "multi_site",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.52917,
+    "lng": -0.13478,
+    "precision": "representative_point",
+    "geocode_query": "Euston railway station, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Avanti West Coast, which lists London Euston among its stations, says train photography is allowed but commercial use requires its permission. Flash must never be used, tripods are not permitted at Avanti West Coast stations, and photographing CCTV or security equipment is not allowed.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Avanti West Coast, Rail Safety for Train Enthusiasts, read 2027-01-01): \"Ask for permission from Avanti West Coast if it’s for commercial use Never use a flash\" \"The use of tripods is not permitted at Avanti West Coast stations\" \"Remember taking photographs of CCTV or security equipment is not allowed\"",
+   "source": {
+    "url": "https://www.avantiwestcoast.co.uk/about-our-trains/railfans/code-of-conduct",
+    "publisher": "Avanti West Coast",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "world-trade-center-new-york-city-film-photo-permits",
+   "name": "World Trade Center campus (Manhattan, New York City): filming and photography projects require a permit or media approval",
+   "kind": "monument",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.7119,
+    "lng": -74.01253,
+    "precision": "landmark",
+    "geocode_query": "World Trade Center, Manhattan, New York",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The World Trade Center says media filming in public areas of its campus requires written approval from the Port Authority Press Office. Other filming and photography projects require submission of a photo permit, with a 10 business day review process, and permit holders must remain in approved areas. Listed prohibited areas include back-of-house areas, elevators, escalators, stairs and ramps.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (World Trade Center, Film and Photoshoot Guidelines, read 2027-01-01): \"Media inquiries and filming in public areas of the World Trade Center campus require written approval from the Port Authority Press Office.\" \"Permit holders must follow World Trade Center campus Rules & Regulations and remain in approved areas only. Those who do not follow this process will be flagged by security and not allowed to shoot at World Trade Center campus.\"",
+   "source": {
+    "url": "https://www.explorewtc.com/en/local/learn-about-wtc/doing-business/film-and-photoshoot-guidelines.html",
+    "publisher": "World Trade Center",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "hospital-for-special-surgery-hss-new-york-city-photos-videos",
+   "name": "Hospital for Special Surgery (HSS), New York City: no photos, videos or video calls in patient rooms and recovery areas",
+   "kind": "hospital",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.76516,
+    "lng": -73.95269,
+    "precision": "landmark",
+    "geocode_query": "Hospital for Special Surgery, 535 East 70th Street, New York",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "prohibited"
+   },
+   "zones": [],
+   "summary": "Hospital for Special Surgery asks visitors not to take photos or videos or make video calls, to respect privacy. The hospital rules containing this instruction apply in every patient room and recovery area.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Hospital for Special Surgery, Patient and Visitor Information, read 2027-01-01): \"The rules shown below apply in every patient room and recovery area.\" \"Please no photos, videos or video calls to respect privacy.\"",
+   "source": {
+    "url": "https://www.hss.edu/patient-care/patients-visitors",
+    "publisher": "Hospital for Special Surgery",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "gateway-national-recreation-area-new-york-city-drones-prohibited",
+   "name": "Gateway National Recreation Area (Jamaica Bay, Brooklyn and Queens, and Staten Island, New York City): drones not permitted",
+   "kind": "park",
+   "scope": "multi_site",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.62359,
+    "lng": -73.82653,
+    "precision": "representative_point",
+    "geocode_query": "Jamaica Bay Wildlife Refuge, Queens, New York",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "The National Park Service says launching, landing or operating an unmanned aircraft (drone) from or on the lands and waters of Gateway National Recreation Area is not permitted.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (U.S. National Park Service, Laws & Policies, Gateway National Recreation Area, read 2027-01-01): \"Launching, landing, or operating an unmanned aircraft (drone) from or on the lands and waters of Gateway is not permitted.\"",
+   "source": {
+    "url": "https://www.nps.gov/gate/learn/management/lawsandpolicies.htm",
+    "publisher": "U.S. National Park Service",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "pace-university-new-york-city-video-audio-recording-authorization",
+   "name": "Pace University (New York City): video and audio recording requires prior authorization",
+   "kind": "university",
+   "scope": "multi_site",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.71112,
+    "lng": -74.0048,
+    "precision": "representative_point",
+    "geocode_query": "1 Pace Plaza, Manhattan, New York",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Pace University's student handbook says video and audio recording devices, including cell phones, tape recorders and any other devices, may not be used without appropriate prior authorization.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Pace University, Student Handbook, Guiding Principles of Conduct, read 2027-01-01): \"H. Recordings: Video recording/audio recording, including, but not limited to, cell phones, tape recorders or any other devices may not be used without appropriate prior authorization.\"",
+   "source": {
+    "url": "https://www.pace.edu/student-handbook/university-policies-disciplinary-and-grievance-procedures/guiding-principles-of-conduct",
+    "publisher": "Pace University",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "richmond-university-medical-center-staten-island-media-photography",
+   "name": "Richmond University Medical Center (Staten Island, New York City): media photography requires clearance and a staff escort",
+   "kind": "hospital",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.63613,
+    "lng": -74.10551,
+    "precision": "landmark",
+    "geocode_query": "355 Bard Avenue, Staten Island, New York",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Richmond University Medical Center requires media interviews or photography sessions with its patients, administrators, physicians and employees to be cleared through its Public Relations and Marketing Department. Media must be accompanied by a staff member when conducting interviews or taking photos at its facilities.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Richmond University Medical Center, For The Media, read 2027-01-01): \"Media interviews or photography sessions with Richmond University Medical Center patients, administrators, physicians and employees must be cleared through the Public Relations and Marketing Department.\" \"Media must be accompanied by an RUMC staff member when conducting interviews or taking photos at an RUMC facility.\"",
+   "source": {
+    "url": "https://rumcsi.org/about/for-the-media/",
+    "publisher": "Richmond University Medical Center",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "staten-island-zoo-new-york-city-professional-photography-filming",
+   "name": "Staten Island Zoo (New York City): professional photography and filming only by prior arrangement",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.62539,
+    "lng": -74.11559,
+    "precision": "landmark",
+    "geocode_query": "Staten Island Zoo, Staten Island, New York",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The Staten Island Zoo permits professional photography and filming, including commercial photography and media work, only by prior arrangement with its External Affairs team.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Staten Island Zoo, Plan Your Visit, read 2027-01-01): \"Professional (including commercial) photography and filming, including all media and commercial organizations, is only permitted by prior arrangement with our External Afairs team.\"",
+   "source": {
+    "url": "https://www.statenislandzoo.org/plan-your-visit",
+    "publisher": "Staten Island Zoo",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "bryant-park-new-york-city-film-photography-permits",
+   "name": "Bryant Park (Manhattan, New York City): film and photo shoots require a permit; souvenir photos allowed",
+   "kind": "park",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.75375,
+    "lng": -73.98354,
+    "precision": "landmark",
+    "geocode_query": "Bryant Park, Manhattan, New York",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Bryant Park Corporation requires a permit for film and photo shooting throughout Bryant Park, including stairs, entrances and surrounding sidewalks. New York Public Library permission is necessary if that building's facade, marble steps or lions are included in a shot. Bryant Park's rules allow souvenir photos, while commercial photography is by permit only.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Bryant Park Corporation, How to Hold a Film or Photo Shoot in Bryant Park NYC, read 2027-01-01): \"A Bryant Park permit is required for shooting throughout the park, including stairs, entrances, sidewalks surrounding the park (Fifth Avenue, Sixth Avenue, 42nd Street, and 40th Street), and the terrace in front of the New York Public Library.\" \"Permission from the New York Public Library is necessary if the building facade, marble steps, or lions are included in a shot.\"",
+   "source": {
+    "url": "https://bryantpark.org/about-us/film-photography",
+    "publisher": "Bryant Park Corporation",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-01"
   }
  ]
 }

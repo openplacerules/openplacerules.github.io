@@ -841,3 +841,43 @@ test('seed: phase 49 corridor batch, SF Bay Area TFR, parks and venues, London h
   assert.strictEqual(tfr.expires, '2027-01-01');
   assert.ok(E.length >= 1227, 'total ' + E.length);
 });
+
+test('seed: phase 50 corridor batch, SF Bay Area courts, parks and e-scooters, London airports, stadiums, hospitals and railways, NYC parks, hospitals and venues (daily batch 2027-01-01)', () => {
+  const ids = [
+    'napa-county-superior-court-smart-glasses-recording',
+    'contra-costa-county-superior-court-filming-photography-recording',
+    'fremont-ca-city-parks-drones-prohibited',
+    'eugene-oneill-national-historic-site-danville-drones-prohibited',
+    'john-muir-national-historic-site-martinez-drones-filming',
+    'oakland-seaport-port-of-oakland-drones-written-permission',
+    'berkeley-ca-shared-e-scooters-sidewalk-riding-prohibited',
+    'san-francisco-sfmta-electric-scooters-sidewalk-riding-illegal',
+    'fulham-fc-craven-cottage-london-drones-cameras-prohibited',
+    'brentford-fc-gtech-community-stadium-london-drones-prohibited',
+    'charlton-athletic-the-valley-london-drones-prohibited',
+    'nelft-nhs-foundation-trust-london-media-filming-requests',
+    'croydon-health-services-nhs-london-photography-recording-consent',
+    'raf-northolt-london-drone-flight-restriction-zone',
+    'westminster-city-council-london-drone-filming-applications',
+    'avanti-west-coast-london-euston-train-photography',
+    'world-trade-center-new-york-city-film-photo-permits',
+    'hospital-for-special-surgery-hss-new-york-city-photos-videos',
+    'gateway-national-recreation-area-new-york-city-drones-prohibited',
+    'pace-university-new-york-city-video-audio-recording-authorization',
+    'richmond-university-medical-center-staten-island-media-photography',
+    'staten-island-zoo-new-york-city-professional-photography-filming',
+    'bryant-park-new-york-city-film-photography-permits',
+  ];
+  assert.strictEqual(ids.length, 23);
+  for (const id of ids) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.strictEqual(e.retrieved, '2027-01-01', id);
+    assert.ok(e.location.lat !== null && e.location.lng !== null, id + ' coordinates');
+    assert.ok(!/[—–]/.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' em dash');
+    assert.ok(!/crypto|token|web3|airdrop|fundraising/i.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' banned word');
+  }
+  assert.strictEqual(E.find((x) => x.id === 'napa-county-superior-court-smart-glasses-recording').rules.camera_glasses, 'restricted');
+  assert.ok(E.length >= 1250, 'total ' + E.length);
+});

@@ -4596,5 +4596,120 @@
   "lat": 40.67213,
   "lng": -73.96819,
   "osm_name": "Central Library, 10, Grand Army Plaza, Park Slope, Brooklyn, Kings County, New York, 11238, United States"
+ },
+ "Bray Courthouse, Martinez, California": {
+  "lat": 38.01798,
+  "lng": -122.13301,
+  "osm_name": "A. F. Bray Courts Building, 1020, Ward Street, Martinez, Contra Costa County, California, 94510, United States"
+ },
+ "Fremont, Alameda County, California": {
+  "lat": 37.54827,
+  "lng": -121.98857,
+  "osm_name": "Fremont, Alameda County, California, United States"
+ },
+ "John Muir National Historic Site, Martinez, California": {
+  "lat": 37.99135,
+  "lng": -122.13224,
+  "osm_name": "John Muir National Historic Site, 4202, Muir, Martinez, Contra Costa County, California, United States"
+ },
+ "Port of Oakland, 530 Water Street, Oakland, California": {
+  "lat": 37.79576,
+  "lng": -122.27882,
+  "osm_name": "Port of Oakland, 530, Water Street, Jack London Square, Downtown Oakland, Oakland, Alameda County, California, 94607, United States"
+ },
+ "Berkeley, Alameda County, California": {
+  "lat": 37.87084,
+  "lng": -122.27286,
+  "osm_name": "Berkeley, Alameda County, California, United States"
+ },
+ "Craven Cottage, Fulham, London": {
+  "lat": 51.47492,
+  "lng": -0.22174,
+  "osm_name": "Craven Cottage, Stevenage Road, Fulham, London Borough of Hammersmith and Fulham, Greater London, England, SW6 6HH, United Kingdom"
+ },
+ "Gtech Community Stadium, Brentford, London": {
+  "lat": 51.49071,
+  "lng": -0.28898,
+  "osm_name": "Gtech Community Stadium, Lionel Road South, Strand-on-the-Green, Brentford, Greater London, England, TW8 0NT, United Kingdom"
+ },
+ "The Valley, Charlton, London": {
+  "lat": 51.48639,
+  "lng": 0.03616,
+  "osm_name": "The Valley, Floyd Road, Charlton, Royal Borough of Greenwich, Greater London, England, SE7 8BL, United Kingdom"
+ },
+ "Goodmayes Hospital, Ilford, London": {
+  "lat": 51.57738,
+  "lng": 0.11127,
+  "osm_name": "Goodmayes Hospital, Barley Lane, Little Heath, Ilford, Greater London, England, IG3 8XJ, United Kingdom"
+ },
+ "Croydon University Hospital, London": {
+  "lat": 51.39009,
+  "lng": -0.11031,
+  "osm_name": "Croydon University Hospital, 530, London Road, Thornton Heath, London Borough of Croydon, Greater London, England, CR7 7YE, United Kingdom"
+ },
+ "RAF Northolt, London": {
+  "lat": 51.55438,
+  "lng": -0.41807,
+  "osm_name": "RAF Northolt, West End Road, Ruislip, Greater London, England, HA4 6NG, United Kingdom"
+ },
+ "City of Westminster, London": {
+  "lat": 51.49732,
+  "lng": -0.13715,
+  "osm_name": "City of Westminster, Greater London, England, United Kingdom"
+ },
+ "Euston railway station, London": {
+  "lat": 51.52917,
+  "lng": -0.13478,
+  "osm_name": "Euston Railway Station, Eversholt Street, St Pancras, London Borough of Camden, Greater London, England, NW1 2RT, United Kingdom"
+ },
+ "World Trade Center, Manhattan, New York": {
+  "lat": 40.7119,
+  "lng": -74.01253,
+  "osm_name": "World Trade Center, Fulton Street, Battery Park City, Manhattan Community Board 1, Manhattan, New York County, New York, 10048, United States"
+ },
+ "Hospital for Special Surgery, 535 East 70th Street, New York": {
+  "lat": 40.76516,
+  "lng": -73.95269,
+  "osm_name": "Hospital for Special Surgery, 535, East 70th Street, Lenox Hill, Manhattan Community Board 8, Manhattan, New York County, New York, 10021, United States"
+ },
+ "Jamaica Bay Wildlife Refuge, Queens, New York": {
+  "lat": 40.62359,
+  "lng": -73.82653,
+  "osm_name": "Jamaica Bay Wildlife Refuge, Queens County, New York, United States"
+ },
+ "Richmond University Medical Center, Staten Island, New York": {
+  "lat": 40.53308,
+  "lng": -74.23915,
+  "osm_name": "Richmond University Medical Center, Muriel Street, Charleston, Staten Island, Richmond County, New York, 10309, United States"
+ },
+ "Staten Island Zoo, Staten Island, New York": {
+  "lat": 40.62539,
+  "lng": -74.11559,
+  "osm_name": "Barrett Park Staten Island Zoo, Colonial Court, Sunset Hill, Staten Island, Richmond County, New York, 10310, United States"
+ },
+ "Bryant Park, Manhattan, New York": {
+  "lat": 40.75375,
+  "lng": -73.98354,
+  "osm_name": "Bryant Park, Manhattan Community Board 5, Manhattan, New York County, New York, 10018, United States"
+ },
+ "Danville, Contra Costa County, California": {
+  "lat": 37.82259,
+  "lng": -122.00083,
+  "osm_name": "Danville, Contra Costa County, California, 94526, United States"
+ },
+ "1 Pace Plaza, Manhattan, New York": {
+  "lat": 40.71112,
+  "lng": -74.0048,
+  "osm_name": "Pace University, 1, Pace Plaza, Lower Manhattan, Manhattan Community Board 1, Manhattan, New York County, New York, 10038, United States"
+ },
+ "355 Bard Avenue, Staten Island, New York": {
+  "lat": 40.63613,
+  "lng": -74.10551,
+  "osm_name": "Richmond University Medical Center, 355, Bard Avenue, Sunset Hill, Staten Island, Richmond County, New York, 10310, United States"
+ },
+ "Napa County, California": {
+  "lat": 38.48987,
+  "lng": -122.32184,
+  "osm_name": "Napa County, California, United States"
  }
 }
