@@ -47,7 +47,7 @@ DISCLAIMER = ("Informational, not legal advice or permission. Reported entries c
               "unverified by the place owner; unknown does not mean allowed. Law and on-site rules prevail. Terms: " + TERMS_URL)
 _RANK = {"allowed": 1, "restricted": 2, "prohibited": 3}
 _SITE_REACH_M = 150
-_DEFAULT_REACH_M = {"venue": 150, "zones": 150, "jurisdiction": 40000}
+_DEFAULT_REACH_M = {"venue": 150, "zones": 150, "jurisdiction": 0}
 _cache = {}
 
 
@@ -265,6 +265,8 @@ def check_place_rules(lat, lng, activity="recording", base_url=BASE_URL, date=No
             if hit is None:
                 loc = e.get("location") or {}
                 if loc.get("lat") is None:
+                    continue
+                if (e.get("scope") == "jurisdiction" or e.get("kind") == "jurisdiction") and not _reach_of(e) > 0:
                     continue
                 d = _haversine(lat, lng, loc["lat"], loc["lng"])
                 hit = (d <= _reach_of(e), round(d), "near_point")

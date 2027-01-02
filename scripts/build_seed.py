@@ -106,6 +106,8 @@ for e in seed_source.E + seed_source_phase2.E + seed_source_phase3.E + seed_sour
         "retrieved": "2026-11-21",
     }
     out.append(rec)
+from attach_boundaries import attach
+attach(out)
 ids = [r["id"] for r in out]
 dups = {i for i in ids if ids.count(i) > 1}
 assert not dups, dups

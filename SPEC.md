@@ -129,10 +129,13 @@ A place that is already listed can be marked **verified by owner** without a new
    Entries that only have a point fall back to a short reach (150 m for a single venue) and are labelled low confidence.
    A venue reaches further only when its own source defines a larger area; the registry then records the reach
    (`location.reach_m`) and the part of the source that defines it (`location.reach_source`).
+   Jurisdiction-wide rules (federal, state, city and similar) apply only inside their mapped geometry, or an
+   explicitly recorded radius. A jurisdiction rule with neither never applies by distance from its representative point.
    Chains, operators and systems (registry field `applies_at: "own_sites"`) never match by distance from their
    representative point: they match only at a site listed in `sites` (from an official page): inside the site's
    mapped outline if it has one, otherwise within 150 m of the site's point.
-   The others near the point are returned separately as `chains_and_operators` and do not decide the answer.
+   Others within 500 m of a listed site (or of the representative point when no sites are listed) are returned
+   separately as `chains_and_operators`, sorted nearest first, with `distance_m`, and do not decide the answer.
 2. Drop entries that are expired, not yet in force, proposed (registry status `proposed`: the official record
    shows the rule under consideration, not adopted), or stale.
 3. If any owner-verified entry matches, decide from those only; otherwise from reported entries.

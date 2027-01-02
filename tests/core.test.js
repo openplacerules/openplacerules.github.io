@@ -87,7 +87,9 @@ test('chains: a chain point does not make central London prohibited; listed site
   const wa = core.check(E, { lat: 51.4995, lng: -0.1275, activity: 'recording', date: '2026-12-01' });
   assert.strictEqual(wa.answer, 'restricted');
   assert.ok(!wa.matches.some((m) => CHAINS.includes(m.id)), 'no chain in matches');
-  assert.ok(wa.chains_and_operators.some((m) => m.id === 'soho-house-uk') && wa.chains_and_operators.every((m) => m.applies_at === 'own_sites'), 'listed separately');
+  assert.ok(!wa.chains_and_operators.some((m) => m.id === 'soho-house-uk'), 'operator more than 500 m away is not nearby');
+  const nearChains = core.check(E, { lat: 51.5074, lng: -0.1278, activity: 'recording', date: '2026-12-01' }).chains_and_operators;
+  assert.ok(nearChains.some((m) => m.id === 'soho-house-uk') && nearChains.every((m) => m.applies_at === 'own_sites' && m.distance_m <= 500), 'listed separately when close');
   // Charing Cross: no chain point matches or decides, for any activity.
   for (const activity of core.ACTIVITIES) {
     const r = core.check(E, { lat: 51.5074, lng: -0.1278, activity, date: '2026-12-01' });

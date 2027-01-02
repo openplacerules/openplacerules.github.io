@@ -353,7 +353,7 @@ public enum OpenPlaceRules {
                 return 150
             }
             if let r = L?.radiusM, r > 0 { return r }
-            return p.scope == "jurisdiction" ? 40_000 : 0
+            return p.scope == "jurisdiction" ? -1 : 0 // Jurisdictions need a mapped boundary.
         }
 
         static func glassesRelevant(_ r: PlaceRule) -> Bool {

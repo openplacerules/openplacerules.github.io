@@ -105,7 +105,7 @@ export const TERMS_URL = "https://openplacerules.org/terms.html";
 const DEFAULT_BASE = "https://openplacerules.org/api/v1";
 const RANK: Record<string, number> = { allowed: 1, restricted: 2, prohibited: 3 };
 const SITE_REACH_M = 150;
-const DEFAULT_REACH_M: Record<string, number> = { venue: 150, zones: 150, jurisdiction: 40000 };
+const DEFAULT_REACH_M: Record<string, number> = { venue: 150, zones: 150, jurisdiction: 0 };
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Json = any;
@@ -299,6 +299,7 @@ export async function checkPlaceRules(opts: Options): Promise<PlaceRulesAnswer> 
     if (!hit) {
       const L = e.location || {};
       if (L.lat == null) continue;
+      if ((e.scope === "jurisdiction" || e.kind === "jurisdiction") && !(reachOf(e) > 0)) continue;
       const d = haversine(lat, lng, L.lat, L.lng);
       hit = { hit: d <= reachOf(e), distance: Math.round(d), method: "near_point" }; method = "near_point";
     }

@@ -361,7 +361,7 @@ object OpenPlaceRules {
         }
         val r = l?.optDoubleOrNull("radius_m")
         if (r != null && r > 0) return r
-        return if (scope == "jurisdiction") 40_000.0 else 0.0
+        return if (scope == "jurisdiction") -1.0 else 0.0 // Jurisdictions need a mapped boundary.
     }
 
     private fun glassesRelevant(r: PlaceRule): Boolean =
