@@ -19,6 +19,8 @@
   --opr-border: rgba(0, 0, 0, 0.12);
   --opr-border-strong: rgba(0, 0, 0, 0.2);
 
+  --opr-on-accent: #ffffff;
+
   /* Brand & interactive */
   --opr-brand: #f07838;
   --opr-link: #0066cc;
@@ -56,6 +58,12 @@
   --opr-hud-unknown: #a1a1a6;
 
   /* Map tokens (light background) */
+  --opr-map-prohibited: #c96b63;
+  --opr-map-restricted: #c99c50;
+  --opr-map-allowed: #5d9d78;
+  --opr-map-unknown: #8e8e93;
+  --opr-map-scrim: rgba(20, 25, 35, 0.24);
+  --opr-map-tile-filter: grayscale(.85) brightness(1.08) contrast(.85);
   --opr-map-ocean: #f4f6f9;
   --opr-map-land: #e6eaef;
   --opr-map-land-stroke: #d4dbe3;

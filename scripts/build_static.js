@@ -12,7 +12,7 @@ const cp = (from, to) => { fs.mkdirSync(path.dirname(path.join(out, to)), { recu
 cp('web/index.html', 'index.html');
 cp('web/theme.css', 'theme.css');
 cp('web/style.css', 'style.css');
-cp('web/world-outline.js', 'world-outline.js');
+cp('web/home-map.js', 'home-map.js');
 cp('web/home.js', 'home.js');
 cp('web/spec.html', 'spec.html');
 for (const f of ['terms.html', 'privacy.html', 'legal.js']) cp(`web/${f}`, f);
