@@ -13,6 +13,7 @@
   var entries = [];
   var selectedEntry = null;
   var activeActivity = 'recording';
+  var mapFilter = 'all';
   var activeSearchIndex = -1;
   var lastMatches = [];
 
@@ -30,9 +31,13 @@
   var $hudSource = document.getElementById('hudSource');
   var $hudMeta = document.getElementById('hudMeta');
   var $hudPageLink = document.getElementById('hudPageLink');
+  var $worldSvg = document.getElementById('worldSvg');
+  var $mapTooltip = document.getElementById('mapTooltip');
+  var $mapStage = document.getElementById('mapStage');
 
   var cityButtons = Array.prototype.slice.call(document.querySelectorAll('.city-chip'));
   var segButtons = Array.prototype.slice.call(document.querySelectorAll('.seg-btn'));
+  var mapButtons = Array.prototype.slice.call(document.querySelectorAll('.filter-pill'));
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -58,6 +63,22 @@
       return 'unknown';
     }
     return entry.rules[activity] || 'unknown';
+  }
+
+  function strictestStatus(entry, filter) {
+    if (!entry || !entry.rules) return 'unknown';
+    if (entry.status === 'proposed') return 'unknown';
+    var keys = filter === 'camera' ? ['recording', 'camera_glasses', 'ai_capture']
+      : filter === 'drones' ? ['drones']
+      : filter === 'robots' ? ['robots']
+      : ['camera_glasses', 'recording', 'ai_capture', 'drones', 'robots'];
+    var best = 'unknown', bestR = 0;
+    for (var i = 0; i < keys.length; i++) {
+      var v = entry.rules[keys[i]];
+      var rk = rankOf(v);
+      if (rk > bestR) { bestR = rk; best = v; }
+    }
+    return best;
   }
 
   function headlineFor(status, activity) {
@@ -214,6 +235,47 @@
     renderHud(entry, act, true);
   }
 
+  function renderWorldMap() {
+    if (!window.OpenPlaceRulesWorld || !$worldSvg) return;
+    var W = window.OpenPlaceRulesWorld;
+    var svgParts = [];
+
+    [-30, 0, 30, 60].forEach(function (lat) {
+      var p = W.project(lat, -180);
+      svgParts.push('<line class="map-grid" x1="0" y1="' + p[1] + '" x2="1000" y2="' + p[1] + '"/>');
+    });
+    [-120, -60, 0, 60, 120].forEach(function (lng) {
+      var p = W.project(0, lng);
+      svgParts.push('<line class="map-grid" x1="' + p[0] + '" y1="0" x2="' + p[0] + '" y2="460"/>');
+    });
+
+    W.paths.forEach(function (d) {
+      svgParts.push('<path class="map-land" d="' + d + '"/>');
+    });
+
+    var colorMap = {
+      prohibited: 'var(--opr-prohibited)',
+      restricted: 'var(--opr-restricted)',
+      allowed: 'var(--opr-allowed)',
+      unknown: 'var(--opr-unknown)'
+    };
+
+    var dots = [];
+    for (var i = 0; i < entries.length; i++) {
+      var e = entries[i];
+      if (!e.location || e.location.lat == null || e.location.lng == null) continue;
+      var st = strictestStatus(e, mapFilter);
+      if (mapFilter !== 'all' && st === 'unknown') continue;
+      var pt = W.project(e.location.lat, e.location.lng);
+      dots.push('<circle class="map-dot" cx="' + pt[0] + '" cy="' + pt[1] + '" r="3.4" fill="' + colorMap[st] + '" data-i="' + i + '" tabindex="0" role="button" aria-label="' + esc(e.name + ', ' + badgeFor(st)) + '"/>');
+    }
+
+    $worldSvg.innerHTML = svgParts.join('') + '<g id="mapDots">' + dots.join('') + '</g>';
+  }
+
+  // Draw map outline immediately
+  renderWorldMap();
+
   $search.addEventListener('input', function () { updateSearch($search.value); });
   $search.addEventListener('keydown', function (ev) {
     var items = $results.querySelectorAll('.search-item[data-idx]');
@@ -264,15 +326,49 @@
     });
   });
 
-  var pendingHero = null;
-  document.addEventListener('opr:select-place', function (ev) {
-    if (!entries.length) { pendingHero = ev.detail; return; }
-    var e = entries.find(function (x) { return x.id === ev.detail.id; });
+  mapButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      mapFilter = btn.dataset.mapFilter;
+      mapButtons.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      renderWorldMap();
+    });
+  });
+
+  $worldSvg.addEventListener('mouseover', function (ev) {
+    var dot = ev.target.closest('.map-dot');
+    if (!dot) return;
+    var e = entries[Number(dot.dataset.i)];
     if (!e) return;
-    var requested = ev.detail.activity;
-    if (requested === 'recording' || requested === 'camera_glasses') activeActivity = 'recording';
-    else if (requested === 'drones' || requested === 'robots') activeActivity = requested;
+    var rect = dot.getBoundingClientRect();
+    var stageRect = $mapStage.getBoundingClientRect();
+    var st = strictestStatus(e, mapFilter);
+    $mapTooltip.innerHTML = '<strong>' + esc(e.name) + '</strong><span>' + esc(badgeFor(st)) + ' · ' + esc([e.region, e.country].filter(Boolean).join(', ')) + '</span>';
+    $mapTooltip.style.left = Math.max(130, Math.min(stageRect.width - 130, rect.left - stageRect.left)) + 'px';
+    $mapTooltip.style.top = Math.max(54, rect.top - stageRect.top) + 'px';
+    $mapTooltip.classList.add('show');
+  });
+
+  $worldSvg.addEventListener('mouseout', function (ev) {
+    if (ev.target.closest('.map-dot')) $mapTooltip.classList.remove('show');
+  });
+
+  function activateDot(dot) {
+    var e = entries[Number(dot.dataset.i)];
+    if (!e) return;
     pickSearchEntry(e);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  $worldSvg.addEventListener('click', function (ev) {
+    var dot = ev.target.closest('.map-dot');
+    if (dot) activateDot(dot);
+  });
+
+  $worldSvg.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Enter' || ev.key === ' ') {
+      var dot = ev.target.closest('.map-dot');
+      if (dot) { ev.preventDefault(); activateDot(dot); }
+    }
   });
 
   fetch('data/stats.json')
@@ -286,17 +382,17 @@
     })
     .catch(function () {});
 
-  window.OpenPlaceRulesSeed()
+  fetch('data/seed.json')
+    .then(function (r) { return r.json(); })
     .then(function (seed) {
       entries = (seed && seed.entries) || [];
-
+      renderWorldMap();
       var initial = entries.find(function (e) { return e.id === FEATURED.sf.id; }) || entries[0];
       if (initial) {
         $search.value = initial.name;
         $clear.classList.add('show');
         renderHud(initial, 'recording', false);
       }
-      if (pendingHero) { var p = pendingHero; pendingHero = null; document.dispatchEvent(new CustomEvent('opr:select-place', { detail: p })); }
     })
     .catch(function () {
       $hudTitle.textContent = 'Could not load registry data';

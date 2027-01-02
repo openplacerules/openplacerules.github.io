@@ -13,7 +13,6 @@
 <meta property="og:image" content="https://openplacerules.org/og-front-2026-12-30.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The OpenPlaceRules front page: a world map of place rules for camera glasses, recording, AI capture, robots and drones, with live place lookup">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="OpenPlaceRules: can I record here?"><meta name="twitter:description" content="Open, sourced registry and robots.txt-style spec (/.well-known/place-rules.json) of what public sources say about camera glasses, recording, AI capture, robots and drones at a place. Map, API and MCP server."><meta name="twitter:image" content="https://openplacerules.org/og-front-2026-12-30.png">
-<link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="theme.css">
 <style>
   *, *::before, *::after { box-sizing: border-box; }
@@ -516,124 +515,117 @@
     color: var(--opr-muted);
   }
 
+  .map-card {
+    background: var(--opr-surface);
+    border: 1px solid var(--opr-hairline);
+    border-radius: var(--opr-radius-xl);
+    box-shadow: var(--opr-shadow-md);
+    overflow: hidden;
+  }
+  .map-toolbar {
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--opr-hairline);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .map-filters {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .filter-pill {
+    border: 1px solid var(--opr-hairline);
+    background: var(--opr-surface-muted);
+    color: var(--opr-ink-secondary);
+    border-radius: 999px;
+    padding: 5px 12px;
+    font: inherit;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  .filter-pill[aria-pressed="true"] {
+    background: var(--opr-ink);
+    border-color: var(--opr-ink);
+    color: var(--opr-surface);
+  }
+  .map-legend {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    font-size: 12px;
+    color: var(--opr-muted);
+  }
+  .leg-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .leg-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+  }
+  .leg-dot.p { background: var(--opr-prohibited); }
+  .leg-dot.r { background: var(--opr-restricted); }
+  .leg-dot.a { background: var(--opr-allowed); }
+  .leg-dot.u { background: var(--opr-unknown); }
 
-  /* Explore map: Leaflet and the searchable directory */
-  .map-card{background:var(--opr-surface);border:1px solid var(--opr-hairline);border-radius:var(--opr-radius-xl);box-shadow:var(--opr-shadow-md);overflow:hidden;isolation:isolate}
-  #map-section .wrap{position:relative;height:720px;isolation:isolate}
-  #map-section .mapbox{position:absolute;inset:0}
-  #map{position:absolute;inset:0;background:var(--opr-map-ocean);outline:none;z-index:0}
-  #map:focus-visible{outline:3px solid var(--opr-focus);outline-offset:-3px}
-  #directory{position:absolute;z-index:800;top:14px;right:14px;bottom:14px;width:370px;overflow:auto;overscroll-behavior:contain;border-radius:var(--opr-radius-lg);background:var(--opr-surface-glass);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border:1px solid var(--opr-hairline);box-shadow:var(--opr-shadow-md);font-size:14px;line-height:1.45;scroll-margin-top:72px}
-  #map-section .controls{position:sticky;top:0;padding:12px;display:grid;gap:8px;z-index:2;background:var(--opr-surface-glass);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--opr-hairline)}
-  #map-section input,#map-section select{width:100%;padding:9px 11px;border:1px solid var(--opr-border);border-radius:var(--opr-radius-sm);font:inherit;font-size:13px;background-color:var(--opr-surface);color:var(--opr-ink);-webkit-appearance:none;appearance:none}
-  #map-section select{background-image:linear-gradient(45deg,transparent 50%,var(--opr-muted) 50%),linear-gradient(135deg,var(--opr-muted) 50%,transparent 50%);background-position:calc(100% - 15px) 55%,calc(100% - 10px) 55%;background-size:5px 5px;background-repeat:no-repeat;padding-right:26px}
-  #map-section :is(input,select,button,a,summary,.item h3):focus-visible{outline:3px solid var(--opr-focus);outline-offset:1px}
-  #map-section input[type=checkbox]{-webkit-appearance:auto;appearance:auto;width:auto;accent-color:var(--opr-link)}
-  #map-section .row{display:flex;gap:6px;align-items:center;min-width:0;flex-wrap:wrap}
-  #map-section .row select{flex:1 1 0;min-width:0;padding-left:8px;font-size:12px}
-  #map-section .count{font-size:12px;color:var(--opr-muted)}
-  #list{padding:4px 0}
-  #map-section .item{margin:8px 10px;padding:12px 13px;border-radius:var(--opr-radius-md);cursor:pointer;background:var(--opr-surface);border:1px solid var(--opr-hairline);transition:background .15s,border-color .15s;overflow-wrap:anywhere;}
-  #map-section .item:hover{background:var(--opr-surface-muted);border-color:var(--opr-border)}
-  #map-section .item.selected{border-color:var(--opr-border-strong);box-shadow:var(--opr-shadow-sm)}
-  #map-section .item h3{margin:0 0 7px;font-size:14px;font-weight:600;letter-spacing:-.005em}
-  #map-section .meta{font-size:12px;color:var(--opr-muted);margin-top:3px}
-  #map-section .pill{display:inline-block;padding:2px 8px;border-radius:999px;color:var(--opr-unknown);background:var(--opr-unknown-bg);border:1px solid var(--opr-unknown-border);font-size:11px;font-weight:550;margin:2px 3px 2px 0;line-height:1.5}
-  #map-section .pill.prohibited{color:var(--opr-prohibited);background:var(--opr-prohibited-bg);border-color:var(--opr-prohibited-border)}
-  #map-section .pill.restricted{color:var(--opr-restricted);background:var(--opr-restricted-bg);border-color:var(--opr-restricted-border)}
-  #map-section .pill.allowed{color:var(--opr-allowed);background:var(--opr-allowed-bg);border-color:var(--opr-allowed-border)}
-  #map-section .badge{display:inline-block;font-size:10px;padding:0 6px;border-radius:999px;margin-left:4px;vertical-align:middle;border:1px solid var(--opr-border);color:var(--opr-muted);font-weight:500}
-  #map-section .badge.owner{background:var(--opr-link);color:var(--opr-on-accent);border-color:var(--opr-link)}
-  #map-section .badge.warn{background:var(--opr-restricted-bg);border-color:var(--opr-restricted-border);color:var(--opr-restricted)}
-  #map-section .legend{position:absolute;bottom:30px;left:12px;z-index:700;max-width:calc(100% - 424px);padding:9px 12px;border-radius:var(--opr-radius-md);background:var(--opr-surface-glass);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border:1px solid var(--opr-hairline);box-shadow:var(--opr-shadow-sm);font-size:11.5px;color:var(--opr-ink-secondary);line-height:1.7}
-  #map-section .legend summary{cursor:pointer;font-weight:600;list-style:none}
-  #map-section .legend summary::-webkit-details-marker{display:none}
-  #map-section .legend summary::after{content:" ▾";color:var(--opr-muted)}
-  #map-section .legend[open] summary::after{content:" ▴"}
-  #map-section .legend .keys{margin-top:2px}
-  #map-section .legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin:0 4px 0 8px;vertical-align:0}
-  #map-section .legend i:first-child{margin-left:0}
-  #map-section .legend i.prohibited{background:var(--opr-map-prohibited)}
-  #map-section .legend i.restricted{background:var(--opr-map-restricted)}
-  #map-section .legend i.allowed{background:var(--opr-map-allowed)}
-  #map-section .legend i.ring{background:var(--opr-surface);border:1.5px solid var(--opr-muted)}
-  #map-section .legend i.faded{background:var(--opr-map-prohibited);opacity:.4}
-  #map-section .note{font-size:11.5px;color:var(--opr-muted);padding:10px 14px 14px}
-  #checkOut{font-size:13px;padding:10px 11px;border-radius:12px;background:var(--opr-surface);border:1px solid var(--opr-hairline);display:none;overflow-wrap:anywhere;max-height:220px;overflow-y:auto}
-  #map-section .jump{display:none}
-  #map-section .hint{position:absolute;inset:0;z-index:750;display:flex;align-items:center;justify-content:center;pointer-events:none;opacity:0;transition:opacity .25s;background:var(--opr-map-scrim)}
-  #map-section .hint span{padding:10px 16px;border-radius:999px;background:var(--opr-surface-glass);font-weight:600;font-size:13.5px;box-shadow:var(--opr-shadow-md)}
-  #map-section .hint.on{opacity:1}
-  #map-section .leaflet-container{font:inherit;background:var(--opr-map-ocean);color:var(--opr-ink)}
-  #map-section .leaflet-bar{border:1px solid var(--opr-hairline)!important;border-radius:12px!important;overflow:hidden;box-shadow:var(--opr-shadow-sm)!important;background:var(--opr-surface-glass);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
-  #map-section .leaflet-bar a{background:transparent!important;color:var(--opr-ink)!important;border-bottom:1px solid var(--opr-hairline)!important;width:36px!important;height:36px!important;line-height:36px!important;font-size:19px!important;font-weight:400}
-  #map-section .leaflet-bar a:hover{background:var(--opr-surface-muted)!important}
-  #map-section .leaflet-bar a:last-child{border-bottom:0!important}
-  #map-section .leaflet-top.leaflet-left{top:4px;left:4px}
-  #map-section .leaflet-control-attribution{background:var(--opr-surface-glass)!important;border-radius:8px 0 0 0;font-size:10.5px;color:var(--opr-muted)}
-  #map-section .leaflet-popup-content-wrapper{border-radius:16px;background:var(--opr-surface);border:1px solid var(--opr-hairline);box-shadow:var(--opr-shadow-md);color:var(--opr-ink)}
-  #map-section .leaflet-popup-tip{background:var(--opr-surface)}
-  #map-section .leaflet-popup-content{margin:12px 16px;line-height:1.45;font-size:13px}
-  #map-section .leaflet-popup-close-button{color:var(--opr-muted)!important}
-  #map-section .leaflet-container img.leaflet-tile{filter:var(--opr-map-tile-filter)}
-  #map-section .popup-hero{margin-top:10px;font-size:12px}
-  #map-section .opr-check{color:var(--opr-ink-secondary);font-family:var(--opr-font-sans)}
-  #map-section a.opr-check-btn{background:var(--opr-surface);color:var(--opr-link);border-color:var(--opr-border);font-family:var(--opr-font-sans)}
-  #map-section a.opr-check-btn:hover{background:var(--opr-surface-muted)}
-  #map-section .try{position:relative;z-index:900;padding:16px 20px 13px;background:var(--opr-surface);border-bottom:1px solid var(--opr-hairline);font-size:13px}
-  #map-section .try form{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap}
-  #map-section .try h2{font-size:14px;font-weight:650;margin:0 auto 8px 0;white-space:nowrap}
-  #map-section .try label{display:flex;flex-direction:column;gap:3px;font-size:11.5px;color:var(--opr-muted)}
-  #map-section .try input,#map-section .try select{width:auto;padding:7px 10px;font-size:13px}
-  #map-section .try input[type=number]{width:128px}
-  #map-section .try select{width:158px;padding-right:26px}
-  #map-section .try button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--opr-border);background:var(--opr-surface);color:var(--opr-ink);padding:7px 12px}
-  #map-section .try button.go{background:var(--opr-ink);border-color:var(--opr-ink);color:var(--opr-surface);font-weight:600;padding:8px 18px}
-  #map-section .try .presets{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:11px;font-size:12px;color:var(--opr-muted)}
-  #map-section .try .presets button{padding:4px 10px;border-radius:999px;border-color:var(--opr-hairline);font-size:12px;background:var(--opr-surface-muted);color:var(--opr-ink-secondary)}
-  #map-section .try .presets button:hover{background:var(--opr-surface-subtle)}
-  #map-section .try .dev{margin-top:9px;font-size:11.5px;color:var(--opr-muted);overflow-wrap:anywhere}
-  #map-section .try .dev code{background:var(--opr-surface-muted);padding:1px 5px;border-radius:5px;font-size:11px;font-family:var(--opr-font-mono)}
-  #tryOut{display:none;margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--opr-surface-muted);border:1px solid var(--opr-hairline);font-size:13px;max-height:34vh;overflow:auto}
-  #tryOut .srcs{margin:4px 0 0;padding-left:18px}
-  #tryOut .copyrow{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:7px;font-size:12px;color:var(--opr-muted)}
-  #tryOut .copyrow button{padding:3px 10px;border-radius:999px;font-size:12px}
-  #map-section .verified-note{display:block;margin-top:3px}
-  #map-section .mapattr{display:none;font-size:11px;color:var(--opr-muted);text-align:right;margin:4px 12px 0}
-  @media (min-width:801px) and (max-width:1050px){
-    #directory{width:330px}
-    #map-section .legend{max-width:calc(100% - 384px)}
-    #map-section .try h2{flex-basis:100%;margin:0}
+  .map-stage {
+    position: relative;
+    background: var(--opr-map-ocean);
+    padding: 12px 10px 8px;
   }
-  @media (max-width:800px){
-    #map-section .wrap{height:auto;padding-bottom:10px;background:var(--opr-surface-muted)}
-    #map-section .mapbox{position:relative;inset:auto;height:420px;overflow:hidden;isolation:isolate;border-bottom:1px solid var(--opr-hairline)}
-    #directory{position:static;width:auto;margin:10px 10px 0;max-height:650px;overflow:auto;border-radius:16px;background:var(--opr-surface);scroll-margin-top:108px}
-    #map-section .legend{left:8px;bottom:8px;max-width:calc(100% - 16px);padding:7px 11px}
-    #map-section .leaflet-control-attribution{display:none}
-    #map-section .jump{display:inline-flex;align-items:center;gap:6px;position:absolute;z-index:760;right:10px;top:10px;padding:7px 13px;border-radius:999px;background:var(--opr-surface-glass);box-shadow:var(--opr-shadow-sm);color:var(--opr-ink);font-weight:600;font-size:13px;border:1px solid var(--opr-hairline)}
-    #map-section .jump:hover{text-decoration:none}
-    #map-section .mapattr{display:block}
-    #map-section .try{padding:14px 12px 12px}
-    #map-section .try form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
-    #map-section .try h2{grid-column:1/-1;margin:0 0 2px}
-    #map-section .try label{min-width:0}
-    #map-section .try input[type=number],#map-section .try select{width:100%}
-    #map-section .try .presets{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
-    #map-section .try .presets::-webkit-scrollbar{display:none}
-    #map-section .try .presets button{white-space:nowrap}
-    #map-section .controls{position:relative;border-radius:16px 16px 0 0}
-    #map-section{scroll-margin-top:100px}
+  #worldSvg {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 490px;
   }
-  @media (max-width:360px){
-    #map-section .row select{flex-basis:calc(50% - 6px)}
-    #map-section .row label{width:100%}
-    #map-section .wrap .mapbox{height:380px}
+  .map-land {
+    fill: var(--opr-map-land);
+    stroke: var(--opr-map-land-stroke);
+    stroke-width: 0.7;
+    stroke-linejoin: round;
   }
-  @media (min-width:801px){#directory{bottom:28px}}
-  .mini-card{min-width:0}
-  .mini-card code{white-space:normal;overflow-wrap:anywhere}
-  @media (prefers-reduced-transparency:reduce){#directory,#map-section .controls,#map-section .legend,#map-section .leaflet-bar,#map-section .jump{background:var(--opr-surface);-webkit-backdrop-filter:none;backdrop-filter:none}}
+  .map-grid {
+    stroke: var(--opr-map-grid);
+    stroke-width: 0.7;
+  }
+  .map-dot {
+    cursor: pointer;
+    transition: opacity 0.15s ease;
+    stroke: #ffffff;
+    stroke-width: 0.7;
+  }
+  .map-dot:hover {
+    stroke: var(--opr-ink);
+    stroke-width: 1.4;
+  }
+  .map-tooltip {
+    position: absolute;
+    z-index: 15;
+    pointer-events: none;
+    background: var(--opr-surface);
+    color: var(--opr-ink);
+    border: 1px solid var(--opr-border);
+    border-radius: 12px;
+    padding: 9px 12px;
+    box-shadow: var(--opr-shadow-md);
+    font-size: 12.5px;
+    max-width: 260px;
+    opacity: 0;
+    transform: translate(-50%, -115%);
+    transition: opacity 0.12s ease;
+  }
+  .map-tooltip.show { opacity: 1; }
+  .map-tooltip strong { display: block; font-weight: 600; margin-bottom: 2px; }
+  .map-tooltip span { color: var(--opr-muted); font-size: 12px; }
 
   /* Bottom cards */
   .cards-3 {
@@ -704,8 +696,8 @@
   .footer-links a:hover { color: var(--opr-ink); }
 
   @media (max-width: 960px) {
-    .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
-    .cards-3 { grid-template-columns: minmax(0, 1fr); }
+    .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+    .cards-3 { grid-template-columns: 1fr; }
   }
   @media (max-width: 640px) {
     .header-inner { padding: 10px 16px; }
@@ -715,84 +707,7 @@
     .hud-card { padding: 22px 20px 20px; }
     .ask-box { padding: 16px; }
     .seg-btn { font-size: 12.5px; padding: 8px 6px; }
-
-  }
-
-  .nav-toggle{display:none}
-  .dev-snippets{display:flex;flex-direction:column;gap:5px;font-size:12px;color:var(--opr-muted);min-width:0;margin-top:6px}
-  .dev-snippets code{margin-top:0 !important;padding:9px 11px !important}
-  .dev-snippets code+span{margin-top:6px}
-  .dev-links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:6px;font-size:13px}
-
-  @media (max-width: 1080px){
-    .header-inner{flex-wrap:wrap;gap:0 12px;padding:10px 20px}
-    .nav-toggle{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;min-height:40px;padding:8px 16px;border:1px solid var(--opr-border);border-radius:999px;background:var(--opr-surface);color:var(--opr-ink);font:inherit;font-size:14px;font-weight:550;cursor:pointer}
-    .nav-toggle[hidden]{display:none}
-    .site-nav{width:100%;margin:0;padding:12px 0 6px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;overflow:visible;max-height:calc(100vh - 80px);overflow-y:auto}
-    .site-nav a{padding:11px 12px;border-radius:12px;font-size:14px;white-space:normal}
-    .site-header.nav-ready .site-nav{display:none}
-    .site-header.nav-ready.nav-open .site-nav{display:grid}
-    #map-section,#directory{scroll-margin-top:76px}
-  }
-  @media (max-width: 800px){
-    #map-section .try{padding:20px 16px}
-    #map-section .try form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-    #map-section .try h2{grid-column:1/-1;margin:0 0 2px;font-size:16px}
-    #map-section .try label{grid-column:auto;gap:6px;font-size:13px;color:var(--opr-ink-secondary);width:100%}
-    #map-section .try input,#map-section .try select{width:100%;min-width:0;min-height:46px;padding:11px 13px;font-size:16px;border-radius:12px}
-    #map-section .try label:has(#tryAct){grid-column:1/-1}
-    #map-section .try select{background-position:calc(100% - 21px) 55%,calc(100% - 15px) 55%;background-size:6px 6px;padding-right:42px}
-    #map-section .try button.go{grid-column:1/-1;width:100%;min-height:46px;font-size:15px;border-radius:12px;padding:11px 16px}
-    #map-section .try .presets{display:flex;flex-wrap:wrap;overflow:visible;gap:8px;margin-top:16px}
-    #map-section .try .presets>span{flex-basis:100%}
-    #map-section .try .presets button{padding:7px 11px;font-size:12.5px;white-space:normal;text-align:left}
-    #map-section .controls{padding:14px;gap:10px}
-    #map-section .row{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:stretch}
-    #map-section #q,#map-section .controls input:not([type=checkbox]),#map-section .row select{width:100%;min-height:46px;padding:11px 13px;font-size:16px;border-radius:12px}
-    #map-section .row select{padding-right:42px;background-position:calc(100% - 21px) 55%,calc(100% - 15px) 55%;background-size:6px 6px}
-    #map-section .row label{width:100%;min-height:32px;font-size:13px !important;gap:8px !important}
-    #directory{max-height:900px}
-    #map-section .wrap .mapbox{height:420px}
-    .hero-grid{gap:24px}
-    .hud-meta{align-items:flex-start;flex-direction:column;gap:10px}
-    .search-input{font-size:16px}
-    .stats-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;gap:10px}
-    .stat-num{font-size:20px}
-    .stat-lbl{font-size:11.5px}
-  }
-  @media (max-width:360px){
-    .stats-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-  }
-
-  /* Simplify: keep the hero as the main lookup and tuck secondary controls away. */
-  .map-container{max-width:1360px}
-  #map-section .try{padding:0}
-  #map-section .try>summary{display:flex;align-items:center;justify-content:space-between;min-height:48px;padding:12px 20px;cursor:pointer;list-style:none;font-size:14px;font-weight:550;color:var(--opr-ink-secondary)}
-  #map-section .try>summary::-webkit-details-marker{display:none}
-  #map-section .try>summary::after{content:"+";font-size:18px;font-weight:400;line-height:1;color:var(--opr-muted)}
-  #map-section .try[open]>summary::after{content:"−"}
-  #map-section .try-body{padding:4px 20px 18px}
-  #map-section .item{margin:0;padding:15px 16px;border:0;border-bottom:1px solid var(--opr-hairline);border-radius:0;background:transparent;box-shadow:none}
-  #map-section .item:hover{background:var(--opr-surface-muted)}
-  #map-section .item.selected{background:var(--opr-surface-muted);box-shadow:none}
-  #list{padding:0}
-  .dev-snippets .dev-group{display:flex;flex-direction:column;gap:5px;min-width:0}
-  .dev-snippets .dev-group+.dev-group{margin-top:6px}
-  @media (min-width:961px){
-    .mini-card:has(.dev-snippets){grid-column:1/-1}
-    .dev-snippets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 16px;margin-top:2px}
-    .dev-snippets .dev-group+.dev-group{margin-top:0}
-    .dev-links{grid-column:1/-1}
-  }
-  @media (max-width:640px){
-    .segmented{grid-template-columns:1.5fr 1fr 1fr}
-    .seg-btn{padding-left:3px;padding-right:3px;white-space:nowrap}
-  }
-  @media (max-width:800px){
-    #map-section .try>summary{padding:14px 16px;min-height:52px}
-    #map-section .try-body{padding:4px 16px 20px}
-    #map-section .controls{gap:10px}
-    .hero .eyebrow{background:transparent;border:0;box-shadow:none;padding:0}
+    .map-toolbar { padding: 12px 14px; }
   }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
@@ -803,14 +718,12 @@
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="./"><img src="favicon.svg" width="26" height="26" alt="">OpenPlaceRules</a>
-    <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" hidden>Menu</button>
-    <nav class="site-nav" id="siteNav" aria-label="Primary">
+    <nav class="site-nav" aria-label="Primary">
       <a href="near/">Near me</a>
       <a href="places/">All places</a>
       <a href="submit.html">Report a place</a>
       <a href="claim.html">Claim your place</a>
       <a href="contribute/">Contribute</a>
-      <a href="press/">Press</a>
       <a href="spec.html">Spec</a>
       <a href="developers/">Developers</a>
       <a href="for-venues/">For venues</a>
@@ -820,7 +733,7 @@
 </header>
 
 <main>
-  <section class="hero" id="lookup" aria-label="Ask before capturing">
+  <section class="hero" aria-label="Ask before capturing">
     <div class="container">
       <div class="hero-grid">
         <div>
@@ -878,7 +791,7 @@
           </div>
           <div class="hud-caption">
             <span>Info only, not legal advice. Unknown never means allowed.</span>
-
+            <span>Live lookup via <code>lib/core.js</code></span>
           </div>
         </div>
       </div>
@@ -886,11 +799,11 @@
   </section>
 
   <section class="section" id="map-section" aria-label="World map">
-    <div class="container map-container">
+    <div class="container">
       <div class="section-head">
         <div>
           <h2>Global coverage</h2>
-
+          <p>Every dot is a sourced registry entry. Click any dot to inspect its rules.</p>
         </div>
         <div class="stats-row" aria-label="Registry counts">
           <div class="stat-item"><span class="stat-num"><b data-stat="entries"></b></span><span class="stat-lbl">Entries</span></div>
@@ -901,39 +814,24 @@
       </div>
 
       <div class="map-card">
-<details class="try" id="try"><summary>Try a coordinate</summary>
-<div class="try-body">
- <form id="tryForm">
-  <label>Latitude<input id="tryLat" type="number" step="any" min="-90" max="90" inputmode="decimal" placeholder="37.7803" required></label>
-  <label>Longitude<input id="tryLng" type="number" step="any" min="-180" max="180" inputmode="decimal" placeholder="-122.4160" required></label>
-  <label>Activity<select id="tryAct"><option value="recording" selected>Recording / photos</option><option value="camera_glasses">Camera glasses</option><option value="ai_capture">AI capture</option><option value="robots">Robots</option><option value="drones">Drones</option></select></label>
-  <button class="go" type="submit">Check</button>
- </form>
- <div class="presets"><span>Try:</span><button type="button" data-lat="37.7803" data-lng="-122.4160">SF: Asian Art Museum</button><button type="button" data-lat="51.5087" data-lng="-0.1286">London: National Gallery</button><button type="button" data-lat="40.7396" data-lng="-74.0089">NYC: Whitney Museum</button><button type="button" data-lat="30.2747" data-lng="-97.7404">Austin: Texas State Capitol</button><button type="button" data-lat="1.2812" data-lng="103.8650">Singapore: Gardens by the Bay</button></div>
- <div id="tryOut" role="status" aria-live="polite"></div>
-</div></details>
-<div class="wrap">
- <div class="mapbox"><div id="map" role="region" aria-label="Map of place rules"></div>
-  <div class="hint" id="hint" aria-hidden="true"><span>Use two fingers to move the map</span></div>
-  <a class="jump" href="#directory">Directory ↓</a>
-  <details class="legend" id="legend" open><summary>Strictest rule in the source</summary><div class="keys"><i class="prohibited"></i>source: not permitted<i class="restricted"></i>source: restricted<i class="allowed"></i>source: permitted<br><i class="ring"></i>ring: chain or operator at a representative point (applies only at its own sites) <i class="faded"></i>faded: proposed, not in force</div></details></div>
- <div class="mapattr">Map © OpenStreetMap contributors</div>
- <aside id="directory" aria-label="Directory">
-  <div class="controls">
-   <input id="q" aria-label="Search the directory" placeholder="Search: court, pool, London, drones…">
-   <div class="row">
-    <select id="act" aria-label="Filter by activity"><option value="">Any activity</option><option value="camera_glasses">Camera glasses</option><option value="recording">Recording / photo</option><option value="ai_capture">AI capture</option><option value="robots">Robots</option><option value="drones">Drones</option></select>
-    <select id="val" aria-label="Filter by rule"><option value="">Any rule</option><option value="prohibited">source: not permitted</option><option value="restricted">source: restricted</option><option value="allowed">source: permitted</option></select>
-    <label style="font-size:12px;white-space:nowrap;display:flex;align-items:center;gap:4px"><input type="checkbox" id="bounds" style="width:auto">boundaries</label>
-   </div>
-   <div class="count" id="count"></div>
-   <div class="count">Click the map to ask “can I <span id="actLbl">record</span> here?”</div>
-   <div id="checkOut"></div>
-  </div>
-  <div id="list"></div>
-  <div class="note"><span id="stat-line"><b data-stat="entries"></b> source-linked entries in <b data-stat="jurisdictions"></b> jurisdictions, <b data-stat="owner_verified"></b> owner-verified (<a href="data/stats.json">stats</a>).</span><span class="verified-note">Every entry links to the public source it was reported from, and most sources are official venue or government pages. "Owner-verified" is narrower: it means the venue itself has claimed the entry and confirmed its rules.</span> Data: public sources linked on each entry. Multi-site and jurisdiction entries are drawn at a representative point; chains and operators (hollow rings) apply only at their own sites and count in lookups only at listed sites. Not legal advice. Map tiles © OpenStreetMap contributors.<br><a href="contribute/">Contribute</a> · <a href="recent/">Recently added</a> · <a href="badges/">Badges</a> · <a href="developers/">Developers</a> · <a href="for-venues/">For venues</a> · <a href="glasses-sdks/">Glasses SDKs</a> · <a href="validate/">Validate a file</a> · <a href="terms.html">Terms of Use</a> · <a href="privacy.html">Privacy</a> · <a href="data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X (@openplacerules)</a> · <a href="https://bsky.app/profile/openplacerules.bsky.social" rel="me">Bluesky</a></div>
- </aside>
-</div>
+        <div class="map-toolbar">
+          <div class="map-filters" role="group" aria-label="Filter map by activity">
+            <button type="button" class="filter-pill" data-map-filter="all" aria-pressed="true">All rules</button>
+            <button type="button" class="filter-pill" data-map-filter="camera" aria-pressed="false">Camera &amp; glasses</button>
+            <button type="button" class="filter-pill" data-map-filter="drones" aria-pressed="false">Drones</button>
+            <button type="button" class="filter-pill" data-map-filter="robots" aria-pressed="false">Robots</button>
+          </div>
+          <div class="map-legend" aria-label="Map status key">
+            <span class="leg-item"><i class="leg-dot p"></i>source: not permitted</span>
+            <span class="leg-item"><i class="leg-dot r"></i>source: restricted</span>
+            <span class="leg-item"><i class="leg-dot a"></i>source: permitted</span>
+            <span class="leg-item"><i class="leg-dot u"></i>Unknown / proposed</span>
+          </div>
+        </div>
+        <div class="map-stage" id="mapStage">
+          <svg id="worldSvg" viewBox="0 0 1000 460" role="img" aria-label="World map showing OpenPlaceRules entries colored by rule status"></svg>
+          <div id="mapTooltip" class="map-tooltip" role="tooltip"></div>
+        </div>
       </div>
     </div>
   </section>
@@ -954,11 +852,7 @@
         <div class="mini-card">
           <h3>For developers &amp; glasses SDKs</h3>
           <p>Query the open API, download the ODbL dataset, or connect the MCP server to your AI agent or wearable app.</p>
-          <div class="dev-snippets" id="developer-tools">
-            <div class="dev-group"><span>API example</span><code>curl https://openplacerules.org/api/v1/near/37/-123.json</code></div>
-            <div class="dev-group"><span>MCP</span><code>npx -y github:openplacerules/openplacerules.github.io</code></div>
-            <div class="dev-links"><a href="api/v1/index.json">API index</a><a href="openapi.json">OpenAPI</a><a href="check.html">Shareable check page</a></div>
-          </div>
+          <code>npx -y github:openplacerules/openplacerules.github.io</code>
           <a class="card-link" href="developers/">API, OpenAPI &amp; MCP docs &rarr;</a>
         </div>
       </div>
@@ -992,25 +886,8 @@
   </div>
 </footer>
 
-<script>
-(function(){
- var header=document.querySelector('.site-header'),button=document.getElementById('navToggle'),nav=document.getElementById('siteNav');
- function set(open){header.classList.toggle('nav-open',open);button.setAttribute('aria-expanded',open?'true':'false');button.textContent=open?'Close':'Menu';}
- header.classList.add('nav-ready');button.hidden=false;
- button.addEventListener('click',function(){set(!header.classList.contains('nav-open'));});
- nav.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
- document.addEventListener('keydown',function(e){if(e.key==='Escape'&&header.classList.contains('nav-open')){set(false);button.focus();}});
- document.addEventListener('click',function(e){if(!header.contains(e.target))set(false);});
-})();
-</script>
-<script src="vendor/leaflet.js"></script>
 <script src="lib/core.js"></script>
-<script>
-window.OpenPlaceRulesSeed=function(){
-  if(!window.__oprSeed)window.__oprSeed=fetch('data/seed.json').then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();});
-  return window.__oprSeed;
-};
-</script>
+<script src="world-outline.js"></script>
 <script>
 function sourceStates(status) {
   if (status === 'prohibited') return 'Source: not permitted';
@@ -1020,6 +897,5 @@ function sourceStates(status) {
 }
 </script>
 <script src="home.js"></script>
-<script src="home-map.js"></script>
 </body>
 </html>
