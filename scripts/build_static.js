@@ -10,7 +10,10 @@ fs.rmSync(out, { recursive: true, force: true });
 const cp = (from, to) => { fs.mkdirSync(path.dirname(path.join(out, to)), { recursive: true }); fs.cpSync(path.join(root, from), path.join(out, to), { recursive: true }); };
 
 cp('web/index.html', 'index.html');
+cp('web/theme.css', 'theme.css');
 cp('web/style.css', 'style.css');
+cp('web/world-outline.js', 'world-outline.js');
+cp('web/home.js', 'home.js');
 cp('web/spec.html', 'spec.html');
 for (const f of ['terms.html', 'privacy.html', 'legal.js']) cp(`web/${f}`, f);
 for (const f of ['terms-of-use.md', 'privacy-policy.md']) cp(`legal/${f}`, `legal/${f}`);
