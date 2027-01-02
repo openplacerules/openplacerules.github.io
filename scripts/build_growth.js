@@ -61,8 +61,7 @@ function claimEntryHref(e, pageUrl) {
 }
 
 const qrcode = require(path.join(root, 'web/vendor/qrcode.js'));
-const core = require(path.join(root, 'lib/core.js'));
-const scenes = require(path.join(root, 'lib/scenes.js')); // shared DISCLAIMER / TERMS_URL / withNotice (legal/terms-of-use.md)
+const core = require(path.join(root, 'lib/core.js')); // shared DISCLAIMER / TERMS_URL / withNotice (legal/terms-of-use.md)
 const TODAY = process.env.TODAY || new Date().toISOString().slice(0, 10);
 const seed = require(path.join(root, 'lib/registry')).loadPublished(path.join(root, 'data'));
 seed.entries = seed.entries.map((e) => core.withPublishedStatus(e, TODAY));
@@ -123,59 +122,22 @@ function badgeSvg(left, right, color) { // shields-style, no external fonts
 <g fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11"><text x="6" y="14">${esc(left)}</text><text x="${lw + 6}" y="14">${esc(right)}</text></g></svg>`;
 }
 
-const CSS = `*,*::before,*::after{box-sizing:border-box}
-body{margin:0;font:15.5px/1.55 var(--opr-font-sans,-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,Segoe UI,Roboto,sans-serif);color:var(--opr-ink,#1d1d1f);background:var(--opr-bg,#fbfbfd);-webkit-font-smoothing:antialiased}
-a{color:var(--opr-link,#0066cc);text-decoration:none}a:hover{text-decoration:underline}
-header{position:sticky;top:0;z-index:100;padding:12px 24px;background:var(--opr-surface-glass,rgba(255,255,255,.86));-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--opr-hairline,rgba(0,0,0,.08));display:flex;gap:14px;align-items:center;flex-wrap:wrap}
-header .brand{color:var(--opr-ink,#1d1d1f);font-size:17px;font-weight:650;letter-spacing:-.015em;text-decoration:none;display:inline-flex;align-items:center;gap:9px;white-space:nowrap}header .brand img{width:26px;height:26px;display:block}
-header .sub{color:var(--opr-muted,#6e6e73);font-size:12.5px}
-header nav{margin-left:auto;display:flex;gap:2px;font-size:13px;flex-wrap:wrap}
-header nav a{padding:5px 10px;border-radius:999px;color:var(--opr-ink-secondary,#424245);white-space:nowrap}header nav a:hover{background:var(--opr-surface-subtle,#f0f1f4);color:var(--opr-ink,#1d1d1f);text-decoration:none}
-main{max-width:860px;margin:28px auto 40px;padding:0 20px}
-h1{font-size:clamp(24px,3.2vw,32px);line-height:1.18;letter-spacing:-.025em;font-weight:700;margin:10px 0 12px;color:var(--opr-ink,#1d1d1f)}
-.place-hero{position:relative;overflow:hidden;background:var(--opr-surface,#fff);border:1px solid var(--opr-hairline,rgba(0,0,0,.08));border-radius:var(--opr-radius-xl,24px);box-shadow:var(--opr-shadow-md,0 8px 24px rgba(0,0,0,.06));margin:0 0 20px}
-.place-scene{position:relative;height:180px;overflow:hidden;border-bottom:1px solid var(--opr-hairline,rgba(0,0,0,.08));background:var(--opr-surface-muted,#f5f5f7)}
-.place-scene .opr-scene-svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.place-scene::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.72) 0%,rgba(255,255,255,.18) 55%,rgba(255,255,255,0) 100%),linear-gradient(180deg,rgba(255,255,255,0) 55%,rgba(255,255,255,.88) 100%);pointer-events:none}
-.scene-tag{position:absolute;top:14px;right:16px;z-index:2;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.82);border:1px solid var(--opr-hairline,rgba(0,0,0,.08));font-size:11.5px;font-weight:550;color:var(--opr-muted,#6e6e73);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.place-hero-body{position:relative;z-index:2;padding:22px 26px 24px}
-.place-crumb{margin:0 0 6px;font-size:13px;color:var(--opr-muted,#6e6e73)}
-.place-summary{font-size:16.5px;line-height:1.55;color:var(--opr-ink-secondary,#424245);margin:0 0 18px;max-width:66ch}
-.rules{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:16px 0 14px}
-.rule{background:var(--opr-bg,#fbfbfd);border:1px solid var(--opr-hairline,rgba(0,0,0,.08));border-radius:var(--opr-radius-md,14px);padding:11px 13px;display:flex;flex-direction:column;gap:6px}
-.rule b{display:block;font-size:12px;font-weight:600;color:var(--opr-muted,#6e6e73)}
-.rule span{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;padding:3px 9px;border-radius:999px;font-size:12.5px;font-weight:600;line-height:1.3;text-transform:capitalize}
-.rule span::before{content:"";width:7px;height:7px;border-radius:50%;flex:none}
-.rule.prohibited span{color:var(--opr-prohibited,#c9342b);background:var(--opr-prohibited-bg,#fdf2f1);border:1px solid var(--opr-prohibited-border,rgba(201,52,43,.22))}
-.rule.prohibited span::before{background:var(--opr-prohibited,#c9342b)}
-.rule.restricted span{color:var(--opr-restricted,#a66310);background:var(--opr-restricted-bg,#fdf7ec);border:1px solid var(--opr-restricted-border,rgba(166,99,16,.24))}
-.rule.restricted span::before{background:var(--opr-restricted,#a66310)}
-.rule.allowed span{color:var(--opr-allowed,#1f7a44);background:var(--opr-allowed-bg,#eef8f2);border:1px solid var(--opr-allowed-border,rgba(31,122,68,.22))}
-.rule.allowed span::before{background:var(--opr-allowed,#1f7a44)}
-.rule.unspecified span{color:var(--opr-unknown,#636366);background:var(--opr-unknown-bg,#f2f2f5);border:1px solid var(--opr-unknown-border,rgba(99,99,102,.2))}
-.rule.unspecified span::before{background:var(--opr-unknown,#636366)}
-.place-note{margin:10px 0 0;font-size:13px;color:var(--opr-muted,#6e6e73)}
-.box{background:var(--opr-surface,#fff);border:1px solid var(--opr-hairline,rgba(0,0,0,.08));border-radius:var(--opr-radius-lg,18px);padding:16px 20px;margin:14px 0;box-shadow:var(--opr-shadow-sm,0 1px 2px rgba(0,0,0,.04))}
-.muted{color:var(--opr-muted,#6e6e73);font-size:13.5px}
-.btn{display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;background:var(--opr-link,#0066cc);color:#fff;text-decoration:none;margin:6px 8px 4px 0;font-size:13.5px;font-weight:550;border:1px solid transparent;cursor:pointer;font-family:inherit}
-.btn:hover{background:var(--opr-link-hover,#004fa3);text-decoration:none}
-.btn.alt{background:var(--opr-surface,#fff);color:var(--opr-ink,#1d1d1f);border:1px solid var(--opr-border,rgba(0,0,0,.12))}
-.btn.alt:hover{background:var(--opr-surface-muted,#f5f5f7)}
-code,pre{background:var(--opr-surface-muted,#f5f5f7);padding:3px 7px;border-radius:8px;font-family:var(--opr-font-mono,ui-monospace,SFMono-Regular,Menlo,monospace);font-size:12.5px;white-space:pre-wrap;word-break:break-all;color:var(--opr-ink-secondary,#424245)}
-pre{padding:10px 12px;border:1px solid var(--opr-hairline,rgba(0,0,0,.08))}
-table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid var(--opr-hairline,rgba(0,0,0,.08));padding:8px 6px;text-align:left;vertical-align:top}
-.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;margin:1px 2px}
-.pill.prohibited{color:var(--opr-prohibited,#c9342b);background:var(--opr-prohibited-bg,#fdf2f1);border:1px solid var(--opr-prohibited-border,rgba(201,52,43,.22))}
-.pill.restricted{color:var(--opr-restricted,#a66310);background:var(--opr-restricted-bg,#fdf7ec);border:1px solid var(--opr-restricted-border,rgba(166,99,16,.24))}
-.pill.allowed{color:var(--opr-allowed,#1f7a44);background:var(--opr-allowed-bg,#eef8f2);border:1px solid var(--opr-allowed-border,rgba(31,122,68,.22))}
-.pill.unspecified{color:var(--opr-unknown,#636366);background:var(--opr-unknown-bg,#f2f2f5);border:1px solid var(--opr-unknown-border,rgba(99,99,102,.2))}
-.pill.botw{background:var(--opr-ink,#1d1d1f);color:#fff}
-footer{max-width:860px;margin:36px auto;padding:24px 20px 40px;border-top:1px solid var(--opr-hairline,rgba(0,0,0,.08));color:var(--opr-muted,#6e6e73);font-size:13px}
-footer .disclaimer{color:var(--opr-ink-secondary,#424245);font-weight:550}
+const CSS = `body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1c1c1c;background:#f7f7f5}
+header{padding:10px 16px;background:#111;color:#fff;display:flex;gap:16px;align-items:center;flex-wrap:wrap}header a{color:#9cf}header .brand{color:#fff;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:8px}header .brand img{width:28px;height:28px;display:block}
+main{max-width:820px;margin:20px auto;padding:0 16px}h1{font-size:26px;line-height:1.25;margin:8px 0}
+.rules{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:14px 0}
+.rule{border-radius:10px;padding:10px 12px;color:#fff}.rule b{display:block;font-size:13px;opacity:.9;font-weight:600}.rule span{font-size:18px;font-weight:700;text-transform:capitalize}
+.prohibited{background:#c0392b}.restricted{background:#b9770e}.allowed{background:#1e8449}.unspecified{background:#95a5a6}
+.box{background:#fff;border:1px solid #e3e3e3;border-radius:10px;padding:12px 14px;margin:14px 0}.muted{color:#666;font-size:14px}
+.btn{display:inline-block;padding:8px 12px;border-radius:8px;background:#1a5fb4;color:#fff;text-decoration:none;margin:4px 6px 4px 0;font-size:14px;border:0;cursor:pointer;font-family:inherit}
+.btn.alt{background:#fff;color:#1a5fb4;border:1px solid #1a5fb4}code,pre{background:#f1f1f1;padding:2px 5px;border-radius:4px;font-size:13px;white-space:pre-wrap;word-break:break-all}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #eee;padding:6px 4px;text-align:left;vertical-align:top}
+.pill{display:inline-block;padding:0 7px;border-radius:9px;color:#fff;font-size:12px;margin:1px 2px}a{color:#1a5fb4}
+footer{max-width:820px;margin:30px auto;padding:0 16px 30px;color:#777;font-size:13px}
 #chg-filters{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 8px}
-#chg-filters button{background:var(--opr-surface,#fff);color:var(--opr-ink-secondary,#424245);border:1px solid var(--opr-border,rgba(0,0,0,.12));border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
-#chg-filters button.on{background:var(--opr-ink,#1d1d1f);border-color:var(--opr-ink,#1d1d1f);color:#fff}
-@media(max-width:640px){header{padding:10px 16px}header nav{width:100%;overflow-x:auto;flex-wrap:nowrap}main{padding:0 14px;margin-top:18px}.place-scene{height:132px}.place-hero-body{padding:18px 16px 20px}.rules{grid-template-columns:repeat(2,minmax(0,1fr))}}`;
+#chg-filters button{background:#fff;color:#1a5fb4;border:1px solid #1a5fb4;border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+#chg-filters button.on{background:#1a5fb4;color:#fff}
+.pill.botw{background:#111;color:#fff}`;
 
 function page({ rel, title, desc, body, jsonld, ogImage = '/' + socialPreview.current, ogAlt = socialPreview.alt, depth }) {
   const up = depth ? '../'.repeat(depth) : './';
@@ -186,12 +148,11 @@ function page({ rel, title, desc, body, jsonld, ogImage = '/' + socialPreview.cu
 <meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${esc(url)}"><meta property="og:image" content="${SITE}${ogImage}"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(ogAlt)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${SITE}${ogImage}"><meta name="twitter:image:alt" content="${esc(ogAlt)}">
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
-<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#fbfbfd">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#111111">
 <link rel="alternate" type="application/atom+xml" title="Recently added entries" href="${SITE}/feed.xml">
-<link rel="stylesheet" href="${up}theme.css">
 <style>${CSS}</style></head><body>
-<header><a class="brand" href="${up}"><img src="${up}favicon.svg" width="26" height="26" alt="">OpenPlaceRules</a><span class="sub">robots.txt for the physical world</span>
-<nav aria-label="Primary"><a href="${up}near/">Near me</a><a href="${up}places/">All places</a><a href="${up}changes/">Changes</a><a href="${up}recent/">Recent</a><a href="${up}stories/">Stories</a><a href="${up}contribute/">Contribute</a><a href="${up}press/">Press</a><a href="${up}new/">Make your file</a><a href="${up}sign.html">Free door sign</a><a href="${up}spec.html">Spec</a><a href="${up}developers/">Developers</a></nav></header>
+<header><a class="brand" href="${up}"><img src="${up}favicon.svg" width="28" height="28" alt="">OpenPlaceRules</a><span style="opacity:.75;font-size:13px">robots.txt for the physical world</span>
+<nav style="margin-left:auto;display:flex;gap:12px;font-size:13px;flex-wrap:wrap"><a href="${up}near/">Near me</a><a href="${up}places/">All places</a><a href="${up}changes/">Changes</a><a href="${up}recent/">Recent</a><a href="${up}stories/">Stories</a><a href="${up}contribute/">Contribute</a><a href="${up}press/">Press</a><a href="${up}new/">Make your file</a><a href="${up}sign.html">Free door sign</a><a href="${up}spec.html">Spec</a><a href="${up}developers/">Developers</a></nav></header>
 <main>${body}</main>
 <footer><p class="disclaimer">${esc(core.DISCLAIMER.replace(/ Terms: \S+$/, ''))}</p><p class="muted" id="data-updated">Data updated ${esc(FRESH.data_updated)} · ${FRESH.entries} entries · <a href="${up}developers/#freshness">how fresh is it?</a></p><a href="${up}contribute/">Contribute</a> · <a href="${up}recent/">Recently added</a> · <a href="${up}credits/">Credits</a> · <a href="${up}badges/">Badges</a> · <a href="${up}wanted/">Most wanted</a> · <a href="${up}developers/">Developers</a> · <a href="${up}integrations/">Integrations</a> · <a href="${up}for-venues/">For venues</a> · <a href="${up}glasses-sdks/">Glasses SDKs</a> · <a href="${up}examples/">Examples</a> · <a href="${up}validate/">Validate a file</a> · <a href="${up}terms.html">Terms of Use</a> · <a href="${up}privacy.html">Privacy</a> · <a href="${up}data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X (@openplacerules)</a> · <a href="https://bsky.app/profile/openplacerules.bsky.social" rel="me">Bluesky</a> · Data ODbL-1.0 · spec CC-BY-4.0 · code MIT</footer>
 </body></html>`;
@@ -294,18 +255,11 @@ for (const e of entries) {
     about: Object.assign({ '@type': 'Place', name: e.name, sameAs: wdId ? 'https://www.wikidata.org/entity/' + wdId : undefined, address: { '@type': 'PostalAddress', addressRegion: e.region || undefined, addressCountry: e.country } },
       L.lat != null ? { geo: { '@type': 'GeoCoordinates', latitude: L.lat, longitude: L.lng } } : {}),
     isBasedOn: e.source && e.source.url, license: 'https://opendatacommons.org/licenses/odbl/1-0/' };
-  const sceneKey = scenes.sceneFor(e);
-  const sceneLabel = scenes.SCENE_LABELS[sceneKey] || 'Place';
-  const body = `<section class="place-hero" data-scene="${esc(sceneKey)}">
-<div class="place-scene">${scenes.sceneSvg(sceneKey)}<span class="scene-tag">${esc(sceneLabel)}</span></div>
-<div class="place-hero-body">
-<p class="place-crumb"><a href="../../c/${e.country.toLowerCase()}/">${esc(cname(e.country))}</a>${e.region ? ' · ' + esc(e.region) : ''} · ${esc(String(e.kind).replace(/_/g, ' '))}</p>
+  const body = `<p class="muted"><a href="../../c/${e.country.toLowerCase()}/">${esc(cname(e.country))}</a>${e.region ? ' · ' + esc(e.region) : ''} · ${esc(String(e.kind).replace(/_/g, ' '))}</p>
 <h1>${esc(q)}</h1>
-${proposedBox}<p class="place-summary">${esc(e.summary)}</p>${quoteBox(e)}${e.lifecycle_note ? `<p class="muted"><b>Note:</b> ${esc(e.lifecycle_note)}</p>` : ''}
+${proposedBox}<p style="font-size:18px">${esc(e.summary)}</p>${quoteBox(e)}${e.lifecycle_note ? `<p class="muted"><b>Note:</b> ${esc(e.lifecycle_note)}</p>` : ''}
 <div class="rules">${chips}</div>
-<p class="place-note">${ownerLine(e, 2)} "Not stated" never means allowed: local law and on-site signs still apply. Info only, not legal advice.${life ? '<br>' + life : ''}</p>
-</div>
-</section>
+<p class="muted">${ownerLine(e, 2)} “Not stated” never means allowed: local law and on-site signs still apply.${life ? '<br>' + life : ''}</p>
 ${ownBox}${reachBox}${zones}
 <div class="box"><b>Source</b>: <a href="${esc(e.source && e.source.url)}" rel="nofollow noopener">${esc((e.source && e.source.publisher) || (e.source && e.source.url))}</a> (${esc((e.source && e.source.type) || 'source')}; source last read <time datetime="${esc(e.retrieved || '')}">${esc(e.retrieved || '')}</time>${e.retrieved ? ', ' + esc(freshSummary.ageWords(e.retrieved, TODAY)) : ''}). <span class="muted">Source links are checked weekly${FRESH.last_link_check ? ' (last run ' + esc(FRESH.last_link_check.date) + ')' : ''}; <a href="../../developers/#freshness">data freshness</a>.</span></div>${e.freshness && e.freshness.checked_at ? `<div class="box muted">Source check: last confirmed reachable and unchanged <time datetime="${esc(e.freshness.checked_at)}">${esc(e.freshness.checked_at.slice(0, 10))}</time>, good until <time datetime="${esc(e.freshness.valid_until || '')}">${esc((e.freshness.valid_until || '').slice(0, 10))}</time>${e.freshness.needs_reread ? '; <b>the source page has changed since it was read and is flagged for a re-read</b>' : ''}. <a href="../../developers/#freshness">What this means</a>.</div>` : ''}
 ${wdLine}<p class="muted"><a href="${esc(correctionHref(e, url))}">Report a correction</a> if this entry is wrong or out of date. It opens a prefilled GitHub issue. Work here? <a href="../../verify/?id=${encodeURIComponent(e.id)}">Verify this entry</a> instead (free, automatic, no account needed).</p>

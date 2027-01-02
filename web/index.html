@@ -7,895 +7,262 @@
 <link rel="canonical" href="https://openplacerules.org/">
 <link rel="alternate" type="application/atom+xml" title="Recently added entries" href="https://openplacerules.org/feed.xml">
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#fbfbfd">
+<meta name="theme-color" content="#111111">
 <meta property="og:type" content="website"><meta property="og:site_name" content="OpenPlaceRules"><meta property="og:title" content="OpenPlaceRules: can I record here?">
 <meta property="og:description" content="Open, sourced registry and robots.txt-style spec (/.well-known/place-rules.json) of what public sources say about camera glasses, recording, AI capture, robots and drones at a place. Map, API and MCP server."><meta property="og:url" content="https://openplacerules.org/">
 <meta property="og:image" content="https://openplacerules.org/og-front-2026-12-30.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The OpenPlaceRules front page: a world map of place rules for camera glasses, recording, AI capture, robots and drones, with live place lookup">
+<meta property="og:image:alt" content="The OpenPlaceRules front page: a world map of place rules for camera glasses, recording, AI capture, robots and drones, with the list of places on the right">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="OpenPlaceRules: can I record here?"><meta name="twitter:description" content="Open, sourced registry and robots.txt-style spec (/.well-known/place-rules.json) of what public sources say about camera glasses, recording, AI capture, robots and drones at a place. Map, API and MCP server."><meta name="twitter:image" content="https://openplacerules.org/og-front-2026-12-30.png">
-<link rel="stylesheet" href="theme.css">
+
+<link rel="stylesheet" href="vendor/leaflet.css">
 <style>
-  *, *::before, *::after { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    font-family: var(--opr-font-sans);
-    font-size: 15px;
-    line-height: 1.5;
-    color: var(--opr-ink);
-    background: var(--opr-bg);
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
-  }
-  a { color: var(--opr-link); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  a:focus-visible, button:focus-visible, input:focus-visible {
-    outline: 3px solid var(--opr-focus);
-    outline-offset: 2px;
-  }
+ :root{--p:#d64541;--r:#e08e1b;--a:#2e9e5b;--u:#8a949c;--bg:#eef1f4;--ink:#1d1d1f;--muted:#6e6e73;--link:#0a66d8;
+  --glass:rgba(255,255,255,.72);--glass-strong:rgba(255,255,255,.86);--hair:rgba(0,0,0,.08);--shadow:0 8px 30px rgba(20,30,45,.12),0 1px 3px rgba(20,30,45,.08);--blur:saturate(180%) blur(20px)}
+ *{box-sizing:border-box}
+ html,body{margin:0;height:100%}
+ body{font:14px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);display:flex;flex-direction:column;-webkit-font-smoothing:antialiased}
+ a{color:var(--link);text-decoration:none} a:hover{text-decoration:underline}
+ header{position:relative;z-index:1000;padding:10px 18px;background:var(--glass-strong);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border-bottom:1px solid var(--hair);display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+ header h1{font-size:17px;font-weight:650;letter-spacing:-.01em;margin:0;display:flex;align-items:center;gap:8px;white-space:nowrap} header h1 img{width:26px;height:26px;display:block}
+ header .tag{color:var(--muted);font-size:12.5px;flex:1 1 320px;min-width:0}
+ header nav{display:flex;gap:4px;font-size:13px;margin-left:auto}
+ header nav a{padding:5px 10px;border-radius:999px;color:var(--ink);white-space:nowrap} header nav a:hover{background:rgba(0,0,0,.05);text-decoration:none}
+ .wrap{position:relative;flex:1;min-height:0}
+ .mapbox{position:absolute;inset:0}
+ #map{position:absolute;inset:0;background:#e9eef0;outline:none}
+ aside{position:absolute;z-index:800;top:14px;right:14px;bottom:14px;width:400px;overflow:auto;overscroll-behavior:contain;border-radius:20px;background:var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid rgba(255,255,255,.6);box-shadow:var(--shadow)}
+ .controls{position:sticky;top:0;padding:12px;display:grid;gap:8px;z-index:2;background:var(--glass-strong);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border-bottom:1px solid var(--hair)}
+ input,select{width:100%;padding:9px 11px;border:1px solid rgba(0,0,0,.1);border-radius:11px;font:inherit;background:rgba(255,255,255,.85);color:var(--ink);-webkit-appearance:none;appearance:none}
+ select{background-image:linear-gradient(45deg,transparent 50%,#888 50%),linear-gradient(135deg,#888 50%,transparent 50%);background-position:calc(100% - 15px) 55%,calc(100% - 10px) 55%;background-size:5px 5px;background-repeat:no-repeat;padding-right:26px}
+ input:focus,select:focus{outline:2px solid rgba(10,102,216,.35);outline-offset:0;border-color:rgba(10,102,216,.5)}
+ #q{padding-left:34px;background:rgba(255,255,255,.85) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%238a8a8e' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat 11px 50%}
+ input[type=checkbox]{-webkit-appearance:auto;appearance:auto;width:auto;accent-color:var(--link)}
+ .row{display:flex;gap:6px;align-items:center;min-width:0} .row select{flex:1 1 0;min-width:0} .count{font-size:12px;color:var(--muted)}
+ #list{padding:4px 0}
+ .item{margin:6px 10px;padding:11px 12px;border-radius:14px;cursor:pointer;background:rgba(255,255,255,.55);border:1px solid rgba(0,0,0,.04);transition:background .15s} .item:hover{background:rgba(255,255,255,.95)}
+ .item{overflow-wrap:anywhere}
+ .item h3{margin:0 0 5px;font-size:14px;font-weight:600;letter-spacing:-.005em} .meta{font-size:12px;color:var(--muted);margin-top:2px}
+ .pill{display:inline-block;padding:1px 8px;border-radius:999px;color:#fff;font-size:11px;font-weight:500;margin:2px 3px 2px 0}
+ .prohibited{background:var(--p)} .restricted{background:var(--r)} .allowed{background:var(--a)} .unknown{background:var(--u)}
+ .badge{display:inline-block;font-size:10px;padding:0 6px;border-radius:999px;margin-left:4px;vertical-align:middle;border:1px solid rgba(0,0,0,.15);color:#555}.badge.owner{background:var(--link);color:#fff;border-color:var(--link)}.badge.warn{background:#fff3d6;border-color:#e8b04a;color:#8a5a00}
+ .legend{position:absolute;bottom:30px;left:12px;z-index:700;max-width:min(560px,calc(100% - 440px));padding:8px 12px;border-radius:14px;background:var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid rgba(255,255,255,.6);box-shadow:var(--shadow);font-size:11.5px;color:#3a3a3c}
+ .legend summary{cursor:pointer;font-weight:600;list-style:none} .legend summary::-webkit-details-marker{display:none} .legend summary::after{content:" ▾";color:var(--muted)} .legend[open] summary::after{content:" ▴"}
+ .legend .keys{margin-top:4px}
+ .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 4px 0 8px;vertical-align:-1px;box-shadow:0 0 0 1.5px #fff,0 1px 2px rgba(0,0,0,.3)}
+ .legend i:first-child{margin-left:0}
+ .legend i.ring{background:#fff;border:2px solid #555} .legend i.faded{background:var(--p);opacity:.4}
+ .note{font-size:11.5px;color:var(--muted);padding:10px 14px 14px}
+ #checkOut{font-size:13px;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.9);border:1px solid var(--hair);display:none}
+ .jump{display:none}
+ .hint{position:absolute;inset:0;z-index:750;display:flex;align-items:center;justify-content:center;pointer-events:none;opacity:0;transition:opacity .25s;background:rgba(20,25,35,.28)}
+ .hint span{padding:10px 16px;border-radius:999px;background:var(--glass-strong);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);font-weight:600;font-size:13.5px;box-shadow:var(--shadow)}
+ .hint.on{opacity:1}
+ /* map chrome: frosted controls, quiet attribution, crisp markers */
+ .leaflet-container{font:inherit;background:#e8ecef}
+ .leaflet-bar{border:1px solid rgba(255,255,255,.6)!important;border-radius:14px!important;overflow:hidden;box-shadow:var(--shadow)!important;background:var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+ .leaflet-bar a{background:transparent!important;color:#1d1d1f!important;border-bottom:1px solid var(--hair)!important;width:36px!important;height:36px!important;line-height:36px!important;font-size:19px!important;font-weight:400}
+ .leaflet-bar a:hover{background:rgba(255,255,255,.6)!important} .leaflet-bar a:last-child{border-bottom:0!important}
+ .leaflet-top.leaflet-left{top:4px;left:4px}
+ .leaflet-control-attribution{background:rgba(255,255,255,.6)!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:8px 0 0 0;font-size:10.5px;color:#555}
+ .leaflet-overlay-pane svg{filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.28))}
+ .leaflet-popup-content-wrapper{border-radius:16px;background:var(--glass-strong);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--shadow)}
+ .leaflet-popup-tip{background:var(--glass-strong)} .leaflet-popup-content{margin:12px 16px;line-height:1.45}
+ .leaflet-container img.leaflet-tile{filter:saturate(.45) brightness(1.06) contrast(.9);mix-blend-mode:normal} /* normal blend: no bright seams where tiles meet */
+ @media (max-width:800px){
+  html,body{height:auto} body{display:block}
+  header{padding:10px 14px 8px;gap:6px 10px;overflow:hidden}
+  header .tag{flex-basis:100%;order:3;font-size:11.5px;line-height:1.35}
+  header nav{order:2;margin-left:0;flex:0 0 calc(100% + 16px);min-width:0;max-width:calc(100% + 16px);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:0 -8px;padding:0 4px}
+  header nav::-webkit-scrollbar{display:none}
+  header nav a{background:rgba(0,0,0,.045)}
+  .wrap{flex:none}
+  .mapbox{position:relative;inset:auto;height:clamp(300px,52vh,520px);height:round(down,clamp(300px,52vh,520px),2px);margin:10px 10px 0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);isolation:isolate}
+  aside{position:static;width:auto;margin:12px 10px 16px;overflow:visible;border-radius:20px}
+  .controls{top:0;border-radius:20px 20px 0 0}
+  .legend{left:8px;right:8px;bottom:8px;max-width:none;padding:7px 11px}
+  .legend:not([open]){right:auto}
+  .leaflet-control-attribution{display:none}
+  .jump{display:inline-flex;align-items:center;gap:6px;position:absolute;z-index:760;right:10px;top:10px;padding:8px 13px;border-radius:999px;background:var(--glass-strong);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--shadow);color:var(--ink);font-weight:600;font-size:13px;border:1px solid rgba(255,255,255,.6)}
+  .jump:hover{text-decoration:none}
+  .mapattr{display:block}
+ }
+ .mapattr{display:none;font-size:10.5px;color:var(--muted);text-align:right;margin:4px 16px 0}
 
-  /* Header */
-  .site-header {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: var(--opr-surface-glass);
-    -webkit-backdrop-filter: saturate(180%) blur(20px);
-    backdrop-filter: saturate(180%) blur(20px);
-    border-bottom: 1px solid var(--opr-hairline);
-  }
-  .header-inner {
-    max-width: 1180px;
-    margin: 0 auto;
-    padding: 12px 24px;
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    flex-wrap: wrap;
-  }
-  .brand {
-    display: inline-flex;
-    align-items: center;
-    gap: 9px;
-    font-size: 17px;
-    font-weight: 650;
-    letter-spacing: -0.015em;
-    color: var(--opr-ink);
-    white-space: nowrap;
-  }
-  .brand:hover { text-decoration: none; }
-  .brand img { width: 26px; height: 26px; display: block; }
-  .site-nav {
-    display: flex;
-    align-items: center;
-    gap: 2px;
-    margin-left: auto;
-    flex-wrap: wrap;
-  }
-  .site-nav a {
-    padding: 5px 11px;
-    border-radius: 999px;
-    font-size: 13.5px;
-    color: var(--opr-ink-secondary);
-    white-space: nowrap;
-    transition: background 0.15s ease, color 0.15s ease;
-  }
-  .site-nav a:hover {
-    background: var(--opr-surface-subtle);
-    color: var(--opr-ink);
-    text-decoration: none;
-  }
-
-  /* Main container */
-  .container {
-    max-width: 1180px;
-    margin: 0 auto;
-    padding: 0 24px;
-  }
-
-  /* Hero */
-  .hero {
-    padding: 52px 0 44px;
-  }
-  .hero-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-    gap: 44px;
-    align-items: start;
-  }
-  .eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 5px 12px;
-    border-radius: 999px;
-    background: var(--opr-surface);
-    border: 1px solid var(--opr-hairline);
-    font-size: 12.5px;
-    color: var(--opr-muted);
-    box-shadow: var(--opr-shadow-sm);
-  }
-  .eyebrow b { color: var(--opr-ink); font-weight: 600; }
-  .eyebrow-dot {
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: var(--opr-brand);
-    flex: none;
-  }
-  .hero h1 {
-    margin: 18px 0 12px;
-    font-size: clamp(34px, 4.4vw, 52px);
-    line-height: 1.06;
-    font-weight: 700;
-    letter-spacing: -0.03em;
-    color: var(--opr-ink);
-  }
-  .hero-lead {
-    margin: 0 0 26px;
-    font-size: 17px;
-    line-height: 1.5;
-    color: var(--opr-muted);
-    max-width: 48ch;
-  }
-
-  /* Ask box */
-  .ask-box {
-    background: var(--opr-surface);
-    border: 1px solid var(--opr-hairline);
-    border-radius: var(--opr-radius-lg);
-    padding: 20px;
-    box-shadow: var(--opr-shadow-md);
-  }
-  .field-label {
-    display: block;
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    color: var(--opr-muted);
-    margin-bottom: 8px;
-  }
-  .search-wrap {
-    position: relative;
-  }
-  .search-input {
-    width: 100%;
-    padding: 12px 40px 12px 14px;
-    border: 1px solid var(--opr-border);
-    border-radius: var(--opr-radius-md);
-    background: var(--opr-bg);
-    color: var(--opr-ink);
-    font: inherit;
-    font-size: 15px;
-    transition: border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
-  }
-  .search-input:focus {
-    background: var(--opr-surface);
-    border-color: var(--opr-link);
-    box-shadow: 0 0 0 3px var(--opr-focus);
-    outline: none;
-  }
-  .search-clear {
-    position: absolute;
-    right: 10px;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 24px;
-    height: 24px;
-    border: 0;
-    border-radius: 50%;
-    background: var(--opr-surface-subtle);
-    color: var(--opr-muted);
-    font-size: 14px;
-    line-height: 1;
-    cursor: pointer;
-    display: none;
-    align-items: center;
-    justify-content: center;
-  }
-  .search-clear.show { display: inline-flex; }
-  .search-results {
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: calc(100% + 6px);
-    z-index: 40;
-    background: var(--opr-surface);
-    border: 1px solid var(--opr-border);
-    border-radius: var(--opr-radius-md);
-    box-shadow: var(--opr-shadow-lg);
-    max-height: 290px;
-    overflow-y: auto;
-    display: none;
-    padding: 6px;
-  }
-  .search-results.open { display: block; }
-  .search-item {
-    width: 100%;
-    text-align: left;
-    border: 0;
-    background: transparent;
-    padding: 9px 11px;
-    border-radius: 10px;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    font: inherit;
-    color: var(--opr-ink);
-  }
-  .search-item:hover, .search-item.active {
-    background: var(--opr-surface-muted);
-  }
-  .search-item-name {
-    font-size: 13.5px;
-    font-weight: 550;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-  }
-  .search-item-meta {
-    font-size: 12px;
-    color: var(--opr-muted);
-    flex: none;
-  }
-
-  /* Featured cities */
-  .cities {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    margin-top: 12px;
-    align-items: center;
-  }
-  .cities-label {
-    font-size: 12px;
-    color: var(--opr-muted);
-    margin-right: 2px;
-  }
-  .city-chip {
-    border: 1px solid var(--opr-hairline);
-    background: var(--opr-surface-muted);
-    color: var(--opr-ink-secondary);
-    border-radius: 999px;
-    padding: 5px 11px;
-    font: inherit;
-    font-size: 12.5px;
-    font-weight: 500;
-    cursor: pointer;
-    transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
-  }
-  .city-chip:hover {
-    background: var(--opr-surface-subtle);
-    color: var(--opr-ink);
-  }
-  .city-chip[aria-pressed="true"] {
-    background: var(--opr-ink);
-    border-color: var(--opr-ink);
-    color: var(--opr-surface);
-  }
-
-  /* Activity segmented control */
-  .activity-row {
-    margin-top: 16px;
-    padding-top: 16px;
-    border-top: 1px solid var(--opr-hairline);
-  }
-  .segmented {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 4px;
-    padding: 4px;
-    background: var(--opr-surface-muted);
-    border-radius: 12px;
-    border: 1px solid var(--opr-hairline);
-  }
-  .seg-btn {
-    border: 0;
-    background: transparent;
-    color: var(--opr-muted);
-    font: inherit;
-    font-size: 13.5px;
-    font-weight: 550;
-    padding: 8px 10px;
-    border-radius: 9px;
-    cursor: pointer;
-    transition: background 0.18s var(--opr-ease), color 0.18s var(--opr-ease), box-shadow 0.18s var(--opr-ease);
-  }
-  .seg-btn:hover { color: var(--opr-ink); }
-  .seg-btn[aria-pressed="true"] {
-    background: var(--opr-surface);
-    color: var(--opr-ink);
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
-  }
-
-  /* Single focal dark "Glass HUD" answer card */
-  .hud-shell {
-    position: relative;
-  }
-  .hud-card {
-    background: var(--opr-hud-bg);
-    color: var(--opr-hud-ink);
-    border-radius: var(--opr-radius-xl);
-    border: 1px solid var(--opr-hud-border);
-    box-shadow: var(--opr-shadow-lg);
-    padding: 26px 28px 24px;
-    position: relative;
-    overflow: hidden;
-    --hud-accent: var(--opr-hud-restricted);
-  }
-  .hud-card::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: radial-gradient(ellipse at 100% 0%, rgba(255, 255, 255, 0.06) 0%, transparent 55%);
-    pointer-events: none;
-  }
-  .hud-card.status-prohibited { --hud-accent: var(--opr-hud-prohibited); }
-  .hud-card.status-restricted { --hud-accent: var(--opr-hud-restricted); }
-  .hud-card.status-allowed    { --hud-accent: var(--opr-hud-allowed); }
-  .hud-card.status-unknown    { --hud-accent: var(--opr-hud-unknown); }
-
-  .hud-content {
-    position: relative;
-    z-index: 1;
-    transition: opacity 0.24s var(--opr-ease), transform 0.24s var(--opr-ease);
-  }
-  .hud-content.animating {
-    opacity: 0;
-    transform: translateY(6px);
-  }
-  .hud-top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    flex-wrap: wrap;
-    margin-bottom: 18px;
-  }
-  .hud-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    padding: 4px 11px;
-    border-radius: 999px;
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    font-family: var(--opr-font-mono);
-    font-size: 11.5px;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--hud-accent);
-  }
-  .hud-dot {
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: var(--hud-accent);
-    flex: none;
-  }
-  .hud-coords {
-    font-family: var(--opr-font-mono);
-    font-size: 12px;
-    color: var(--opr-hud-muted);
-  }
-  .hud-place {
-    font-size: 13px;
-    color: var(--opr-hud-muted);
-    margin: 0 0 6px;
-  }
-  .hud-headline {
-    margin: 0;
-    font-size: clamp(22px, 2.4vw, 27px);
-    line-height: 1.18;
-    font-weight: 650;
-    letter-spacing: -0.02em;
-    color: var(--opr-hud-ink);
-    display: flex;
-    align-items: center;
-    gap: 11px;
-  }
-  .hud-icon {
-    width: 28px;
-    height: 28px;
-    border-radius: 50%;
-    background: var(--hud-accent);
-    color: var(--opr-hud-bg);
-    font-size: 15px;
-    font-weight: 800;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    flex: none;
-  }
-  .hud-summary {
-    margin: 14px 0 0;
-    font-size: 14.5px;
-    line-height: 1.55;
-    color: var(--opr-hud-secondary);
-  }
-  .hud-divider {
-    height: 1px;
-    background: var(--opr-hud-hairline);
-    margin: 20px 0 16px;
-  }
-  .hud-source-label {
-    font-family: var(--opr-font-mono);
-    font-size: 11px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--opr-hud-muted);
-    margin-bottom: 5px;
-  }
-  .hud-source-link {
-    display: inline-block;
-    font-family: var(--opr-font-mono);
-    font-size: 13px;
-    color: var(--opr-hud-ink);
-    overflow-wrap: anywhere;
-    text-decoration: underline;
-    text-decoration-color: rgba(255, 255, 255, 0.28);
-    text-underline-offset: 3px;
-  }
-  .hud-source-link:hover {
-    text-decoration-color: var(--opr-hud-ink);
-  }
-  .hud-meta {
-    margin-top: 14px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    flex-wrap: wrap;
-    font-size: 12.5px;
-    color: var(--opr-hud-muted);
-  }
-  .hud-place-link {
-    color: var(--opr-hud-ink);
-    font-weight: 550;
-    font-size: 13px;
-    white-space: nowrap;
-  }
-  .hud-place-link:hover { text-decoration: underline; }
-  .hud-caption {
-    margin: 10px 4px 0;
-    font-size: 12px;
-    color: var(--opr-muted);
-    display: flex;
-    justify-content: space-between;
-    gap: 12px;
-    flex-wrap: wrap;
-  }
-
-  /* Map section */
-  .section {
-    padding: 36px 0 48px;
-    border-top: 1px solid var(--opr-hairline);
-    scroll-margin-top: 68px;
-  }
-  .section-head {
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 20px;
-    flex-wrap: wrap;
-    margin-bottom: 20px;
-  }
-  .section-head h2 {
-    margin: 0 0 6px;
-    font-size: clamp(22px, 2.5vw, 28px);
-    font-weight: 680;
-    letter-spacing: -0.02em;
-  }
-  .section-head p {
-    margin: 0;
-    color: var(--opr-muted);
-    font-size: 14.5px;
-  }
-  .stats-row {
-    display: flex;
-    gap: 24px;
-    flex-wrap: wrap;
-  }
-  .stat-item {
-    display: flex;
-    flex-direction: column;
-  }
-  .stat-num {
-    font-size: 22px;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    color: var(--opr-ink);
-    line-height: 1.15;
-  }
-  .stat-lbl {
-    font-size: 12px;
-    color: var(--opr-muted);
-  }
-
-  .map-card {
-    background: var(--opr-surface);
-    border: 1px solid var(--opr-hairline);
-    border-radius: var(--opr-radius-xl);
-    box-shadow: var(--opr-shadow-md);
-    overflow: hidden;
-  }
-  .map-toolbar {
-    padding: 14px 20px;
-    border-bottom: 1px solid var(--opr-hairline);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 14px;
-    flex-wrap: wrap;
-  }
-  .map-filters {
-    display: flex;
-    gap: 6px;
-    flex-wrap: wrap;
-  }
-  .filter-pill {
-    border: 1px solid var(--opr-hairline);
-    background: var(--opr-surface-muted);
-    color: var(--opr-ink-secondary);
-    border-radius: 999px;
-    padding: 5px 12px;
-    font: inherit;
-    font-size: 12.5px;
-    font-weight: 500;
-    cursor: pointer;
-  }
-  .filter-pill[aria-pressed="true"] {
-    background: var(--opr-ink);
-    border-color: var(--opr-ink);
-    color: var(--opr-surface);
-  }
-  .map-legend {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    flex-wrap: wrap;
-    font-size: 12px;
-    color: var(--opr-muted);
-  }
-  .leg-item {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-  }
-  .leg-dot {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    display: inline-block;
-  }
-  .leg-dot.p { background: var(--opr-prohibited); }
-  .leg-dot.r { background: var(--opr-restricted); }
-  .leg-dot.a { background: var(--opr-allowed); }
-  .leg-dot.u { background: var(--opr-unknown); }
-
-  .map-stage {
-    position: relative;
-    background: var(--opr-map-ocean);
-    padding: 12px 10px 8px;
-  }
-  #worldSvg {
-    display: block;
-    width: 100%;
-    height: auto;
-    max-height: 490px;
-  }
-  .map-land {
-    fill: var(--opr-map-land);
-    stroke: var(--opr-map-land-stroke);
-    stroke-width: 0.7;
-    stroke-linejoin: round;
-  }
-  .map-grid {
-    stroke: var(--opr-map-grid);
-    stroke-width: 0.7;
-  }
-  .map-dot {
-    cursor: pointer;
-    transition: opacity 0.15s ease;
-    stroke: #ffffff;
-    stroke-width: 0.7;
-  }
-  .map-dot:hover {
-    stroke: var(--opr-ink);
-    stroke-width: 1.4;
-  }
-  .map-tooltip {
-    position: absolute;
-    z-index: 15;
-    pointer-events: none;
-    background: var(--opr-surface);
-    color: var(--opr-ink);
-    border: 1px solid var(--opr-border);
-    border-radius: 12px;
-    padding: 9px 12px;
-    box-shadow: var(--opr-shadow-md);
-    font-size: 12.5px;
-    max-width: 260px;
-    opacity: 0;
-    transform: translate(-50%, -115%);
-    transition: opacity 0.12s ease;
-  }
-  .map-tooltip.show { opacity: 1; }
-  .map-tooltip strong { display: block; font-weight: 600; margin-bottom: 2px; }
-  .map-tooltip span { color: var(--opr-muted); font-size: 12px; }
-
-  /* Bottom cards */
-  .cards-3 {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
-    margin-top: 8px;
-  }
-  .mini-card {
-    background: var(--opr-surface);
-    border: 1px solid var(--opr-hairline);
-    border-radius: var(--opr-radius-lg);
-    padding: 20px 22px;
-    box-shadow: var(--opr-shadow-sm);
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-  .mini-card h3 {
-    margin: 0;
-    font-size: 16px;
-    font-weight: 650;
-    letter-spacing: -0.01em;
-  }
-  .mini-card p {
-    margin: 0;
-    font-size: 13.5px;
-    color: var(--opr-muted);
-    line-height: 1.5;
-  }
-  .mini-card code {
-    display: block;
-    margin-top: 4px;
-    padding: 7px 10px;
-    border-radius: 8px;
-    background: var(--opr-surface-muted);
-    font-family: var(--opr-font-mono);
-    font-size: 11.5px;
-    color: var(--opr-ink-secondary);
-    overflow-x: auto;
-  }
-  .mini-card .card-link {
-    margin-top: auto;
-    padding-top: 6px;
-    font-size: 13.5px;
-    font-weight: 550;
-  }
-
-  /* Footer */
-  .site-footer {
-    border-top: 1px solid var(--opr-hairline);
-    padding: 32px 0 48px;
-    color: var(--opr-muted);
-    font-size: 13px;
-  }
-  .footer-disclaimer {
-    font-weight: 550;
-    color: var(--opr-ink-secondary);
-    margin: 0 0 8px;
-  }
-  .footer-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px 14px;
-    margin-top: 12px;
-  }
-  .footer-links a { color: var(--opr-muted); }
-  .footer-links a:hover { color: var(--opr-ink); }
-
-  @media (max-width: 960px) {
-    .hero-grid { grid-template-columns: 1fr; gap: 28px; }
-    .cards-3 { grid-template-columns: 1fr; }
-  }
-  @media (max-width: 640px) {
-    .header-inner { padding: 10px 16px; }
-    .container { padding: 0 16px; }
-    .hero { padding: 28px 0 32px; }
-    .site-nav { width: 100%; overflow-x: auto; flex-wrap: nowrap; padding-bottom: 2px; }
-    .hud-card { padding: 22px 20px 20px; }
-    .ask-box { padding: 16px; }
-    .seg-btn { font-size: 12.5px; padding: 8px 6px; }
-    .map-toolbar { padding: 12px 14px; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
-  }
+ /* Try a coordinate: live lookup above the map */
+ .try{position:relative;z-index:900;padding:10px 18px 9px;background:#fff;border-bottom:1px solid var(--hair)}
+ .try form{display:flex;gap:8px;align-items:flex-end;flex-wrap:wrap}
+ .try h2{font-size:14px;font-weight:650;margin:0 6px 7px 0;white-space:nowrap}
+ .try label{display:flex;flex-direction:column;gap:2px;font-size:11px;color:var(--muted)}
+ .try input,.try select{width:auto;padding:7px 10px;font-size:13.5px}
+ .try input[type=number]{width:118px}
+ .try button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid rgba(0,0,0,.12);background:#fff;color:var(--ink);padding:7px 12px}
+ .try button.go{background:var(--link);border-color:var(--link);color:#fff;font-weight:600;padding:7px 16px}
+ .try .presets{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:7px;font-size:12px;color:var(--muted)}
+ .try .presets button{padding:4px 10px;border-radius:999px;font-size:12.5px;background:rgba(0,0,0,.035)}
+ .try .presets button:hover{background:rgba(10,102,216,.08)}
+ .try .dev{margin-top:6px;font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+ .try .dev code{background:rgba(0,0,0,.045);padding:1px 5px;border-radius:5px;font-size:11.5px}
+ #tryOut{display:none;margin-top:8px;padding:9px 12px;border-radius:12px;background:#f7f9fb;border:1px solid var(--hair);font-size:13px;max-height:34vh;overflow:auto}
+ #tryOut .srcs{margin:4px 0 0;padding-left:18px}
+ #tryOut .copyrow{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:7px;font-size:12px;color:var(--muted)}
+ #tryOut .copyrow button{padding:3px 10px;border-radius:999px;font-size:12px}
+ .verified-note{display:block;margin-top:3px}
+ @media (max-width:800px){
+  .try{padding:9px 12px 8px}
+  .try h2{flex-basis:100%;margin-bottom:2px}
+  .try label{flex:1 1 0;min-width:0}
+  .try input[type=number],.try select{width:100%}
+  .try .presets{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+  .try .presets::-webkit-scrollbar{display:none}
+  .try .presets button{white-space:nowrap}
+ }
+ @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+ @media (prefers-reduced-transparency:reduce){aside,.controls,.legend,header,.leaflet-bar,.jump{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}}
 </style>
 </head>
 <body>
-<header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="./"><img src="favicon.svg" width="26" height="26" alt="">OpenPlaceRules</a>
-    <nav class="site-nav" aria-label="Primary">
-      <a href="near/">Near me</a>
-      <a href="places/">All places</a>
-      <a href="submit.html">Report a place</a>
-      <a href="claim.html">Claim your place</a>
-      <a href="contribute/">Contribute</a>
-      <a href="spec.html">Spec</a>
-      <a href="developers/">Developers</a>
-      <a href="for-venues/">For venues</a>
-      <a href="glasses-sdks/">Glasses SDKs</a>
-    </nav>
+<header><h1><img src="favicon.svg" width="26" height="26" alt="">OpenPlaceRules</h1><span class="tag">Open registry of camera-glasses, recording, AI-capture, robot &amp; drone rules · every entry links to its public source</span><nav aria-label="Site"><a href="near/">Near me</a><a href="submit.html">Report a place</a><a href="claim.html">Claim your place</a><a href="contribute/">Contribute</a><a href="press/">Press</a><a href="spec.html">Spec</a><a href="developers/">Developers</a><a href="for-venues/">For venues</a><a href="glasses-sdks/">Glasses SDKs</a></nav></header>
+<section class="try" id="try" aria-label="Try a coordinate">
+ <form id="tryForm">
+  <h2>Try a coordinate</h2>
+  <label>Latitude<input id="tryLat" type="number" step="any" min="-90" max="90" inputmode="decimal" placeholder="37.7803" required></label>
+  <label>Longitude<input id="tryLng" type="number" step="any" min="-180" max="180" inputmode="decimal" placeholder="-122.4160" required></label>
+  <label>Activity<select id="tryAct"><option value="recording" selected>Recording / photos</option><option value="camera_glasses">Camera glasses</option><option value="ai_capture">AI capture</option><option value="robots">Robots</option><option value="drones">Drones</option></select></label>
+  <button class="go" type="submit">Check</button>
+ </form>
+ <div class="presets"><span>Try:</span><button type="button" data-lat="37.7803" data-lng="-122.4160">SF: Asian Art Museum</button><button type="button" data-lat="51.5087" data-lng="-0.1286">London: National Gallery</button><button type="button" data-lat="40.7396" data-lng="-74.0089">NYC: Whitney Museum</button><button type="button" data-lat="30.2747" data-lng="-97.7404">Austin: Texas State Capitol</button><button type="button" data-lat="1.2812" data-lng="103.8650">Singapore: Gardens by the Bay</button></div>
+ <div id="tryOut" role="status" aria-live="polite"></div>
+ <div class="dev">For developers: <code>curl https://openplacerules.org/api/v1/near/37/-123.json</code> · API index <a href="api/v1/index.json">/api/v1/index.json</a> · <a href="openapi.json">OpenAPI</a> · MCP: <code>npx -y github:openplacerules/openplacerules.github.io</code> · <a href="check.html">shareable check page</a></div>
+</section>
+<div class="wrap">
+ <div class="mapbox"><div id="map" role="region" aria-label="Map of place rules"></div>
+  <div class="hint" id="hint" aria-hidden="true"><span>Use two fingers to move the map</span></div>
+  <a class="jump" href="#directory">Directory ↓</a>
+  <details class="legend" id="legend" open><summary>Strictest rule in the source</summary><div class="keys"><i class="prohibited"></i>source: not permitted<i class="restricted"></i>source: restricted<i class="allowed"></i>source: permitted<br><i class="ring"></i>ring: chain or operator at a representative point (applies only at its own sites) <i class="faded"></i>faded: proposed, not in force</div></details></div>
+ <div class="mapattr">Map © OpenStreetMap contributors</div>
+ <aside id="directory" aria-label="Directory">
+  <div class="controls">
+   <input id="q" placeholder="Search: court, pool, London, drones…">
+   <div class="row">
+    <select id="act"><option value="">Any activity</option><option value="camera_glasses">Camera glasses</option><option value="recording">Recording / photo</option><option value="ai_capture">AI capture</option><option value="robots">Robots</option><option value="drones">Drones</option></select>
+    <select id="val"><option value="">Any rule</option><option value="prohibited">source: not permitted</option><option value="restricted">source: restricted</option><option value="allowed">source: permitted</option></select>
+    <label style="font-size:12px;white-space:nowrap;display:flex;align-items:center;gap:4px"><input type="checkbox" id="bounds" style="width:auto">boundaries</label>
+   </div>
+   <div class="count" id="count"></div>
+   <div class="count">Click the map to ask “can I <span id="actLbl">record</span> here?”</div>
+   <div id="checkOut"></div>
   </div>
-</header>
-
-<main>
-  <section class="hero" aria-label="Ask before capturing">
-    <div class="container">
-      <div class="hero-grid">
-        <div>
-          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span>Open registry · <b data-stat="entries"></b> places · <b data-stat="jurisdictions"></b> jurisdictions</span></div>
-          <h1>Ask before capturing.</h1>
-          <p class="hero-lead">Machine-readable rules for camera glasses, recording, drones and robots. Pick a place and an activity to see what the official source states.</p>
-
-          <div class="ask-box">
-            <label class="field-label" for="placeSearch">Place or city</label>
-            <div class="search-wrap">
-              <input id="placeSearch" class="search-input" type="search" autocomplete="off" placeholder="Search a place, city or country (e.g. SFO, Hudson River Park, Rijksmuseum)..." aria-autocomplete="list" aria-controls="searchResults" aria-expanded="false">
-              <button type="button" id="searchClear" class="search-clear" aria-label="Clear search">&times;</button>
-              <div id="searchResults" class="search-results" role="listbox" aria-label="Matching places"></div>
-            </div>
-
-            <div class="cities" role="group" aria-label="Featured cities">
-              <span class="cities-label">Try:</span>
-              <button type="button" class="city-chip" data-city="sf" aria-pressed="true">San Francisco</button>
-              <button type="button" class="city-chip" data-city="nyc" aria-pressed="false">New York</button>
-              <button type="button" class="city-chip" data-city="london" aria-pressed="false">London</button>
-              <button type="button" class="city-chip" data-city="tokyo" aria-pressed="false">Tokyo</button>
-              <button type="button" class="city-chip" data-city="bangkok" aria-pressed="false">Bangkok</button>
-              <button type="button" class="city-chip" data-city="toronto" aria-pressed="false">Toronto</button>
-            </div>
-
-            <div class="activity-row">
-              <span class="field-label" id="actLabel">Activity</span>
-              <div class="segmented" role="group" aria-labelledby="actLabel">
-                <button type="button" class="seg-btn" data-activity="recording" aria-pressed="true">Camera / recording</button>
-                <button type="button" class="seg-btn" data-activity="drones" aria-pressed="false">Drone</button>
-                <button type="button" class="seg-btn" data-activity="robots" aria-pressed="false">Robot</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="hud-shell">
-          <div id="hudCard" class="hud-card status-restricted" role="status" aria-live="polite">
-            <div id="hudContent" class="hud-content">
-              <div class="hud-top">
-                <span class="hud-pill"><span class="hud-dot" aria-hidden="true"></span><span id="hudBadge">Loading</span></span>
-                <span class="hud-coords" id="hudCoords">37.6213, -122.3790</span>
-              </div>
-              <p class="hud-place" id="hudPlace">San Francisco International Airport (SFO) · United States</p>
-              <h2 class="hud-headline"><span class="hud-icon" id="hudIcon" aria-hidden="true">!</span><span id="hudTitle">Loading live registry...</span></h2>
-              <p class="hud-summary" id="hudSummary">Fetching sourced rules from the open registry.</p>
-              <div class="hud-divider"></div>
-              <div class="hud-source-label">Official source</div>
-              <a id="hudSource" class="hud-source-link" href="#" rel="nofollow noopener" target="_blank"></a>
-              <div class="hud-meta">
-                <span id="hudMeta">Reported, unverified by owner</span>
-                <a id="hudPageLink" class="hud-place-link" href="places/">Full place page &rarr;</a>
-              </div>
-            </div>
-          </div>
-          <div class="hud-caption">
-            <span>Info only, not legal advice. Unknown never means allowed.</span>
-            <span>Live lookup via <code>lib/core.js</code></span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="map-section" aria-label="World map">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <h2>Global coverage</h2>
-          <p>Every dot is a sourced registry entry. Click any dot to inspect its rules.</p>
-        </div>
-        <div class="stats-row" aria-label="Registry counts">
-          <div class="stat-item"><span class="stat-num"><b data-stat="entries"></b></span><span class="stat-lbl">Entries</span></div>
-          <div class="stat-item"><span class="stat-num"><b data-stat="jurisdictions"></b></span><span class="stat-lbl">Jurisdictions</span></div>
-          <div class="stat-item"><span class="stat-num"><b data-stat="official_sources"></b></span><span class="stat-lbl">Official sources</span></div>
-          <div class="stat-item"><span class="stat-num"><b data-stat="owner_verified"></b></span><span class="stat-lbl">Owner verified</span></div>
-        </div>
-      </div>
-
-      <div class="map-card">
-        <div class="map-toolbar">
-          <div class="map-filters" role="group" aria-label="Filter map by activity">
-            <button type="button" class="filter-pill" data-map-filter="all" aria-pressed="true">All rules</button>
-            <button type="button" class="filter-pill" data-map-filter="camera" aria-pressed="false">Camera &amp; glasses</button>
-            <button type="button" class="filter-pill" data-map-filter="drones" aria-pressed="false">Drones</button>
-            <button type="button" class="filter-pill" data-map-filter="robots" aria-pressed="false">Robots</button>
-          </div>
-          <div class="map-legend" aria-label="Map status key">
-            <span class="leg-item"><i class="leg-dot p"></i>source: not permitted</span>
-            <span class="leg-item"><i class="leg-dot r"></i>source: restricted</span>
-            <span class="leg-item"><i class="leg-dot a"></i>source: permitted</span>
-            <span class="leg-item"><i class="leg-dot u"></i>Unknown / proposed</span>
-          </div>
-        </div>
-        <div class="map-stage" id="mapStage">
-          <svg id="worldSvg" viewBox="0 0 1000 460" role="img" aria-label="World map showing OpenPlaceRules entries colored by rule status"></svg>
-          <div id="mapTooltip" class="map-tooltip" role="tooltip"></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" aria-label="Explore and integrate">
-    <div class="container">
-      <div class="cards-3">
-        <div class="mini-card">
-          <h3>Browse the directory</h3>
-          <p>Explore all entries by country, city or activity. Every page links to its official public source and carries a machine-readable JSON copy.</p>
-          <a class="card-link" href="places/">Browse all places &rarr;</a>
-        </div>
-        <div class="mini-card">
-          <h3>Check your current spot</h3>
-          <p>Look up what rules apply at any latitude and longitude using mapped boundaries and venue reach.</p>
-          <a class="card-link" href="near/">Open near-me lookup &rarr;</a>
-        </div>
-        <div class="mini-card">
-          <h3>For developers &amp; glasses SDKs</h3>
-          <p>Query the open API, download the ODbL dataset, or connect the MCP server to your AI agent or wearable app.</p>
-          <code>npx -y github:openplacerules/openplacerules.github.io</code>
-          <a class="card-link" href="developers/">API, OpenAPI &amp; MCP docs &rarr;</a>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <p class="footer-disclaimer">Info only, not legal advice. Reported entries come from public sources and are unverified by the place owner unless marked verified; unknown never means allowed. Local law and on-site signs prevail.</p>
-    <div class="footer-links">
-      <a href="places/">All places</a>
-      <a href="near/">Near me</a>
-      <a href="recent/">Recently added</a>
-      <a href="changes/">Changes</a>
-      <a href="stories/">Stories</a>
-      <a href="contribute/">Contribute</a>
-      <a href="credits/">Credits</a>
-      <a href="badges/">Badges</a>
-      <a href="developers/">Developers</a>
-      <a href="for-venues/">For venues</a>
-      <a href="glasses-sdks/">Glasses SDKs</a>
-      <a href="spec.html">Spec</a>
-      <a href="terms.html">Terms of Use</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="data/ATTRIBUTION.md">Data attribution</a>
-      <a href="https://x.com/openplacerules" rel="me">X (@openplacerules)</a>
-      <a href="https://bsky.app/profile/openplacerules.bsky.social" rel="me">Bluesky</a>
-      <span>Data ODbL-1.0 · Spec CC-BY-4.0 · Code MIT</span>
-    </div>
-  </div>
-</footer>
-
+  <div id="list"></div>
+  <div class="note"><span id="stat-line"><b data-stat="entries"></b> source-linked entries in <b data-stat="jurisdictions"></b> jurisdictions, <b data-stat="owner_verified"></b> owner-verified (<a href="data/stats.json">stats</a>).</span><span class="verified-note">Every entry links to the public source it was reported from, and most sources are official venue or government pages. "Owner-verified" is narrower: it means the venue itself has claimed the entry and confirmed its rules.</span> Data: public sources linked on each entry. Multi-site and jurisdiction entries are drawn at a representative point; chains and operators (hollow rings) apply only at their own sites and count in lookups only at listed sites. Not legal advice. Map tiles © OpenStreetMap contributors.<br><a href="contribute/">Contribute</a> · <a href="recent/">Recently added</a> · <a href="badges/">Badges</a> · <a href="developers/">Developers</a> · <a href="for-venues/">For venues</a> · <a href="glasses-sdks/">Glasses SDKs</a> · <a href="validate/">Validate a file</a> · <a href="terms.html">Terms of Use</a> · <a href="privacy.html">Privacy</a> · <a href="data/ATTRIBUTION.md">Data attribution</a> · <a href="https://x.com/openplacerules" rel="me">X (@openplacerules)</a> · <a href="https://bsky.app/profile/openplacerules.bsky.social" rel="me">Bluesky</a></div>
+ </aside>
+</div>
+<script src="vendor/leaflet.js"></script>
 <script src="lib/core.js"></script>
-<script src="world-outline.js"></script>
 <script>
-function sourceStates(status) {
-  if (status === 'prohibited') return 'Source: not permitted';
-  if (status === 'restricted') return 'Source: restricted';
-  if (status === 'allowed') return 'Source: permitted';
-  return 'No rule found';
+const RANK={allowed:1,restricted:2,prohibited:3};
+const LABEL={camera_glasses:'Camera glasses',recording:'Recording',ai_capture:'AI capture',robots:'Robots',drones:'Drones',ai_agents:'AI agents'};
+const strictest=r=>Object.values(r).sort((a,b)=>RANK[b]-RANK[a])[0]||'unknown';
+const color=v=>({prohibited:'#d64541',restricted:'#e08e1b',allowed:'#2e9e5b'})[v]||'#8a949c';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// Phones: one finger scrolls the page, two fingers move and pinch the map (cooperative gestures).
+// Stacked layout: scroll-wheel zoom only after the map is clicked, so the page scroll never gets stuck.
+const COARSE=matchMedia('(pointer: coarse)').matches, STACKED=()=>matchMedia('(max-width: 800px)').matches;
+const map=L.map('map',{worldCopyJump:true,dragging:!COARSE,tap:false,scrollWheelZoom:!STACKED(),wheelPxPerZoomLevel:120,minZoom:1}).setView([30,0],STACKED()?1:2);
+// wide layout: centre the world in the part of the map not covered by the floating directory panel
+if(!STACKED())map.panBy([207,0],{animate:false});
+{const hint=document.getElementById('hint'),mc=document.getElementById('map');let ht;
+ const flash=()=>{hint.classList.add('on');clearTimeout(ht);ht=setTimeout(()=>hint.classList.remove('on'),1100);};
+ if(COARSE){let sy=null;
+  mc.addEventListener('touchstart',e=>{sy=e.touches.length===1?e.touches[0].clientY:null;hint.classList.remove('on');},{passive:true});
+  mc.addEventListener('touchmove',e=>{if(sy!=null&&e.touches.length===1&&Math.abs(e.touches[0].clientY-sy)>12){flash();sy=null;}},{passive:true});}
+ map.on('click focus',()=>{if(STACKED())map.scrollWheelZoom.enable();});
+ mc.addEventListener('mouseleave',()=>{if(STACKED())map.scrollWheelZoom.disable();});
+ matchMedia('(max-width: 800px)').addEventListener('change',e=>{if(e.matches)map.scrollWheelZoom.disable();else map.scrollWheelZoom.enable();map.invalidateSize();});
+ if(STACKED())document.getElementById('legend').open=false;
+ document.querySelector('.jump').addEventListener('click',e=>{e.preventDefault();document.getElementById('directory').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});});}
+const hv=location.hash.slice(1).split(',').map(Number);if(hv.length===3&&hv.every(Number.isFinite))map.setView([hv[0],hv[1]],hv[2]);
+if(/bounds/.test(location.search))setTimeout(()=>{document.getElementById('bounds').checked=true;showBounds=true;render()},0);
+// Soft, muted basemap: standard OpenStreetMap tiles (free, no key), calmed with a CSS filter
+// (img.leaflet-tile). keepBuffer keeps nearby tiles loaded so panning shows no blank edges.
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,keepBuffer:6,updateWhenZooming:false,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+let showBounds=false,all=[],layer=L.layerGroup().addTo(map),markers={};
+const TODAY=new Date().toISOString().slice(0,10);
+function fillStats(){const v={entries:all.length,jurisdictions:new Set(all.map(e=>e.country)).size,owner_verified:all.filter(e=>PlaceRulesCore.isOwner(e)).length};document.querySelectorAll('[data-stat]').forEach(el=>{const k=el.getAttribute('data-stat');if(k in v&&!el.textContent.trim())el.textContent=v[k];});}
+function badges(e){const st=PlaceRulesCore.lifecycle(e,TODAY);let b='';if(PlaceRulesCore.isOwner(e))b+='<span class="badge owner">owner-verified</span>';if(st==='expired')b+=`<span class="badge warn">expired ${esc(e.expires)}</span>`;else if(st==='not_yet_in_force')b+=`<span class="badge warn">from ${esc(e.effective_from||'TBC')}</span>`;else if(st==='proposed')b+='<span class="badge warn">proposed, not in force</span>';else if(st==='temporary')b+='<span class="badge warn">temporary</span>';if(PlaceRulesCore.isOwnSites(e))b+=`<span class="badge">own sites only${PlaceRulesCore.sitesOf(e).length?' · '+PlaceRulesCore.sitesOf(e).length+' listed':''}</span>`;else if(st==='stale')b+='<span class="badge warn">owner file unreachable</span>';if(e.expires&&st!=='expired')b+=`<span class="badge">until ${esc(e.expires)}</span>`;if(e.geometry)b+=`<span class="badge">${e.geometry.type==='circle'?'radius '+Math.round(e.geometry.radius_m/100)/10+' km':'boundary'}</span>`;return b}
+function displayVal(v){const b=String(v||'').trim().split(/\s/)[0];return {allowed:'source: permitted',restricted:'source: restricted',prohibited:'source: not permitted'}[b]||v}
+function sourceStates(k,v){const label=k==='recording'?'photography':(LABEL[k]||k);const raw=String(v||'').trim();const m=raw.match(/^(allowed|restricted|prohibited)\b(.*)$/i);if(!m)return 'Source states: '+raw;const be=/^(smart glasses|robots|drones|AI agents)$/.test(label)?'are':'is';const head={allowed:'Source states '+label+' '+be+' permitted',restricted:'Source states '+label+' '+be+' restricted',prohibited:'Source states '+label+' '+be+' not permitted'}[m[1].toLowerCase()];const rest=m[2].trim();return rest?head+' '+rest:head}
+function pills(r){return Object.entries(r).map(([k,v])=>`<span class="pill ${String(v).split(/\s/)[0]}">${LABEL[k]}: ${displayVal(v)}</span>`).join('')}
+function popupCheck(e){if(window.OpenPlaceRulesQuickCheck)return OpenPlaceRulesQuickCheck.html(e,false,false);var q=String.fromCharCode(34);return '<span hidden data-opr-entry='+q+esc(e.id)+q+'></span>';}
+function popup(e){return `<b>${esc(e.name)}</b>${badges(e)}<br>${pills(e.rules)}<br>${esc(e.summary)}`+
+ (e.zones.length?`<br><i>Zones:</i> ${e.zones.map(z=>esc(z.zone)+' → '+esc(Object.entries(z).filter(([k])=>k!=='zone').map(([k,v])=>sourceStates(k,v)).join('; '))).join('; ')}`:'')+
+ `${popupCheck(e)}<br><small>${esc(e.effective_or_reported_date||'')} · ${esc(e.status)} · <a href="${esc(e.source.url)}" target="_blank" rel="noopener">source (${esc(e.source.publisher)})</a> · ${esc(e.verification)}</small>`}
+function render(){
+ const q=document.getElementById('q').value, act=document.getElementById('act').value, val=document.getElementById('val').value;
+ document.getElementById('actLbl').textContent=act?LABEL[act].toLowerCase():'record';
+ const terms=q.toLowerCase().split(/\s+/).filter(Boolean);
+ const rows=all.filter(e=>{const h=[e.name,e.summary,e.kind,e.country,e.region,e.source.publisher].join(' ').toLowerCase();
+  if(!terms.every(t=>h.includes(t)))return false; if(act&&!e.rules[act])return false;
+  if(val&&(act?e.rules[act]!==val:!Object.values(e.rules).includes(val)))return false; return true;});
+ layer.clearLayers(); markers={};
+ const seen={};
+ rows.forEach(e=>{const L0=e.location; if(L0.lat==null)return;
+  const key=L0.lat+','+L0.lng; const n=seen[key]=(seen[key]||0)+1; // fan out entries sharing a point
+  const lat=L0.lat+(n-1)*0.02*Math.cos(n), lng=L0.lng+(n-1)*0.02*Math.sin(n);
+  const v=act?e.rules[act]:strictest(e.rules);
+  const own=PlaceRulesCore.isOwnSites(e),sites=PlaceRulesCore.sitesOf(e),op=e.status==='proposed'?.35:.9;
+  // Chains and operators: a filled dot at each listed site; at the representative point only a hollow ring, so a chain never paints an area.
+  // A site with an outline (e.g. a named park) is matched by containment, so its outline is drawn too.
+  sites.forEach(s=>{if(s.geometry)L.geoJSON(s.geometry,{style:{color:color(v),weight:1.5,fillOpacity:.1},interactive:false}).addTo(layer);});
+  const sm=sites.map(s=>L.circleMarker([s.lat,s.lng],{radius:7,color:'#fff',weight:2,fillColor:color(v),fillOpacity:op}).bindPopup(popup(e)+`<br><small>Site: ${esc(s.name)}</small>`).addTo(layer));
+  if(sm.length){markers[e.id]=sm[0];return;} // listed sites replace the representative point
+  const m=own?L.circleMarker([lat,lng],{radius:6,color:color(v),weight:2,fillColor:'#fff',fillOpacity:.6,dashArray:'2'}).bindPopup(popup(e))
+   :L.circleMarker([lat,lng],{radius:e.scope==='venue'||e.scope==='zones'||e.scope==='radius'?8:6,color:'#fff',weight:2,fillColor:color(v),fillOpacity:op,dashArray:e.location.precision==='representative_point'?'2':null}).bindPopup(popup(e));
+  const g=e.geometry;
+  if(g&&g.type==='circle') L.circle(g.center,{radius:g.radius_m,color:color(v),weight:1,fillOpacity:.08}).addTo(layer);
+  else if(g&&showBounds) L.geoJSON(g,{style:{color:color(v),weight:1,fillOpacity:.04},interactive:false}).addTo(layer);
+  m.addTo(layer); markers[e.id]=m;});
+ document.getElementById('count').textContent=`${rows.length} of ${all.length} entries · ${rows.filter(e=>e.location.lat==null).length} shown in list only (organization/nationwide)`;
+ document.getElementById('list').innerHTML=rows.map(e=>`<div class="item" data-id="${e.id}"><h3>${esc(e.name)}${badges(e)}</h3>${pills(e.rules)}<div class="meta">${esc(e.country)}${e.region?' · '+esc(e.region):''} · ${esc(e.scope)} · ${esc(e.effective_or_reported_date||'n.d.')}${e.status!=='in_force'?' · '+esc(e.status):''}</div><div class="meta">${esc(e.summary)}</div><div class="meta"><a href="${esc(e.source.url)}" target="_blank" rel="noopener">${esc(e.source.publisher)}</a> (${e.source.type}) · ${esc(e.verification)}</div></div>`).join('');
 }
+document.getElementById('list').addEventListener('click',ev=>{if(ev.target.tagName==='A')return;const it=ev.target.closest('.item');if(!it)return;const m=markers[it.dataset.id];if(m){map.setView(m.getLatLng(),9);m.openPopup();}});
+['q','act','val'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+document.getElementById('bounds').addEventListener('change',ev=>{showBounds=ev.target.checked;render();});
+map.on('click',async ev=>{const act=document.getElementById('act').value||'recording';
+ const r=STATIC?PlaceRulesCore.check(all,{lat:ev.latlng.lat,lng:((ev.latlng.lng+540)%360)-180,activity:act}):await (await fetch(`api/check?lat=${ev.latlng.lat}&lng=${((ev.latlng.lng+540)%360)-180}&activity=${act}`)).json();
+ const o=document.getElementById('checkOut');o.style.display='block';
+ o.innerHTML=`<span class="pill ${r.answer}">${LABEL[act]}: ${({allowed:"source: permitted",restricted:"source: restricted",prohibited:"source: not permitted"})[r.answer]||r.answer}</span> ${esc(r.explanation)}<br><small>Confidence: ${esc(r.confidence)}</small>${(r.chains_and_operators||[]).length?`<br><small>${r.chains_and_operators.length} chain/operator rule(s) nearby apply only at their own sites: ${r.chains_and_operators.slice(0,4).map(c=>esc(c.name)+(typeof c.distance_m==='number'?' ('+esc(c.distance_m)+' m)':'')).join(', ')}${r.chains_and_operators.length>4?'…':''}</small>`:''}<br><small>${esc(r.disclaimer||'')} <a href="terms.html">Terms</a></small>`;});
+const STATIC=true;
+fetch('data/seed.json').then(r=>r.json()).then(d=>{all=d.entries;fillStats();render();if(window.__tryPending){const p=window.__tryPending;window.__tryPending=null;window.tryCheck(...p)}});
+
+// Try a coordinate: same check() and same seed data the map uses, so no extra requests.
+(function(){
+ const out=document.getElementById('tryOut'), form=document.getElementById('tryForm');
+ const SHOWN={allowed:'source: permitted',restricted:'source: restricted',prohibited:'source: not permitted',unknown:'no rule found'};
+ const ORIGIN='https://openplacerules.org';
+ function clip(s,n){s=String(s||'');return s.length>n?s.slice(0,n-1).replace(/\s+\S*$/,'')+'...':s}
+ function copy(text,btn){const done=()=>{const o=btn.textContent;btn.textContent='Copied';setTimeout(()=>btn.textContent=o,1400)};
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(done,()=>fallback(text,done));else fallback(text,done)}
+ function fallback(text,done){const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){}ta.remove()}
+ let copies={};
+ window.tryCheck=function(lat,lng,act){
+  if(!all.length){out.style.display='block';out.textContent='Loading the registry...';window.__tryPending=[lat,lng,act];return}
+  const r=PlaceRulesCore.check(all,{lat,lng,activity:act});
+  const ms=(r.matches||[]).filter(m=>m.source);
+  const list=ms.slice(0,3).map(m=>'<li><a href="p/'+encodeURIComponent(m.id)+'/">'+esc(m.name)+'</a>'+(m.site?' (at '+esc(m.site)+')':'')+': <a href="'+esc(m.source)+'" target="_blank" rel="noopener">official source</a></li>').join('');
+  const share=ORIGIN+'/check.html?lat='+lat+'&lng='+lng+'&a='+act;
+  const curl='curl https://openplacerules.org/api/v1/near/'+Math.floor(lat)+'/'+Math.floor(lng)+'.json';
+  const mcp='check_place_rules {"lat": '+lat+', "lng": '+lng+', "activity": "'+act+'"}';
+  copies={share,curl,mcp};
+  out.style.display='block';
+  out.innerHTML='<span class="pill '+esc(r.answer)+'">'+esc(LABEL[act])+': '+esc(SHOWN[r.answer]||r.answer)+'</span> <small>'+lat+', '+lng+' \u00b7 confidence: '+esc(r.confidence)+'</small><div>'+esc(clip(r.explanation,420))+'</div>'+
+   (list?'<ul class="srcs">'+list+'</ul>':'<div><small>No sourced rule found for this spot and activity. Unknown does not mean allowed.</small></div>')+
+   '<div class="copyrow"><span>Copy:</span><button type="button" data-copy="share">Share link</button><button type="button" data-copy="curl">curl command</button><button type="button" data-copy="mcp">MCP call</button></div>'+
+   '<small>'+esc(r.disclaimer||'Unknown does not mean allowed.')+'</small>';
+ };
+ out.addEventListener('click',ev=>{const b=ev.target.closest('button[data-copy]');if(b)copy(copies[b.dataset.copy],b)});
+ form.addEventListener('submit',ev=>{ev.preventDefault();const lat=parseFloat(document.getElementById('tryLat').value),lng=parseFloat(document.getElementById('tryLng').value);if(!Number.isFinite(lat)||!Number.isFinite(lng))return;window.tryCheck(+lat.toFixed(5),+lng.toFixed(5),document.getElementById('tryAct').value||'recording')});
+ document.querySelectorAll('.try .presets button').forEach(b=>b.addEventListener('click',()=>{document.getElementById('tryLat').value=b.dataset.lat;document.getElementById('tryLng').value=b.dataset.lng;window.tryCheck(+b.dataset.lat,+b.dataset.lng,document.getElementById('tryAct').value||'recording')}));
+})();
+
 </script>
-<script src="home.js"></script>
-</body>
-</html>
+</body></html>
