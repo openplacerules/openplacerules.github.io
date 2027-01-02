@@ -1,8 +1,108 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T10:41:59.830Z",
+  "generatedAt": "2027-01-02T15:16:41.566Z",
   "repository": "https://github.com/openplacerules/openplacerules.github.io",
   "leaderboard": [
+    {
+      "name": "Drone Sky Check — DSC+ Authorities",
+      "login": null,
+      "url": "https://droneskycheck.it/",
+      "role": "community",
+      "points": 250,
+      "contributions": [
+        {
+          "type": "newRule",
+          "label": "New rule with a source",
+          "title": "Parco Nazionale Isola di Pantelleria",
+          "url": "https://github.com/openplacerules/openplacerules.github.io/blob/main/CREDITS.md",
+          "date": "2027-01-02",
+          "points": 25,
+          "entryId": "it-isola-pantelleria"
+        },
+        {
+          "type": "newRule",
+          "label": "New rule with a source",
+          "title": "Riserva naturale regionale Lago di Tarsia",
+          "url": "https://github.com/openplacerules/openplacerules.github.io/blob/main/CREDITS.md",
+          "date": "2027-01-02",
+          "points": 25,
+          "entryId": "it-lago-di-tarsia"
+        },
+        {
+          "type": "newRule",
+          "label": "New rule with a source",
+          "title": "Parco Archeologico di Ercolano",
+          "url": "https://github.com/openplacerules/openplacerules.github.io/blob/main/CREDITS.md",
+          "date": "2027-01-02",
+          "points": 25,
+          "entryId": "it-ercolano"
+        },
+        {
+          "type": "newRule",
+          "label": "New rule with a source",
+          "title": "Necropoli della Banditaccia di Cerveteri",
+          "url": "https://github.com/openplacerules/openplacerules.github.io/blob/main/CREDITS.md",
+          "date": "2027-01-02",
+          "points": 25,
+          "entryId": "it-banditaccia-cerveteri"
+        },
+        {
+          "type": "newRule",
+          "label": "New rule with a source",
+          "title": "Parco Naturale Regionale di Bracciano-Martignano",
+          "url": "https://github.com/openplacerules/openplacerules.github.io/blob/main/CREDITS.md",
+          "date": "2027-01-02",
+          "points": 25,
+          "entryId": "it-bracciano-martignano"
+        },
+        {
+          "type": "newRule",
+          "label": "New rule with a source",
+          "title": "Parco Regionale della Maremma",
+          "url": "https://github.com/openplacerules/openplacerules.github.io/blob/main/CREDITS.md",
+          "date": "2027-01-02",
+          "points": 25,
+          "entryId": "it-maremma"
+        },
+        {
+          "type": "newRule",
+          "label": "New rule with a source",
+          "title": "Parco Naturale delle Dolomiti d’Ampezzo",
+          "url": "https://github.com/openplacerules/openplacerules.github.io/blob/main/CREDITS.md",
+          "date": "2027-01-02",
+          "points": 25,
+          "entryId": "it-dolomiti-ampezzo"
+        },
+        {
+          "type": "newRule",
+          "label": "New rule with a source",
+          "title": "Parco Naturale Adamello Brenta",
+          "url": "https://github.com/openplacerules/openplacerules.github.io/blob/main/CREDITS.md",
+          "date": "2027-01-02",
+          "points": 25,
+          "entryId": "it-adamello-brenta"
+        },
+        {
+          "type": "newRule",
+          "label": "New rule with a source",
+          "title": "Parco naturale del Monviso",
+          "url": "https://github.com/openplacerules/openplacerules.github.io/blob/main/CREDITS.md",
+          "date": "2027-01-02",
+          "points": 25,
+          "entryId": "it-monviso"
+        },
+        {
+          "type": "newRule",
+          "label": "New rule with a source",
+          "title": "Parco Nazionale Gran Paradiso",
+          "url": "https://github.com/openplacerules/openplacerules.github.io/blob/main/CREDITS.md",
+          "date": "2027-01-02",
+          "points": 25,
+          "entryId": "it-gran-paradiso"
+        }
+      ],
+      "rank": 1
+    },
     {
       "name": "Mr-Neutr0n",
       "login": "Mr-Neutr0n",
@@ -19,7 +119,7 @@
           "points": 20
         }
       ],
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "Thakonkert",
@@ -37,7 +137,7 @@
           "points": 20
         }
       ],
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "zhangxilun383566-boop",
@@ -55,7 +155,7 @@
           "points": 20
         }
       ],
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "yinoni",
@@ -73,7 +173,7 @@
           "points": 15
         }
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "Matt Whilden",
@@ -91,7 +191,7 @@
           "points": 10
         }
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "flaviomartil",
@@ -109,7 +209,7 @@
           "points": 3
         }
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "wilsonccccc",
@@ -127,7 +227,7 @@
           "points": 3
         }
       ],
-      "rank": 6
+      "rank": 7
     }
   ],
   "team": [

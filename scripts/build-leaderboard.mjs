@@ -500,7 +500,16 @@ export function score(data, config) {
   }
 
   for (const h of data.historical || []) {
-    add(null, 'idea', h.title, h.source, h.date, { offlineName: h.name });
+    if (h.entries && h.entries.length) {
+      for (const entry of h.entries) {
+        if (creditedNew.has(entry.id)) continue;
+        creditedNew.add(entry.id);
+        add(null, 'newRule', entry.name, WEB + '/blob/main/CREDITS.md', h.date,
+            { offlineName: h.name, profileUrl: h.url, entryId: entry.id });
+      }
+    } else {
+      add(null, 'idea', h.title, h.source, h.date, { offlineName: h.name });
+    }
   }
 
   candidates.sort((a, b) => String(a.date).localeCompare(String(b.date)) || String(a.url).localeCompare(String(b.url)));
@@ -511,6 +520,7 @@ export function score(data, config) {
   for (const c of candidates) {
     const p = person(c.u, c.offlineName);
     if (!p) continue;
+    if (c.offlineName && c.profileUrl) p.url = c.profileUrl;
     if (c.type === 'confirmation' || c.type === 'changed') {
       if (c.entryId) {
         const k = [p.key, c.type, c.entryId].join('|');

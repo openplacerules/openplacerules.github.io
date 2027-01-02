@@ -12,6 +12,58 @@
       "file": "README.md",
       "verify": "Suggested by Matt Whilden",
       "source": "https://github.com/openplacerules/openplacerules.github.io/commit/15a4cf849af4ee112cf426c9dc5fae9de2198751"
+    },
+    {
+      "key": "italy-drone-sky-check-batch-01",
+      "name": "Drone Sky Check — DSC+ Authorities",
+      "url": "https://droneskycheck.it/",
+      "title": "Contributed 10 Italian parks and heritage sites",
+      "date": "2027-01-02",
+      "file": "CREDITS.md",
+      "verify": "[Drone Sky Check — DSC+ Authorities](https://droneskycheck.it/)",
+      "source": "https://github.com/openplacerules/openplacerules.github.io/blob/main/CREDITS.md",
+      "entries": [
+        {
+          "id": "it-gran-paradiso",
+          "name": "Parco Nazionale Gran Paradiso"
+        },
+        {
+          "id": "it-monviso",
+          "name": "Parco naturale del Monviso"
+        },
+        {
+          "id": "it-adamello-brenta",
+          "name": "Parco Naturale Adamello Brenta"
+        },
+        {
+          "id": "it-dolomiti-ampezzo",
+          "name": "Parco Naturale delle Dolomiti d’Ampezzo"
+        },
+        {
+          "id": "it-maremma",
+          "name": "Parco Regionale della Maremma"
+        },
+        {
+          "id": "it-bracciano-martignano",
+          "name": "Parco Naturale Regionale di Bracciano-Martignano"
+        },
+        {
+          "id": "it-banditaccia-cerveteri",
+          "name": "Necropoli della Banditaccia di Cerveteri"
+        },
+        {
+          "id": "it-ercolano",
+          "name": "Parco Archeologico di Ercolano"
+        },
+        {
+          "id": "it-lago-di-tarsia",
+          "name": "Riserva naturale regionale Lago di Tarsia"
+        },
+        {
+          "id": "it-isola-pantelleria",
+          "name": "Parco Nazionale Isola di Pantelleria"
+        }
+      ]
     }
   ]
 }

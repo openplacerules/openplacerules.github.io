@@ -2,6 +2,24 @@
   "about": "Dated changelog of site and dataset updates, shown on /changes/ and in /changes.xml. Newest first. Commit hashes refer to github.com/openplacerules/openplacerules.github.io.",
   "updates": [
     {
+      "date": "2027-01-02",
+      "id": "italy-parks-heritage-drone-sky-check",
+      "title": "10 Italian parks and heritage sites contributed by Drone Sky Check \u2014 DSC+ Authorities",
+      "summary": "Added 10 entries for drone rules in Italian parks and heritage sites, two of which also record filming and photography rules. Nine entries include simplified OpenStreetMap boundaries. Lago di Tarsia is represented by a point. Current official rules still apply.",
+      "links": [
+        "/p/it-gran-paradiso/",
+        "/p/it-monviso/",
+        "/p/it-adamello-brenta/",
+        "/p/it-dolomiti-ampezzo/",
+        "/p/it-maremma/",
+        "/p/it-bracciano-martignano/",
+        "/p/it-banditaccia-cerveteri/",
+        "/p/it-ercolano/",
+        "/p/it-lago-di-tarsia/",
+        "/p/it-isola-pantelleria/"
+      ]
+    },
+    {
       "date": "2026-12-24",
       "id": "tier2-hardware-cities-and-official-robot-laws-934",
       "title": "Twenty-eight new official entries across Tier 2 hardware cities and delivery-robot laws, plus Dec 2026 statute refreshes for D.C. and North Carolina (934 total)",

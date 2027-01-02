@@ -20,6 +20,15 @@ BOUNDARIES = {
     "san-rafael-ca-filming-event-permits-business-license": "San Rafael, California",
     "alameda-ca-commercial-filming-still-photography-public-right-of-way": "Alameda, California, United States",
     "san-francisco-international-airport-sfo-filming-policy": "San Francisco International Airport",
+    "it-gran-paradiso": "Parco Nazionale Gran Paradiso, Italy",
+    "it-monviso": "Parco naturale del Monviso, Italy",
+    "it-adamello-brenta": "Parco Naturale Adamello Brenta, Italy",
+    "it-dolomiti-ampezzo": "Parco Naturale delle Dolomiti d’Ampezzo, Italy",
+    "it-maremma": "Parco Regionale della Maremma, Italy",
+    "it-bracciano-martignano": "Parco Naturale Regionale di Bracciano-Martignano, Italy",
+    "it-banditaccia-cerveteri": "Necropoli della Banditaccia di Cerveteri, Italy",
+    "it-ercolano": "Parco Archeologico di Ercolano, Italy",
+    "it-isola-pantelleria": "Parco Nazionale Isola di Pantelleria, Italy",
 }
 
 def attach(entries, boundaries=None):

@@ -10,4 +10,4 @@ To be listed, open a pull request that adds your preferred credit (a name or han
 
 ## Contributors who have opted in
 
-None yet.
+[Drone Sky Check — DSC+ Authorities](https://droneskycheck.it/): contributed 10 Italian parks and heritage sites.

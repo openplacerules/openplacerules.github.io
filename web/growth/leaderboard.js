@@ -6,7 +6,7 @@
     });
   }
   function safe(u) {
-    return typeof u === 'string' && /^https:\/\/github\.com\//.test(u) ? u : null;
+    return typeof u === 'string' && (/^https:\/\/github\.com\//.test(u) || u === 'https://droneskycheck.it/') ? u : null;
   }
   function link(u, text) {
     return safe(u) ? '<a href="' + esc(u) + '">' + esc(text) + '</a>' : esc(text);
