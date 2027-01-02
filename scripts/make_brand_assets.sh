@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 CH="google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --virtual-time-budget=5000"
-# Refresh previews by saving a new 1200x630 front-page screenshot and updating lib/social_preview.js.
+# Every site build regenerates the preview from data/stats.json. To change the background, replace assets/social-preview-base.png.
 # Never regenerate the retired dark-panel preview.
 node -e '
 const fs = require("fs");

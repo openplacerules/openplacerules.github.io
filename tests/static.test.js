@@ -29,8 +29,8 @@ test('static build includes meta/OG, favicon, robots, sitemap, 404 (CNAME only w
   for (const f of ['index.html', 'spec.html', 'claim.html', 'submit.html']) {
     const h = rd(f);
     assert.match(h, /<title>[^<]*OpenPlaceRules/, f);
-    assert.ok(h.includes('property="og:image" content="https://openplacerules.org/' + require('../lib/social_preview.js').current + '"'), f);
-    if (f === 'index.html') assert.match(h, /name="twitter:image" content="https:\/\/openplacerules\.org\/og-front-2026-12-30\.png"/);
+    assert.ok(h.replace(/([.]png)[?]v=[a-f0-9]+/g, '$1').includes('property="og:image" content="https://openplacerules.org/' + require('../lib/social_preview.js').current + '"'), f);
+    if (f === 'index.html') assert.match(h.replace(/([.]png)[?]v=[a-f0-9]+/g, '$1'), /name="twitter:image" content="https:[/][/]openplacerules[.]org[/]og-front-2026-12-30[.]png"/);
     assert.match(h, /rel="canonical" href="https:\/\/openplacerules\.org\//, f);
     assert.match(h, /rel="icon"/, f);
   }

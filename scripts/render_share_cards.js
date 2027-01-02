@@ -19,7 +19,11 @@ for (const id of ids) {
   const f = path.join(dir, 'index.html');
   let html = fs.readFileSync(f, 'utf8');
   // Replace only generic previews; keep existing per-place and other custom images.
-  for (const image of [socialPreview.current, ...socialPreview.legacy]) html = html.split(`${SITE}/${image}`).join(`${SITE}/p/${id}/card.png`);
+  for (const image of [socialPreview.current, ...socialPreview.legacy]) {
+    const needle = SITE + '/' + image;
+    const parts = html.split(needle);
+    html = parts[0] + parts.slice(1).map((part) => SITE + '/p/' + id + '/card.png' + part.replace(/^[?]v=[a-f0-9]+/, '')).join('');
+  }
   fs.writeFileSync(f, html); n++;
 }
 console.log(`share cards: ${n}/${ids.length} rendered`);

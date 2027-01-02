@@ -1317,4 +1317,5 @@ The first npx run clones the repo and can take from half a minute to several min
 ${countries.map((cc) => `- [${cname(cc)}](${SITE}/c/${cc.toLowerCase()}/): ${byCountry[cc].length} places`).join('\n')}
 `);
 require(path.join(root, 'lib/community_site.js')).enhance({ out, entries });
+require(path.join(root, 'scripts/build_front_preview.js')).built(out, entries);
 console.log(`growth layer: ${entries.length} place pages, ${countries.length} country pages, ${urls.length} sitemap URLs -> ${out}`);

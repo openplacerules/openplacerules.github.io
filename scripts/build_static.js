@@ -48,7 +48,8 @@ const HOST = new URL(SITE).host;
 for (const f of ['favicon.svg', 'favicon.ico', 'favicon-32.png', 'apple-touch-icon.png']) cp(`web/${f}`, f);
 const socialPreview = require(path.join(root, 'lib/social_preview.js'));
 // Old preview URLs must always publish the current image.
-for (const f of [socialPreview.current, ...socialPreview.legacy]) cp(`web/${socialPreview.current}`, f);
+const frontPreview = require(path.join(root, 'scripts/build_front_preview.js'));
+frontPreview.writeImages(out, { stats: require(path.join(root, 'lib/site_stats.js')).compute(seed), entries: seed.entries });
 cp('web/brand', 'brand');
 if (fs.existsSync(path.join(root, 'assets'))) cp('assets', 'assets'); // pictures linked from community posts
 const esc = (t) => t.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
