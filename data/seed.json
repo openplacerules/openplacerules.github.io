@@ -1,9 +1,9 @@
 {
  "dataset": "OpenPlaceRules seed",
  "version": "0.2.0",
- "generated": "2027-01-01T03:54:33+0000",
+ "generated": "2027-01-02T03:55:33+0000",
  "notice": "Every entry is reported from a public source and is UNVERIFIED BY THE OWNER of the place. Not legal advice. Coordinates for multi-site entries are a representative point only; admin boundaries are simplified OpenStreetMap polygons.",
- "count": 1250,
+ "count": 1274,
  "entries": [
   {
    "id": "u-s-district-court-for-the-district-of-maryland",
@@ -26649,7 +26649,7 @@
   },
   {
    "id": "mcgregor-faa-security-tfr-6-0543",
-   "name": "Mcgregor — FAA security TFR 6/0543",
+   "name": "Mcgregor — FAA security TFR 7/0023",
    "kind": "airspace",
    "scope": "venue",
    "country": "US",
@@ -26660,7 +26660,7 @@
     "precision": "official_coordinates",
     "geocode_query": null,
     "radius_m": null,
-    "coordinates_source": "FAA NOTAM 6/0543"
+    "coordinates_source": "FAA NOTAM 7/0023"
    },
    "geometry": {
     "type": "Polygon",
@@ -26712,27 +26712,27 @@
       ]
      ]
     ],
-    "source": "FAA NOTAM 6/0543"
+    "source": "FAA NOTAM 7/0023"
    },
    "rules": {
     "drones": "prohibited"
    },
    "zones": [],
-   "summary": "FAA security temporary flight restriction (polygon from the surface up to and including 2000 feet AGL, until 2027-01-01): no all aircraft, including drones without authorization.",
+   "summary": "FAA security temporary flight restriction (polygon from the surface up to and including 2,000 feet AGL): aircraft, including drones, may not operate in the area except as described or when authorized by air traffic control. In effect from 2027-01-01 15:48 UTC until 2028-01-01 05:59 UTC.",
    "effective_or_reported_date": null,
    "status": "in_force",
-   "effective_from": null,
-   "expires": "2027-01-01",
+   "effective_from": "2027-01-01",
+   "expires": "2028-01-01",
    "temporary": false,
-   "lifecycle_note": null,
+   "lifecycle_note": "FAA issued FDC 7/0023 on 2027-01-01 for the Mcgregor area, following the previous restriction FDC 6/0543, which ended 2027-01-01. The current notice ends 2028-01-01 at 05:59 UTC.",
    "source": {
-    "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=6/0543",
+    "url": "https://tfr.faa.gov/tfrapi/getWebText?notamId=7/0023",
     "publisher": "Federal Aviation Administration (TFR)",
     "found_via": "https://tfr.faa.gov/tfr3/",
     "type": "official"
    },
    "verification": "reported, unverified by owner",
-   "retrieved": "2026-12-29"
+   "retrieved": "2027-01-02"
   },
   {
    "id": "brownsville-faa-security-tfr-5-3679",
@@ -163038,6 +163038,871 @@
    },
    "verification": "reported, unverified by owner",
    "retrieved": "2027-01-01"
+  },
+  {
+   "id": "marin-water-mt-tam-watershed-commercial-filming-photography-permits",
+   "name": "Marin Water Mt. Tam Watershed (Marin County): permits required for commercial filming and photography",
+   "kind": "park",
+   "scope": "multi_site",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.94592,
+    "lng": -122.59625,
+    "precision": "representative_point",
+    "geocode_query": "Lake Lagunitas, Marin County, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Marin Water requires permits on the Mt. Tam Watershed for commercial filming and photography, as well as for certain group activities and scientific research.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Marin Water, Visitor Information, read 2027-01-02): \"Permits are required for commercial filming, photography, group activities with more than 20 participants, commercial groups, and scientific research activities.\"",
+   "source": {
+    "url": "https://marinwater.org/mt-tam-watershed/visitor-information/",
+    "publisher": "Marin Water",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "oakland-public-library-photography-filming-recording-policy",
+   "name": "Oakland Public Library: personal recording generally permitted; commercial, promotional and media recording needs authorization",
+   "kind": "venue",
+   "scope": "multi_site",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.80097,
+    "lng": -122.2637,
+    "precision": "representative_point",
+    "geocode_query": "Oakland Public Library, 125 14th Street, Oakland, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Oakland Public Library generally permits public photography, filming and recording in public areas if it is non-commercial and does not interfere with library operations, programs, patron privacy or safe use of facilities. Filming, photography or recording for commercial, promotional or media purposes requires prior authorization from library administration.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Oakland Public Library, Photography and Filming Policy, read 2027-01-02): \"Filming, photography, or recording for commercial, promotional, or media purposes is permitted only with prior authorization from library administration.\"",
+   "source": {
+    "url": "https://oaklandlibrary.org/policies/photo-and-video-policy/",
+    "publisher": "Oakland Public Library",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "napa-valley-college-uav-drones-college-grounds",
+   "name": "Napa Valley College: drone flights on college grounds restricted over gatherings and inside buildings",
+   "kind": "university",
+   "scope": "venue",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 38.27402,
+    "lng": -122.27637,
+    "precision": "landmark",
+    "geocode_query": "Napa Valley College, Napa, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "Napa Valley College permits drones on college grounds if operated in accordance with FAA rules, without interfering with instruction or endangering people or property. Drones may not be operated over sporting events, ceremonies or gatherings of people, or inside buildings unless the operator has specific permission from the College Police.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Napa Valley College, UAV Drones / Concealed Firearm, read 2027-01-02): \"UAV (drones) may not be operated on College grounds… Over any sporting event, ceremony, or gathering of people.\" \"In the interior of buildings, unless the operator has specific permission from the College Police.\"",
+   "source": {
+    "url": "https://www.napavalley.edu/about/administrative-services/college-police/uav-drones-concealed-firearm.html",
+    "publisher": "Napa Valley College",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "san-mateo-county-unincorporated-right-of-way-filming-encroachment-permit",
+   "name": "County of San Mateo: filming in unincorporated rights-of-way requires an encroachment permit",
+   "kind": "local_government",
+   "scope": "jurisdiction",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.4969,
+    "lng": -122.33306,
+    "precision": "representative_point",
+    "geocode_query": "San Mateo County, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The County of San Mateo requires an encroachment permit from the Department of Public Works to film in the right-of-way of the county's unincorporated districts.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (County of San Mateo, Filming Permit, read 2027-01-02): \"To film in the right-of-way of San Mateo County's unincorporated districts requires an encroachment permit from the Department of Public Works.\"",
+   "source": {
+    "url": "https://www.smcgov.org/publicworks/filming-permit",
+    "publisher": "County of San Mateo",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "san-mateo-county-parks-commercial-film-photo-shoot-permit",
+   "name": "San Mateo County Parks: commercial photography and video require a permit",
+   "kind": "park",
+   "scope": "multi_site",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.43547,
+    "lng": -122.29604,
+    "precision": "representative_point",
+    "geocode_query": "Huddart Park, Woodside, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "San Mateo County Parks requires a permit before commercial photography or video recording on property managed or operated by the Parks Department, including income-generating videos posted on YouTube or other social media. Personal photography is allowed under stated conditions, including no professional props or models and no interference with other visitors; photography or filming outside those requirements needs a permit.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (San Mateo County Parks, Apply for a Film/Photo Shoot Permit in San Mateo County Parks, read 2027-01-02): \"You must obtain a permit from San Mateo County Parks before taking photos or recording videos for commercial purposes (to make money or sell the images/videos) in any property managed or operated by the Parks Department.\" \"This includes videos posted on YouTube or other social media platforms if they generate income.\" \"A permit is required when photography or filming falls outside these requirements.\"",
+   "source": {
+    "url": "https://www.smcgov.org/parks/apply-filmphoto-shoot-permit-san-mateo-county-parks",
+    "publisher": "San Mateo County Parks",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "san-rafael-ca-filming-event-permits-business-license",
+   "name": "City of San Rafael, California: filming requires an event permit, film business license and approval",
+   "kind": "jurisdiction",
+   "scope": "jurisdiction",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.97478,
+    "lng": -122.53167,
+    "precision": "representative_point",
+    "geocode_query": "San Rafael, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The City of San Rafael requires an event permit and a film-specific business license for filming. Filming on streets, sidewalks or other public rights-of-way also requires an encroachment permit. All permits, insurance and notices must be in place before filming begins, and filming may proceed only once approved.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (City of San Rafael, Apply for a film permit, read 2027-01-02): \"You need an event permit to film in San Rafael.\" \"All permits, insurance, and notices must be in place before filming begins.\" \"For filming on streets, sidewalks, or other public right-of-way, apply for an encroachment permit\"",
+   "source": {
+    "url": "https://sanrafael.gov/apply-for-a-film-permit/",
+    "publisher": "City of San Rafael",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "alameda-ca-commercial-filming-still-photography-public-right-of-way",
+   "name": "City of Alameda, California: commercial filming and still photography on public rights-of-way need authorization",
+   "kind": "jurisdiction",
+   "scope": "jurisdiction",
+   "country": "US",
+   "region": "California",
+   "location": {
+    "lat": 37.76646,
+    "lng": -122.2435,
+    "precision": "representative_point",
+    "geocode_query": "Alameda City Hall, California",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The City of Alameda's film and photography permit application is for authorization to temporarily use the city's public right-of-way for commercial filming and still photography. The city authorizes film permits between 7 a.m. and 10 p.m., Monday through Friday.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (City of Alameda, Film/Photography Permit Special Event Application, read 2027-01-02): \"This application is for authorization to temporarily use the City’s public right-of-way for the purpose of any commercial filming and still photography.\" \"Film permits are authorized between the hours of 7 a.m. to 10 p.m. Monday through Friday.\"",
+   "source": {
+    "url": "https://www.alamedaca.gov/files/assets/public/v/3/departments/alameda/econ-dev-amp-comm-services/film_permit_packet_rev_02-24-2025.pdf",
+    "publisher": "City of Alameda",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "lambeth-council-london-professional-filming-photography-licensing",
+   "name": "Lambeth Council (London): professional filming and photography on council land and public roads is licensed",
+   "kind": "local_government",
+   "scope": "jurisdiction",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.46047,
+    "lng": -0.12131,
+    "precision": "representative_point",
+    "geocode_query": "London Borough of Lambeth, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Film Lambeth, the Lambeth Council film office, licenses all professional filming and photography on council land or public roads in the London Borough of Lambeth.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Lambeth Council, Film Lambeth, read 2027-01-02): \"All professional filming and photography on council land or public roads is licensed by us.\"",
+   "source": {
+    "url": "https://www.lambeth.gov.uk/filming",
+    "publisher": "Lambeth Council",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "camden-council-london-parks-filming-professional-photography-permission",
+   "name": "Camden Council (London): permission needed to film or take professional photographs in council parks",
+   "kind": "park",
+   "scope": "multi_site",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.5428,
+    "lng": -0.16248,
+    "precision": "representative_point",
+    "geocode_query": "London Borough of Camden, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Camden Council requires permission to film or take professional photographs in its parks. The Camden Film Office can advise on charges for filming, television and photography.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Camden Council, Filming in Camden, read 2027-01-02): \"You’ll need permission to film or take professional photographs in our parks.\"",
+   "source": {
+    "url": "https://www.camden.gov.uk/filming-in-camden",
+    "publisher": "Camden Council",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "borough-market-london-filming-photography-policy",
+   "name": "Borough Market (London): professional filming and photography need written permission; long lenses and tripods prohibited",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.50558,
+    "lng": -0.0902,
+    "precision": "landmark",
+    "geocode_query": "Borough Market, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Borough Market permits personal photography without written permission, but long-lensed cameras and tripods are not permitted. Crews of more than two people or anyone using professional-grade equipment need written permission from the Market, as does commercial filming.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Borough Market, Filming and photography at Borough Market, read 2027-01-02): \"Personal photography is permitted and does not require written permission.\" \"Long-lensed cameras and tripods are not permitted.\" \"If your crew exceeds two people, or you are using professional-grade equipment, you will require written permission from the Market.\" \"Filming for commercial purposes requires written permission from the Market.\"",
+   "source": {
+    "url": "https://boroughmarket.org.uk/filming-and-photography/",
+    "publisher": "Borough Market",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "camden-market-london-professional-filming-photography-licensed",
+   "name": "Camden Market (London): professional filming and photography licensed by Camden Market Film Office",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.54238,
+    "lng": -0.14719,
+    "precision": "landmark",
+    "geocode_query": "Camden Market, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "All professional filming and photography on Camden Market land is licensed by the Camden Market Film Office, whose work is guided by the principles of the London Filming Partnership.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Camden Market, Can I film in Camden Market?, read 2027-01-02): \"All professional filming and photography on the Market land is licensed by Camden Market Film Office and their work is guided by the principles of the London Filming Partnership.\"",
+   "source": {
+    "url": "https://www.camdenmarket.com/faqs/filming-in-camden-market",
+    "publisher": "Camden Market",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "tower-bridge-london-public-drones-prohibited",
+   "name": "Tower Bridge (London): public drone operation prohibited from the bridge and within 50 metres",
+   "kind": "monument",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.50552,
+    "lng": -0.07537,
+    "precision": "landmark",
+    "geocode_query": "Tower Bridge, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "drones": "restricted"
+   },
+   "zones": [],
+   "summary": "Tower Bridge strictly prohibits members of the general public from operating drones from Tower Bridge, within a 50 metre perimeter of the structure, and from land owned and operated by City Bridge Foundation. Commercial drone filming or photography requests are considered case by case. Filming and photographing permanent structures such as Tower Bridge in public spaces does not require the owner's permission.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Tower Bridge, Filming and photography at Tower Bridge, read 2027-01-02): \"The operation of drones by members of the general public is strictly prohibited from Tower Bridge, within a 50m perimeter of the Tower Bridge structure, and from land owned and operated by City Bridge Foundation, per Air Navigation Restriction Regulations made under the Air Navigation Order.\" \"All commercial filming or photography using drones will be considered on a case-by-case basis, and requests should be submitted in the same way as other filming.\"",
+   "source": {
+    "url": "https://www.towerbridge.org.uk/filming-and-photography",
+    "publisher": "Tower Bridge",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "southwark-cathedral-london-photography-services-commercial",
+   "name": "Southwark Cathedral (London): no photography during services, events or choir rehearsals",
+   "kind": "place_of_worship",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.50613,
+    "lng": -0.08962,
+    "precision": "landmark",
+    "geocode_query": "Southwark Cathedral, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Southwark Cathedral encourages photography outside of services and events, but photography is not permitted during any services or events or during choir rehearsals. Fees apply to photographs intended for commercial use or financial gain.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Southwark Cathedral, Visitor Information, read 2027-01-02): \"Photography is not permitted during our any of our services or events, nor during choir rehearsals.\" \"Fees apply for photographs which are taken with intent to use commercially or which may be used for financial and commercial gain by an individual or business.\"",
+   "source": {
+    "url": "https://cathedral.southwark.anglican.org/visiting/visitor-information/",
+    "publisher": "Southwark Cathedral",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "lincolns-inn-london-filming-photography-permission",
+   "name": "Lincoln's Inn (London): permission required to film or photograph across the estate",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.51559,
+    "lng": -0.11213,
+    "precision": "landmark",
+    "geocode_query": "Lincoln's Inn, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Lincoln's Inn always requires permission to film or photograph across its estate. Requests are considered case by case.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Lincoln's Inn, Filming and Photography, read 2027-01-02): \"Permission to film or photograph across the estate is always required.\" \"We consider requests on a case-by-case basis and will accommodate them where possible.\"",
+   "source": {
+    "url": "https://www.lincolnsinn.org.uk/the-estate/filming-photography/",
+    "publisher": "Lincoln's Inn",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "brunel-university-london-library-filming-photography",
+   "name": "Brunel University London Library: camera equipment needs written permission request in advance",
+   "kind": "university",
+   "scope": "venue",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.53261,
+    "lng": -0.47405,
+    "precision": "landmark",
+    "geocode_query": "Brunel University of London, Uxbridge",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Use of any camera equipment for still or moving images inside Brunel University's Library is at the discretion of the Director of Library Services. Permission must be requested in writing at least three working days in advance.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Brunel University of London, Filming and Photography, read 2027-01-02): \"The use of any camera equipment, for still or moving images, inside the Library is at the discretion of the Director of Library Services, in consideration of copyright, data protection, privacy and conservation issues.\" \"Permission must be requested in writing at least 3 working days in advance.\"",
+   "source": {
+    "url": "https://www.brunel.ac.uk/life/library/Mission-and-Values/Filming-and-Photography",
+    "publisher": "Brunel University of London",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "chelsea-westminster-hospital-london-media-filming-authorization",
+   "name": "Chelsea and Westminster Hospital NHS Foundation Trust (London): media filming requires authorization and patient consent",
+   "kind": "hospital",
+   "scope": "multi_site",
+   "country": "GB",
+   "region": "England",
+   "location": {
+    "lat": 51.48431,
+    "lng": -0.18134,
+    "precision": "representative_point",
+    "geocode_query": "Chelsea and Westminster Hospital, London",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Chelsea and Westminster Hospital NHS Foundation Trust authorises media filming on its sites and says weekend filming is permitted only in rare instances. Its media guidance requires full written consent whenever patients are photographed, filmed or interviewed.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Chelsea and Westminster Hospital NHS Foundation Trust, Media enquiries, read 2027-01-02): \"whenever patients are photographed, filmed or interviewed, there is full written consent to do so.\" \"We also authorise all media filming on our sites (filming at weekends is only permitted in rare instances) so please call us in the first instance.\"",
+   "source": {
+    "url": "https://www.chelwest.nhs.uk/about-us/news/press-office",
+    "publisher": "Chelsea and Westminster Hospital NHS Foundation Trust",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "nycha-new-york-city-filming-photography-prior-permission",
+   "name": "New York City Housing Authority (NYCHA): prior permission required for filming and still photography",
+   "kind": "local_government",
+   "scope": "multi_site",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.71304,
+    "lng": -74.00748,
+    "precision": "representative_point",
+    "geocode_query": "250 Broadway, New York, NY",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "NYCHA states that its developments and grounds are private property. Individuals or production companies seeking to videotape, film or take still photographs on NYCHA property need prior permission from NYCHA's Department of Communications. Those interested in filming must submit a Letter of Intent seven to ten business days before the intended start date.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (New York City Housing Authority, Guidelines & Permits, read 2027-01-02): \"Prior permission must be granted by NYCHA's Department of Communications to an individual or production company seeking to videotape, film, or produce still photography on NYCHA property.\" \"An individual or production company interested in filming on NYCHA property must submit a Letter of Intent (LOI) seven (7) to ten (10) business days prior to the intended start date.\"",
+   "source": {
+    "url": "https://www.nyc.gov/site/nycha/business/guidelines-permits.page",
+    "publisher": "New York City Housing Authority",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "wave-hill-bronx-photo-film-shoots",
+   "name": "Wave Hill (Bronx, New York City): staged and commercial photography and film shoots regulated",
+   "kind": "park",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.89865,
+    "lng": -73.91226,
+    "precision": "landmark",
+    "geocode_query": "Wave Hill, Bronx, New York",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Wave Hill requires advance registration and fees for staged photography using props or equipment larger than a smartphone. Same-day permits are not available, and Wave Hill cannot accommodate student film shoots. Commercial photography requires written permission and fees. Tripods and easels may be used on the grounds but not in the Flower Garden, Wild Garden, Dry & Herb Gardens or Alpine House.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Wave Hill, Photo & Film Shoots, read 2027-01-02): \"If you are planning staged photography using props or equipment larger than a smart phone, we require advance registration, and fees will apply.\" \"Unfortunately, we are not able to accommodate student film shoots at Wave Hill.\" \"Commercial photography also requires written permission and fees.\" \"Please also note that while tripods and easels may be used on the grounds, they are not permitted in the Flower Garden, Wild Garden, Dry & Herb Gardens or Alpine House.\"",
+   "source": {
+    "url": "https://www.wavehill.org/photo-film-shoots",
+    "publisher": "Wave Hill",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "queens-botanical-garden-professional-photography-videography",
+   "name": "Queens Botanical Garden (Flushing, New York City): commercial and professional photography need prior arrangement or a permit",
+   "kind": "park",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.74994,
+    "lng": -73.83006,
+    "precision": "landmark",
+    "geocode_query": "Queens Botanical Garden",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Queens Botanical Garden does not permit commercial photography unless pre-arranged with staff. Professional photography and videography, whether for commercial use or personal use such as wedding portraits and headshots, are not permitted unless a photo permit or appointment has been pre-arranged with staff.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Queens Botanical Garden, Know Before You Go, read 2027-01-02): \"The following activities are NOT permitted:\" \"Commercial photography, unless pre-arranged with staff\" \"Professional photography and videography for commercial use (e.g., advertisement, resale of images) and personal use (e.g., wedding and engagement portraits, headshots), unless a photo permit or appointment has been pre-arranged with staff.\"",
+   "source": {
+    "url": "https://queensbotanical.org/know-before-you-go/",
+    "publisher": "Queens Botanical Garden",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "trinity-church-wall-street-new-york-city-photography-film-policy",
+   "name": "Trinity Church Wall Street (New York City): advance written consent for photography and filming; personal photography exception",
+   "kind": "place_of_worship",
+   "scope": "multi_site",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.70805,
+    "lng": -74.01221,
+    "precision": "representative_point",
+    "geocode_query": "Trinity Church, Broadway, Manhattan, New York",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Photographing or filming Trinity Church Wall Street property requires advance written consent, except for personal, non-commercial photography and videography without auxiliary equipment such as external strobes and tripods. Advertising and campaigns for commercial products or services are not permitted, and filming inside Trinity Church or St. Paul's Chapel is not permitted.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Trinity Church Wall Street, Trinity Photography and Film Policy, read 2027-01-02): \"photographing and/or filming any Trinity property, including the parish buildings and facilities, requires advance written consent from Trinity Church Wall Street.\" \"Exception: personal, non-commercial photography and videography is permitted, provided that no auxiliary equipment (such as external strobes and tripods) is used.\" \"Advertising and campaigns for commercial products or services are not permitted.\" \"Filming inside of Trinity Church or St. Paul’s Chapel is not permitted.\"",
+   "source": {
+    "url": "https://trinitychurchnyc.org/press-room/trinity-photography-and-film-policy",
+    "publisher": "Trinity Church Wall Street",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "new-york-city-bar-association-photography-policy",
+   "name": "New York City Bar Association (Manhattan): casual personal photos allowed; other photography and filming need permission",
+   "kind": "venue",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.75552,
+    "lng": -73.98199,
+    "precision": "landmark",
+    "geocode_query": "42 West 44th Street, New York, NY",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The New York City Bar Association allows casual photographs and videos for personal use without approval. Other photographs or videos in its building require permission. Filming must not disrupt City Bar activities and may not involve equipment other than a camera and stand without express authorization.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (New York City Bar Association, Photography Policy, read 2027-01-02): \"The City Bar encourages visitors to take casual photographs and videos of their visit for their own personal use, including posting on social media. No approval is required.\" \"Visitors who wish to take any other type of photographs or videos in the City Bar’s building must request permission\" \"Filming must not disrupt City Bar activities and may not involve equipment other than a camera and stand without express authorization.\"",
+   "source": {
+    "url": "https://www.nycbar.org/photography-policy/",
+    "publisher": "New York City Bar Association",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "bronx-museum-new-york-city-gallery-photography",
+   "name": "The Bronx Museum (New York City): non-flash photography allowed unless indicated otherwise",
+   "kind": "museum",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.83109,
+    "lng": -73.91995,
+    "precision": "landmark",
+    "geocode_query": "Bronx Museum of the Arts, 1040 Grand Concourse, Bronx, New York",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "The Bronx Museum's gallery conduct rules allow photography without flash unless indicated otherwise.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (The Bronx Museum, Visitor Guide, read 2027-01-02): \"Photography without flash is allowed unless indicated otherwise.\"",
+   "source": {
+    "url": "https://bronxmuseum.org/visit/",
+    "publisher": "The Bronx Museum",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "prospect-park-brooklyn-film-photo-shoot-permits",
+   "name": "Prospect Park (Brooklyn, New York City): film and photo shoots require advance permit applications",
+   "kind": "park",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.66177,
+    "lng": -73.97109,
+    "precision": "landmark",
+    "geocode_query": "Prospect Park, Brooklyn, New York",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted"
+   },
+   "zones": [],
+   "summary": "Prospect Park Alliance asks film and photo shoot applicants to submit applications at least 7 to 14 days in advance for review. NYC Parks filming and photography guidelines apply in Prospect Park. Most film shoots need additional documents for final approval, including a permit from the Mayor's Office of Film, Theatre, and Broadcasting and proof of insurance.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Prospect Park Alliance, Film + Photo Shoot Permits, read 2027-01-02): \"Please note that NYC Parks guidelines for filming and photography are applicable in Prospect Park. Please submit your application a minimum of 7 to 14 days in advance for review.\" \"Original film shoot permit issued by the Mayor’s Office of Film, Theatre, and Broadcasting\"",
+   "source": {
+    "url": "https://www.prospectpark.org/visit-the-park/general-info/permits/film-photo-shoots/",
+    "publisher": "Prospect Park Alliance",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
+  },
+  {
+   "id": "snug-harbor-staten-island-special-occasion-photography-drones",
+   "name": "Snug Harbor (Staten Island, New York City): special occasion photography requires a permit; no drones during special event photography",
+   "kind": "park",
+   "scope": "venue",
+   "country": "US",
+   "region": "New York",
+   "location": {
+    "lat": 40.64248,
+    "lng": -74.10319,
+    "precision": "landmark",
+    "geocode_query": "Snug Harbor, Staten Island",
+    "radius_m": null,
+    "coordinates_source": null
+   },
+   "geometry": null,
+   "rules": {
+    "recording": "restricted",
+    "drones": "prohibited"
+   },
+   "zones": [],
+   "summary": "Snug Harbor requires a permit, subject to approval, for all special occasion photography, including wedding, engagement, anniversary, Sweet 16 and child portrait sessions. Applications must be submitted at least three business days before the desired date. Its rules for special event photography prohibit the use of drones.",
+   "effective_or_reported_date": null,
+   "status": "in_force",
+   "effective_from": null,
+   "expires": null,
+   "temporary": false,
+   "lifecycle_note": "Official text (Snug Harbor Cultural Center & Botanical Garden, Photo Permits, read 2027-01-02): \"At Snug Harbor, all special occasion photography requires a permit, and all special occasion photography permits are subject to approval.\" \"Photo permit applications must be submitted at least three (3) business days before your desired photography date.\" \"What are the rules for special event photography at Snug Harbor?\" \"No use of drones.\"",
+   "source": {
+    "url": "https://snug-harbor.org/photo-permits/",
+    "publisher": "Snug Harbor Cultural Center & Botanical Garden",
+    "found_via": null,
+    "type": "official"
+   },
+   "verification": "reported, unverified by owner",
+   "retrieved": "2027-01-02"
   }
  ]
 }

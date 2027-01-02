@@ -4711,5 +4711,120 @@
   "lat": 38.48987,
   "lng": -122.32184,
   "osm_name": "Napa County, California, United States"
+ },
+ "Lake Lagunitas, Marin County, California": {
+  "lat": 37.94592,
+  "lng": -122.59625,
+  "osm_name": "Lake Lagunitas, Marin County, California, United States"
+ },
+ "Oakland Public Library, 125 14th Street, Oakland, California": {
+  "lat": 37.80097,
+  "lng": -122.2637,
+  "osm_name": "Main Branch Oakland Public Library, 125, 14th Street, Civic Center, Downtown Oakland, Oakland, Alameda County, California, 94612, United States"
+ },
+ "Napa Valley College, Napa, California": {
+  "lat": 38.27402,
+  "lng": -122.27637,
+  "osm_name": "Napa Valley College, 2277, Napa-Vallejo Highway, Napa, Napa County, California, 94558, United States"
+ },
+ "San Mateo County, California": {
+  "lat": 37.4969,
+  "lng": -122.33306,
+  "osm_name": "San Mateo County, California, United States"
+ },
+ "Huddart Park, Woodside, California": {
+  "lat": 37.43547,
+  "lng": -122.29604,
+  "osm_name": "Huddart County Park, Woodside, San Mateo County, California, United States"
+ },
+ "San Rafael, California": {
+  "lat": 37.97478,
+  "lng": -122.53167,
+  "osm_name": "San Rafael, Marin County, California, United States"
+ },
+ "London Borough of Lambeth, London": {
+  "lat": 51.46047,
+  "lng": -0.12131,
+  "osm_name": "London Borough of Lambeth, Greater London, England, United Kingdom"
+ },
+ "London Borough of Camden, London": {
+  "lat": 51.5428,
+  "lng": -0.16248,
+  "osm_name": "London Borough of Camden, Greater London, England, United Kingdom"
+ },
+ "Borough Market, London": {
+  "lat": 51.50558,
+  "lng": -0.0902,
+  "osm_name": "Borough Market, Bedale Street, Bermondsey Village, The Borough, London Borough of Southwark, Greater London, England, SE1 9AL, United Kingdom"
+ },
+ "Camden Market, London": {
+  "lat": 51.54238,
+  "lng": -0.14719,
+  "osm_name": "Camden Market, 56-56, Camden Lock Place, Primrose Hill, Chalk Farm, London Borough of Camden, Greater London, England, NW1 8AF, United Kingdom"
+ },
+ "Southwark Cathedral, London": {
+  "lat": 51.50613,
+  "lng": -0.08962,
+  "osm_name": "Southwark Cathedral, Cathedral Street, Bankside, The Borough, London Borough of Southwark, Greater London, England, SE1 9DE, United Kingdom"
+ },
+ "Lincoln's Inn, London": {
+  "lat": 51.51559,
+  "lng": -0.11213,
+  "osm_name": "Lincoln's Inn, Quality Court, Blackfriars, City of London, Greater London, England, WC2A 1JE, United Kingdom"
+ },
+ "Brunel University of London, Uxbridge": {
+  "lat": 51.53261,
+  "lng": -0.47405,
+  "osm_name": "Brunel University of London, Kingston Lane, Hillingdon, London Borough of Hillingdon, Greater London, England, UB8 3PH, United Kingdom"
+ },
+ "Chelsea and Westminster Hospital, London": {
+  "lat": 51.48431,
+  "lng": -0.18134,
+  "osm_name": "Chelsea and Westminster Hospital, 369, Fulham Road, World's End, Lot's Village, Brompton, Royal Borough of Kensington and Chelsea, Greater London, England, SW10 9NH, United Kingdom"
+ },
+ "250 Broadway, New York, NY": {
+  "lat": 40.71304,
+  "lng": -74.00748,
+  "osm_name": "Citibank, 250, Broadway, Lower Manhattan, Manhattan Community Board 1, Manhattan, New York County, New York, 10007, United States"
+ },
+ "Wave Hill, Bronx, New York": {
+  "lat": 40.89865,
+  "lng": -73.91226,
+  "osm_name": "Wave Hill, 4900, The Bronx, Bronx County, New York, 10471, United States"
+ },
+ "Trinity Church, Broadway, Manhattan, New York": {
+  "lat": 40.70805,
+  "lng": -74.01221,
+  "osm_name": "Trinity Church, Broadway, Whitehall, Manhattan Community Board 1, Manhattan, New York County, New York, 10006, United States"
+ },
+ "42 West 44th Street, New York, NY": {
+  "lat": 40.75552,
+  "lng": -73.98199,
+  "osm_name": "Association of the Bar of the City of New York, 42, West 44th Street, Midtown, Manhattan Community Board 5, Manhattan, New York County, New York, 10036, United States"
+ },
+ "Prospect Park, Brooklyn, New York": {
+  "lat": 40.66177,
+  "lng": -73.97109,
+  "osm_name": "Prospect Park, Brooklyn, Kings County, New York, United States"
+ },
+ "Alameda City Hall, California": {
+  "lat": 37.76646,
+  "lng": -122.2435,
+  "osm_name": "Alameda City Hall, 2263, Santa Clara Avenue, Alameda, Alameda County, California, 94501, United States"
+ },
+ "Queens Botanical Garden": {
+  "lat": 40.74994,
+  "lng": -73.83006,
+  "osm_name": "Queens Botanical Garden, Queens, Queens County, New York, United States"
+ },
+ "Snug Harbor, Staten Island": {
+  "lat": 40.64248,
+  "lng": -74.10319,
+  "osm_name": "Snug Harbor Cultural Center and Botanical Garden, Staten Island, Richmond County, New York, United States"
+ },
+ "Bronx Museum of the Arts, 1040 Grand Concourse, Bronx, New York": {
+  "lat": 40.83109,
+  "lng": -73.91995,
+  "osm_name": "Bronx Museum of the Arts, 1040, Grand Concourse, South Bronx, The Bronx, Bronx County, New York, 10456, United States"
  }
 }

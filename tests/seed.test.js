@@ -881,3 +881,44 @@ test('seed: phase 50 corridor batch, SF Bay Area courts, parks and e-scooters, L
   assert.strictEqual(E.find((x) => x.id === 'napa-county-superior-court-smart-glasses-recording').rules.camera_glasses, 'restricted');
   assert.ok(E.length >= 1250, 'total ' + E.length);
 });
+
+test('seed: phase 51 corridor batch, SF Bay Area parks, libraries and colleges, London parks, markets and landmarks, NYC parks, cultural venues and public housing (daily batch 2027-01-02)', () => {
+  const ids = [
+    'marin-water-mt-tam-watershed-commercial-filming-photography-permits',
+    'oakland-public-library-photography-filming-recording-policy',
+    'napa-valley-college-uav-drones-college-grounds',
+    'san-mateo-county-unincorporated-right-of-way-filming-encroachment-permit',
+    'san-mateo-county-parks-commercial-film-photo-shoot-permit',
+    'san-rafael-ca-filming-event-permits-business-license',
+    'alameda-ca-commercial-filming-still-photography-public-right-of-way',
+    'lambeth-council-london-professional-filming-photography-licensing',
+    'camden-council-london-parks-filming-professional-photography-permission',
+    'borough-market-london-filming-photography-policy',
+    'camden-market-london-professional-filming-photography-licensed',
+    'tower-bridge-london-public-drones-prohibited',
+    'southwark-cathedral-london-photography-services-commercial',
+    'lincolns-inn-london-filming-photography-permission',
+    'brunel-university-london-library-filming-photography',
+    'chelsea-westminster-hospital-london-media-filming-authorization',
+    'nycha-new-york-city-filming-photography-prior-permission',
+    'wave-hill-bronx-photo-film-shoots',
+    'queens-botanical-garden-professional-photography-videography',
+    'trinity-church-wall-street-new-york-city-photography-film-policy',
+    'new-york-city-bar-association-photography-policy',
+    'bronx-museum-new-york-city-gallery-photography',
+    'prospect-park-brooklyn-film-photo-shoot-permits',
+    'snug-harbor-staten-island-special-occasion-photography-drones',
+  ];
+  assert.strictEqual(ids.length, 24);
+  for (const id of ids) {
+    const e = E.find((x) => x.id === id);
+    assert.ok(e, id);
+    assert.strictEqual(e.source.type, 'official', id);
+    assert.strictEqual(e.retrieved, '2027-01-02', id);
+    assert.ok(e.location.lat !== null && e.location.lng !== null, id + ' coordinates');
+    assert.ok(!/[—–]/.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' em dash');
+    assert.ok(!/crypto|token|web3|airdrop|fundraising/i.test(e.summary + e.name + (e.lifecycle_note || '')), id + ' banned word');
+  }
+  assert.strictEqual(E.find((x) => x.id === 'tower-bridge-london-public-drones-prohibited').rules.drones, 'restricted');
+  assert.ok(E.length >= 1274, 'total ' + E.length);
+});
