@@ -1,8 +1,62 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T10:14:53.695Z",
+  "generatedAt": "2027-01-02T10:41:59.830Z",
   "repository": "https://github.com/openplacerules/openplacerules.github.io",
   "leaderboard": [
+    {
+      "name": "Mr-Neutr0n",
+      "login": "Mr-Neutr0n",
+      "url": "https://github.com/Mr-Neutr0n",
+      "role": "community",
+      "points": 20,
+      "contributions": [
+        {
+          "type": "translation",
+          "label": "Translation",
+          "title": "fix: translate the spec into Japanese (needs native review)",
+          "url": "https://github.com/openplacerules/openplacerules.github.io/pull/54",
+          "date": "2027-01-02",
+          "points": 20
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "name": "Thakonkert",
+      "login": "Thakonkert",
+      "url": "https://github.com/Thakonkert",
+      "role": "community",
+      "points": 20,
+      "contributions": [
+        {
+          "type": "translation",
+          "label": "Translation",
+          "title": "docs(i18n): add Thai translation of the OpenPlaceRules specification",
+          "url": "https://github.com/openplacerules/openplacerules.github.io/pull/72",
+          "date": "2027-01-02",
+          "points": 20
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "name": "zhangxilun383566-boop",
+      "login": "zhangxilun383566-boop",
+      "url": "https://github.com/zhangxilun383566-boop",
+      "role": "community",
+      "points": 20,
+      "contributions": [
+        {
+          "type": "translation",
+          "label": "Translation",
+          "title": "docs(i18n): add Simplified Chinese SPEC translation",
+          "url": "https://github.com/openplacerules/openplacerules.github.io/pull/71",
+          "date": "2027-01-02",
+          "points": 20
+        }
+      ],
+      "rank": 1
+    },
     {
       "name": "yinoni",
       "login": "yinoni",
@@ -19,7 +73,7 @@
           "points": 15
         }
       ],
-      "rank": 1
+      "rank": 4
     },
     {
       "name": "Matt Whilden",
@@ -37,7 +91,7 @@
           "points": 10
         }
       ],
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "flaviomartil",
@@ -55,7 +109,7 @@
           "points": 3
         }
       ],
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "wilsonccccc",
@@ -73,7 +127,7 @@
           "points": 3
         }
       ],
-      "rank": 3
+      "rank": 6
     }
   ],
   "team": [
@@ -82,33 +136,20 @@
       "login": "openplacerules",
       "url": "https://github.com/openplacerules",
       "role": "maintainer",
-      "points": 0,
-      "contributions": []
+      "points": 5,
+      "contributions": [
+        {
+          "type": "review",
+          "label": "Review",
+          "title": "Review: docs(i18n): add Simplified Chinese SPEC translation",
+          "url": "https://github.com/openplacerules/openplacerules.github.io/pull/71#pullrequestreview-6543184084",
+          "date": "2026-12-29",
+          "points": 5
+        }
+      ]
     }
   ],
-  "pending": [
-    {
-      "name": "Mr-Neutr0n",
-      "url": "https://github.com/Mr-Neutr0n",
-      "title": "fix: translate the spec into Japanese (needs native review)",
-      "contributionUrl": "https://github.com/openplacerules/openplacerules.github.io/pull/54",
-      "date": "2026-12-27"
-    },
-    {
-      "name": "zhangxilun383566-boop",
-      "url": "https://github.com/zhangxilun383566-boop",
-      "title": "docs(i18n): add Simplified Chinese SPEC translation",
-      "contributionUrl": "https://github.com/openplacerules/openplacerules.github.io/pull/71",
-      "date": "2026-12-29"
-    },
-    {
-      "name": "Thakonkert",
-      "url": "https://github.com/Thakonkert",
-      "title": "docs(i18n): add Thai translation of the OpenPlaceRules specification",
-      "contributionUrl": "https://github.com/openplacerules/openplacerules.github.io/pull/72",
-      "date": "2026-12-31"
-    }
-  ],
+  "pending": [],
   "rules": {
     "newRule": {
       "points": 25,
