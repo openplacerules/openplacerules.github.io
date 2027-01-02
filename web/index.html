@@ -794,6 +794,13 @@
     #map-section .controls{gap:10px}
     .hero .eyebrow{background:transparent;border:0;box-shadow:none;padding:0}
   }
+  /* Phones: the map comes first, directly below the header. */
+  @media (max-width:800px){
+    #map-section{padding-top:12px;padding-bottom:28px;border-top:0}
+    #map-section .section-head{margin:24px 0 0}
+    #map-section .try{border-bottom:0;border-top:1px solid var(--opr-hairline);background:var(--opr-surface)}
+    .hero{border-top:1px solid var(--opr-hairline);padding-top:32px;padding-bottom:32px}
+  }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
   }
@@ -1001,6 +1008,28 @@
  nav.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&header.classList.contains('nav-open')){set(false);button.focus();}});
  document.addEventListener('click',function(e){if(!header.contains(e.target))set(false);});
+})();
+</script>
+<script>
+(function(){
+ var main=document.querySelector('main'),hero=document.getElementById('lookup');
+ var section=document.getElementById('map-section');
+ var head=section.querySelector('.section-head'),card=section.querySelector('.map-card');
+ var panel=head.parentNode,tryBox=document.getElementById('try'),wrap=card.querySelector('.wrap');
+ var mobile=matchMedia('(max-width: 800px)');
+ function arrange(){
+  if(mobile.matches){
+   main.insertBefore(section,hero);
+   card.appendChild(tryBox);
+   panel.appendChild(head);
+  }else{
+   main.insertBefore(hero,section);
+   card.insertBefore(tryBox,wrap);
+   panel.insertBefore(head,card);
+  }
+ }
+ arrange();
+ mobile.addEventListener('change',arrange);
 })();
 </script>
 <script src="vendor/leaflet.js"></script>
